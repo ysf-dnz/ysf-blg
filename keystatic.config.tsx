@@ -213,6 +213,51 @@ function postCollection(lang: "tr" | "en", label: string) {
           itemLabel: (item) => item.fields.baslik.value || "kaynak",
         },
       ),
+      // Kitap yazısı alanları (KOK/otomasyon/PLAN.md 7.4). Boş bırakılanlar şemada yok sayılır
+      // (content.config.ts bosuAt): panelden kaydedilen sıradan yazı bozulmaz.
+      liste: fields.checkbox({
+        label: "Listede göster",
+        description: "Kapalıysa yazı adresinde açılır ama liste, RSS, site haritası, llms.txt ve aramada görünmez (noindex).",
+        defaultValue: true,
+      }),
+      kod: fields.text({ label: "Reel kodu", description: "Büyük harf, ör. CONTEXT" }),
+      reel: fields.text({ label: "Reel adresi", description: "https://www.instagram.com/reel/… (yayından sonra)" }),
+      kitap: fields.object(
+        {
+          ad: fields.text({ label: "Kitabın adı" }),
+          yazar: fields.text({ label: "Yazar" }),
+          yayinevi: fields.text({ label: "Yayınevi" }),
+          yil: fields.integer({ label: "Yıl" }),
+          resmiSayfa: fields.text({ label: "Resmî sayfa (https)" }),
+          kapak: fields.text({ label: "Kapak görseli (https ya da /yol)" }),
+        },
+        { label: "Kitap künyesi" },
+      ),
+      teslimat: fields.object(
+        {
+          baslik: fields.text({ label: "Başlık" }),
+          gorsel: fields.text({ label: "Görsel (https ya da /yol)" }),
+        },
+        { label: "Teslimat (harita)" },
+      ),
+      podcast: fields.object(
+        {
+          url: fields.text({ label: "Ses dosyası (https ya da /yol)" }),
+          sureSn: fields.integer({ label: "Süre (saniye)" }),
+        },
+        { label: "Sesli özet" },
+      ),
+      slaytlar: fields.array(fields.text({ label: "Görsel adresi" }), {
+        label: "Slaytlar",
+        itemLabel: (item) => item.value || "slayt",
+      }),
+      sss: fields.array(
+        fields.object({
+          soru: fields.text({ label: "Soru" }),
+          cevap: fields.text({ label: "Cevap", multiline: true }),
+        }),
+        { label: "Sık sorulan sorular", itemLabel: (item) => item.fields.soru.value || "soru" },
+      ),
       content: fields.mdx({
         label: "İçerik",
         options: {
