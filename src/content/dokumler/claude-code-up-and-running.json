@@ -135,7 +135,7 @@
     },
     {
       "sn": 744,
-      "metin": "Uzun vadeli bakım maliyetlerini azaltan en hayati strateji mantığı DOM yapıştırıcısından söküp almaktır. Peki ajan Yemini Claude Kod bu düğümü nasıl çözüyor? Biz sadece bana test yaz diyoruz ama o gidip mutfağa yemek masasından ayırmayı nasıl akıl eriyor? Aslında Claude'dan sadece test eklemesini istediğinizde ajan o testleri mantıklı ve yalıtılmış bir ortamda çalıştırabilmek için mecburen kodun mimarisini düzeltmek."
+      "metin": "Uzun vadeli bakım maliyetlerini azaltan en hayati strateji mantığı DOM yapıştırıcısından söküp almaktır. Peki ajan, yani Claude Code, bu düğümü nasıl çözüyor? Biz sadece bana test yaz diyoruz ama o gidip mutfağa yemek masasından ayırmayı nasıl akıl eriyor? Aslında Claude'dan sadece test eklemesini istediğinizde ajan o testleri mantıklı ve yalıtılmış bir ortamda çalıştırabilmek için mecburen kodun mimarisini düzeltmek."
     },
     {
       "sn": 769,
@@ -183,7 +183,7 @@
     },
     {
       "sn": 1033,
-      "metin": "Evet, klasik readme. Ancak ajanın projeyi nasıl anlaması ve projenin sınırları içinde nasıl hareket etmesi gerektiğini belirlemek için cloud.md adlı tamamen ona özel bir dosya kullanırız. Ama bir saniye, burada şeytanın avukatlığını yapacağım. Neden ayrı bir dosyaya ihtiyacım var ki? Neden olmasın? Yapay zeka zaten inanılmaz zeki değil mi?"
+      "metin": "Evet, klasik readme. Ancak ajanın projeyi nasıl anlaması ve projenin sınırları içinde nasıl hareket etmesi gerektiğini belirlemek için CLAUDE.md adlı tamamen ona özel bir dosya kullanırız. Ama bir saniye, burada şeytanın avukatlığını yapacağım. Neden ayrı bir dosyaya ihtiyacım var ki? Neden olmasın? Yapay zeka zaten inanılmaz zeki değil mi?"
     },
     {
       "sn": 1053,
@@ -191,11 +191,11 @@
     },
     {
       "sn": 1074,
-      "metin": "Cloud.md dosyasına net komutlar yazarsınız. Biz bu projede test aracı olarak vtest kullanıyoruz. Sakın jest kullanma. Veya lütfen mimari olarak doğrudan domo pilerine müdahale etme. Veya uygulamayı derlemek için sadece bu spesifik komutu çalıştır gibi. Kesin kurallar yani. Aynen. Ajan her oturum açtığında bu dosyayı gizlice okur ve projenin standartlarına uygun sanki o takımda aylardır çalışıyormuş gibi davranır."
+      "metin": "CLAUDE.md dosyasına net komutlar yazarsınız. Biz bu projede test aracı olarak Vitest kullanıyoruz. Sakın jest kullanma. Veya lütfen mimari olarak doğrudan domo pilerine müdahale etme. Veya uygulamayı derlemek için sadece bu spesifik komutu çalıştır gibi. Kesin kurallar yani. Aynen. Ajan her oturum açtığında bu dosyayı gizlice okur ve projenin standartlarına uygun sanki o takımda aylardır çalışıyormuş gibi davranır."
     },
     {
       "sn": 1101,
-      "metin": "Ancak burada çok ama çok dikkat edilmesi gereken kaynakların altın harflerle yazdığı bir kural var. Çok merak ettim. Nedir? Bağlam bir bütçedir. Context is a budget. Bağlam bir bütçedir. Bunu gerçekten aklımıza kazınmamız lazım. Çevremde şunu çok sık görüyorum. İnsanlar ajanın her şeyi en ince detayına kadar bilmesini istedikleri için ellerindeki tüm şirket dokümanlarını, devasa veri tabanı şemalarını ve kütüphane dokümentasyonlarını kopyalayıp bu Cloud.md dosyasının içine yığıyorlar."
+      "metin": "Ancak burada çok ama çok dikkat edilmesi gereken kaynakların altın harflerle yazdığı bir kural var. Çok merak ettim. Nedir? Bağlam bir bütçedir. Context is a budget. Bağlam bir bütçedir. Bunu gerçekten aklımıza kazınmamız lazım. Çevremde şunu çok sık görüyorum. İnsanlar ajanın her şeyi en ince detayına kadar bilmesini istedikleri için ellerindeki tüm şirket dokümanlarını, devasa veri tabanı şemalarını ve kütüphane dokümentasyonlarını kopyalayıp bu CLAUDE.md dosyasının içine yığıyorlar."
     },
     {
       "sn": 1131,
