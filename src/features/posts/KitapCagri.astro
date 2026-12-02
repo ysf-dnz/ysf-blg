@@ -1,0 +1,43 @@
+---
+/**
+ * Kitap yazısının sonundaki çağrı: kitap/defter kütüphanede varsa oraya, her durumda
+ * "Aramıza katıl". Kampanya kodu (CONTEXT.md) için kodda bir atıf düzeneği yok;
+ * bağlantılara parametre EKLENMEZ (bkz. rapor: yeni düzenek icat edilmedi).
+ */
+interface Props {
+  kutuphane?: { href: string; ad: string };
+}
+
+const { kutuphane } = Astro.props;
+---
+
+<section class="not-prose mt-10 rounded-xl border border-accent/40 bg-accent-soft p-5" data-cagri>
+  <h2 class="font-display text-lg font-semibold text-ink">Okumayı burada bırakma</h2>
+  <p class="mt-2 text-sm leading-relaxed text-ink">
+    {
+      kutuphane
+        ? "Bu kitap sitenin kütüphanesinde. Oku, üret, puan kazan; topluluk seni bekliyor."
+        : "Burada kitaplar satılmaz, emekle açılır: oku, üret, puan kazan, yeni kitap aç."
+    }
+  </p>
+  <div class="mt-4 flex flex-wrap gap-3">
+    {
+      kutuphane && (
+        <a
+          href={kutuphane.href}
+          class="inline-flex min-h-11 items-center rounded-full bg-accent px-5 text-sm font-medium text-surface hover:opacity-90"
+        >
+          Kütüphanede aç
+        </a>
+      )
+    }
+    <a
+      href="/aramiza-katil"
+      class={`inline-flex min-h-11 items-center rounded-full px-5 text-sm font-medium ${
+        kutuphane ? "border border-accent text-accent hover:bg-surface-raised" : "bg-accent text-surface hover:opacity-90"
+      }`}
+    >
+      Aramıza katıl
+    </a>
+  </div>
+</section>

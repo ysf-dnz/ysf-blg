@@ -10,7 +10,12 @@ import { getCollection } from "astro:content";
 import { localizePath } from "@/lib/i18n/index.ts";
 import { formatDate } from "@/lib/dates.ts";
 import { readingTimeMinutes } from "@/lib/reading-time.ts";
-import { findTranslation, postPath, postSlug, type Post } from "@/lib/posts.ts";
+import { findTranslation, listedeMi, postPath, postSlug, type Post } from "@/lib/posts.ts";
+import Kunye from "@/features/posts/Kunye.astro";
+import KitapCagri from "@/features/posts/KitapCagri.astro";
+import IlgiliYazilar from "@/features/posts/IlgiliYazilar.astro";
+import YazarKutusu from "@/features/posts/YazarKutusu.astro";
+import { ilgiliYazilar } from "@/lib/ilgili.ts";
 import JsonLd from "@/features/seo/JsonLd.astro";
 import { useTranslations } from "@/lib/i18n/index.ts";
 
@@ -35,6 +40,26 @@ const notebook = data.kutuphaneNode
       (n) => n.data.id === data.kutuphaneNode,
     )
   : undefined;
+
+// Kitap yazısı: liste dışıysa noindex + aramaya girmez; künye, çağrı, ilgili yazılar, yazar kutusu
+const listede = listedeMi(data);
+const kitapYazisi = Boolean(data.kitap);
+const ilgili = kitapYazisi
+  ? ilgiliYazilar(post, allPosts.filter((p) => listedeMi(p.data)), 3)
+  : [];
+// Çağrı kutusunun kütüphane bağlantısı: defter (kutuphaneNode) ya da adı eşleşen kitap
+const ad = data.kitap?.ad.toLocaleLowerCase("tr").trim();
+const kutuphaneKitabi = ad
+  ? (await getCollection("books")).find((b) => {
+      const t = b.data.title.toLocaleLowerCase("tr").trim();
+      return t === ad || t.startsWith(`${ad}:`);
+    })
+  : undefined;
+const kutuphaneHedefi = notebook
+  ? { href: localizePath(`/kutuphane/${notebook.data.id}`, data.lang), ad: notebook.data.name }
+  : kutuphaneKitabi
+    ? { href: `/kutuphane/kitap/${kutuphaneKitabi.data.id}`, ad: kutuphaneKitabi.data.titleTr ?? kutuphaneKitabi.data.title }
+    : undefined;
 ---
 
 <Base
@@ -42,6 +67,7 @@ const notebook = data.kutuphaneNode
   description={data.description}
   ownJsonLd
   seo={{
+    noindex: !listede,
     translationPath: translation ? postPath(translation) : undefined,
     ogImagePath: `/og/${postSlug(post)}.png`,
     article: {
@@ -74,7 +100,7 @@ const notebook = data.kutuphaneNode
   <div class="read-progress" aria-hidden="true"></div>
   <article
     class="mx-auto max-w-6xl lg:grid lg:grid-cols-[1fr_240px] lg:gap-12"
-    data-pagefind-body
+    data-pagefind-body={listede ? "" : undefined}
   >
     <div class="min-w-0">
       <header class="mb-8">
@@ -109,6 +135,7 @@ const notebook = data.kutuphaneNode
             </time>
           </p>
         )}
+        {data.kitap && <Kunye kitap={data.kitap} reel={data.reel} />}
         {translation && (
           <a
             href={postPath(translation)}
@@ -158,9 +185,13 @@ const notebook = data.kutuphaneNode
         </a>
       )}
 
+      {kitapYazisi && <KitapCagri kutuphane={kutuphaneHedefi} />}
+
       <footer class="mt-10 border-t border-line pt-6" data-reveal>
         <ShareLinks title={data.title} url={canonicalUrl} />
         <PrevNext prev={prev} next={next} />
+        {ilgili.length > 0 && <IlgiliYazilar yazilar={ilgili} />}
+        {kitapYazisi && <YazarKutusu />}
         <slot name="comments" />
       </footer>
     </div>
@@ -233,6 +264,12 @@ const notebook = data.kutuphaneNode
   .prose pre.astro-code:hover .code-copy-btn,
   .code-copy-btn:focus-visible {
     opacity: 1;
+  }
+  /* Dokunmatik ekranda hover yok: kopyala düğmesi hep görünür (okur telefondan gelir) */
+  @media (hover: none) {
+    .code-copy-btn {
+      opacity: 1;
+    }
   }
   .code-copy-btn:hover {
     color: var(--accent);

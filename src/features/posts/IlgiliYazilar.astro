@@ -1,0 +1,31 @@
+---
+import { postPath, type Post } from "@/lib/posts.ts";
+import { formatDate } from "@/lib/dates.ts";
+
+interface Props {
+  yazilar: Post[];
+}
+
+const { yazilar } = Astro.props;
+---
+
+<nav class="not-prose mt-8" aria-label="İlgili yazılar" data-ilgili>
+  <h2 class="font-display text-lg font-semibold text-ink">İlgili yazılar</h2>
+  <ul class="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-3">
+    {
+      yazilar.map((p) => (
+        <li class="min-w-0">
+          <a
+            href={postPath(p)}
+            class="block h-full rounded-xl border border-line bg-surface-raised p-4 hover:border-accent/60"
+          >
+            <span class="block font-medium leading-snug text-ink">{p.data.title}</span>
+            <time class="mt-1 block text-xs text-ink-muted" datetime={p.data.pubDate.toISOString()}>
+              {formatDate(p.data.pubDate, p.data.lang)}
+            </time>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</nav>
