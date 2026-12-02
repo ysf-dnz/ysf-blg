@@ -71,7 +71,7 @@ if (sizanKitap.length) {
 
 // 2b) Yazı bekçisi (kitap yazısı hattı): yazı sayfaları ve ham .md kopyaları Drive dosyasına
 // ya da tek bir NotebookLM defterine bağlanmaz. NotebookLM ana sayfası (https://notebooklm.google.com) serbest.
-const YAZI_YASAK = [/drive\.google\.com/, /notebooklm\.google\.com\/notebook\//];
+const YAZI_YASAK = [/drive\.google\.com/, /notebooklm\.google\.com\/notebook\//, /notebook\.google\.com\/notebook\//];
 const yaziDosyalari = ["yazilar", "en/yazilar"].flatMap((d) => [
   ...dosyalar(`${STATIK}/${d}`, ".html"),
   ...dosyalar(`${STATIK}/${d}`, ".md"),

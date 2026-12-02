@@ -45,7 +45,8 @@ const posts = defineCollection({
       // Kitap yazısı (Reel → DM → yazı hattı; KOK/otomasyon/PLAN.md 7.4). Hepsi isteğe bağlı.
       // liste: false → adresinde açılır, noindex taşır; liste yüzeylerinde görünmez (lib/posts.ts listedeMi)
       liste: z.boolean().default(true),
-      kod: bosOlabilir(z.string().regex(/^[A-Z0-9]{2,30}$/)),
+      // Kod Reel'de söylenen sözcüktür ve Türkçe büyük harf taşıyabilir (GÖKDELEN, SİSTEM).
+      kod: bosOlabilir(z.string().regex(/^[A-ZÇĞİÖŞÜ0-9]{2,30}$/)),
       reel: bosOlabilir(z.string().url().startsWith("https://")),
       kitap: bosOlabilir(
         z.object({
