@@ -69,6 +69,22 @@ if (sizanKitap.length) {
   hata++;
 }
 
+// 2b) Yazı bekçisi (kitap yazısı hattı): yazı sayfaları ve ham .md kopyaları Drive dosyasına
+// ya da tek bir NotebookLM defterine bağlanmaz. NotebookLM ana sayfası (https://notebooklm.google.com) serbest.
+const YAZI_YASAK = [/drive\.google\.com/, /notebooklm\.google\.com\/notebook\//];
+const yaziDosyalari = ["yazilar", "en/yazilar"].flatMap((d) => [
+  ...dosyalar(`${STATIK}/${d}`, ".html"),
+  ...dosyalar(`${STATIK}/${d}`, ".md"),
+]);
+for (const d of yaziDosyalari) {
+  const icerik = readFileSync(d, "utf8");
+  const desen = YAZI_YASAK.find((r) => r.test(icerik));
+  if (desen) {
+    console.error(`✗ YAZI BAĞLANTISI: ${d} içinde yasak bağlantı (${desen})`);
+    hata++;
+  }
+}
+
 // 3) Sitemap bekçisi: üye alanı (/uye/*) sitemap'e girmez (/uyeler herkese açık, kalır);
 // kurs sitemap'i index'te; /dersler → /kurslar 301 adapter rotasında.
 const sitemap0 = `${STATIK}/sitemap-0.xml`;
@@ -134,5 +150,6 @@ if (hata) {
 }
 console.log(
   `✓ Build çıktısı doğrulandı: ${beklenen.length} statik varlık + ${fonksiyonlar.length} SSR fonksiyonu` +
-    ` · sır sızıntısı yok · ${kitapSayfalari.length} kitap sayfası Drive linki içermiyor`,
+    ` · sır sızıntısı yok · ${kitapSayfalari.length} kitap sayfası Drive linki içermiyor` +
+    ` · ${yaziDosyalari.length} yazı dosyasında Drive/defter bağlantısı yok`,
 );
