@@ -204,7 +204,8 @@ const kutuphaneHedefi = notebook
     </div>
 
     <aside class="hidden lg:block" data-pagefind-ignore>
-      <div class="sticky top-8">
+      {/* Yapışkan başlığın altında dursun (eskiden top-8: başlık "İçindekiler" satırını örtüyordu; sabit px yazma) */}
+      <div class="sticky top-[calc(var(--header-h)_+_1.5rem)]">
         <Toc headings={headings} />
       </div>
     </aside>

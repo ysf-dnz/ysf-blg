@@ -1,6 +1,11 @@
 ---
 /**
- * Kitap yazısının teslimatı (Reel'de vadedilen harita). Görsel + başlık + indir.
+ * Kitap yazısının teslimatı (Reel'de vadedilen harita): başlık ve "Haritayı indir" üstte, görsel altta.
+ * Sabit çapa `#harita`: DM'deki bağlantı (`/yazilar/<slug>#harita`) okuru doğrudan buraya indirir
+ * (kitap-reels `otomasyon/gelistirme/01-haritaya-inis.md`). `scroll-margin-top` hedefi yapışkan başlığın
+ * hemen altına koyar (`--header-h` ölçülmüş başlık yüksekliğidir). İndirme düğmesi her ekran boyunda
+ * hedefin ilk satırında durur; masaüstünde görsel ekran yüksekliğine sığar, haritanın tamamı ilk ekrandadır.
+ * Yazıda tek bir Teslimat olur (kimlik tektir); `## Harita` başlığı aynı kimliği üreteceği için yazılmaz.
  * `indir` verilmezse görselin kendisi indirilir (ör. ekranda webp, indirme png).
  */
 interface Props {
@@ -16,17 +21,12 @@ const indirmeAdresi = indir ?? gorsel;
 const dosyaAdi = indirmeAdresi.split("/").pop() ?? "harita";
 ---
 
-<figure class="not-prose my-8 overflow-hidden rounded-xl border border-line bg-surface-raised" data-teslimat>
-  <img
-    src={gorsel}
-    alt={baslik}
-    width={genislik}
-    height={yukseklik}
-    loading="lazy"
-    decoding="async"
-    class="h-auto w-full"
-  />
-  <figcaption class="flex flex-wrap items-center justify-between gap-3 border-t border-line px-4 py-3">
+<figure
+  id="harita"
+  class="teslimat not-prose my-8 overflow-hidden rounded-xl border border-line bg-surface-raised"
+  data-teslimat
+>
+  <figcaption class="flex flex-wrap items-center justify-between gap-3 border-b border-line px-4 py-3">
     <span class="min-w-0 font-display text-base font-semibold text-ink">{baslik}</span>
     <a
       href={indirmeAdresi}
@@ -36,4 +36,75 @@ const dosyaAdi = indirmeAdresi.split("/").pop() ?? "harita";
       Haritayı indir
     </a>
   </figcaption>
+  <img
+    src={gorsel}
+    alt={baslik}
+    width={genislik}
+    height={yukseklik}
+    loading="lazy"
+    decoding="async"
+    class="teslimat-gorsel mx-auto block h-auto"
+  />
 </figure>
+
+<style>
+  .teslimat {
+    scroll-margin-top: calc(var(--header-h) + 0.5rem);
+  }
+  /* Görselin oranı width/height niteliklerinden gelir (yüklenmeden yer ayrılır, kayma olmaz). Telefonda genişliğe,
+     masaüstünde ekran yüksekliğine sığar: başlık + 0,5rem boşluk + üst şerit (~4,3rem) + alt pay. En az 28rem. */
+  .teslimat-gorsel {
+    width: auto;
+    max-width: 100%;
+    max-height: max(28rem, calc(100svh - var(--header-h) - 6.5rem));
+  }
+</style>
+
+<script>
+  // Haritaya iniş (#harita). Tarayıcı ilk kaydırmayı kendisi yapar; sonradan gelen yazı tipi, görsel ya da başlık
+  // yüksekliği hedefi kaydırabilir. Chrome ve Firefox bunu kaydırma çapasıyla düzeltir; Safari'de (Instagram'ın iOS
+  // içi tarayıcısı dahil) bu destek yok ya da yeni. Ölçüldü (2 Aralık 2026, çapasız benzetim, yazı tipi geç):
+  // harita başlığın 16 px altına giriyordu. Okur kendisi kaydırmadıkça ilk 5 saniye hedef yeniden hizalanır.
+  // Geri/ileri ve yenilemede tarayıcının hatırladığı konuma dokunulmaz. Betiksiz tarayıcıda yerel çapa yeter.
+  let gezinti: string | undefined;
+  document.addEventListener("astro:before-preparation", (e) => {
+    gezinti = (e as Event & { navigationType?: string }).navigationType;
+  });
+  document.addEventListener("astro:page-load", () => {
+    const tur =
+      gezinti ??
+      (performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined)?.type;
+    gezinti = undefined;
+    if (location.hash !== "#harita" || tur === "reload" || tur === "back_forward" || tur === "traverse") return;
+    const hedef = document.getElementById("harita");
+    if (!hedef) return;
+    const olaylar = ["wheel", "touchstart", "keydown", "pointerdown"];
+    let gozlemci: ResizeObserver | undefined;
+    let bitti = false;
+    let kare = 0;
+    const bitir = () => {
+      bitti = true;
+      gozlemci?.disconnect();
+      for (const o of olaylar) removeEventListener(o, bitir);
+    };
+    const hizala = () => {
+      kare = 0;
+      if (bitti) return;
+      const pay = parseFloat(getComputedStyle(hedef).scrollMarginTop) || 0;
+      if (Math.abs(hedef.getBoundingClientRect().top - pay) > 2) hedef.scrollIntoView({ block: "start", behavior: "instant" });
+    };
+    const iste = () => {
+      if (!kare) kare = requestAnimationFrame(hizala);
+    };
+    for (const o of olaylar) addEventListener(o, bitir, { passive: true });
+    if (typeof ResizeObserver !== "undefined") {
+      gozlemci = new ResizeObserver(iste);
+      gozlemci.observe(document.body);
+      const baslik = document.querySelector(".site-header");
+      if (baslik) gozlemci.observe(baslik);
+    }
+    document.fonts?.ready.then(iste);
+    iste();
+    setTimeout(bitir, 5000);
+  });
+</script>

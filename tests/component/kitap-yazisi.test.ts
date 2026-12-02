@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { experimental_AstroContainer as AstroContainer } from "astro/container";
 import { describe, expect, it } from "vitest";
 import Teslimat from "@/components/mdx/Teslimat.astro";
@@ -17,6 +18,21 @@ describe("Teslimat", () => {
     expect(html).toMatch(/download="harita\.webp"/);
     expect(html).toContain('width="1080"');
     expect(html).toContain("Haritayı indir");
+  });
+  it("DM bağlantısının çapası: kap id=harita, başlığın altına iner (scroll-margin)", async () => {
+    const html = await render(Teslimat, { baslik: "Harita", gorsel: "/a/harita.webp" });
+    expect(html.match(/id="harita"/g)?.length).toBe(1);
+    expect(html).toMatch(/<figure[^>]*id="harita"[^>]*class="teslimat /);
+    // Kapsamlı stil kapsayıcı çıktısına girmez: kaynağında yapışkan başlık payı aranır
+    const kaynak = readFileSync(new URL("../../src/components/mdx/Teslimat.astro", import.meta.url), "utf8");
+    expect(kaynak).toMatch(/\.teslimat \{\s*scroll-margin-top: calc\(var\(--header-h\)/);
+  });
+  it("indirme düğmesi görselden önce gelir: çapaya inen okur onu ilk ekranda görür", async () => {
+    const html = await render(Teslimat, { baslik: "Harita", gorsel: "/a/harita.webp", indir: "/a/harita.png" });
+    expect(html.indexOf("Haritayı indir")).toBeLessThan(html.indexOf("<img"));
+    expect(html).toMatch(/href="\/a\/harita\.png"[^>]*download="harita\.png"/);
+    expect(html).toContain('loading="lazy"');
+    expect(html).toContain('height="1350"');
   });
 });
 
