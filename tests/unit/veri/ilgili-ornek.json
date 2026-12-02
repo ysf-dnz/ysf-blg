@@ -1,0 +1,27 @@
+{
+  "aciklama": "İlgili yazılar kuralının ortak örneği (kitap-reels otomasyon/gelistirme/04-kitaplar-arasi-bag.md). Aynı dosyanın bir kopyası kitap-reels araclar/sinama/veri/ilgili-ornek.json; iki taraf aynı sırayı bekler.",
+  "ana": {"id": "tr/ana", "data": {"lang": "tr", "tags": ["kitap", "yapay-zeka", "claude-code"], "pubDate": "2026-12-10", "category": "ai", "liste": true, "kitap": {"ad": "Ana Kitap", "yazar": "Ken Kousen", "sinif": 1}}},
+  "adaylar": [
+    {"id": "tr/ayni-yazar", "data": {"lang": "tr", "tags": ["kitap", "java"], "pubDate": "2026-11-01", "category": "yazilim", "liste": true, "kitap": {"ad": "Java Kitabı", "yazar": "Ken Kousen & Craig Walls", "sinif": 2}}},
+    {"id": "tr/iki-etiket", "data": {"lang": "tr", "tags": ["kitap", "yapay-zeka", "claude-code"], "pubDate": "2026-11-20", "category": "ai", "liste": true, "kitap": {"ad": "Ajan Kitabı", "yazar": "A B", "sinif": 1}}},
+    {"id": "tr/bir-etiket-yazi", "data": {"lang": "tr", "tags": ["yapay-zeka", "notebooklm"], "pubDate": "2026-11-25", "category": "ai", "liste": true}},
+    {"id": "tr/ayni-sinif", "data": {"lang": "tr", "tags": ["kitap", "veri"], "pubDate": "2026-11-28", "category": "ai", "liste": true, "kitap": {"ad": "Veri Kitabı", "yazar": "C D", "sinif": 1}}},
+    {"id": "tr/yalniz-kitap", "data": {"lang": "tr", "tags": ["kitap", "verimlilik"], "pubDate": "2026-12-01", "category": "kisisel", "liste": true, "kitap": {"ad": "Verim Kitabı", "yazar": "E F", "sinif": 3}}},
+    {"id": "tr/ayni-kategori", "data": {"lang": "tr", "tags": ["kitap", "test"], "pubDate": "2026-12-05", "category": "ai", "liste": true, "kitap": {"ad": "Test Kitabı", "yazar": "G H", "sinif": 2}}},
+    {"id": "en/baska-dil", "data": {"lang": "en", "tags": ["kitap", "yapay-zeka", "claude-code"], "pubDate": "2026-12-06", "category": "ai", "liste": true, "kitap": {"ad": "Other", "yazar": "Ken Kousen", "sinif": 1}}},
+    {"id": "tr/ana", "data": {"lang": "tr", "tags": ["kitap", "yapay-zeka", "claude-code"], "pubDate": "2026-12-10", "category": "ai", "liste": true, "kitap": {"ad": "Ana Kitap", "yazar": "Ken Kousen", "sinif": 1}}}
+  ],
+  "beklenen": {
+    "ilgili3": ["tr/iki-etiket", "tr/ayni-yazar", "tr/ayni-sinif"],
+    "ilgili10": ["tr/iki-etiket", "tr/ayni-yazar", "tr/ayni-sinif", "tr/bir-etiket-yazi"],
+    "siradaki": "tr/iki-etiket",
+    "puanlar": {"tr/iki-etiket": 7, "tr/ayni-yazar": 5.5, "tr/ayni-sinif": 3, "tr/bir-etiket-yazi": 3},
+    "nedenler": {
+      "tr/iki-etiket": ["Ortak konu: yapay zekâ, claude code", "Aynı alan: yapay zekâ"],
+      "tr/ayni-yazar": ["Aynı yazar: Ken Kousen"],
+      "tr/ayni-sinif": ["Aynı alan: yapay zekâ"],
+      "tr/bir-etiket-yazi": ["Ortak konu: yapay zekâ"]
+    },
+    "ilgiliDegil": ["tr/yalniz-kitap", "tr/ayni-kategori", "en/baska-dil", "tr/ana"]
+  }
+}

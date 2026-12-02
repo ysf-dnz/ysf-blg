@@ -57,6 +57,9 @@ const posts = defineCollection({
           resmiSayfa: z.string().url().startsWith("https://").optional(),
           // https adresi ya da public/ altında kök-göreli yol (/yazilar-medya/...)
           kapak: z.string().regex(/^(https:\/\/|\/)/).optional(),
+          // Kuyruktaki öncelik sınıfı (1 yapay zekâ çekirdek, 2 yazılım ve mühendislik, 3 strateji ve kişisel gelişim,
+          // 4 niş alan): ilgili yazılar ve sıradaki kitap kuralına girer (lib/ilgili.ts)
+          sinif: z.number().int().min(1).max(4).optional(),
         }),
       ),
       teslimat: bosOlabilir(

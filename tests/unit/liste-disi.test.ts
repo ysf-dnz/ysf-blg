@@ -49,9 +49,9 @@ describe("ilgiliYazilar", () => {
     id,
     data: { lang, tags, pubDate: new Date(2026, 0, gun) },
   });
-  it("kendisini ve başka dili atar, ortak etikete ve yeniliğe göre üç tane verir", () => {
+  it("kendisini ve başka dili atar; yalnız genel 'kitap' etiketi ilgili saymaz (2 Aralık 2026 kuralı, lib/ilgili.ts)", () => {
     const ana = y("a", ["kitap", "llm"], 1);
-    const adaylar = [ana, y("b", ["kitap"], 5), y("c", ["kitap", "llm"], 2), y("d", ["diger"], 9), y("e", ["kitap"], 7), y("f", ["kitap"], 6), y("g", ["kitap"], 8, "en")];
-    expect(ilgiliYazilar(ana, adaylar).map((p) => p.id)).toEqual(["c", "e", "f"]);
+    const adaylar = [ana, y("b", ["kitap"], 5), y("c", ["kitap", "llm"], 2), y("d", ["diger"], 9), y("e", ["kitap"], 7), y("f", ["kitap"], 6), y("g", ["kitap", "llm"], 8, "en")];
+    expect(ilgiliYazilar(ana, adaylar).map((p) => p.yazi.id)).toEqual(["c"]);
   });
 });

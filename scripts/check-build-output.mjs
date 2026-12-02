@@ -119,6 +119,30 @@ for (const d of dosyalar(`${STATIK}/yazilar`, ".html")) {
   }
 }
 
+// 2e) İç bağlantı bekçisi (kitap-reels 04-kitaplar-arasi-bag.md): listedeki yazı sayfası liste dışı (noindex) ya da
+// var olmayan bir yazıya bağlanamaz; liste dışı yazı böyle sızardı. Sayfalama (/yazilar/2) ve .md kopyaları hariç.
+let icBaglanti = 0;
+const yaziSayfalari = ["yazilar", "en/yazilar"].flatMap((k) =>
+  dosyalar(`${STATIK}/${k}`, ".html").filter((d) => new RegExp(`/${k}/[^/]+/index\\.html$`).test(d) && !/\/\d+\/index\.html$/.test(d)),
+);
+for (const d of yaziSayfalari) {
+  const html = readFileSync(d, "utf8");
+  if (noindexMi(html)) continue;
+  for (const m of html.matchAll(/href="(\/(?:en\/)?yazilar\/([^"#?/]+))(?:[#?][^"]*)?"/g)) {
+    const [, yol, ad] = m;
+    if (/^\d+$/.test(ad) || ad.endsWith(".md")) continue;
+    icBaglanti++;
+    const hedef = `${STATIK}${yol}/index.html`;
+    if (!existsSync(hedef)) {
+      console.error(`✗ İÇ BAĞLANTI: ${d.slice(STATIK.length)} var olmayan yazıya bağlanıyor (${yol})`);
+      hata++;
+    } else if (noindexMi(readFileSync(hedef, "utf8"))) {
+      console.error(`✗ İÇ BAĞLANTI: ${d.slice(STATIK.length)} liste dışı yazıya bağlanıyor (${yol})`);
+      hata++;
+    }
+  }
+}
+
 // 3) Sitemap bekçisi: üye alanı (/uye/*) sitemap'e girmez (/uyeler herkese açık, kalır);
 // kurs sitemap'i index'te; /dersler → /kurslar 301 adapter rotasında.
 const sitemap0 = `${STATIK}/sitemap-0.xml`;
@@ -186,5 +210,6 @@ console.log(
   `✓ Build çıktısı doğrulandı: ${beklenen.length} statik varlık + ${fonksiyonlar.length} SSR fonksiyonu` +
     ` · sır sızıntısı yok · ${kitapSayfalari.length} kitap sayfası Drive linki içermiyor` +
     ` · ${yaziDosyalari.length} yazı dosyasında Drive/defter bağlantısı yok` +
-    ` · ${dokumSayfalari.length} döküm sayfası yazısıyla aynı liste kuralında`,
+    ` · ${dokumSayfalari.length} döküm sayfası yazısıyla aynı liste kuralında` +
+    ` · listedeki yazılarda ${icBaglanti} yazı bağlantısı kırık ya da liste dışı değil`,
 );

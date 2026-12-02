@@ -16,7 +16,7 @@ import KitapCagri from "@/features/posts/KitapCagri.astro";
 import IlgiliYazilar from "@/features/posts/IlgiliYazilar.astro";
 import YazarKutusu from "@/features/posts/YazarKutusu.astro";
 import Podcast from "@/components/mdx/Podcast.astro";
-import { ilgiliYazilar } from "@/lib/ilgili.ts";
+import { ilgiliYazilar, siradakiKitap } from "@/lib/ilgili.ts";
 import { kampanyaAnahtari } from "@/lib/olcum.ts";
 import { sesNesnesi } from "@/lib/dokum.ts";
 import JsonLd from "@/features/seo/JsonLd.astro";
@@ -47,9 +47,10 @@ const notebook = data.kutuphaneNode
 // Kitap yazısı: liste dışıysa noindex + aramaya girmez; künye, çağrı, ilgili yazılar, yazar kutusu
 const listede = listedeMi(data);
 const kitapYazisi = Boolean(data.kitap);
-const ilgili = kitapYazisi
-  ? ilgiliYazilar(post, allPosts.filter((p) => listedeMi(p.data)), 3)
-  : [];
+// İlgili yazılar ve sıradaki kitap: yalnız listedeki yazılar arasından (lib/ilgili.ts kuralı)
+const listedekiler = allPosts.filter((p) => listedeMi(p.data));
+const ilgili = kitapYazisi ? ilgiliYazilar(post, listedekiler, 4) : [];
+const siradaki = kitapYazisi ? siradakiKitap(post, listedekiler) : undefined;
 // Çağrı kutusunun kütüphane bağlantısı: defter (kutuphaneNode) ya da adı eşleşen kitap
 const ad = data.kitap?.ad.toLocaleLowerCase("tr").trim();
 const kutuphaneKitabi = ad
@@ -215,7 +216,7 @@ const kutuphaneHedefi = notebook
       <footer class="mt-10 border-t border-line pt-6" data-reveal>
         <ShareLinks title={data.title} url={canonicalUrl} />
         <PrevNext prev={prev} next={next} />
-        {ilgili.length > 0 && <IlgiliYazilar yazilar={ilgili} />}
+        {(ilgili.length > 0 || siradaki) && <IlgiliYazilar yazilar={ilgili.filter((x) => x.yazi.id !== siradaki?.yazi.id).slice(0, 3)} siradaki={siradaki} />}
         {kitapYazisi && <YazarKutusu whatsapp={whatsapp} />}
         <slot name="comments" />
       </footer>
