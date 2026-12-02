@@ -2,12 +2,12 @@
 import type { GetStaticPaths } from "astro";
 import Base from "@/layouts/Base.astro";
 import ArchiveView from "@/features/posts/ArchiveView.astro";
-import { getPublishedPosts } from "@/lib/posts.ts";
+import { getListedPosts } from "@/lib/posts.ts";
 import { CATEGORIES } from "@/lib/types.ts";
 import { useTranslations } from "@/lib/i18n/index.ts";
 
 export const getStaticPaths = (async ({ paginate }) => {
-  const posts = await getPublishedPosts("tr");
+  const posts = await getListedPosts("tr");
   return CATEGORIES.flatMap((kategori) =>
     paginate(
       posts.filter((p) => p.data.category === kategori),

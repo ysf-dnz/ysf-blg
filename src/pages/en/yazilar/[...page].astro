@@ -2,10 +2,10 @@
 import type { GetStaticPaths } from "astro";
 import Base from "@/layouts/Base.astro";
 import ArchiveView from "@/features/posts/ArchiveView.astro";
-import { getPublishedPosts } from "@/lib/posts.ts";
+import { getListedPosts } from "@/lib/posts.ts";
 
 export const getStaticPaths = (async ({ paginate }) => {
-  const posts = await getPublishedPosts("en");
+  const posts = await getListedPosts("en");
   return paginate(posts, { pageSize: 9 });
 }) satisfies GetStaticPaths;
 

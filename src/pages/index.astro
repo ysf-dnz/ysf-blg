@@ -5,11 +5,11 @@ import PostCard from "@/features/posts/PostCard.astro";
 import MindMapMini from "@/features/library/MindMapMini.astro";
 import ModuleList from "@/features/modules/ModuleList.astro";
 import { getCollection, getEntry } from "astro:content";
-import { getPublishedPosts } from "@/lib/posts.ts";
+import { getListedPosts } from "@/lib/posts.ts";
 import { useTranslations, localizePath } from "@/lib/i18n/index.ts";
 
 const t = useTranslations("tr");
-const posts = (await getPublishedPosts("tr")).slice(0, 6);
+const posts = (await getListedPosts("tr")).slice(0, 6);
 const anaSayfa = await getEntry("siteConfig", "ana-sayfa");
 const moduller = anaSayfa?.data.moduller ?? [];
 // Sosyal kanıt sayıları (build anında)

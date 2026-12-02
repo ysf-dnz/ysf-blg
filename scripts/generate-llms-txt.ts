@@ -8,6 +8,7 @@
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { join } from "node:path";
+import { hamYaziListedeMi } from "../src/lib/liste.ts";
 
 const ROOT = new URL("..", import.meta.url).pathname;
 const DIST = join(ROOT, "dist");
@@ -21,6 +22,7 @@ interface PostMeta {
   lang: string;
   slug: string;
   draft: boolean;
+  liste: boolean;
   body: string;
 }
 
@@ -54,11 +56,13 @@ async function collectPosts(): Promise<PostMeta[]> {
         lang,
         slug: file.replace(/\.mdx$/, ""),
         draft: fm.draft === "true",
+        liste: hamYaziListedeMi(raw),
         body: raw.replace(/^---[\s\S]*?---\n/, ""),
       });
     }
   }
-  return posts.filter((p) => !p.draft);
+  // liste: false (kitap yazısı Reel'den önce) llms.txt / llms-full.txt'e girmez
+  return posts.filter((p) => !p.draft && p.liste);
 }
 
 const posts = await collectPosts();

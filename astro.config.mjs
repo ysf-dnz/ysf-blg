@@ -12,6 +12,21 @@ import { loadEnv } from "vite";
 const env = loadEnv(process.env.NODE_ENV ?? "development", process.cwd(), "");
 import tailwindcss from "@tailwindcss/vite";
 import { transformerNotationHighlight } from "@shikijs/transformers";
+import { readdirSync, readFileSync, existsSync } from "node:fs";
+import { hamYaziListedeMi } from "./src/lib/liste.ts";
+
+// Liste dışı yazılar (`liste: false`) site haritasına girmez. Config astro:content'e
+// erişemez → ham frontmatter, kapı yine tek: src/lib/liste.ts.
+const listeDisiYollar = new Set(
+  ["tr", "en"].flatMap((dil) => {
+    const dizin = `./src/content/posts/${dil}`;
+    if (!existsSync(dizin)) return [];
+    return readdirSync(dizin)
+      .filter((f) => f.endsWith(".mdx"))
+      .filter((f) => !hamYaziListedeMi(readFileSync(`${dizin}/${f}`, "utf8")))
+      .map((f) => `${dil === "en" ? "/en" : ""}/yazilar/${f.replace(/\.mdx$/, "")}`);
+  }),
+);
 
 const SITE = process.env.SITE_URL ?? "https://yusufdeniz.dev";
 
@@ -101,7 +116,10 @@ export default defineConfig({
       // Statik yollu SSR sayfalar da sitemap'e girer; üye alanı girmesin
       // (/uyeler herkese açık, kalır). Dinamik [slug] sayfaları girmez →
       // kurslar ve etkinlikler için SSR sitemap'ler ayrıca listelenir (F1-04, F3-02).
-      filter: (page) => !/\/uye(\/|$)/.test(new URL(page).pathname),
+      filter: (page) => {
+        const yol = new URL(page).pathname.replace(/\/$/, "");
+        return !/\/uye(\/|$)/.test(yol) && !listeDisiYollar.has(yol);
+      },
       customSitemaps: [`${SITE}/sitemap-kurslar.xml`, `${SITE}/sitemap-etkinlikler.xml`],
     }),
     ...adminIntegrations,

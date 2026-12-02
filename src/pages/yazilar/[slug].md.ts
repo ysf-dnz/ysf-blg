@@ -1,13 +1,13 @@
 export const prerender = true;
 /**
- * GEO: her yazının ham markdown'ı /yazilar/<slug>.md olarak yayınlanır.
+ * GEO: listedeki her yazının ham markdown'ı /yazilar/<slug>.md olarak yayınlanır.
  * AI crawler'lar için düşük sürtünmeli erişim; llms.txt bunlara link verir.
  */
 import type { APIContext } from "astro";
-import { getPublishedPosts, postSlug } from "@/lib/posts.ts";
+import { getListedPosts, postSlug } from "@/lib/posts.ts";
 
 export async function getStaticPaths() {
-  const posts = await getPublishedPosts("tr");
+  const posts = await getListedPosts("tr");
   return posts.map((post) => ({
     params: { slug: postSlug(post) },
     props: { post },
@@ -16,7 +16,7 @@ export async function getStaticPaths() {
 
 export function GET(context: APIContext) {
   const { post } = context.props as {
-    post: Awaited<ReturnType<typeof getPublishedPosts>>[number];
+    post: Awaited<ReturnType<typeof getListedPosts>>[number];
   };
   const body = [
     `# ${post.data.title}`,

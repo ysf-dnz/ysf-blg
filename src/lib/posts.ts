@@ -1,5 +1,8 @@
 import { getCollection, type CollectionEntry } from "astro:content";
 import type { Lang } from "./i18n/index.ts";
+import { listedeMi } from "./liste.ts";
+
+export { listedeMi };
 
 export type Post = CollectionEntry<"posts">;
 
@@ -13,6 +16,11 @@ export async function getPublishedPosts(lang?: Lang): Promise<Post[]> {
   return posts.sort(
     (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
   );
+}
+
+/** Liste yüzeyleri için: yayınlanmış VE listede olan yazılar (kapı: lib/liste.ts listedeMi). */
+export async function getListedPosts(lang?: Lang): Promise<Post[]> {
+  return (await getPublishedPosts(lang)).filter((p) => listedeMi(p.data));
 }
 
 /**

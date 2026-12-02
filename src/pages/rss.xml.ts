@@ -1,11 +1,11 @@
 export const prerender = true;
 import rss from "@astrojs/rss";
 import type { APIContext } from "astro";
-import { getPublishedPosts, postPath } from "@/lib/posts.ts";
+import { getListedPosts, postPath } from "@/lib/posts.ts";
 import { tr } from "@/lib/i18n/tr.ts";
 
 export async function GET(context: APIContext) {
-  const posts = await getPublishedPosts("tr");
+  const posts = await getListedPosts("tr");
   return rss({
     title: tr["site.title"],
     description: tr["site.description"],
