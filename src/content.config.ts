@@ -2,10 +2,13 @@ import { defineCollection, z } from "astro:content";
 import { glob, file } from "astro/loaders";
 import { CATEGORIES, KAYNAK_TURLERI } from "./lib/types.ts";
 import { modulSchema } from "./features/modules/schema.ts";
+import { bosuAt } from "./lib/bos-alan.ts";
 import kutuphanem from "./data/kutuphanem.json";
 import booksOverrides from "./data/books-overrides.json";
 import bookTitlesTr from "./data/book-titles-tr.json";
 import booksManual from "./data/books-manual.json";
+
+const bosOlabilir = <T extends z.ZodTypeAny>(t: T) => z.preprocess(bosuAt, t.optional());
 
 const notebookIds = new Set(kutuphanem.notebooks.map((n) => n.id));
 
@@ -39,6 +42,36 @@ const posts = defineCollection({
           }),
         )
         .optional(),
+      // Kitap yazısı (Reel → DM → yazı hattı; KOK/otomasyon/PLAN.md 7.4). Hepsi isteğe bağlı.
+      // liste: false → adresinde açılır, noindex taşır; liste yüzeylerinde görünmez (lib/posts.ts listedeMi)
+      liste: z.boolean().default(true),
+      kod: bosOlabilir(z.string().regex(/^[A-Z0-9]{2,30}$/)),
+      reel: bosOlabilir(z.string().url().startsWith("https://")),
+      kitap: bosOlabilir(
+        z.object({
+          ad: z.string().min(1),
+          yazar: z.string().min(1),
+          yayinevi: z.string().optional(),
+          yil: z.number().int().optional(),
+          resmiSayfa: z.string().url().startsWith("https://").optional(),
+          // https adresi ya da public/ altında kök-göreli yol (/yazilar-medya/...)
+          kapak: z.string().regex(/^(https:\/\/|\/)/).optional(),
+        }),
+      ),
+      teslimat: bosOlabilir(
+        z.object({
+          baslik: z.string().min(1),
+          gorsel: z.string().regex(/^(https:\/\/|\/)/),
+        }),
+      ),
+      podcast: bosOlabilir(
+        z.object({
+          url: z.string().regex(/^(https:\/\/|\/)/),
+          sureSn: z.number().int().positive().optional(),
+        }),
+      ),
+      slaytlar: bosOlabilir(z.array(z.string().regex(/^(https:\/\/|\/)/))),
+      sss: bosOlabilir(z.array(z.object({ soru: z.string().min(1), cevap: z.string().min(1) }))),
       kutuphaneNode: z
         .string()
         .uuid()
