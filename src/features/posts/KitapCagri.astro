@@ -1,9 +1,14 @@
 ---
 /**
  * Kitap yazısının sonundaki çağrı: kitap/defter kütüphanede varsa oraya, her durumda
- * "Aramıza katıl". Kampanya kodu (CONTEXT.md) için kodda bir atıf düzeneği yok;
- * bağlantılara parametre EKLENMEZ (bkz. rapor: yeni düzenek icat edilmedi).
+ * üyeliğe. Üyelik bağlantısı başlıktaki "Katıl" düğmesiyle aynı yere gider
+ * (R.uye.hosgeldin: girişsiz okur önce giriş penceresini görür, sonra karşılama sayfasına iner).
+ * /aramiza-katil temsilcilik başvurusudur, genel okur için doğru yer değildir.
+ * Kampanya kodu (CONTEXT.md) için kodda bir atıf düzeneği yok;
+ * bağlantılara parametre EKLENMEZ (yeni düzenek icat edilmedi).
  */
+import { R } from "@/lib/routes.ts";
+
 interface Props {
   kutuphane?: { href: string; ad: string };
 }
@@ -32,12 +37,12 @@ const { kutuphane } = Astro.props;
       )
     }
     <a
-      href="/aramiza-katil"
+      href={R.uye.hosgeldin}
       class={`inline-flex min-h-11 items-center rounded-full px-5 text-sm font-medium ${
         kutuphane ? "border border-accent text-accent hover:bg-surface-raised" : "bg-accent text-surface hover:opacity-90"
       }`}
     >
-      Aramıza katıl
+      Ücretsiz katıl
     </a>
   </div>
 </section>
