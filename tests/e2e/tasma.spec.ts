@@ -4,7 +4,9 @@ import { expect, test, type Page } from "@playwright/test";
 // "orantısız genişlik" gösterir (/kutuphane 320–375 px'te 577 px'e açılıyordu). Taşan, kırpılmamış öğeler mesajda;
 // düzeltme o öğede (grid-cols-1, min-w-0, flex-wrap, break-words) — body'ye overflow-x: hidden DEĞİL.
 const KITAP = "1E9H87IkhEepEAO0KddTg2NzO_JoUZUJ2"; // pdf: kilit kartında önizleme paneli var
-const SAYFALAR = ["/", "/kutuphane", `/kutuphane/kitap/${KITAP}`, "/topluluk", "/kurslar", "/etkinlikler", "/kulupler", "/harita", "/lider", "/uyeler", "/gundem", "/u/elif-celik"];
+const SAYFALAR = ["/", "/kutuphane", `/kutuphane/kitap/${KITAP}`, "/topluluk", "/kurslar", "/etkinlikler", "/kulupler", "/harita", "/lider", "/uyeler", "/gundem", "/u/elif-celik",
+  // Kitap yazısı (Instagram DM bağlantısından telefonla gelinir): tablo, kopyala bloğu, künye, harita
+  "/yazilar/context-engineering"];
 
 const tasanlar = (page: Page) =>
   page.evaluate(() => {
@@ -61,4 +63,17 @@ test("yüzen çubuk görünürken içeriğin sonunda boşluk var, kapatınca kal
   await page.locator("#nudge-uret [data-nudge-kapat]").dispatchEvent("click");
   await page.locator("#nudge-ogren [data-nudge-kapat]").dispatchEvent("click");
   await expect.poll(altBosluk).toBeLessThan(80);
+});
+
+// Kitap yazısı 375 px (Instagram uygulama içi tarayıcısı): tablo kendi kabında kayar, sayfa yana taşmaz
+test.describe("375 px'te kitap yazısı taşmıyor", () => {
+  test.use({ viewport: { width: 375, height: 812 } });
+  test("/yazilar/context-engineering", async ({ page }) => {
+    await page.goto("/yazilar/context-engineering", { waitUntil: "load" });
+    await expect(page.locator("[data-kunye]")).toBeVisible();
+    await expect(page.locator("[data-teslimat]")).toBeVisible();
+    await expect(page.locator("[data-sss]")).toBeVisible();
+    await expect(page.locator('meta[name="robots"][content="noindex"]')).toHaveCount(1);
+    expect(await tasanlar(page)).toEqual([]);
+  });
 });
