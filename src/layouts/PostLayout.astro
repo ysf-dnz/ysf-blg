@@ -265,6 +265,13 @@ const kutuphaneHedefi = notebook
   .code-copy-btn:focus-visible {
     opacity: 1;
   }
+  /* Geniş tablo (kitap yazısı: dört sütun) dar ekranda kendi kabında yana kayar; sayfa taşmaz (tasma.spec) */
+  .prose table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
   /* Dokunmatik ekranda hover yok: kopyala düğmesi hep görünür (okur telefondan gelir) */
   @media (hover: none) {
     .code-copy-btn {
