@@ -1,0 +1,133 @@
+---
+title: "Context Engineering: Yapay zekâya bağlam vermenin dört katmanı"
+description: "Boni García'nın Context Engineering kitabı işi süslü cümleye değil doğru bağlama bağlıyor. Dört katmanın haritası ve yarın sabah atılacak beş adım burada."
+pubDate: 2026-11-30
+category: "ai"
+tags: ["kitap", "yapay-zeka", "context-engineering", "llm"]
+lang: "tr"
+liste: false
+kod: "CONTEXT"
+kitap:
+  ad: "Context Engineering"
+  yazar: "Boni García"
+  yayinevi: "Manning"
+  yil: 2026
+  resmiSayfa: "https://manning.com/books/context-engineering"
+  kapak: "/yazilar-medya/context-engineering/kitap-kapagi.jpg"
+teslimat:
+  baslik: "Bağlam Mühendisliği Haritası"
+  gorsel: "/yazilar-medya/context-engineering/teslimat.webp"
+sss:
+  - soru: "Bu kitap kimin için?"
+    cevap: "Yapay zekâyla ürün kuran yazılım mühendisleri, mimarlar ve sistemi canlıda değerlendirip izleyen ekipler için. Sohbet ekranına prompt yazan son kullanıcıyı ve model eğiten araştırmacıyı bilerek dışarıda bırakıyor."
+  - soru: "Bağlam mühendisliği prompt mühendisliğinden nasıl ayrılıyor?"
+    cevap: "Prompt mühendisliği cümleyi değiştirerek daha iyi yanıt arar. Bağlam mühendisliği modelin o an gördüğü bilgiyi programla kurar: doğru bilgiyi doğru zamanda ve doğru biçimde bağlam penceresine koyar."
+  - soru: "Kitap bitmiş mi?"
+    cevap: "Hayır, şu an Manning'in erken erişim programında (MEAP). Manning erken erişimin Haziran 2026'da başladığını, yayının 2026 sonbaharı için öngörüldüğünü yazıyor; bölümler değişebilir."
+  - soru: "Context stuffing RAG'in yerine mi geçiyor?"
+    cevap: "Her durumda değil. Kitaptaki örnekte 200 sayfalık bir kılavuz parçalara bölündüğünde arama adımı ıskalarsa model yanıt veremiyor; belgenin tamamını pencereye yüklemek bu sınırı kaldırıyor. Hangisinin seçileceği gecikme, maliyet ve doğruluk dengesine bağlı."
+  - soru: "Haritada ne var?"
+    cevap: "Kitabın dört katmanı ve her katmanın alt başlıkları: Kaynaklar, Yönetim, Orkestrasyon ve Harness. Haritayı bu sayfadan indirebilirsin."
+kaynaklar:
+  - baslik: "Context Engineering (Manning)"
+    url: "https://manning.com/books/context-engineering"
+    tur: "kitap"
+  - baslik: "Boni García, yazar sayfası (Simon & Schuster)"
+    url: "https://www.simonandschuster.co.uk/authors/Boni-Garcia/272017544"
+    tur: "makale"
+  - baslik: "Context Engineering, basılı sürüm ve kapak (Simon & Schuster)"
+    url: "https://www.simonandschuster.com/books/Context-Engineering/Boni-Garcia/9781633434257"
+    tur: "makale"
+---
+
+Reel'in altına **CONTEXT** yazıp geldiysen, söz verdiğim Bağlam Mühendisliği Haritası aşağıda. Altında kitabın ne dediği, kimin için olduğu ve yarın sabah atabileceğin beş adım var.
+
+<Callout type="ipucu" baslik="Kısa cevap">
+Boni García'ya göre yapay zekâdan güvenilir sonuç almanın yolu daha süslü cümle değil, modelin o an gördüğü bilgiyi düzenlemek. Kitap, yapay zekâyla ürün kuran mühendisler için yazılmış. Prompt'u kurcalamayı bırakıp bağlamı dört katmanlı bir sistem olarak kurmayı öğretiyor.
+</Callout>
+
+<Teslimat {...frontmatter.teslimat} />
+
+Haritanın metni:
+
+- Kaynaklar (Context Sources): talimatlar, dış bilgi (RAG), araçlar, hafıza ve durum, kullanıcının istemi.
+- Yönetim (Context Management): seçme, yazma, sıkıştırma, yalıtma.
+- Orkestrasyon (Context Orchestration): ajanlar arası koordinasyon, birlikte çalışabilirlik, MCP, A2A ve ACP gibi protokoller.
+- Harness: değerlendirme, gözlem, yönetişim, operasyon.
+- Ana fikir: LLM işlemci, bağlam penceresi RAM. Model yalnızca o an pencerede duran bilgiyle çalışır.
+
+## Context Engineering ne anlatıyor?
+
+Kitabın iddiası şu: modelden doğru yanıt almak, onun çalışma belleğine doğru bilgiyi doğru zamanda ve doğru biçimde koymaya bağlı. Reel'deki benzetmeyle söylersem, dünyanın en iyi cerrahını karanlık bir odaya kilitleyip hasta dosyası, neşter ve monitör vermeden kusursuz ameliyat bekleyemezsin. Yıllarca yapay zekâya bunu yaptık: odayı karanlık bırakıp yalnızca daha süslü cümleler yazdık.
+
+Kitap bu odaya dört şey koyuyor. Kaynaklar dosya ve neşterdir, yönetim doğru aleti seçmektir, orkestrasyon birbiriyle konuşan ekiptir, harness ise monitörlerdir.
+
+## Boni García kim, neden dinlemeli?
+
+Boni García, Madrid'deki Carlos III Üniversitesi'nde doçent. Çalışma alanları yazılım mühendisliği, test otomasyonu ve uygulamalı yapay zekâ. Kitap, okurun çalıştırıp deneyebileceği açık kaynaklı bir GitHub kod deposuyla birlikte geliyor; yani anlatı kuramda kalmıyor, kodla sınanabiliyor.
+
+## Bu kitap neden şimdi önemli?
+
+Çünkü sektör terimini değiştirdi. 19 Haziran 2025'te Shopify'ın kurucu ortağı ve CEO'su Tobi Lütke, bağlam mühendisliğini bir görevin LLM tarafından çözülebilmesi için gereken bütün bağlamı sağlama sanatı diye tanımladı. OpenAI'ın kurucu ortaklarından Andrej Karpathy de kavramı büyüttü.
+
+Bunun arkasında bir hayal kırıklığı var. 2023 başında ChatGPT ile yayılan prompt mühendisliği deneme yanılmaya dayanıyordu. Demoda çalışan istem gerçek üründe halüsinasyon gördü. Kitap sorunları adıyla sayıyor: bayat veri, dar bağlam penceresi ve uzun girdinin ortasındaki bilginin gözden kaçması (Lost in the Middle).
+
+## Kimler okumalı, kimler okumamalı?
+
+Okumalı:
+
+- Yapay zekâ destekli uygulama geliştiren yazılım mühendisleri ve mimarlar.
+- Bir yapay zekâ sistemini değerlendirmek, izlemek ve canlıda tutmak zorunda olan ekipler.
+
+Okumasa da olur:
+
+- Yapay zekâyı yalnızca sohbet ekranında kullananlar. Kitap onlara fazla teknik gelir.
+- Model eğitimiyle uğraşan araştırmacılar. Kitap model ağırlıklarına değil, uygulama katmanındaki bağlam yönetimine odaklanıyor.
+
+## Bağlam mühendisliği: dört yapı taşı
+
+Kitabın kurduğu yapı dört katmandan oluşuyor. Özgün terimler parantez içinde.
+
+| Yapı taşı | Ne demek | Kitaptaki örnek | Bugün atılacak adım |
+| --- | --- | --- | --- |
+| **Kaynaklar** (Context Sources) | Modelin göreceği bilginin nereden geldiği: talimat, dış bilgi, araç, hafıza, durum, istem | Olay raporu: sistem raporu veritabanından bulup modele verir, istem aynı kalsa da yanıt veriye dayanır | Bir görev için modelin şu an gördüğü kaynakları tek tek yaz |
+| **Yönetim** (Context Management) | Pencereye neyin, hangi biçimde gireceğine karar vermek: seçme, yazma, sıkıştırma, yalıtma | Context stuffing: 200 sayfalık kılavuzu parçalamadan tümüyle pencereye yüklemek | Pencereye giren her parçaya "bu gerekli mi?" diye sor |
+| **Orkestrasyon** (Context Orchestration) | Birden çok ajanın ve aracın bağlamı paylaşması: koordinasyon ve birlikte çalışabilirlik | MCP, A2A ve ACP gibi protokoller | Ajanların birbirine hangi bilgiyi verdiğini çiz |
+| **Harness** | Sistemi saran düzen: değerlendirme, gözlem, yönetişim, operasyon | Kaynak notlarımda bu katman için ayrı bir örnek yok; dört alt başlığı var | Beş soruluk bir değerlendirme seti hazırla |
+
+Hepsinin altında aynı benzetme yatıyor: LLM bir işlemciyse bağlam penceresi RAM'dir. Diskteki veri RAM'e yüklenmeden işlemci onu işleyemez; model de pencerede olmayan bilgiyi kullanamaz.
+
+## Yarın sabah ne yapmalı?
+
+Tek bir yapay zekâ işini seç ve şu beş adımı onun üzerinde dene:
+
+1. Modelin o işte gördüğü her şeyi listele: talimat, belge, araç çıktısı, geçmiş konuşma, kullanıcının sorusu.
+2. Eksik kaynağı bul. Model ezberden yanıt veriyorsa ona ihtiyaç duyduğu belgeyi ya da aracı bağla.
+3. Fazlasını çıkar. Pencerede işe yaramayan her parça maliyeti ve gecikmeyi artırır.
+4. Uzun belgelerde parçalayıp aramak ile belgenin tamamını yüklemek arasında bilinçli seç; gecikmeyi, maliyeti ve doğruluğu birlikte tart.
+5. Ölç. Doğru yanıtını bildiğin beş soruyu her değişiklikten sonra yeniden sor ve sonucu kaydet.
+
+Kendi işine uyarlayabileceğin kontrol listesi:
+
+```text
+BAĞLAM KONTROL LİSTESİ
+İş: ______________________
+
+[ ] Kaynaklar: Model bu işte hangi talimatı, belgeyi, aracı, hafızayı görüyor?
+[ ] Eksik: Ezberden yanıt verdiği bir konu var mı? Hangi kaynak bağlanmalı?
+[ ] Seçme: Pencereye giren her parça gerekli mi?
+[ ] Sıkıştırma: Uzun geçmiş ya da belge kısaltılabilir mi?
+[ ] Yalıtma: Birbirine karışan görevler ayrı bağlamlara ayrıldı mı?
+[ ] Orkestrasyon: Ajanlar ve araçlar birbirine hangi bilgiyi aktarıyor?
+[ ] Ölçüm: Beş soruluk değerlendirme seti hazır mı? Son sonuç: ___ / 5
+```
+
+## Kitabın zayıf noktası ne?
+
+Elindeki kitap henüz bitmiş bir kitap değil. Bu yazı Manning'in erken erişim programındaki ilk taslağa (MEAP sürüm 1) dayanıyor; bölümler, örnekler ve terimler basılı sürüme kadar değişebilir. Basılı sürümün tarihi için kaynaklarda bile Kasım ve Aralık 2026 arasında farklı tarihler geçiyor.
+
+Bir de kitap güncel araçlara ve ekosistem haritalarına yaslanıyor. Protokoller ve araçlar hızla değiştiği için bu kısımlar katman fikrinden daha çabuk eskiyecek. Katmanları kalıcı çerçeve, araç adlarını ise bugünün örneği olarak oku.
+
+## Sık sorulan sorular
+
+<SSS sorular={frontmatter.sss} />
