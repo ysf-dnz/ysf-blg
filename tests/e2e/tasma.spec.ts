@@ -42,7 +42,9 @@ test.describe("320 px'te yatay taşma yok (misafir)", () => {
 
 // Tablet: menü bağlantıları 640 px'te (sm) açılınca başlık sığmıyordu (misafir 640'ta 642, girişli 640–880 px'te
 // 852–883) → bağlantılar lg'den itibaren. Başlık her sayfada aynı: iki sayfa yeter.
-for (const width of [640, 768])
+// 390 ve 420 px (2026-12-02): başlığa logo eklendi; logo + ad misafirde 411 px ister, ad 420 px'in altında gizlenir
+// (motion.css .brand-name). 390 adın gizli olduğu, 420 göründüğü ilk genişlik: ikisi de taşmamalı.
+for (const width of [390, 420, 640, 768])
   test.describe(`${width} px'te yatay taşma yok (misafir başlığı)`, () => {
     test.use({ viewport: { width, height: 900 } });
     for (const yol of ["/", "/topluluk"])

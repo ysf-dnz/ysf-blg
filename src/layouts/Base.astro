@@ -11,6 +11,7 @@ import JsonLd from "@/features/seo/JsonLd.astro";
 import SocialLinks from "@/features/site/SocialLinks.astro";
 import FloatingNudges from "@/components/ui/FloatingNudges.astro";
 import Analytics from "@/features/site/Analytics.astro";
+import markaGorseli from "@/assets/marka/yusuf-deniz.webp";
 import { SAKLAMA_GUN } from "@/lib/economy.ts";
 import type { SeoProps } from "@/features/seo/Seo.astro";
 
@@ -114,7 +115,16 @@ const isActive = (href: string) => path === href || path.startsWith(href + "/");
           href={localizePath("/", lang)}
           class="brand-link font-display text-xl font-semibold tracking-tight text-ink hover:text-accent"
         >
-          {t("site.title")}
+          {/* Logo: Yusuf'un çizimi. Süs sayılır (alt boş): bağlantının adı yanındaki yazıdan gelir, dar ekranda da okunur. */}
+          <img
+            src={markaGorseli.src}
+            alt=""
+            width="36"
+            height="36"
+            decoding="async"
+            class="size-9 shrink-0 rounded-full border border-line"
+          />
+          <span class="brand-name">{t("site.title")}</span>
         </a>
         <nav class="ml-auto flex items-center gap-1 sm:gap-2" aria-label="Ana menü">
           <div class="hidden items-center gap-1 lg:flex lg:gap-2">

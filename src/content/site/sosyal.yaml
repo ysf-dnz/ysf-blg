@@ -1,4 +1,17 @@
 linkler:
+  - platform: whatsapp
+    url: https://wa.me/yusufdeniz
+    etiket: WhatsApp'tan yaz
+  - platform: telegram
+    url: https://t.me/yusuf_deniz
+  - platform: linkedin
+    url: https://www.linkedin.com/in/yusufdeniz/
+  - platform: x
+    url: https://x.com/yusufdenizcom
+  - platform: github
+    url: https://github.com/ysf-dnz
+  - platform: medium
+    url: https://medium.com/@yusuf.deniz
   - platform: mail
     url: mailto:sn.yusufdeniz@gmail.com
   - platform: rss

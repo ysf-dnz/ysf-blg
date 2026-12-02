@@ -669,6 +669,8 @@ export default config({
                 { label: "YouTube", value: "youtube" },
                 { label: "Medium", value: "medium" },
                 { label: "E-posta", value: "mail" },
+                { label: "WhatsApp", value: "whatsapp" },
+                { label: "Telegram", value: "telegram" },
                 { label: "RSS", value: "rss" },
                 { label: "Web sitesi", value: "website" },
               ],
@@ -676,7 +678,8 @@ export default config({
             }),
             url: fields.text({
               label: "URL",
-              description: "E-posta için mailto:adres yazın.",
+              description:
+                "E-posta için mailto:adres yazın. WhatsApp için https://wa.me/kullaniciadi (numara sayfada görünmez).",
               validation: { isRequired: true },
             }),
             etiket: fields.text({ label: "Özel etiket (opsiyonel)" }),

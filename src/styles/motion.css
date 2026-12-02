@@ -214,9 +214,44 @@ html.motion-ok [data-stagger].in > * {
 }
 /* letter-spacing yerine transform: compositor dostu, komşu nav'ı itmez */
 .brand-link {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
   transform-origin: left center;
   transition: transform var(--dur-base) var(--ease-out-expo), color var(--dur-fast) ease;
+}
+/* Logo (çizim) her genişlikte kalır; ad dar ekranda yalnız ekran okuyucuya. Eşikler ölçüyle (2026-12-02,
+   Chrome): misafir başlığı logo + adla 411 px ister (marka 154 + boşluk 16 + menü 209 + kenar 32);
+   girişli başlık (zarf + zil + avatar, menü 268) 470 px ister, adsız 320 px'e sığar. Yazı tipi başka
+   cihazda birkaç piksel geniş çıkabilir: eşikler paylı, ayrıca ad sığmazsa sayfayı taşırmaz, kırpılır. */
+.brand-link {
+  min-width: 0;
+}
+.brand-name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+@media (max-width: 419.98px) {
+  .brand-name {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}
+@media (max-width: 479.98px) {
+  .site-header:has([data-dm-zil]) .brand-name {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
 }
 .brand-link:hover {
   transform: scale(1.02);

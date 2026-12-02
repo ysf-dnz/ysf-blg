@@ -312,6 +312,8 @@ const siteConfig = defineCollection({
             "youtube",
             "medium",
             "mail",
+            "whatsapp",
+            "telegram",
             "rss",
             "website",
           ]),

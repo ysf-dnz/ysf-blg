@@ -4,6 +4,7 @@ import Teslimat from "@/components/mdx/Teslimat.astro";
 import Podcast from "@/components/mdx/Podcast.astro";
 import Slaytlar from "@/components/mdx/Slaytlar.astro";
 import SSS from "@/components/mdx/SSS.astro";
+import YazarKutusu from "@/features/posts/YazarKutusu.astro";
 
 const render = async (c: Parameters<AstroContainer["renderToString"]>[0], props: Record<string, unknown>) =>
   (await AstroContainer.create()).renderToString(c, { props });
@@ -34,15 +35,61 @@ describe("Podcast", () => {
 });
 
 describe("Slaytlar", () => {
-  it("ilki dışında tembel yükler, boyutlar belli", async () => {
-    const html = await render(Slaytlar, { gorseller: ["/1.webp", "/2.webp", "/3.webp"] });
-    expect(html.match(/loading="lazy"/g)?.length).toBe(2);
-    expect(html.match(/width="1280"/g)?.length).toBe(3);
+  const uc = ["/1.webp", "/2.webp", "/3.webp"];
+  it("şeritte ilki dışında tembel yükler, boyutlar belli", async () => {
+    const html = await render(Slaytlar, { gorseller: uc });
+    const serit = html.split("<dialog")[0]!;
+    expect(serit.match(/loading="lazy"/g)?.length).toBe(2);
+    expect(serit.match(/loading="eager"/g)?.length).toBe(1);
+    expect(serit.match(/width="1280"/g)?.length).toBe(3);
     expect(html).toContain("Slayt 3 / 3");
     expect(html).toContain("overflow-x-auto");
   });
+  it("tam ekran: her slayt ve düğme pencereyi açar; penceredeki görseller açılmadan inmez", async () => {
+    const html = await render(Slaytlar, { gorseller: uc });
+    const [serit, pencere] = html.split("<dialog") as [string, string];
+    expect(serit.match(/data-slayt-ac="\d+"/g)?.length).toBe(3);
+    expect(serit).toMatch(/<button[^>]+data-slayt-ac="gorunen"[^>]*>[\s\S]*?Tam ekran/);
+    expect(pencere.match(/<img/g)?.length).toBe(3);
+    expect(pencere.match(/loading="lazy"/g)?.length).toBe(3);
+    expect(pencere).not.toContain('loading="eager"');
+    expect(pencere).toContain("1 / 3");
+  });
+  it("tam ekran penceresinin ve düğmelerinin erişilebilir adı var", async () => {
+    const pencere = (await render(Slaytlar, { gorseller: uc })).split("<dialog")[1]!;
+    expect(pencere).toContain('aria-label="Slaytlar, tam ekran, 3 görsel"');
+    for (const ad of ["Tam ekranı kapat", "Önceki slayt", "Sonraki slayt"]) expect(pencere).toContain(`aria-label="${ad}"`);
+  });
   it("boş listede hiçbir şey basmaz", async () => {
-    expect(await render(Slaytlar, { gorseller: [] })).not.toContain("<img");
+    const html = await render(Slaytlar, { gorseller: [] });
+    expect(html).not.toContain("<img");
+    expect(html).not.toContain("<dialog");
+  });
+});
+
+describe("YazarKutusu", () => {
+  it("logo çizimdir (baş harf değil): süs olarak işaretli, boyutları belli", async () => {
+    const html = await render(YazarKutusu, {});
+    const img = html.match(/<img[^>]*>/)?.[0] ?? "";
+    expect(img).toContain("yusuf-deniz");
+    expect(img).toContain('alt=""');
+    expect(img).toContain('width="48"');
+    expect(img).toContain('height="48"');
+    expect(html).not.toMatch(/>\s*YD\s*</);
+    expect(html).toContain('href="/hakkimda"');
+  });
+  it("WhatsApp adresi yoksa bağlantı çıkmaz", async () => {
+    const html = await render(YazarKutusu, {});
+    expect(html).not.toContain("data-whatsapp");
+    expect(html).not.toContain("wa.me");
+  });
+  it("WhatsApp adresi verilince bağlantı yeni sekmede ve noopener ile çıkar", async () => {
+    const html = await render(YazarKutusu, { whatsapp: "https://wa.me/ornekad" });
+    const a = html.match(/<a[^>]*data-whatsapp[^>]*>/)?.[0] ?? "";
+    expect(a).toContain('href="https://wa.me/ornekad"');
+    expect(a).toContain('target="_blank"');
+    expect(a).toMatch(/rel="[^"]*noopener[^"]*"/);
+    expect(html).toMatch(/WhatsApp(&#39;|')tan yaz/);
   });
 });
 

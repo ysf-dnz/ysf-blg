@@ -6,7 +6,7 @@ import Kaynaklar from "@/features/posts/Kaynaklar.astro";
 import PrevNext from "@/features/posts/PrevNext.astro";
 import ShareLinks from "@/features/posts/ShareLinks.astro";
 import { Image } from "astro:assets";
-import { getCollection } from "astro:content";
+import { getCollection, getEntry } from "astro:content";
 import { localizePath } from "@/lib/i18n/index.ts";
 import { formatDate } from "@/lib/dates.ts";
 import { readingTimeMinutes } from "@/lib/reading-time.ts";
@@ -54,6 +54,10 @@ const kutuphaneKitabi = ad
       const t = b.data.title.toLocaleLowerCase("tr").trim();
       return t === ad || t.startsWith(`${ad}:`);
     })
+  : undefined;
+// Yazar kutusundaki "WhatsApp'tan yaz": site ayarlarındaki sosyal bağlantıdan (yoksa bağlantı çıkmaz)
+const whatsapp = kitapYazisi
+  ? (await getEntry("siteConfig", "sosyal"))?.data.linkler?.find((l) => l.platform === "whatsapp")?.url
   : undefined;
 const kutuphaneHedefi = notebook
   ? { href: localizePath(`/kutuphane/${notebook.data.id}`, data.lang), ad: notebook.data.name }
@@ -191,7 +195,7 @@ const kutuphaneHedefi = notebook
         <ShareLinks title={data.title} url={canonicalUrl} />
         <PrevNext prev={prev} next={next} />
         {ilgili.length > 0 && <IlgiliYazilar yazilar={ilgili} />}
-        {kitapYazisi && <YazarKutusu />}
+        {kitapYazisi && <YazarKutusu whatsapp={whatsapp} />}
         <slot name="comments" />
       </footer>
     </div>

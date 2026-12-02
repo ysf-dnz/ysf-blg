@@ -1,7 +1,15 @@
 ---
 /**
- * Yana kaydırılan slaytlar. Boyutlar belli (yerleşim kaymaz), ilk slayt dışındakiler
- * tembel yüklenir. Kaydırma kabın içinde kalır: sayfa yana taşmaz (tasma.spec).
+ * Yana kaydırılan slaytlar ve tam ekran görünümü. Boyutlar belli (yerleşim kaymaz), ilk slayt
+ * dışındakiler tembel yüklenir. Kaydırma kabın içinde kalır: sayfa yana taşmaz (tasma.spec).
+ *
+ * Tam ekran: bir slayda ya da "Tam ekran" düğmesine dokununca pencere (dialog) açılır ve ekranı kaplar.
+ * - Masaüstü (fare): tarayıcının gerçek tam ekranı da istenir; verilmezse pencere yine görünümü kaplar.
+ * - Telefon ve tablet: gerçek tam ekran istenmez (iPhone vermez; Android'de gerçek cihazda denenmedi).
+ *   Dik tutulan telefonda slayt 90° döner, telefon yan çevrilince ekranı doldurur; ekran dönüşü
+ *   kilitli olsa da çalışır. Bütün telefonlarda aynı, denenmiş yol.
+ * Betik çalışmazsa sayfa eskisi gibi kalır: şerit kaydırılır, düğme bir şey yapmaz.
+ * Pencerenin içindeki görseller tembel yüklenir; pencere açılmadan hiçbiri inmez.
  */
 interface Props {
   gorseller: string[];
@@ -10,27 +18,455 @@ interface Props {
 }
 
 const { gorseller = [], genislik = 1280, yukseklik = 720 } = Astro.props;
+const adet = gorseller.length;
 ---
 
 {
-  gorseller.length > 0 && (
-    <section class="not-prose my-6 min-w-0" aria-label={`Slaytlar, ${gorseller.length} görsel`} data-slaytlar>
-      <ol class="flex snap-x snap-mandatory gap-3 overflow-x-auto pb-3" tabindex="0">
+  adet > 0 && (
+    <section class="not-prose my-6 min-w-0" aria-label={`Slaytlar, ${adet} görsel`} data-slaytlar>
+      <ol class="flex snap-x snap-mandatory gap-3 overflow-x-auto pb-3" tabindex="0" data-slayt-serit>
         {gorseller.map((src, i) => (
           <li class="w-[85%] shrink-0 snap-center sm:w-[70%]">
             <img
               src={src}
-              alt={`Slayt ${i + 1} / ${gorseller.length}`}
+              alt={`Slayt ${i + 1} / ${adet}`}
               width={genislik}
               height={yukseklik}
               loading={i === 0 ? "eager" : "lazy"}
               decoding="async"
-              class="h-auto w-full rounded-lg border border-line bg-surface-raised"
+              class="h-auto w-full cursor-zoom-in rounded-lg border border-line bg-surface-raised"
+              data-slayt-ac={i}
             />
           </li>
         ))}
       </ol>
-      <p class="text-xs text-ink-muted">Yana kaydır · {gorseller.length} slayt</p>
+      <div class="flex items-center justify-between gap-3">
+        <p class="text-xs text-ink-muted">Yana kaydır · {adet} slayt</p>
+        <button
+          type="button"
+          class="inline-flex min-h-11 shrink-0 cursor-pointer items-center gap-2 rounded-full border border-line bg-surface-raised px-4 text-sm font-medium text-ink transition-colors hover:border-accent hover:text-accent"
+          data-slayt-ac="gorunen"
+        >
+          <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />
+          </svg>
+          Tam ekran
+        </button>
+      </div>
+
+      <dialog class="slayt-pencere" aria-label={`Slaytlar, tam ekran, ${adet} görsel`} data-slayt-pencere>
+        <div class="slayt-sahne" data-slayt-sahne>
+          <ol class="slayt-buyuk" tabindex="0" data-slayt-buyuk>
+            {gorseller.map((src, i) => (
+              <li>
+                <img
+                  src={src}
+                  alt={`Slayt ${i + 1} / ${adet}`}
+                  width={genislik}
+                  height={yukseklik}
+                  loading="lazy"
+                  decoding="async"
+                />
+              </li>
+            ))}
+          </ol>
+          <p class="slayt-sayac" aria-live="polite" data-slayt-sayac>1 / {adet}</p>
+          <button type="button" class="slayt-dugme slayt-kapat" aria-label="Tam ekranı kapat" data-slayt-kapat>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" aria-hidden="true">
+              <path d="M6 6l12 12M18 6L6 18" />
+            </svg>
+          </button>
+          <button type="button" class="slayt-dugme slayt-onceki" aria-label="Önceki slayt" data-slayt-git="-1">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 5l-7 7 7 7" />
+            </svg>
+          </button>
+          <button type="button" class="slayt-dugme slayt-sonraki" aria-label="Sonraki slayt" data-slayt-git="1">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 5l7 7-7 7" />
+            </svg>
+          </button>
+          <p class="slayt-ipucu" aria-hidden="true">Telefonu yan çevir</p>
+        </div>
+      </dialog>
     </section>
   )
 }
+
+<style>
+  /* Pencere açıkken arkadaki sayfa kaymasın */
+  :global(html:has(dialog.slayt-pencere[open])) {
+    overflow: hidden;
+  }
+
+  .slayt-pencere {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    height: 100dvh;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    overflow: hidden;
+    background: #000;
+    color: #fff;
+  }
+  .slayt-pencere::backdrop {
+    background: #000;
+  }
+  .slayt-sahne {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background: #000;
+  }
+
+  /* Büyük şerit: her slayt bir ekran. Yatayda yana, dik telefonda aşağı kayar (aşağıya bak). */
+  .slayt-buyuk {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior: contain;
+    touch-action: pan-x pinch-zoom;
+    scrollbar-width: none;
+  }
+  .slayt-buyuk::-webkit-scrollbar {
+    display: none;
+  }
+  .slayt-buyuk:focus-visible {
+    outline: none;
+  }
+  .slayt-buyuk > li {
+    position: relative;
+    flex: 0 0 100%;
+    height: 100%;
+    overflow: hidden;
+    scroll-snap-align: center;
+    scroll-snap-stop: always;
+  }
+  /* max-width: none şart: taban stil (img { max-width: 100% }) dönük slaydın genişliğini ekran enine kırpar */
+  .slayt-buyuk img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    max-height: none;
+    object-fit: contain;
+    transform: translate(-50%, -50%);
+  }
+
+  .slayt-sayac {
+    position: absolute;
+    top: max(0.75rem, env(safe-area-inset-top));
+    left: max(0.75rem, env(safe-area-inset-left));
+    margin: 0;
+    padding: 0.3rem 0.7rem;
+    border-radius: 999px;
+    background: rgb(0 0 0 / 0.6);
+    font-size: 0.875rem;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.4;
+  }
+  .slayt-dugme {
+    position: absolute;
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    padding: 0;
+    border: 0;
+    border-radius: 999px;
+    background: rgb(0 0 0 / 0.6);
+    color: #fff;
+    cursor: pointer;
+  }
+  .slayt-dugme:hover {
+    background: rgb(255 255 255 / 0.22);
+  }
+  .slayt-dugme:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
+  }
+  .slayt-dugme:disabled {
+    opacity: 0.3;
+    cursor: default;
+  }
+  .slayt-dugme svg {
+    width: 1.4rem;
+    height: 1.4rem;
+  }
+  .slayt-kapat {
+    top: max(0.5rem, env(safe-area-inset-top));
+    right: max(0.5rem, env(safe-area-inset-right));
+  }
+  .slayt-onceki,
+  .slayt-sonraki {
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  .slayt-onceki {
+    left: max(0.5rem, env(safe-area-inset-left));
+  }
+  .slayt-sonraki {
+    right: max(0.5rem, env(safe-area-inset-right));
+  }
+  .slayt-ipucu {
+    display: none;
+  }
+
+  /* Dik tutulan telefon: slayt 90° döner, telefon yan çevrilince ekranı doldurur. Şerit aşağı kayar;
+     yan tutan için bu, soldan sağa kaydırmaktır. Sayaç ve kapat düğmesi yan tutuşa göre yerleşir:
+     sayaç sol üstte (dik ekranda sağ üst), kapat sağ üstte (dik ekranda sağ alt). */
+  @media (orientation: portrait) and (max-width: 767.98px) {
+    .slayt-buyuk {
+      flex-direction: column;
+      overflow-x: hidden;
+      overflow-y: auto;
+      scroll-snap-type: y mandatory;
+      touch-action: pan-y pinch-zoom;
+    }
+    .slayt-buyuk > li {
+      width: 100%;
+    }
+    .slayt-buyuk img {
+      width: 100vh;
+      width: 100dvh;
+      height: 100vw;
+      transform: translate(-50%, -50%) rotate(90deg);
+    }
+    .slayt-sayac {
+      top: max(0.75rem, env(safe-area-inset-top));
+      left: auto;
+      right: max(0.75rem, env(safe-area-inset-right));
+      transform: rotate(90deg) translateX(100%);
+      transform-origin: top right;
+    }
+    .slayt-kapat {
+      top: auto;
+      bottom: max(0.75rem, env(safe-area-inset-bottom));
+      right: max(0.5rem, env(safe-area-inset-right));
+    }
+    .slayt-onceki,
+    .slayt-sonraki {
+      display: none;
+    }
+    .slayt-ipucu {
+      position: absolute;
+      bottom: max(1.25rem, env(safe-area-inset-bottom));
+      left: 50%;
+      display: block;
+      margin: 0;
+      padding: 0.4rem 0.9rem;
+      border-radius: 999px;
+      background: rgb(0 0 0 / 0.7);
+      font-size: 0.875rem;
+      white-space: nowrap;
+      pointer-events: none;
+      transform: translateX(-50%);
+      animation: slayt-ipucu 3.2s ease forwards;
+    }
+  }
+
+  @keyframes slayt-ipucu {
+    0% {
+      opacity: 0;
+    }
+    12%,
+    72% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 0;
+    }
+  }
+</style>
+
+<script>
+  // Tam ekran slaytlar. Dinleyiciler belgeye bağlı (delegasyon): modül bir kez çalışır,
+  // sayfa geçişlerinden (ClientRouter) sonra gelen yeni slaytlarda da geçerlidir.
+  const BOLUM = "[data-slaytlar]";
+  const parcalar = (bolum: Element | null) => ({
+    serit: bolum?.querySelector<HTMLElement>("[data-slayt-serit]") ?? null,
+    pencere: bolum?.querySelector<HTMLDialogElement>("[data-slayt-pencere]") ?? null,
+    sahne: bolum?.querySelector<HTMLElement>("[data-slayt-sahne]") ?? null,
+    buyuk: bolum?.querySelector<HTMLElement>("[data-slayt-buyuk]") ?? null,
+    sayac: bolum?.querySelector<HTMLElement>("[data-slayt-sayac]") ?? null,
+  });
+  const acikPencere = () => document.querySelector<HTMLDialogElement>("dialog[data-slayt-pencere][open]");
+  const dikeyMi = (buyuk: HTMLElement) => getComputedStyle(buyuk).flexDirection === "column";
+  const sinirla = (i: number, adet: number) => Math.min(Math.max(i, 0), Math.max(adet - 1, 0));
+
+  // Kaydırma olayları sırayı konumdan hesaplar. İki durumda bu hesap yanlıştır ve kısa süre yok sayılır:
+  // boyut değişirken (gerçek tam ekrana geçiş, ekran dönüşü) ve düğme ya da tuşla gidilirken (yumuşak
+  // kaydırmanın ara konumları hedefi ezer, art arda basışlar kaybolurdu).
+  let kilit = 0;
+  const kilitle = (ms: number) => (kilit = Math.max(kilit, performance.now() + ms));
+
+  /** Küçük şeritte ortaya en yakın slayt. */
+  function gorunenSira(serit: HTMLElement): number {
+    const k = serit.getBoundingClientRect();
+    const orta = k.left + serit.clientWidth / 2;
+    let en = 0;
+    let fark = Infinity;
+    Array.from(serit.children).forEach((li, i) => {
+      const r = li.getBoundingClientRect();
+      const f = Math.abs(r.left + r.width / 2 - orta);
+      if (f < fark) {
+        fark = f;
+        en = i;
+      }
+    });
+    return en;
+  }
+
+  /** Büyük şeritte i. slayda git. Yumuşak kaydırma yalnız komşu slayda; uzak atlayış anında olur. */
+  function git(buyuk: HTMLElement, i: number, yumusak: boolean) {
+    const hedef = sinirla(i, buyuk.children.length);
+    const sakin = !yumusak || matchMedia("(prefers-reduced-motion: reduce)").matches;
+    kilitle(sakin ? 120 : 600);
+    const secenek: ScrollToOptions = dikeyMi(buyuk)
+      ? { top: hedef * buyuk.clientHeight, left: 0 }
+      : { left: hedef * buyuk.clientWidth, top: 0 };
+    buyuk.scrollTo({ ...secenek, behavior: sakin ? "auto" : "smooth" });
+    return hedef;
+  }
+
+  function siraYaz(bolum: Element, i: number) {
+    const { pencere, buyuk, sayac } = parcalar(bolum);
+    if (!pencere || !buyuk) return;
+    const adet = buyuk.children.length;
+    const sira = sinirla(i, adet);
+    pencere.dataset.sira = String(sira);
+    if (sayac) sayac.textContent = `${sira + 1} / ${adet}`;
+    const onceki = bolum.querySelector<HTMLButtonElement>('[data-slayt-git="-1"]');
+    const sonraki = bolum.querySelector<HTMLButtonElement>('[data-slayt-git="1"]');
+    if (onceki) onceki.disabled = sira === 0;
+    if (sonraki) sonraki.disabled = sira === adet - 1;
+  }
+
+  function ac(bolum: Element, i: number) {
+    const { pencere, sahne, buyuk } = parcalar(bolum);
+    if (!pencere || !buyuk || typeof pencere.showModal !== "function" || pencere.open) return;
+    pencere.showModal();
+    siraYaz(bolum, git(buyuk, i, false));
+    buyuk.focus({ preventScroll: true });
+    // Gerçek tam ekran yalnız fareli cihazda (masaüstü). Yoksa ya da reddedilirse pencere zaten görünümü kaplar.
+    if (!sahne || typeof sahne.requestFullscreen !== "function") return;
+    if (!matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+    sahne
+      .requestFullscreen()
+      .then(() => {
+        pencere.dataset.tam = "1";
+      })
+      .catch(() => {});
+  }
+
+  function kapat(pencere: HTMLDialogElement) {
+    if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+    if (pencere.open) pencere.close();
+  }
+
+  document.addEventListener("click", (e) => {
+    const hedef = e.target instanceof Element ? e.target : null;
+    if (!hedef) return;
+    const bolum = hedef.closest(BOLUM);
+    if (!bolum) return;
+    const { serit, pencere, buyuk } = parcalar(bolum);
+
+    const acan = hedef.closest<HTMLElement>("[data-slayt-ac]");
+    if (acan) {
+      const i = acan.dataset.slaytAc === "gorunen" ? (serit ? gorunenSira(serit) : 0) : Number(acan.dataset.slaytAc);
+      ac(bolum, Number.isFinite(i) ? i : 0);
+      return;
+    }
+    if (hedef.closest("[data-slayt-kapat]") && pencere) {
+      kapat(pencere);
+      return;
+    }
+    const giden = hedef.closest<HTMLElement>("[data-slayt-git]");
+    if (giden && pencere && buyuk) {
+      siraYaz(bolum, git(buyuk, Number(pencere.dataset.sira ?? 0) + Number(giden.dataset.slaytGit), true));
+    }
+  });
+
+  document.addEventListener("keydown", (e) => {
+    const pencere = acikPencere();
+    const bolum = pencere?.closest(BOLUM);
+    const { buyuk } = parcalar(bolum ?? null);
+    if (!pencere || !bolum || !buyuk) return;
+    const adim: Record<string, number> = { ArrowRight: 1, ArrowDown: 1, PageDown: 1, " ": 1, ArrowLeft: -1, ArrowUp: -1, PageUp: -1 };
+    const su = Number(pencere.dataset.sira ?? 0);
+    let hedef: number | null = null;
+    if (e.key in adim) hedef = su + adim[e.key]!;
+    else if (e.key === "Home") hedef = 0;
+    else if (e.key === "End") hedef = buyuk.children.length - 1;
+    if (hedef === null) return;
+    // Düğmenin üstündeyken boşluk tuşu düğmeye aittir
+    if (e.key === " " && e.target instanceof HTMLButtonElement) return;
+    e.preventDefault();
+    siraYaz(bolum, git(buyuk, hedef, Math.abs(hedef - su) === 1));
+  });
+
+  // scroll ve close olayları yukarı çıkmaz: yakalama aşamasında dinlenir.
+  document.addEventListener(
+    "scroll",
+    (e) => {
+      const buyuk = e.target instanceof HTMLElement && e.target.matches("[data-slayt-buyuk]") ? e.target : null;
+      if (!buyuk || performance.now() < kilit) return;
+      const bolum = buyuk.closest(BOLUM);
+      if (!bolum) return;
+      const dikey = dikeyMi(buyuk);
+      const boy = Math.max(1, dikey ? buyuk.clientHeight : buyuk.clientWidth);
+      siraYaz(bolum, Math.round((dikey ? buyuk.scrollTop : buyuk.scrollLeft) / boy));
+    },
+    true,
+  );
+
+  document.addEventListener(
+    "close",
+    (e) => {
+      const pencere = e.target instanceof HTMLDialogElement && e.target.matches("[data-slayt-pencere]") ? e.target : null;
+      if (!pencere) return;
+      if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+      delete pencere.dataset.tam;
+      // Küçük şerit, tam ekranda kalınan slayda gelsin
+      const { serit } = parcalar(pencere.closest(BOLUM));
+      const li = serit?.children[Number(pencere.dataset.sira ?? 0)];
+      if (serit && li) {
+        const k = serit.getBoundingClientRect();
+        const r = li.getBoundingClientRect();
+        serit.scrollBy({ left: r.left + r.width / 2 - (k.left + serit.clientWidth / 2), behavior: "auto" });
+      }
+    },
+    true,
+  );
+
+  // Boyut değişince (tam ekrana giriş, çıkış, ekran dönüşü) aynı slaytta kal
+  const yerineOtur = () => {
+    const pencere = acikPencere();
+    const { buyuk } = parcalar(pencere?.closest(BOLUM) ?? null);
+    if (!pencere || !buyuk) return;
+    kilitle(250);
+    git(buyuk, Number(pencere.dataset.sira ?? 0), false);
+  };
+  window.addEventListener("resize", yerineOtur);
+
+  // Gerçek tam ekrandan çıkılınca (Esc, geri tuşu) pencere de kapanır: tek hareketle sayfaya dönülür
+  document.addEventListener("fullscreenchange", () => {
+    const pencere = acikPencere();
+    if (!pencere) return;
+    if (!document.fullscreenElement && pencere.dataset.tam === "1") pencere.close();
+    else yerineOtur();
+  });
+</script>

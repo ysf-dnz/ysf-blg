@@ -1,18 +1,48 @@
 ---
-/** Kısa yazar kutusu. Metin /hakkimda sayfasının girişiyle aynıdır (yeni iddia yok). */
+/**
+ * Kısa yazar kutusu. Metin /hakkimda sayfasının girişiyle aynıdır (yeni iddia yok).
+ * `whatsapp` verilirse (site ayarlarındaki sosyal bağlantıdan) "WhatsApp'tan yaz" bağlantısı da çıkar.
+ */
+import markaGorseli from "@/assets/marka/yusuf-deniz.webp";
+
+interface Props {
+  whatsapp?: string;
+}
+
+const { whatsapp } = Astro.props;
 ---
 
 <aside class="not-prose mt-8 flex items-start gap-4 rounded-xl border border-line bg-surface-raised p-4" data-yazar>
-  <span
-    class="font-display flex size-12 shrink-0 items-center justify-center rounded-full bg-accent text-lg font-semibold text-surface"
-    aria-hidden="true">YD</span
-  >
+  <img
+    src={markaGorseli.src}
+    alt=""
+    width="48"
+    height="48"
+    loading="lazy"
+    decoding="async"
+    class="size-12 shrink-0 rounded-full border border-line"
+  />
   <div class="min-w-0 text-sm">
     <p class="font-medium text-ink">Yusuf Deniz</p>
     <p class="mt-1 leading-relaxed text-ink-muted">
       Yapay zekâ, yazılım ve eğitim kesişiminde üretiyorum; okuduklarımı NotebookLM defterlerinde biriktirip burada yazıya
       dönüştürüyorum.
     </p>
-    <a href="/hakkimda" class="mt-2 inline-block font-medium text-accent hover:underline">Hakkımda</a>
+    <p class="mt-2 flex flex-wrap gap-x-5 gap-y-1">
+      <a href="/hakkimda" class="inline-flex min-h-6 items-center font-medium text-accent hover:underline">Hakkımda</a>
+      {
+        whatsapp && (
+          <a
+            href={whatsapp}
+            target="_blank"
+            rel="me noopener noreferrer"
+            class="inline-flex min-h-6 items-center font-medium text-accent hover:underline"
+            data-whatsapp
+          >
+            WhatsApp'tan yaz
+          </a>
+        )
+      }
+    </p>
   </div>
 </aside>
