@@ -31,6 +31,24 @@ describe("Podcast", () => {
     const html = await render(Podcast, { url: "/p.mp3" });
     expect(html).toContain("<audio");
     expect(html).not.toContain("Süre:");
+    expect(html).toContain("Kitabı dinle");
+  });
+  it("başlık süreyi dakikaya yuvarlar; üretim notu kartın içinde", async () => {
+    const html = await render(Podcast, { url: "/p.mp3", sureSn: 1465 });
+    expect(html).toContain("Kitabı 24 dakikada dinle");
+    expect(html).toContain("24:25");
+    expect(html).toContain("kitabın yerine geçmez");
+  });
+  it("Spotify bağlantısı yalnız verilince çıkar; çalar yine sitede", async () => {
+    const yok = await render(Podcast, { url: "/p.mp3", sureSn: 600 });
+    expect(yok).not.toContain("data-spotify");
+    expect(yok).not.toContain("open.spotify.com");
+    const var_ = await render(Podcast, { url: "/p.mp3", sureSn: 600, spotify: "https://open.spotify.com/episode/abc" });
+    const a = var_.match(/<a[^>]*data-spotify[^>]*>/)?.[0] ?? "";
+    expect(a).toContain('href="https://open.spotify.com/episode/abc"');
+    expect(a).toMatch(/rel="[^"]*noopener[^"]*"/);
+    expect(var_).toContain("<audio");
+    expect(var_).not.toContain("<iframe");
   });
 });
 

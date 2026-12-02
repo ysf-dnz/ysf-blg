@@ -69,6 +69,8 @@ const posts = defineCollection({
         z.object({
           url: z.string().regex(/^(https:\/\/|\/)/),
           sureSn: z.number().int().positive().optional(),
+          // Bölümün Spotify bağlantısı (varsa kartta "Spotify'da dinle" çıkar). Çalar yine sitededir.
+          spotify: z.string().url().startsWith("https://open.spotify.com/").optional(),
         }),
       ),
       slaytlar: bosOlabilir(z.array(z.string().regex(/^(https:\/\/|\/)/))),
