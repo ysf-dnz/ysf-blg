@@ -1,0 +1,37 @@
+---
+/**
+ * Sık sorulan sorular: açılır kapanır liste + FAQPage yapılandırılmış verisi.
+ * JSON-LD kuralı (CLAUDE.md): "<" kaçırılır, metin </script> ile bloktan kaçamaz.
+ */
+interface Props {
+  sorular: { soru: string; cevap: string }[];
+}
+
+const { sorular = [] } = Astro.props as Props;
+const jsonLd = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: sorular.map((s) => ({
+    "@type": "Question",
+    name: s.soru,
+    acceptedAnswer: { "@type": "Answer", text: s.cevap },
+  })),
+}).replace(/</g, "\\u003c");
+---
+
+{
+  sorular.length > 0 && (
+    <div class="not-prose my-6 divide-y divide-line rounded-xl border border-line bg-surface-raised" data-sss>
+      {sorular.map((s) => (
+        <details class="group px-4 py-3">
+          <summary class="flex min-h-11 cursor-pointer list-none items-center justify-between gap-3 font-medium text-ink">
+            <span class="min-w-0">{s.soru}</span>
+            <span aria-hidden="true" class="shrink-0 text-ink-muted transition-transform group-open:rotate-45">+</span>
+          </summary>
+          <p class="mt-2 text-sm leading-relaxed text-ink-muted">{s.cevap}</p>
+        </details>
+      ))}
+      <script is:inline type="application/ld+json" set:html={jsonLd} />
+    </div>
+  )
+}

@@ -1,0 +1,36 @@
+---
+/**
+ * Yana kaydırılan slaytlar. Boyutlar belli (yerleşim kaymaz), ilk slayt dışındakiler
+ * tembel yüklenir. Kaydırma kabın içinde kalır: sayfa yana taşmaz (tasma.spec).
+ */
+interface Props {
+  gorseller: string[];
+  genislik?: number;
+  yukseklik?: number;
+}
+
+const { gorseller = [], genislik = 1280, yukseklik = 720 } = Astro.props;
+---
+
+{
+  gorseller.length > 0 && (
+    <section class="not-prose my-6 min-w-0" aria-label={`Slaytlar, ${gorseller.length} görsel`} data-slaytlar>
+      <ol class="flex snap-x snap-mandatory gap-3 overflow-x-auto pb-3" tabindex="0">
+        {gorseller.map((src, i) => (
+          <li class="w-[85%] shrink-0 snap-center sm:w-[70%]">
+            <img
+              src={src}
+              alt={`Slayt ${i + 1} / ${gorseller.length}`}
+              width={genislik}
+              height={yukseklik}
+              loading={i === 0 ? "eager" : "lazy"}
+              decoding="async"
+              class="h-auto w-full rounded-lg border border-line bg-surface-raised"
+            />
+          </li>
+        ))}
+      </ol>
+      <p class="text-xs text-ink-muted">Yana kaydır · {gorseller.length} slayt</p>
+    </section>
+  )
+}

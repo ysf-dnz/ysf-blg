@@ -1,0 +1,27 @@
+---
+/**
+ * Sesli özet çalar. preload="none": ses dosyası sayfa açılırken İNMEZ, yalnız
+ * okur oynata basınca iner (Instagram içi tarayıcı, mobil veri).
+ */
+interface Props {
+  url: string;
+  sureSn?: number;
+  baslik?: string;
+}
+
+const { url, sureSn, baslik = "Sesli özet" } = Astro.props;
+const sure =
+  sureSn && sureSn > 0
+    ? `${Math.floor(sureSn / 60)}:${String(sureSn % 60).padStart(2, "0")}`
+    : undefined;
+---
+
+<figure class="not-prose my-6 rounded-xl border border-line bg-surface-raised p-4" data-podcast>
+  <figcaption class="mb-3 flex flex-wrap items-baseline justify-between gap-2 text-sm">
+    <span class="font-medium text-ink">{baslik}</span>
+    {sure && <span class="text-ink-muted">Süre: <time datetime={`PT${sureSn}S`}>{sure}</time></span>}
+  </figcaption>
+  <audio controls preload="none" src={url} class="w-full">
+    <a href={url}>Ses dosyasını aç</a>
+  </audio>
+</figure>

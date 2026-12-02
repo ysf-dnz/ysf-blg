@@ -4,8 +4,12 @@ import PostLayout from "@/layouts/PostLayout.astro";
 import YouTube from "@/components/mdx/YouTube.astro";
 import Callout from "@/components/mdx/Callout.astro";
 import D3Chart from "@/components/mdx/D3Chart.astro";
+import Teslimat from "@/components/mdx/Teslimat.astro";
+import Podcast from "@/components/mdx/Podcast.astro";
+import Slaytlar from "@/components/mdx/Slaytlar.astro";
+import SSS from "@/components/mdx/SSS.astro";
 import Giscus from "@/features/comments/Giscus.astro";
-import { getPublishedPosts, postSlug, prevNext } from "@/lib/posts.ts";
+import { getPublishedPosts, listedeMi, postSlug, prevNext } from "@/lib/posts.ts";
 
 export async function getStaticPaths() {
   const posts = await getPublishedPosts("en");
@@ -18,10 +22,13 @@ export async function getStaticPaths() {
 
 const { post, posts, all } = Astro.props;
 const { Content, headings } = await render(post);
-const { prev, next } = prevNext(post, posts);
+// Önceki/sonraki yalnız listedeki yazılar arasında; liste dışı yazı zincirde yer almaz
+const { prev, next } = listedeMi(post.data)
+  ? prevNext(post, posts.filter((p) => listedeMi(p.data)))
+  : {};
 ---
 
 <PostLayout post={post} headings={headings} allPosts={all} prev={prev} next={next}>
-  <Content components={{ YouTube, Callout, D3Chart }} />
+  <Content components={{ YouTube, Callout, D3Chart, Teslimat, Podcast, Slaytlar, SSS }} />
   <Giscus slot="comments" />
 </PostLayout>

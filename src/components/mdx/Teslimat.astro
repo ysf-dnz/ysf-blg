@@ -1,0 +1,38 @@
+---
+/**
+ * Kitap yazısının teslimatı (Reel'de vadedilen harita). Görsel + başlık + indir.
+ * `indir` verilmezse görselin kendisi indirilir (ör. ekranda webp, indirme png).
+ */
+interface Props {
+  baslik: string;
+  gorsel: string;
+  indir?: string;
+  genislik?: number;
+  yukseklik?: number;
+}
+
+const { baslik, gorsel, indir, genislik = 1080, yukseklik = 1350 } = Astro.props;
+const indirmeAdresi = indir ?? gorsel;
+const dosyaAdi = indirmeAdresi.split("/").pop() ?? "harita";
+---
+
+<figure class="not-prose my-8 overflow-hidden rounded-xl border border-line bg-surface-raised" data-teslimat>
+  <img
+    src={gorsel}
+    alt={baslik}
+    width={genislik}
+    height={yukseklik}
+    decoding="async"
+    class="h-auto w-full"
+  />
+  <figcaption class="flex flex-wrap items-center justify-between gap-3 border-t border-line px-4 py-3">
+    <span class="min-w-0 font-display text-base font-semibold text-ink">{baslik}</span>
+    <a
+      href={indirmeAdresi}
+      download={dosyaAdi}
+      class="inline-flex min-h-11 items-center rounded-full bg-accent px-4 text-sm font-medium text-surface hover:opacity-90"
+    >
+      Haritayı indir
+    </a>
+  </figcaption>
+</figure>
