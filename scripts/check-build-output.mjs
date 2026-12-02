@@ -85,6 +85,40 @@ for (const d of yaziDosyalari) {
   }
 }
 
+// 2c) Döküm sayfası bekçisi (/yazilar/<slug>/dokum, kitap-reels 03-dokum-bolumler.md): yazısıyla aynı liste kuralı.
+// Yazı noindex ise döküm sayfası da noindex taşır ve site haritasına girmez; döküm aramaya (Pagefind) hiç girmez.
+const noindexMi = (html) => /<meta[^>]+name=["']robots["'][^>]*noindex/i.test(html);
+const dokumSayfalari = dosyalar(`${STATIK}/yazilar`, ".html").filter((d) => /\/yazilar\/[^/]+\/dokum\/index\.html$/.test(d));
+const haritaMetni = existsSync(`${STATIK}/sitemap-0.xml`) ? readFileSync(`${STATIK}/sitemap-0.xml`, "utf8") : "";
+for (const d of dokumSayfalari) {
+  const dokum = readFileSync(d, "utf8");
+  const yaziYolu = d.replace(/\/dokum\/index\.html$/, "/index.html");
+  const yazi = existsSync(yaziYolu) ? readFileSync(yaziYolu, "utf8") : "";
+  const yol = d.slice(STATIK.length).replace(/\/index\.html$/, "");
+  if (noindexMi(yazi) && !noindexMi(dokum)) {
+    console.error(`✗ DÖKÜM: ${yol} yazısı liste dışı ama döküm sayfası noindex taşımıyor`);
+    hata++;
+  }
+  if (noindexMi(yazi) && haritaMetni.includes(`${yol}<`)) {
+    console.error(`✗ DÖKÜM: liste dışı yazının döküm sayfası site haritasında (${yol})`);
+    hata++;
+  }
+  if (/data-pagefind-body/.test(dokum)) {
+    console.error(`✗ DÖKÜM: ${yol} aramaya giriyor (data-pagefind-body); sonuç yazıya gitmeli`);
+    hata++;
+  }
+}
+
+// 2d) Künye kapağı: Blob'daki resmî kapak derlemede küçültülür (astro.config image.remotePatterns). Asıl görsel
+// (900+ px, ~160 KB) 72 px'lik kutuda mobilde ilk ekranın en büyük öğesi olup LCP'yi geciktiriyordu (ölçüldü).
+for (const d of dosyalar(`${STATIK}/yazilar`, ".html")) {
+  const kunyeKapagi = readFileSync(d, "utf8").match(/<img[^>]*kitabının kapağı[^>]*>/)?.[0];
+  if (kunyeKapagi && /src="https:\/\/[^"]*blob\.vercel-storage\.com/.test(kunyeKapagi)) {
+    console.error(`✗ KÜNYE: ${d.slice(STATIK.length)} kapağı küçültülmeden Blob'dan geliyor (image.remotePatterns)`);
+    hata++;
+  }
+}
+
 // 3) Sitemap bekçisi: üye alanı (/uye/*) sitemap'e girmez (/uyeler herkese açık, kalır);
 // kurs sitemap'i index'te; /dersler → /kurslar 301 adapter rotasında.
 const sitemap0 = `${STATIK}/sitemap-0.xml`;
@@ -151,5 +185,6 @@ if (hata) {
 console.log(
   `✓ Build çıktısı doğrulandı: ${beklenen.length} statik varlık + ${fonksiyonlar.length} SSR fonksiyonu` +
     ` · sır sızıntısı yok · ${kitapSayfalari.length} kitap sayfası Drive linki içermiyor` +
-    ` · ${yaziDosyalari.length} yazı dosyasında Drive/defter bağlantısı yok`,
+    ` · ${yaziDosyalari.length} yazı dosyasında Drive/defter bağlantısı yok` +
+    ` · ${dokumSayfalari.length} döküm sayfası yazısıyla aynı liste kuralında`,
 );

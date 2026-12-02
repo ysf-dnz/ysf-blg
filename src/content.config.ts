@@ -66,12 +66,26 @@ const posts = defineCollection({
         }),
       ),
       podcast: bosOlabilir(
-        z.object({
-          url: z.string().regex(/^(https:\/\/|\/)/),
-          sureSn: z.number().int().positive().optional(),
-          // Bölümün Spotify bağlantısı (varsa kartta "Spotify'da dinle" çıkar). Çalar yine sitededir.
-          spotify: z.string().url().startsWith("https://open.spotify.com/").optional(),
-        }),
+        z
+          .object({
+            url: z.string().regex(/^(https:\/\/|\/)/),
+            sureSn: z.number().int().positive().optional(),
+            // Bölümün Spotify bağlantısı (varsa kartta "Spotify'da dinle" çıkar). Çalar yine sitededir.
+            spotify: z.string().url().startsWith("https://open.spotify.com/").optional(),
+            // Sesli özetin bölümleri (kitap-reels yd-yazi, dökümden): dokununca çalar o saniyeye gider.
+            bolumler: z
+              .array(z.object({ sn: z.number().int().nonnegative(), baslik: z.string().min(1).max(80) }))
+              .min(2)
+              .max(12)
+              .optional(),
+          })
+          .superRefine((p, ctx) => {
+            const b = p.bolumler ?? [];
+            for (let i = 1; i < b.length; i++) {
+              if (b[i]!.sn <= b[i - 1]!.sn) ctx.addIssue({ code: z.ZodIssueCode.custom, message: "podcast.bolumler başlangıca göre artan sırada olmalı" });
+            }
+            if (p.sureSn && b.some((x) => x.sn >= p.sureSn!)) ctx.addIssue({ code: z.ZodIssueCode.custom, message: "podcast.bolumler sesin süresi içinde olmalı" });
+          }),
       ),
       slaytlar: bosOlabilir(z.array(z.string().regex(/^(https:\/\/|\/)/))),
       sss: bosOlabilir(z.array(z.object({ soru: z.string().min(1), cevap: z.string().min(1) }))),
@@ -89,6 +103,20 @@ const posts = defineCollection({
           }
         }),
     }),
+});
+
+// Sesli özetin dökümü (kitap-reels araclar/dokum.mjs > dokum-site.json): dosya adı yazının slug'ı.
+// Yazının sayfasına konmaz; /yazilar/<slug>/dokum sayfası ve listedeki yazının .md çıktısı okur.
+const dokumler = defineCollection({
+  loader: glob({ pattern: "*.json", base: "./src/content/dokumler", generateId: ({ entry }) => entry.replace(/\.json$/, "") }),
+  schema: z.object({
+    surum: z.number().int().optional(),
+    dil: z.literal("tr"),
+    sureSn: z.number().int().positive(),
+    kaynak: z.string().min(1),
+    olusturuldu: z.coerce.date(),
+    paragraflar: z.array(z.object({ sn: z.number().int().nonnegative(), metin: z.string().min(1) })).min(1),
+  }),
 });
 
 const singletons = defineCollection({
@@ -328,6 +356,7 @@ const siteConfig = defineCollection({
 });
 
 export const collections = {
+  dokumler,
   posts,
   singletons,
   stories,

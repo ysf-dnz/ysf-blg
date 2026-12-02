@@ -18,6 +18,7 @@ import YazarKutusu from "@/features/posts/YazarKutusu.astro";
 import Podcast from "@/components/mdx/Podcast.astro";
 import { ilgiliYazilar } from "@/lib/ilgili.ts";
 import { kampanyaAnahtari } from "@/lib/olcum.ts";
+import { sesNesnesi } from "@/lib/dokum.ts";
 import JsonLd from "@/features/seo/JsonLd.astro";
 import { useTranslations } from "@/lib/i18n/index.ts";
 
@@ -61,6 +62,20 @@ const kutuphaneKitabi = ad
 const whatsapp = kitapYazisi
   ? (await getEntry("siteConfig", "sosyal"))?.data.linkler?.find((l) => l.platform === "whatsapp")?.url
   : undefined;
+// Sesli özetin dökümü (varsa): ayrı sayfa /yazilar/<slug>/dokum; yazının sayfasına konmaz (şişirmesin)
+const dokum = kitapYazisi && data.podcast ? await getEntry("dokumler", postSlug(post)) : undefined;
+const dokumAdresi = dokum ? `${postPath(post)}/dokum` : undefined;
+const sesVerisi =
+  kitapYazisi && data.podcast
+    ? sesNesnesi({
+        ad: `${data.kitap?.ad ?? data.title}: sesli özet`,
+        url: new URL(data.podcast.url, Astro.site).toString(),
+        sureSn: data.podcast.sureSn,
+        dil: data.lang,
+        bolumler: data.podcast.bolumler,
+        sayfa: dokumAdresi ? new URL(dokumAdresi, Astro.site).toString() : undefined,
+      })
+    : undefined;
 const kutuphaneHedefi = notebook
   ? { href: localizePath(`/kutuphane/${notebook.data.id}`, data.lang), ad: notebook.data.name }
   : kutuphaneKitabi
@@ -93,6 +108,7 @@ const kutuphaneHedefi = notebook
       lang: data.lang,
       category: data.category,
       ogImagePath: `/og/${postSlug(post)}.png`,
+      audio: sesVerisi,
     }}
     breadcrumbs={[
       { name: t("site.title"), path: data.lang === "en" ? "/en" : "/" },
@@ -144,7 +160,7 @@ const kutuphaneHedefi = notebook
         )}
         {data.kitap && <Kunye kitap={data.kitap} reel={data.reel} />}
         {/* Sesli özet yazının en üstünde, künyenin altında: gövdeye ayrıca <Podcast> konmaz (yazi-dogrula bekçi) */}
-        {kitapYazisi && data.podcast && <Podcast {...data.podcast} />}
+        {kitapYazisi && data.podcast && <Podcast {...data.podcast} dokum={dokumAdresi} />}
         {translation && (
           <a
             href={postPath(translation)}

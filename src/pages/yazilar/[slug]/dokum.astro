@@ -1,0 +1,114 @@
+---
+/**
+ * Sesli özetin dökümü: /yazilar/<slug>/dokum (kitap-reels otomasyon/gelistirme/03-dokum-bolumler.md).
+ * Döküm yazının sayfasına konmaz (sayfayı şişirmesin); burada okunur ve aranır. Yazı liste dışıysa bu sayfa da
+ * noindex taşır, site haritasına girmez (astro.config.mjs). Aramaya (Pagefind) girmez: sonuç yazıya gitsin.
+ * Sayfadaki bütün zaman düğmeleri aynı çaları sürer (features/posts/ses.ts, kök bu makale).
+ * Veri: src/content/dokumler/<slug>.json (kitap-reels araclar/dokum.mjs > dokum-site.json); bölümler yazının
+ * podcast.bolumler alanından.
+ */
+import { getEntry } from "astro:content";
+import Base from "@/layouts/Base.astro";
+import JsonLd from "@/features/seo/JsonLd.astro";
+import Podcast from "@/components/mdx/Podcast.astro";
+import { getPublishedPosts, listedeMi, postPath, postSlug } from "@/lib/posts.ts";
+import { bolumlereAyir, sesNesnesi, sureMetni } from "@/lib/dokum.ts";
+import { formatDate } from "@/lib/dates.ts";
+
+export async function getStaticPaths() {
+  const posts = await getPublishedPosts("tr");
+  const yollar = [];
+  for (const post of posts) {
+    if (!post.data.podcast || !post.data.kitap) continue;
+    const dokum = await getEntry("dokumler", postSlug(post));
+    if (dokum) yollar.push({ params: { slug: postSlug(post) }, props: { post, dokum } });
+  }
+  return yollar;
+}
+
+const { post, dokum } = Astro.props;
+const { data } = post;
+const podcast = data.podcast!;
+const kitap = data.kitap!;
+const listede = listedeMi(data);
+const yaziAdresi = postPath(post);
+const sayfa = new URL(Astro.url.pathname, Astro.site).toString();
+const gruplar = bolumlereAyir(dokum.data.paragraflar, podcast.bolumler ?? []);
+const ses = sesNesnesi({
+  ad: `${kitap.ad}: sesli özet`,
+  url: new URL(podcast.url, Astro.site).toString(),
+  sureSn: podcast.sureSn ?? dokum.data.sureSn,
+  dil: data.lang,
+  bolumler: podcast.bolumler,
+  sayfa,
+  yazi: { url: new URL(yaziAdresi, Astro.site).toString(), baslik: data.title },
+});
+const ld = JSON.stringify({ "@context": "https://schema.org", ...ses }).replace(/</g, "\\u003c");
+const sure = sureMetni(podcast.sureSn ?? dokum.data.sureSn);
+---
+
+<Base
+  title={`Sesli özetin dökümü: ${kitap.ad}`}
+  description={`${kitap.ad} (${kitap.yazar}) kitabının NotebookLM ile üretilmiş ${sure} süren sesli özetinin bölüm bölüm yazıya dökümü.`}
+  ownJsonLd
+  seo={{ noindex: !listede }}
+>
+  <JsonLd
+    slot="head"
+    breadcrumbs={[
+      { name: "Yusuf Deniz", path: "/" },
+      { name: "Yazılar", path: "/yazilar" },
+      { name: data.title, path: yaziAdresi },
+      { name: "Sesli özetin dökümü", path: Astro.url.pathname },
+    ]}
+  />
+  <script slot="head" type="application/ld+json" set:html={ld} />
+  <article class="mx-auto max-w-3xl" data-ses-kok data-dokum-sayfasi>
+    <p class="text-sm">
+      <a href={yaziAdresi} class="font-medium text-accent hover:underline">← {data.title}</a>
+    </p>
+    <h1 class="font-display mt-4 text-3xl font-semibold leading-tight text-ink sm:text-4xl">Sesli özetin dökümü</h1>
+    <p class="mt-3 text-lg leading-relaxed text-ink-muted">{kitap.ad}, {kitap.yazar}. Süre {sure}.</p>
+    <p class="mt-2 text-sm leading-relaxed text-ink-muted">
+      NotebookLM ile üretilmiş sesli özetin yazıya dökümüdür. Yerel konuşma tanımayla çıkarıldı; adlarda ve terimlerde
+      yanlışlar olabilir. Kitabın yerine geçmez. Zamana dokununca ses o andan çalar.
+    </p>
+    <Podcast {...podcast} sesKoku={false} />
+    {
+      gruplar.map((g) => (
+        <section class="mt-10">
+          {g.bolum && (
+            <h2 id={`bolum-${g.bolum.sn}`} class="font-display flex flex-wrap items-baseline gap-x-3 text-xl font-semibold leading-snug text-ink">
+              <button
+                type="button"
+                data-ses-git={g.bolum.sn}
+                class="inline-flex min-h-6 shrink-0 items-center rounded-md px-1 font-sans text-base tabular-nums text-accent hover:underline"
+                aria-label={`${sureMetni(g.bolum.sn)}: bölümü dinle`}
+              >
+                {sureMetni(g.bolum.sn)}
+              </button>
+              <span class="min-w-0">{g.bolum.baslik}</span>
+            </h2>
+          )}
+          {g.paragraflar.map((p) => (
+            <p class="mt-4 leading-relaxed text-ink">
+              <button
+                type="button"
+                data-ses-git={p.sn}
+                class="mr-2 inline-flex min-h-6 items-center rounded-md px-1 text-sm tabular-nums text-accent hover:underline"
+                aria-label={`${sureMetni(p.sn)}: buradan dinle`}
+              >
+                {sureMetni(p.sn)}
+              </button>
+              {p.metin}
+            </p>
+          ))}
+        </section>
+      ))
+    }
+    <p class="mt-10 border-t border-line pt-4 text-sm text-ink-muted">
+      Döküm: {dokum.data.kaynak}, {formatDate(dokum.data.olusturuldu, "tr")}.
+      <a href={yaziAdresi} class="ml-1 font-medium text-accent hover:underline">Yazıya dön</a>
+    </p>
+  </article>
+</Base>

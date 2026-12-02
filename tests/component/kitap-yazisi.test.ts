@@ -80,6 +80,35 @@ describe("Podcast", () => {
   });
 });
 
+describe("Podcast bölümleri", () => {
+  const bolumler = [
+    { sn: 0, baslik: "Giriş" },
+    { sn: 99, baslik: "Klavyeden yönetmenliğe" },
+    { sn: 181, baslik: "Bakım vergisi" },
+  ];
+  it("bölümler gerçek düğme: saniye, görünen zaman ve başlık; liste adlı", async () => {
+    const html = await render(Podcast, { url: "/p.mp3", sureSn: 1465, bolumler, dokum: "/yazilar/x/dokum" });
+    const dugmeler = html.match(/<button[^>]*data-ses-git="\d+"[^>]*>/g) ?? [];
+    expect(dugmeler).toHaveLength(3);
+    expect(dugmeler.every((d) => d.includes('type="button"') && d.includes("data-bolum"))).toBe(true);
+    expect(html).toMatch(/data-ses-git="99"[\s\S]*?1:39[\s\S]*?Klavyeden yönetmenliğe/);
+    const id = html.match(/<ol[^>]*aria-labelledby="([^"]+)"/)?.[1];
+    expect(id).toBeTruthy();
+    expect(html).toContain(`id="${id}"`);
+    expect(html).toMatch(/<a[^>]*href="\/yazilar\/x\/dokum"[^>]*data-dokum/);
+    expect(html).toContain('preload="none"');
+    expect(html).toMatch(/<figure[^>]*data-ses-kok/);
+  });
+  it("bölüm ve döküm yoksa liste ve bağlantı çıkmaz; döküm sayfasında kök dışarıda", async () => {
+    const html = await render(Podcast, { url: "/p.mp3", sureSn: 600 });
+    expect(html).not.toContain("data-bolumler");
+    expect(html).not.toContain("data-dokum");
+    const icte = await render(Podcast, { url: "/p.mp3", sureSn: 600, bolumler, sesKoku: false });
+    expect(icte).not.toMatch(/<figure[^>]*data-ses-kok/);
+    expect(icte).toContain("data-bolumler");
+  });
+});
+
 describe("Slaytlar", () => {
   const uc = ["/1.webp", "/2.webp", "/3.webp"];
   it("şeritte ilki dışında tembel yükler, boyutlar belli", async () => {

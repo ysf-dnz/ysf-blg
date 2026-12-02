@@ -3,6 +3,8 @@
  * Kitap künyesi (kitap yazısında başlığın altında): resmî kapak, ad, yazar,
  * yayınevi, yıl, resmî sayfa; Reel yayınlandıysa "Reel'i izle".
  */
+import { Image } from "astro:assets";
+
 interface Props {
   kitap: {
     ad: string;
@@ -16,6 +18,8 @@ interface Props {
 }
 
 const { kitap, reel } = Astro.props;
+// Blob'daki resmî kapak derlemede küçültülür (astro.config image.remotePatterns); site içi yol olduğu gibi
+const uzakKapak = kitap.kapak?.startsWith("https://");
 const alt = [kitap.yayinevi, kitap.yil].filter(Boolean).join(" · ");
 ---
 
@@ -25,7 +29,23 @@ const alt = [kitap.yayinevi, kitap.yil].filter(Boolean).join(" · ");
   data-kunye
 >
   {
-    kitap.kapak && (
+    kitap.kapak && uzakKapak && (
+      <Image
+        src={kitap.kapak}
+        alt={`${kitap.ad} kitabının kapağı`}
+        width={72}
+        height={90}
+        densities={[1, 2, 3]}
+        format="webp"
+        quality={80}
+        loading="eager"
+        decoding="async"
+        class="h-[90px] w-[72px] shrink-0 rounded object-cover shadow-sm"
+      />
+    )
+  }
+  {
+    kitap.kapak && !uzakKapak && (
       <img
         src={kitap.kapak}
         alt={`${kitap.ad} kitabının kapağı`}

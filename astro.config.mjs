@@ -48,6 +48,12 @@ const adminIntegrations = keystaticEnabled
 export default defineConfig({
   site: SITE,
   output: "static",
+  // Kitap yazısının künyesindeki resmî kapak Blob deposunda (kitap-reels yükler; 900+ px). Derlemede 72 px'lik
+  // WebP'ye (1x/2x/3x) küçültülür: 160 KB'lık asıl görsel mobilde ilk ekranın en büyük öğesi olup LCP'yi
+  // geciktiriyordu (ölçüldü, kitap-reels otomasyon/gelistirme/03-dokum-bolumler.md). Yalnız bu depo.
+  image: {
+    remotePatterns: [{ protocol: "https", hostname: "**.public.blob.vercel-storage.com" }],
+  },
   // webAnalytics: Vercel'e deploy edilince ziyaretçi istatistikleri otomatik
   // toplanır (vercel.com → proje → Analytics); lokalde etkisizdir
   adapter: vercel({
@@ -118,7 +124,8 @@ export default defineConfig({
       // kurslar ve etkinlikler için SSR sitemap'ler ayrıca listelenir (F1-04, F3-02).
       filter: (page) => {
         const yol = new URL(page).pathname.replace(/\/$/, "");
-        return !/\/uye(\/|$)/.test(yol) && !listeDisiYollar.has(yol);
+        // Döküm sayfası (/yazilar/<slug>/dokum) yazısıyla aynı kurala uyar
+        return !/\/uye(\/|$)/.test(yol) && !listeDisiYollar.has(yol) && !listeDisiYollar.has(yol.replace(/\/dokum$/, ""));
       },
       customSitemaps: [`${SITE}/sitemap-kurslar.xml`, `${SITE}/sitemap-etkinlikler.xml`],
     }),
