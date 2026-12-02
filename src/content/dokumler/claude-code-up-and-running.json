@@ -1,0 +1,261 @@
+{
+  "surum": 1,
+  "dil": "tr",
+  "sureSn": 1465,
+  "kaynak": "Yerel konuşma tanıma (ggml-large-v3-turbo)",
+  "olusturuldu": "2026-12-02",
+  "paragraflar": [
+    {
+      "sn": 0,
+      "metin": "Biliyor musunuz, yapay zekanın kod yazma hızımızı iki katına çıkartması ilk bakışta gerçekten kutlanacak bir şey gibi duruyor. Yani harika bir gelişme. Kesinlikle yani herkesin hayali bu değil mi zaten hızlıca üretmek? Aynen öyle. Ancak madalyonun diğer yüzüne baktığımızda işler biraz değişiyor. Bu durum şirketleri iflasa sürükleyebilecek. Hani projeleri içinden çıkılmaz bir hale getirebilecek bir saatli bomba aslında."
+    },
+    {
+      "sn": 25,
+      "metin": "Saatli bomba çok doğru bir tabir. Çünkü şey, o hızın görünmez bir bedeli var. Değil mi? Neden mi? Şey, çünkü ekranınızda beliren sizin yazmadığınız o her yeni satır kod aslında ömür boyu ödeyeceğiniz bir bakım vergisi demek. Sadece ne istediğinizi söylüyorsunuz. O da ekranı bir anda kusursuz çalışmaya hazır kod satırlarıyla dolduruyor."
+    },
+    {
+      "sn": 45,
+      "metin": "Oldukça rahatlatıcı bir tablo. İlk başta evet. Ama sonra işte işin içine gerçek dünya, aylar süren projeler, güncellenmesi gereken kütüphaneler falan giriyor. Ve o sihirli daktilonun altından kalkamayacağımız devasa bir enkaz yaratabileceğini fark ediyoruz. Çok sık rastladığımız bir durum bu. Bugün sizler için masamızda yer alan kaynaklardan özellikle Ken Kousen'in erken erişime açılan Claude Code Up and Running adlı çalışmasından yola çıkarak harika bir derinlemesine inceleme yapıyoruz."
+    },
+    {
+      "sn": 74,
+      "metin": "Misyonumuz çok net. Nedir o misyon? Yazılım dünyasını temelden sarsan Agent Driven Development yani ajan yönelimli geliştirme sürecini, namı diğer AGDD'yi, yeni başlayanlar için bile tamamen anlaşılır kılmak. Süper bir konu. Yani sadece yapay zekaya nasıl kod yazdıracağımızı değil, o üretilen devasa kod yığınlarının uzun vadeli bakım maliyetlerini nasıl yöneteceğimizi konuşacağız."
+    },
+    {
+      "sn": 99,
+      "metin": "Aynen. Projeleri nasıl doğru ölçeklendireceğimizi, sürdürülebilir mimarileri nasıl kuracağımızı falan inceleyeceğiz. Hadi bunu biraz açalım. İşin asıl çarpıcı boyutu bence bu yeni dönemde yazılımcının rolündeki o keskin dönüşümde gizli. Yani yıllarca şey yazılım dünyasındaki en büyük darboğaz klavyede satır satır kod yazan insanın hızıydı."
+    },
+    {
+      "sn": 119,
+      "metin": "Kesinlikle. Yazmak çok uzun sürüyordu. Ajan yönelimli geliştirme tam olarak bu fiziksel sınırı ortadan kaldırıyor. Ancak kaynakların altını çizdiği çok önemli bir nokta var. Üretim işini ajan üstlenirken, yani bu senaryoda Claude Code üstlenirken geriye kalan en kritik görevler size kalıyor. Yani klavye ameliliği bitiyor diyebilir miyiz? Aynen öyle."
+    },
+    {
+      "sn": 140,
+      "metin": "Siz artık yönlendirmeyi, sistemin başarı koşullarını belirlemeyi, doğrulamayı ve en önemlisi mimari yargıyı üstleniyorsunuz. Yazarın o tespiti çok yerinde. Artık bir Python veya Java geliştiricisi değilsiniz. Ve neyiz peki? Araçların veya dillerin ötesinde bir geliştirici, hatta bir yönetmensiniz. Yani ajan sahneleri çekiyor, siz ise filmi yönetiyorsunuz."
+    },
+    {
+      "sn": 160,
+      "metin": "Bu yönetmen metaforu kulağı harika geliyor. Elimdeki hiç yorulmayan, daktilo hızıyla çalışan her dile hakim bir stajyer var gibi. Ama bir saniye. Tabii buyurun. Eğer bu süper stajyer bana bir günde 10 bin satır kodu üretirse, ben bu devasa yağını nasıl yöneteceğim? Hani geleneksel yöntemle o 10 bin satırı yazmak aylarımı alırdı ve her satırına hakim olurdum."
+    },
+    {
+      "sn": 181,
+      "metin": "Doğru, her değişkeni bilirdiniz. Evet. Şimdi ise bir günde önüme yığılan bu kodun içindeki güvenlik açıklarını, performans sorunlarını falan tek başıma nasıl denetleyebilirim? Bu inanılmaz bir kontrol kaybı değil mi? İşte ortaya koyduğunuz bu endişe yazılım dünyasındaki en büyük yanılgılardan birine işaret ediyor. Bakım maliyeti tuzağı. Bakım maliyeti tuzağı."
+    },
+    {
+      "sn": 201,
+      "metin": "Kaynaklarımızda yer alan NIST'in ve yazılım mühendisliği araştırmacısı Robert Glass'ın verileri bu konuya çok net bir ışık tutuyor. Kurumsal yazılım maliyetlerinin %40 ila %80'i, bakın bu çok büyük bir oran, başlangıçtaki geliştirme aşamasından kaynaklanmıyor. Yapmaya. %80 mi?"
+    },
+    {
+      "sn": 221,
+      "metin": "Evet. Ürün canlıya alındıktan sonraki bakımdan kaynaklanıyor. Hata ayıklama, yeni özellikler ekleme, değişen sistemlere uyum sağlama falan. Yani o kod yaşıyor sonuçta. Kesinlikle. Eğer yapay zeka sizin kod üretim hızınızı iki katına çıkarıyorsa, bu otomatik olarak sisteminizde bakımını üstlenmeniz gereken kod miktarının da ikiye katlanması demektir."
+    },
+    {
+      "sn": 244,
+      "metin": "O kısa vadeli ne kadar hızlı kod yazıyoruz coşkusu, o zaman... Gerekli mimari yönlemler alınmazsa, uzun vadeli ve altından kalkılamaz bir teknik borca dönüşür. Asıl ustalık daha fazla kod üretmekte değil, sistemde yapacağınız yararlı bir değişimin maliyetini ve süresini düşürmektedir. O zaman burada mantıklı bir soru sormam gerekiyor."
+    },
+    {
+      "sn": 265,
+      "metin": "Eğer yapay zeka bu kadar çok kod üreterek başımıza dert açıyorsa, neden mimariyi bu kadar dert ediyoruz ki? Nasıl yani? Yani hata çıkarsa veya sistem tıkanırsa, Claude bu kod çalışmıyor, al bunu tamamen baştan yaz derim. Sonuçta saniyeler içinde yeni bir versiyon üretiyor. Yani her seferinde baştan yazdıramaz mıyız? İşte kaynakların yeniden yapılandırma ekonomisi yani refactoring ekonomisi olarak adlandırdığı o devrimsel psikolojik değişime tam olarak buradan geçiş yapıyoruz."
+    },
+    {
+      "sn": 293,
+      "metin": "Geleneksel yöntemde bir modül üzerinde 3 hafta boyunca ince ince çalıştıktan sonra birisi gelip size ya bu mimari pek iyi olmamış tamamen silip baştan yazmalıyız dediğinde... Kavga çıkardı. Tabii doğal olarak o koda duygusal bir bağ kurduğunuz için direnç gösterirdiniz. Kendi emeğinizi çöpe atmak acı vericiydi. Gece güncüz uğraşmışsınız sonuçta. Aynen öyle."
+    },
+    {
+      "sn": 314,
+      "metin": "Ancak şimdi ajanın sadece 3 dakikada yazdığı 1000 satırlık bir kodu silmek hiçbir duygusal ağırlık taşımıyor. Gerçekten öyle anında siliyoruz. Kodu tamamen çöpe atmak, silmek ve ajandan yepyeni bir tasarımla baştan yazmasını istemek artık çok ucuz bir işlem. Bu teknik borcu biriktirmeden önce onu temizlemenin en ucuz yolu. Harika bir bakış açısı."
+    },
+    {
+      "sn": 335,
+      "metin": "Ajanla çalışırken ilk denemede sadece problemi çözmesini istersiniz. İkinci denemede ise problemi çözerken sistemde yarattığı yeni karmaşaları veya darboğazları tespit edip ondan mimariyi basitleştirmesini talep edersiniz. Düşünsenize hani cuma akşamı saat 5'te sisteminizde kritik bir hata çıkıyor ve kodun tamamen yeniden yazılması gerekiyor."
+    },
+    {
+      "sn": 356,
+      "metin": "Eskiden bu tüm hafta sonunuzun ofiste kahve ve pizza eşliğinde mahvolması demekti. Şimdi ise sadece birkaç komutla koda zerre kadar duygusal bağ hissetmeden o enkazı kaldırıp yenisini inşa edebiliyorsunuz. Peki şey bu teknik borç batağına düşmemek ve bu esnekliği doğru kullanmak için projenin en başında ne yapmalıyız?"
+    },
+    {
+      "sn": 376,
+      "metin": "Planlama kısmı diyorsunuz. Yani her projenin aynı büyüklükte veya ciddiyette olmadığını biliyoruz. Küçük bir hafta sonu projesi için devasa planlar yapmak da büyük bir kurumsal sistemi hiçbir plan yapmadan geliştirmekte felaket getirebilir değil mi? Mimari ölçeklendirme burada devreye giriyor işte. Eğer bunu büyük resimle bağdaştırırsak inşa ettiğimiz şeyin ne olduğunu, sınırlarının nerede başlayıp nerede bittiğini baştan bilmemiz gerekir."
+    },
+    {
+      "sn": 399,
+      "metin": "Yazar projeleri yazılım karmaşıklığına ve barındırdığı riske göre 3 temel ölçeğe ayırıyor. Köpek kulübesi, ahşap kulübe ve gökdelen. Köpek kulübesi süper isimmiş. Evet, köpek kulübesi dediğimiz yapı küçük, rahat, tek kullanımlık veya sadece sizin eğlenceniz için olan hafta sonu projeleridir. Kimse gelip sizin kodunuzu denetlemez. Güvenlik açıkları dünyanın sonunu getirmez."
+    },
+    {
+      "sn": 421,
+      "metin": "Sadece çalışması yeterli yani. Aynen. Yazarın tamamen akışta kalarak hiçbir mimari kuralı dert etmeden yapılan vibe coding yani hislerle kodlama dediği tatlı nokta burasıdır. Bu çok rahatlatıcı bir moda aslında. Kurallar yok, katı testler yok. Hani sadece aklınızdaki fikrin hızla ekranda can bulmasını izliyorsunuz. Ama sanırım gerçek dünya projeleri uzun süre köpek kulübesi olarak kalamıyor."
+    },
+    {
+      "sn": 445,
+      "metin": "Kalamaz. Çünkü işin içine diğer insanlar girdiğinde o yapı çöker. Kitapta yazarın kendi deneyiminden verdiği çok aydınlatıcı bir sertifika servisi örneği var. Nasıl bir örnek o? Şöyle, yazar sadece kendi e-kitabını satın alanlara şaka yollu, dijital imzalı bir sertifika üretmek için bir proje başlatıyor. İlk birkaç saat boyunca Claude Code'la sadece şunu yap, bunu ekle diyerek ilerliyor."
+    },
+    {
+      "sn": 467,
+      "metin": "Tam anlamıyla bir köpek kulübesi inşa ediyor yani. Kesinlikle. Ancak sonra işler ciddileşiyor. Ne oluyor da ciddileşiyor? Yani o şaka yollu proje neden kontrolden çıkıyor? Çünkü sistemin içine gerçek kullanıcı verileri, PDF üretimi, kriptografik imzalar ve QR kodları falan girmeye başlıyor. Proje artık sadece yazarın kendi bilgisayarında çalışan bir araç olmaktan çıkıp, gerçek insanların doğrulama uç noktalarını kullandığı bir Spring Boot hizmeti haline geliyor."
+    },
+    {
+      "sn": 495,
+      "metin": "İş büyümüş. Bayağı büyümüş. İşte o noktada yazar Vibe Coding modundan çıkıp, projenin ölçeğini değiştirmek zorunda olduğunu fark ediyor. Artık bir ahşap kulübeye geçmek zorundadır. Ahşap kulübenin farkı ne peki? Ahşap kulübe mütevazıdır ama güvenilirdir. Başkaları bu projeye bel bağlayabilir. Modüllerin sınırları bellidir ve test edilebilir bir çekirdeğe sahiptir."
+    },
+    {
+      "sn": 517,
+      "metin": "Anladım. Eğer bu projeyi bankacılık sistemi gibi bir gökdelen ölçeğine taşıyacak olsaydı, o zaman çok daha katı güvenlik incelemeleri, sürekli entegrasyon ve dağıtım dediğimiz CICD boru hatları ve takımlar arası koordinasyon gerekecekti. Siz dinleyicilerimize asıl tehlikenin nerede yattığını söyleyeyim, modları karıştırmak. Eğer bir köpek kulübesini gökdelen gibi inşa etmeye kalkarsanız, yani basit bir sertifika örüten kod için mimari inceleme kurulları kurar, devasa mikroservis mimarileri falan çizerseniz…"
+    },
+    {
+      "sn": 548,
+      "metin": "O projek hendi ağırlığı altında ezilir. Aynen öyle. Zavallı köpek uyuyacak o kulübeyi asla bulamaz. Ama tam tersi bir durum çok daha korkunç bence. O tam bir felaket. Hani bir gökdeleni, örneğin bir e-ticaret ödeme sistemini köpek kulübesi gibi inşa ederseniz, yani test yazmadan doğrudan vibe coding ile canlıyı alırsanız, işte o zaman başarısızlığın bedeli birkaç saatlik bir zaman kaybı değil, milyonlarca dolarlık bir tazminat davası olabilir."
+    },
+    {
+      "sn": 575,
+      "metin": "Kesinlikle. O geçiş aşaması, yani bir köpeği kulübesinden alıp güvenli bir ahşap kulübeye yerleştirmek, tüm ajan yönelimli geliştirme sürecinin kalbidir aslında. Ancak burada geliştiricilerin düştüğü büyük bir yanılgı var. Nedir o? Genellikle kodu yazdırdıktan sonra tarayıcı da açtım, tıkladım, veriler geldi, demek ki çalışıyor derler."
+    },
+    {
+      "sn": 596,
+      "metin": "Sizce sürdürülebilirlik açısından bu neden büyük bir sorundur? Neden biliyor musunuz? Çünkü o sadece bir demo. Bizim aradığımız şey ise dayanıklılık. Hani demolar uygulamanın o an sadece mutlu senaryoda ve siz izlerken çalıştığını kanıtlar. Uç durumları falan sınamazlar. Çok doğru. Kullanıcı yanlış bir değer girdiğinde sistemin nasıl çökeceğini, internet bağlantısı koptuğunda hafızanın nasıl tepki vereceğini göstermezler."
+    },
+    {
+      "sn": 621,
+      "metin": "Sadece çalışıyor gibi görünür. Kaynaklardaki o harika Lyrics Trainer uygulaması örneğini incelediğimizde bu sorunun ne kadar derin olduğunu görüyoruz aslında. Şiir uygulaması değil mi o? Evet. Bu örnekte yazar kullanıcıların Shakespeare'in 18. sonesini ezberlemesine yardımcı olacak tek sayfalık küçük bir HTML uygulaması geliştiriyor."
+    },
+    {
+      "sn": 641,
+      "metin": "Ekranda şiirin bir satırı çıkıyor, kullanıcı ileri tuşuna basıyor ve bir sonraki satır geliyor. Veriler de tarayıcının yerel hafızasına yani local storage'a kaydediliyor. Basit duruyor. Başlangıçta tüm kod yani butonların görünümünü sağlayan CSS, sonraki satıra geçme mantığını kuran JavaScript ve veri tabanı işlemleri tek bir HTML dosyasının içine birbirine dolanmış bir şekilde sıkıştırılmış durumda."
+    },
+    {
+      "sn": 664,
+      "metin": "Klasik bir köpek kulübesi yani. Başlangıç için harika bir köpek kulübesi evet. Ancak yazar bunu test etmek istediğinde bir duvara çarpıyor. Sanırım o duvar kullanıcı arayüzüyle uygulamanın beyninin aynı yere hapsolması değil mi? Ben bunu hep şey bir restoran mutfağına benzetirim. Nasıl yani? Müşteriyi karşıladığınız alan yani kullanıcı arayüzüyle o yemeğin gerçekten piştiği yer yani çekirdek mantık aynı yerde olmamalıdır."
+    },
+    {
+      "sn": 689,
+      "metin": "Düşünsenize müşteri masasında otururken garson gelip soğanları hemen orada doğramaya başlıyor. Mükemmel bir örnek. Müşteri arayüzü sadece sunum içindir, karmaşık işlemler için değil. Eğer tüm kodunuz tek bir HTML dosyasında ise mutfak ile yemek masası birbirine girmiş demektir. Bu olağanüstü bir analoji çünkü sorunun tam merkezine işaret ediyor. Eğer uygulamanızın çekirdek mantığı yani şiirin bir sonraki satırı nedir sorusunun cevabı DOM yapıştırıcısı dediğimiz kullanıcı arayüzü kodlarına sıkı sıkıya bağlıysa o kodu tarayıcı ortamı olmadan test edemezsiniz."
+    },
+    {
+      "sn": 720,
+      "metin": "Yani sürekli tıklamak mı gerekir? Aynen test yazmak için koca bir HTML sayfasına sanal olarak yüklemek, bir butona tıklama simülasyonu yapmak ve ardından ekrandaki bir metin etiketinin değişip değişmediğini kontrol etmek zorundasınızdır. Bu da çok yavaş çalışır herhalde. İnanılmaz derecede yavaş çalışır. Ufacık bir tasarım değişikliğinde kırılır ve hatanın gerçekten nereden kaynaklandığını bulmayı imkansızlaştırır."
+    },
+    {
+      "sn": 744,
+      "metin": "Uzun vadeli bakım maliyetlerini azaltan en hayati strateji mantığı DOM yapıştırıcısından söküp almaktır. Peki ajan Yemini Claude Kod bu düğümü nasıl çözüyor? Biz sadece bana test yaz diyoruz ama o gidip mutfağa yemek masasından ayırmayı nasıl akıl eriyor? Aslında Claude'dan sadece test eklemesini istediğinizde ajan o testleri mantıklı ve yalıtılmış bir ortamda çalıştırabilmek için mecburen kodun mimarisini düzeltmek."
+    },
+    {
+      "sn": 769,
+      "metin": "Yani refactoring yapmak zorunda kalıyor. Mecbur kalıyor yani. Evet. Şiirin neresinde olduğumuzu takip eden kuralları alıyor ve dışarıdan hiçbir bağımlılığı olmayan sadece girdi alıp çıktı veren saf bir JavaScript modülüne o sizin temiz mutfağa taşıyor. Harika. Daha da önemlisi tarayıcının local storage apisine doğrudan bağlanmak yerine bağımlılık enjeksiyonu yani dependency injection dediğimiz bir yöntem kullanıyor."
+    },
+    {
+      "sn": 795,
+      "metin": "Yani kayıt işlemini dışarıdan bir parametre olarak alıyor. Aha. Böylece tarayıcıya gerek kalmıyor mu? Kesinlikle kalmıyor. Böylece siz testlerini çalıştırırken gerçek bir tarayıcıya ihtiyaç duymadan saniyeler içinde eğer tarayıcı hafızası bozuk veri gönderirse kodum nasıl davranır senaryosunu test edebiliyorsunuz. İşte teknik borcu sıfırlayan, kodu rüzgarda yıkılmayacak dayanıklı bir ahşap kulübeye çeviren görünmez mimari budur."
+    },
+    {
+      "sn": 822,
+      "metin": "Çok iyi. Modülleri ayırdık, testlerimizi saniyeler içinde çalışacak hale getirdik falan biz mükemmel birer yönetmeniz. Fakat burada benim içimi kimiren bir şüphe var. Nedir o şüphe? Ya Claude Code kodu iyileştirirken benim daha önce hayatımda hiç görmediğim bir programlama dilini, hiç duymadığım bir frameworkü veya yabancı olduğum bir mimari deseni kullanmaya karar verirse, biz yönetmensek ve yönettiğimiz dili anlamıyorsak kontrolü tamamen körü körüne yapay zekaya mı bırakacağız? Bu çok tehlikeli değil mi?"
+    },
+    {
+      "sn": 852,
+      "metin": "Bu tehlikeyi bertaraf etmek için kaynakların bize sunduğu ve belki de AGDD'nin en değerli pratiklerinden biri olan çekme odaklı öğrenme yani pull mode learning devreye giriyor. O da nedir? Claude Code'u sadece pasif bir kod üreticisi olarak görmek büyük bir hatadır. Onu projeye yerleşik size özel bir eğitmen olarak konumlandırmalısınız."
+    },
+    {
+      "sn": 873,
+      "metin": "Eğitmen mi? Evet. Klasik, itme odaklı yani push mode eğitimde nasıldır? Siz bir kursa gidersiniz, size henüz hiç karşılaşmadığınız problemler için bir sürü soyut konsept anlatılır ve siz ileride bir gün bunları kullanacağınızı umarak not alırsınız. Çoğunu da unuturuz zaten. Aynen. Çekme odaklı öğrenmede ise bilgiye sadece ve tam olarak o koda ihtiyacınız olduğu anda ulaşırsınız."
+    },
+    {
+      "sn": 896,
+      "metin": "Yani kol önüme düştüğünde doğrudan, bir dakika sen neden bunu böyle yaptın diye hesap mı soruyoruz? Tam olarak bunu yapıyorsunuz. Diyelim ki üretilen koda bakıyorsunuz ve ajana şöyle diyorsunuz. Neden local storage kaydetme işlemini ayrı zarif bir fonksiyona almadığında doğrudan butonun tıklama olayının içine gömdün? Bu kötü bir pratik değil mi? Fırça atıyoruz yani."
+    },
+    {
+      "sn": 917,
+      "metin": "Biraz öyle. Ajan size sadece, haklısınız hemen düzeltiyorum demek yerine derin bir mimari gerekçeyle dönüyor. Ne diyor mesela? Diyor ki, çünkü bu kayıt işlemi şu an projenin sadece tek bir yerinde kullanılıyor. Bir fonksiyonu sadece estetik bir simetri olsun diye değil, kodun karmaşıklığı arttığında dışarı çıkarmalıyız. Mantık değilmiş."
+    },
+    {
+      "sn": 937,
+      "metin": "Evet. Devam ediyor, ileride sisteme bir geri butona eklendiğinde ve aynı kayıt işlemi oradan da çağrıldığında bu kodu ayrı bir fonksiyona çıkartmak çok daha doğru bir soyutlama olacaktır diyor. Vay canına. Bu diyalog sadece kodun çalışmasını sağlamakla kalmıyor. O kodu yöneten kişi olarak sizin mimari yargı yeteneğinizi, öngörünüzü de sürekli olarak keskinleştiriyor."
+    },
+    {
+      "sn": 959,
+      "metin": "Şüpheci yaklaşmak, her zaman neden diye sormak ve körü körüne kabul etmemek uzun vadeli başarının temelidir. Bu gerçekten büyüleyici bir dinamik. Hatta kitaptaki bir örnekte ajandan şüpheci bir kıdemli mühendis yani Skeptical Senior Engineer tarzında davranmasını bile isteyebildiğimizi görüyoruz. O çok güzel bir detay. Ona bana bu kodun yapısını, ikna edilmesi çok zor, her şeyde bir açık arayan şüpheci bir yazılım mimarıymışım gibi savun diyebiliyoruz."
+    },
+    {
+      "sn": 987,
+      "metin": "Karşımızda her fikrimize evet efendim diyen bir asistan yerine riskleri, güvenlik açıklarını ve sistemin ileride patlama ihtimali olan yerlerini cesurca gösteren bir takım arkadaşı var sanki. Kesinlikle öyle. Peki madem teknik borcu azaltmak için ajanla bir takım arkadaşı gibi dirsek dirseğe çalışıyoruz, bu yeni arkadaşımıza projemizin kendine has kurallarını nasıl öğreteceğiz?"
+    },
+    {
+      "sn": 1009,
+      "metin": "Yapay zekanın hafızası tam olarak nasıl çalışıyor? Yani daha dün şu kütüphaneyi asla kullanma dediğimizi ertesi gün unutmasını istemeyiz herhalde. Bu soru bizi projenin uzun vadeli sağlığı için en kritik konuya, bağlam yönetimine yani konteks menedimine getiriyor. İnsan geliştiriciler için projenin nasıl çalıştırılacağını, kurulum adımlarını ve vizyonunu readme.md dosyasına yazarız."
+    },
+    {
+      "sn": 1033,
+      "metin": "Evet, klasik readme. Ancak ajanın projeyi nasıl anlaması ve projenin sınırları içinde nasıl hareket etmesi gerektiğini belirlemek için cloud.md adlı tamamen ona özel bir dosya kullanırız. Ama bir saniye, burada şeytanın avukatlığını yapacağım. Neden ayrı bir dosyaya ihtiyacım var ki? Neden olmasın? Yapay zeka zaten inanılmaz zeki değil mi?"
+    },
+    {
+      "sn": 1053,
+      "metin": "Benim kod tabanımı tarayıp testleri nerede tuttuğumu, hangi mimariyi sevdiğimi falan kendi kendine anlayamaz mı? Neden ona kuralları baştan dikte etmek zorundayım? Çünkü yapay zekanın kodunuzu tarayıp tahmin etmesi sizin niyetinizi tam olarak anladığı anlamına gelmez. Üstelik bu tahmin süreci onun işlem gücünü boş yere harcaması demektir. Anladım."
+    },
+    {
+      "sn": 1074,
+      "metin": "Cloud.md dosyasına net komutlar yazarsınız. Biz bu projede test aracı olarak vtest kullanıyoruz. Sakın jest kullanma. Veya lütfen mimari olarak doğrudan domo pilerine müdahale etme. Veya uygulamayı derlemek için sadece bu spesifik komutu çalıştır gibi. Kesin kurallar yani. Aynen. Ajan her oturum açtığında bu dosyayı gizlice okur ve projenin standartlarına uygun sanki o takımda aylardır çalışıyormuş gibi davranır."
+    },
+    {
+      "sn": 1101,
+      "metin": "Ancak burada çok ama çok dikkat edilmesi gereken kaynakların altın harflerle yazdığı bir kural var. Çok merak ettim. Nedir? Bağlam bir bütçedir. Context is a budget. Bağlam bir bütçedir. Bunu gerçekten aklımıza kazınmamız lazım. Çevremde şunu çok sık görüyorum. İnsanlar ajanın her şeyi en ince detayına kadar bilmesini istedikleri için ellerindeki tüm şirket dokümanlarını, devasa veri tabanı şemalarını ve kütüphane dokümentasyonlarını kopyalayıp bu Cloud.md dosyasının içine yığıyorlar."
+    },
+    {
+      "sn": 1131,
+      "metin": "En büyük hata. Ama unuttukları şey, yapay zekanın okuyabileceği ve aynı anda aklında tutabileceği bilginin fiziksel bir sınırı. Yani bir bağlam penceresi olduğu. Eğer o pencereyi, yani ajanın kısa süreli çalışma belliğini statik kurallarla tıklım tıklım doldurursanız… Yeni kodları, anlık hataları veya sizin son söylediğiniz komutları düşünecek, işleyecek yeri kalmaz."
+    },
+    {
+      "sn": 1153,
+      "metin": "Ajan tabiri caizse aptallaşmaya, eski söylediklerinizi unutmaya veya halüsinasyon görmeye başlar. Korkunç bir durum. Tıpkı bir öğrencinin sınava girmeden hemen önce yüzlerce sayfa formülü ezberlemeye çalışıp sınav anında en basit toplama işlemini unutması gibi bir şey bu. Çok iyi bir benzetme. Peki ne yapacağız? Bu sebeple kaynaklarımız bize bu bütçeyi yönetebilmemiz için çok hayati iki komut sunuyor."
+    },
+    {
+      "sn": 1176,
+      "metin": "Birincisi slash context komutu. Ne işe yarıyor bu? Bu komutu çalıştırdığınızda ajan size mevcut hafızasının ne kadarını kullandığını detaylı bir raporla sunuyor. Sistem mesajı şu kadar yer kaplıyor, işte geçmiş sohbetler bağlamın %60'ını doldurmuş, okuduğum dosyalar %20'sini alıyor falan diyor. Durumu görüyoruz yani. Evet, eğer hafızanın tehlikeli seviyede dolmaya başladığını görürseniz işte o zaman diğer kritik komutu slash kompakt komutunu devreye sokuyorsunuz."
+    },
+    {
+      "sn": 1202,
+      "metin": "O slash kompakt komutu uzun ve sancılı seanslarda adeta bir can kurtaran görevi görüyor gerçekten. Saatlerce kod yazdıktan, hataları düzelttikten ve uzun mimari tartışmalar yaptıktan sonra ajana geçmiş sohbetleri sıkıştır diyoruz. Aynen öyle. Aslında buna şunu söylüyoruz. Hani şu anki vardığımız mimari kararı, test planımızı ve yeni eklediğimiz klasör yapısını aklının bir köşesinde tut."
+    },
+    {
+      "sn": 1225,
+      "metin": "Ancak buraya gelene kadar yaptığımız tüm o gereksiz deneme yanılmaları, hata mesajlarını falan hafızandan tamamen sil. Gereksiz yükleri atıyoruz. Evet, böylece ajan sadece en önemli süzülmüş kararların bir özetini belleğinde tutarak bağlam penceresini temizliyor ve bize çalışmak için yepyeni geniş bir alan açıyor. Bu günlerce sürecek projelerde ajanın performansını yüksek tutmak için olmazsa olmaz bir pratik."
+    },
+    {
+      "sn": 1248,
+      "metin": "Tüm bu konuştuklarımızı ana fikrimizle birleştirirsek aslında bütün bu çabaların tek bir odak noktası olduğunu görüyoruz. İster mantığı dom yapıştırıcısından ayırıp test edilebilir bir çekirdek oluşturmak olsun. İster bağlam penceresini o slash compact komutuyla temizlemek olsun. İsterse ajanı şüpheci bir yaklaşımla sorgulamak olsun. Hepsi aynı amaca hizmet ediyor."
+    },
+    {
+      "sn": 1268,
+      "metin": "Kesinlikle. Tüm bu pratikler ilk başta bahsettiğimiz o devasa bakım maliyeti tuzağından kurtulmak içindir. Çünkü ajanlar sayesinde sadece kod yazmak ucuzladı. Ama eğer ürettiğiniz o devasa kod yığını test edilemez, anlaşılamaz ve sınırları belli olmayan bir yapıdaysa hani sisteminizi ayakta tutmak için harcayacağınız bakım maliyetleri sizi kaçınılmaz bir başarısızlığa sürükleyecektir."
+    },
+    {
+      "sn": 1291,
+      "metin": "İşte ajan yönelimli geliştirmenin, AGDD'nin gerçek gücü tam da burada yatıyor. Sizler artık sadece ekran karşısında saatlerce parmakları ar yana kadar kod yazan o kişi değilsiniz. Kesinlikle değilsiniz. Claude Code gibi bir asistanda çalışırken, gelecekteki bakım maliyetlerini hesaplayan, projenin o anki ölçeğine karar veren, hani bu şu an bir köpek kulübesi mi kalmalı yoksa sağlam bir ahşap kulübeye mi evrilmeli diye düşünen ve kodu sürekli olarak test edilebilir, modüler bir çekirdeğe doğru yönlendiren baş mimarsınız."
+    },
+    {
+      "sn": 1321,
+      "metin": "Baş mimar olmak harika bir duygu. Ve en önemlisi, gerektiğinde hiç gözünüzü kırpmadan o kodu tamamen çöpe atıp çok daha iyisini baştan yazdıracak o rahatlığa, hani o refactoring ekonomisine sahipsiniz. Tüm bu dönüşümün ötesinde sizlere kaynak materyalden yola çıkarak üzerinde uzun uzun düşünmeniz gereken zihin açıcı son bir fikir bırakmanı istiyorum."
+    },
+    {
+      "sn": 1342,
+      "metin": "Dinliyoruz. Bugün hep tek bir ajanla, tek bir Claude Code penceresiyle çalışmayı, bir asistanla birebir diyalog kurmayı ve ona yön vermeyi konuştuk. Ancak kurumsal ölçekte, örneğin o bahsettiğimiz devasa Spring Boot hizmetinde çok daha ufuk açıcı bir konsept bizi bekliyor. Agent Teams yani ajan takımları. Birden fazla yapay zeka mı? Aynen öyle."
+    },
+    {
+      "sn": 1362,
+      "metin": "Düşünün ki sisteminizde sadece tek bir yapay zeka yok. Bir ajan yazdığınız kodu incelerken arka planda paralel çalışan ikinci bir ajan sadece güvenlik açıklarını arıyor. Oha. Üçüncü bir ajan aynı anda veri tabanı performansınızı test ediyor ve dördüncü bir ajan tüm bunlar olurken sistemin dokumentasyonunu güncelliyor. İnanılmaz bir senaryo."
+    },
+    {
+      "sn": 1382,
+      "metin": "Dahası var. Bu ajanlar kendi aralarında bulgularını tartışıyor, sentezliyor ve sonuçları ortak, tek bir mimari rapor halinde masanıza getiriyorlar. Yani kendi aralarında konuşuyorlar. Evet bir sonraki projenizin başına oturduğunuzda kendinize şu soruyu sorun. Kararları veren gerçekten siz misiniz? Yoksa kendi aralarında çoktan tartışıp doğru çözüme konsensüsle varmış bir yapay zeka ekibinin sadece onayını veren bir merci misiniz?"
+    },
+    {
+      "sn": 1406,
+      "metin": "İnsanı gerçekten düşünmeye iten, biraz ürpertici ama bir o kadar da sınırları zorlayan bir soru bu. Bir zamanlar işte veri tabanı hatası burada diyerek konunun içinde kaybolduğumuz o basit mühendislik günlerinden ne kadar da uzağız değil mi? Çok uzağız, yepyeni bir dünyadayız. Artık teşhisin, çözümün ve hatta testin yapay zeka takımları arasında tartışıldığı, o sınırların silikleştiği puslu ama heyecan verici sulara doğru yelken açıyoruz."
+    },
+    {
+      "sn": 1431,
+      "metin": "Artık sihirli bir daktilionun tuşlarına basan biri değil, karmaşık ve görünmez bir orkestrayı yöneten usta bir şefsiniz. Kesinlikle öyle. Bu derinlemesini incelememizin sonuna geldik. Sizler de kendi projelerinizde fikirlerinizi hayata geçirirken ne zaman kuralsız bir köpek kulübesinde kalmanız, ne zaman sınırları çizilmiş güvenli bir ahşap kulübeye geçmeniz gerektiğini artık çok daha iyi biliyorsunuz."
+    },
+    {
+      "sn": 1453,
+      "metin": "Sınırları iyi çizin. Sisteminizi her zaman sürdürülebilir, mimarinizi her zaman esnek tutun. Bir sonraki sohbetimizde bu derin sulara yeniden dalmak üzere. Bizi dinlediğiniz için teşekkürler."
+    }
+  ]
+}
