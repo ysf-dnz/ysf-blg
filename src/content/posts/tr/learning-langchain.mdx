@@ -1,0 +1,177 @@
+---
+title: "Learning LangChain: Modeli ürüne çeviren dört parça"
+description: "Learning LangChain'e göre model tek başına ürün değildir; çevresine veri, akış, insan onayı ve izleme kurulur. Harita ve yarın sabahın beş adımı burada."
+pubDate: 2026-12-02
+category: "ai"
+tags: ["kitap", "yapay-zeka", "langchain", "rag"]
+lang: "tr"
+liste: false
+kod: "ZİNCİR"
+kitap:
+  ad: "Learning LangChain"
+  yazar: "Mayo Oshin, Nuno Campos"
+  yayinevi: "O'Reilly"
+  yil: 2025
+  resmiSayfa: "https://www.oreilly.com/library/view/learning-langchain/9781098167271/"
+  kapak: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-learning-langchain-kitap.jpg"
+teslimat:
+  baslik: "Modelden Ürüne Yol Haritası"
+  gorsel: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-learning-langchain-teslimat.png"
+podcast:
+  url: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-learning-langchain-podcast.mp3"
+  sureSn: 1462
+  spotify: "https://open.spotify.com/episode/3RoDUfFpDZj0MRsR2KZCdx"
+slaytlar:
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-learning-langchain-slayt-01.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-learning-langchain-slayt-02.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-learning-langchain-slayt-03.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-learning-langchain-slayt-04.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-learning-langchain-slayt-05.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-learning-langchain-slayt-06.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-learning-langchain-slayt-07.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-learning-langchain-slayt-08.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-learning-langchain-slayt-09.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-learning-langchain-slayt-10.webp"
+sss:
+  - soru: "LangChain öğrenmeden doğrudan OpenAI ya da Anthropic paketini kullanamaz mıyım?"
+    cevap: "Kullanabilirsin. Ama kitaba göre sağlayıcıların mesaj biçimleri birbiriyle uyumlu değil; sağlayıcı değiştirdiğinde kodu baştan yazman gerekir. LangChain bu farkı ortak bir arayüzün arkasına alıyor ve hazır mimari kalıplar veriyor."
+  - soru: "RAG, metni isteme yapıştırmaktan neden farklı?"
+    cevap: "Verin bir iki sayfaysa doğrudan isteme ekleyebilirsin. Büyük belge yığını ise modelin bağlam penceresine sığmaz. RAG belgeyi parçalara bölüp vektöre çevirir ve her soruda yalnız en ilgili parçayı modele verir."
+  - soru: "Düz zincir varken neden LangGraph?"
+    cevap: "Düz zincirler baştan sona tek yönde akan işler için uygun. Ajanlar ise hata yapınca geri dönen, döngü kuran ve durum tutan yapılar. Kitaba göre LangGraph döngüyü, çok adımlı durumu ve kalıcı kaydı yönetiyor."
+  - soru: "Ajanın yayında yanlış bir iş yapmasını nasıl önlerim?"
+    cevap: "Kitabın yanıtı insan onayı. LangGraph'ta akış, kritik bir araç çağrısından önce durdurulabiliyor; bir insan durumu inceleyip onaylamadan ajan sonraki adıma geçmiyor."
+  - soru: "Ajanları test etmek neden klasik yazılım testinden farklı?"
+    cevap: "Çünkü modelin çıktısı her seferinde aynı değil ve serbest metin. Kitap katı metin eşleştirmesi yerine doğru yanıt örneklerine dayalı kuralları, başka bir modeli hakem yapan değerlendiricileri ve LangSmith'te iz incelemeyi öneriyor."
+  - soru: "Bu kitap için makine öğrenmesi matematiği bilmek şart mı?"
+    cevap: "Hayır. Kitap, makine öğrenmesi geçmişi olmayan yazılımcılar düşünülerek yazılmış. Temel Python ya da JavaScript bilgisi ve API mantığına aşinalık yetiyor."
+kaynaklar:
+  - baslik: "Learning LangChain (O'Reilly)"
+    url: "https://www.oreilly.com/library/view/learning-langchain/9781098167271/"
+    tur: "kitap"
+  - baslik: "LangChain, resmî site"
+    url: "https://www.langchain.com/"
+    tur: "makale"
+  - baslik: "LangGraph, resmî sayfa"
+    url: "https://www.langchain.com/langgraph"
+    tur: "makale"
+---
+
+Reel'in altına **ZİNCİR** yazıp geldiysen, söz verdiğim Modelden Ürüne Yol Haritası aşağıda. Altında kitabın ne dediği, kimin için olduğu ve yarın sabah atabileceğin beş adım var.
+
+<Callout type="ipucu" baslik="Kısa cevap">
+Learning LangChain'e göre güçlü bir model tek başına ürün değildir. Güvenilir bir yapay zekâ uygulaması, modelin çevresine kurulan sistemden çıkar: kendi verin, adım adım yönetilen akış, kritik yerde insan onayı ve sürekli izleme. Kitap, makine öğrenmesi geçmişi olmayan yazılımcılar için yazılmış.
+</Callout>
+
+<Teslimat {...frontmatter.teslimat} />
+
+Haritanın metni:
+
+- Harita (RAG, Vector Store): belgeni parçalara böl, parçaları vektöre çevir, soruya en yakın parçayı getir, modele bağlam olarak ver.
+- Direksiyon (LangGraph, StateGraph): düğüm işin bir adımı, kenar sıradaki adım. Durum her adımda taşınır; döngü planla, yap, bak diye döner.
+- Fren (Checkpointer, Human-in-the-loop): her adımı kaydet, hassas araçtan önce dur, insan bakıp onaylasın, hata olursa kaldığı yerden sür.
+- Gösterge (LangSmith, Tracing): her çağrının izini tut, gecikmeyi ve hatayı gör, yanıtı örneklerle sına, yayından önce ve sonra ölç.
+- Ana fikir: model motordur, araba değil. Modeli değiştirilebilir bir parça yap; ürünü bu dört parça kurar.
+
+## Learning LangChain ne anlatıyor?
+
+Kitabın iddiası şu: yayına hazır, güvenilir bir yapay zekâ uygulaması modeli sihirli bir kutu gibi kullanarak kurulmaz. Büyük dil modelini (Large Language Model, kısaca LLM) dış araçlarla, kendi verinle ve denetlenen çok adımlı bir akışla birlikte çalıştırman gerekir. Yazarlara göre yazılımcının işi modeli eğitmek değil, onu bu parçalarla bir arada yönetmek.
+
+Reel'deki sahneyle söylersem: direksiyonu olmayan bir arabada gaza bastığını düşün. Fren yok, harita yok, gösterge yok. Motor canavar gibi, ama ilk virajda o motor seni kurtarmaz. Yapay zekâ uygulamalarının çoğu tam olarak bu: güçlü bir model, gerisi yok.
+
+Araba benzetmesi Reel'e ait; kitapta yok. Kitabın kendi örneği daha sade. Modele 1.234 topu 123 kişiye bölünce kaç top artacağını sorarsan tek başına şaşırabiliyor. Aynı modele bir hesap makinesi aracı verirsen soruyu hesaba çevirip doğru yanıtı buluyor.
+
+## Mayo Oshin ve Nuno Campos kim, neden dinlemeli?
+
+İkisi de LangChain'i içeriden biliyor. Nuno Campos, kitaba göre LangChain şirketinin kurucu yazılım mühendisi (founding software engineer); Python ve JavaScript tarafında on yıllık mühendislik ve açık kaynak deneyimi var. Mayo Oshin ise kütüphanenin ilk katkıcılarından ve savunucularından; belgeyle sohbet eden uygulamaları yaygınlaştıran isimlerden biri olarak tanıtılıyor.
+
+Kitap, Oshin'in Amazon, LinkedIn, Visa ve BCG gibi kurumlarda yüzlerce mühendise ve ürün yöneticisine eğitim verdiğini de yazıyor. Bu bilgiler kitabın kendi yazar tanıtımından; ayrıca doğrulamadım. Dinlemek için asıl neden şu: anlattıkları araçları başkasının belgelerinden öğrenmemişler, Campos o araçları kuran ekipten.
+
+## Bu kitap neden şimdi önemli?
+
+Çünkü herkes modeli ürün sandı. Kitabın önsözündeki sıra şöyle: LangChain'in ilk kodu 22 Ekim 2022'de paylaşıldı; 30 Kasım 2022'de ChatGPT çıktı ve iki ayda 100 milyon aktif kullanıcıya ulaştı. Ardından pek çok ekip, bir sohbet kutusunun arkasına model bağlayınca uygulamanın bittiğini düşündü.
+
+Kitabın itirazı buraya. Model tek başına bugünün olaylarını bilmez, çünkü bilgisi eğitim tarihinde kesilir. Senin şirket verini göremez. Kesin hesapta da yanılabilir. Prototip yapmak kolaylaştı; güvenilir ve ölçeklenen bir uygulamayı yayına almak ise zor kaldı. Kitap bu boşluğa yazılmış.
+
+Bir not: kitap, yazıldığı tarihte LangChain için aylık 28 milyondan fazla indirme ve 99 bin GitHub yıldızı veriyor. Bunlar o günün rakamları; bugünü göstermez.
+
+## Kimler okumalı, kimler okumamalı?
+
+Model eğitmek isteyenler değil, modelle ürün kurmak isteyen yazılımcılar okumalı.
+
+Okumalı:
+
+- Python ya da JavaScript bilen, API mantığına aşina yazılımcılar. Kod örnekleri iki dilde de var.
+- Makine öğrenmesi geçmişi olmayan ama büyük dil modellerini işine katmak isteyen mühendisler.
+- Prototipi çalışan, ama onu yayına almaya güvenemeyen ekipler.
+
+Okumasa da olur:
+
+- Modeli sıfırdan eğitmek ya da model mimarisi araştırmak isteyenler. Kitabın konusu bu değil.
+- Kod yazmayanlar. Bu bir yönetici özeti değil, uygulama kitabı.
+
+## Modelden ürüne: dört yapı taşı
+
+Kitabın kurduğu sistemi dört parçada topladım. Özgün terimler parantez içinde.
+
+| Yapı taşı | Ne demek | Kitaptaki örnek | Bugün atılacak adım |
+| --- | --- | --- | --- |
+| **Harita** (Retrieval-Augmented Generation, RAG) | Belgelerini parçalara bölüp sayısal vektöre çevirmek; her soruda en ilgili parçayı bulup modele bağlam olarak vermek | Şirket içi belgeler parçalanıyor, vektöre çevrilip PGVector ya da Supabase'de saklanıyor ve kullanıcının sorusuyla eşleştiriliyor | Elindeki tek bir belgeyi yükle, parçala, bir vektör deposuna kaydet ve basit bir getirme zinciri kur |
+| **Direksiyon** (LangGraph, StateGraph) | Çok adımlı işi düğümler ve kenarlardan oluşan bir grafikle yönetmek; durum adımlar arasında kaybolmaz, döngü kurulabilir | Arama motoru ve hesap makinesi verilmiş bir ajan: gerekiyorsa araca gidiyor, sonuca ulaşınca duruyor | İki düğümlü bir `StateGraph` kur; kullanıcı mesajlarını durumda tutsun |
+| **Fren** (Checkpointer, Human-in-the-loop) | Her adımı kaydetmek ve kritik eşikte akışı durdurup insana sormak | Akış hassas bir aracı çalıştırmadan önce kesiliyor; insan durumu inceliyor ya da onaylıyor | Grafiğe bir `checkpointer` bağla, `thread_id` ver; uygulama önceki adımları hatırlasın |
+| **Gösterge** (LangSmith, tracing ve evaluation) | Her çağrının izini kaydetmek; gecikmeyi, hatayı ve uydurma yanıtı yayından önce ve sonra yakalamak | Bilgi getiren bir uygulamanın yanıtlarını doğru yanıt örnekleriyle karşılaştıran ve başka bir modeli hakem yapan değerlendirici | İzlemeyi aç ve ilk zincir çalıştırmanı LangSmith'te adım adım incele |
+
+Bunların altında bir zemin daha var: istem şablonları, model arayüzü ve çıktı ayrıştırıcılar. Kitaba göre bu soyutlamalar sayesinde sağlayıcı değiştirdiğinde uygulamayı baştan yazmazsın. Reel'in diliyle: motoru sökülüp takılabilir bir parça yaparsın.
+
+## Yarın sabah ne yapmalı?
+
+Tek bir küçük iş seç ve şu beş adımı onun üzerinde dene:
+
+1. LangChain ve LangGraph paketlerini kur; model sağlayıcının API anahtarını `.env` dosyasına koy.
+2. Bir istem şablonunu (`ChatPromptTemplate`) bir sohbet modeline bağla; çıktıyı bir şemayla sabitle.
+3. Küçük bir metin dosyasını parçala, bir vektör deposuna göm ve soruya göre bağlam getiren bir getirici (retriever) kur.
+4. `StateGraph` ile modeli ve araçları bağla; modelin ne zaman duracağına kendisinin karar verdiği planla ve yap döngüsünü kur.
+5. LangSmith'te bir proje aç, izlemeyi başlat; modelin aracı hangi argümanlarla çağırdığına ve nerede hata verdiğine bak.
+
+Kendi işine uyarlayabileceğin kontrol listesi:
+
+```text
+MODELDEN ÜRÜNE KONTROL LİSTESİ
+Uygulama: ______________________
+
+Harita (veri)
+[ ] Model hangi soruda kendi verime ihtiyaç duyuyor?
+[ ] Belgeler parçalandı, vektör deposuna kaydedildi.
+[ ] Her yanıtta hangi parçanın kullanıldığını görebiliyorum.
+
+Direksiyon (akış)
+[ ] İşin adımları yazılı: hangi adım, hangi sırayla?
+[ ] Döngünün çıkış koşulu belli: ajan ne zaman duracak?
+
+Fren (insan onayı)
+[ ] Geri alınamayan işlemler listelendi (ödeme, silme, gönderme).
+[ ] Bu işlemlerden önce akış duruyor ve bir insan onaylıyor.
+[ ] Her adım kaydediliyor; hata olursa kaldığı yerden sürüyor.
+
+Gösterge (izleme)
+[ ] Her çağrının izi tutuluyor.
+[ ] Doğru yanıt örneklerim var; her değişiklikten sonra sınıyorum.
+```
+
+## Kitabın zayıf noktası ne?
+
+Kitabın çözemediği gerilim, ajana verilen serbestlik ile güvenilirlik arasında. Yazarlar bunu saklamıyor: ajana ne kadar çok karar yetkisi verirsen sistemin öngörülebilirliği o kadar düşüyor, gecikme ve maliyet artıyor. Çok adımlı döngülerde bağlam şişiyor; model yanlış araca sapabiliyor ya da takılıp kalabiliyor.
+
+Kitap bu dengeyi bir sınır çizgisi olarak tarif ediyor ve tam serbestlik verilen bir uygulamanın istenmeyen işler yapacağını kabul ediyor. Yani elinde kesin bir reçete değil, bir ayar düğmesi kalıyor: ne kadar serbestlik vereceğine her uygulamada yeniden sen karar veriyorsun. Fren ve gösterge bu yüzden süs değil.
+
+Bir de tarih var. Kitap Şubat 2025'te yayımlandı; paket adlarını ve örnek kodu kullanmadan önce güncel belgelere bak.
+
+## Slaytlar
+
+NotebookLM ile üretilmiş bir özettir, kitabın yerine geçmez; aynı fikri mutfak benzetmesiyle anlatır.
+
+<Slaytlar gorseller={frontmatter.slaytlar} />
+
+## Sık sorulan sorular
+
+<SSS sorular={frontmatter.sss} />
