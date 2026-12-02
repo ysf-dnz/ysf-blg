@@ -31,6 +31,7 @@ const dosyaAdi = indirmeAdresi.split("/").pop() ?? "harita";
     <a
       href={indirmeAdresi}
       download={dosyaAdi}
+      data-harita-indir
       class="inline-flex min-h-11 items-center rounded-full bg-accent px-4 text-sm font-medium text-surface hover:opacity-90"
     >
       Haritayı indir
@@ -61,50 +62,7 @@ const dosyaAdi = indirmeAdresi.split("/").pop() ?? "harita";
 </style>
 
 <script>
-  // Haritaya iniş (#harita). Tarayıcı ilk kaydırmayı kendisi yapar; sonradan gelen yazı tipi, görsel ya da başlık
-  // yüksekliği hedefi kaydırabilir. Chrome ve Firefox bunu kaydırma çapasıyla düzeltir; Safari'de (Instagram'ın iOS
-  // içi tarayıcısı dahil) bu destek yok ya da yeni. Ölçüldü (2 Aralık 2026, çapasız benzetim, yazı tipi geç):
-  // harita başlığın 16 px altına giriyordu. Okur kendisi kaydırmadıkça ilk 5 saniye hedef yeniden hizalanır.
-  // Geri/ileri ve yenilemede tarayıcının hatırladığı konuma dokunulmaz. Betiksiz tarayıcıda yerel çapa yeter.
-  let gezinti: string | undefined;
-  document.addEventListener("astro:before-preparation", (e) => {
-    gezinti = (e as Event & { navigationType?: string }).navigationType;
-  });
-  document.addEventListener("astro:page-load", () => {
-    const tur =
-      gezinti ??
-      (performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined)?.type;
-    gezinti = undefined;
-    if (location.hash !== "#harita" || tur === "reload" || tur === "back_forward" || tur === "traverse") return;
-    const hedef = document.getElementById("harita");
-    if (!hedef) return;
-    const olaylar = ["wheel", "touchstart", "keydown", "pointerdown"];
-    let gozlemci: ResizeObserver | undefined;
-    let bitti = false;
-    let kare = 0;
-    const bitir = () => {
-      bitti = true;
-      gozlemci?.disconnect();
-      for (const o of olaylar) removeEventListener(o, bitir);
-    };
-    const hizala = () => {
-      kare = 0;
-      if (bitti) return;
-      const pay = parseFloat(getComputedStyle(hedef).scrollMarginTop) || 0;
-      if (Math.abs(hedef.getBoundingClientRect().top - pay) > 2) hedef.scrollIntoView({ block: "start", behavior: "instant" });
-    };
-    const iste = () => {
-      if (!kare) kare = requestAnimationFrame(hizala);
-    };
-    for (const o of olaylar) addEventListener(o, bitir, { passive: true });
-    if (typeof ResizeObserver !== "undefined") {
-      gozlemci = new ResizeObserver(iste);
-      gozlemci.observe(document.body);
-      const baslik = document.querySelector(".site-header");
-      if (baslik) gozlemci.observe(baslik);
-    }
-    document.fonts?.ready.then(iste);
-    iste();
-    setTimeout(bitir, 5000);
-  });
+  // Haritaya iniş ve sayaçlar: src/features/posts/harita.ts (okur kaydırmadıkça yeniden hizalama, anonim olaylar).
+  import { haritaIzle } from "@/features/posts/harita.ts";
+  haritaIzle();
 </script>

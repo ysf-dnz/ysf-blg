@@ -6,6 +6,7 @@ import Podcast from "@/components/mdx/Podcast.astro";
 import Slaytlar from "@/components/mdx/Slaytlar.astro";
 import SSS from "@/components/mdx/SSS.astro";
 import YazarKutusu from "@/features/posts/YazarKutusu.astro";
+import KitapCagri from "@/features/posts/KitapCagri.astro";
 
 const render = async (c: Parameters<AstroContainer["renderToString"]>[0], props: Record<string, unknown>) =>
   (await AstroContainer.create()).renderToString(c, { props });
@@ -33,6 +34,17 @@ describe("Teslimat", () => {
     expect(html).toMatch(/href="\/a\/harita\.png"[^>]*download="harita\.png"/);
     expect(html).toContain('loading="lazy"');
     expect(html).toContain('height="1350"');
+    // Harita indirme anonim sayılır (features/posts/harita.ts): bağlantı işaretli
+    expect(html).toMatch(/<a[^>]*download="harita\.png"[^>]*data-harita-indir/);
+  });
+});
+
+describe("KitapCagri", () => {
+  it('"Ücretsiz katıl" bağlantısı sayaç için işaretli, parametre taşımaz', async () => {
+    const html = await render(KitapCagri, {});
+    const a = html.match(/<a[^>]*data-katil[^>]*>/)?.[0] ?? "";
+    expect(a).toContain('href="/uye/hosgeldin"');
+    expect(a).not.toContain("?");
   });
 });
 

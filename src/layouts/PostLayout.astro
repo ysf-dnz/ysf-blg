@@ -17,6 +17,7 @@ import IlgiliYazilar from "@/features/posts/IlgiliYazilar.astro";
 import YazarKutusu from "@/features/posts/YazarKutusu.astro";
 import Podcast from "@/components/mdx/Podcast.astro";
 import { ilgiliYazilar } from "@/lib/ilgili.ts";
+import { kampanyaAnahtari } from "@/lib/olcum.ts";
 import JsonLd from "@/features/seo/JsonLd.astro";
 import { useTranslations } from "@/lib/i18n/index.ts";
 
@@ -106,6 +107,7 @@ const kutuphaneHedefi = notebook
   <article
     class="mx-auto max-w-6xl lg:grid lg:grid-cols-[1fr_240px] lg:gap-12"
     data-pagefind-body={listede ? "" : undefined}
+    data-kampanya={kitapYazisi ? kampanyaAnahtari(data.kod) : undefined}
   >
     <div class="min-w-0">
       <header class="mb-8">

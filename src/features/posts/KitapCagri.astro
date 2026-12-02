@@ -6,6 +6,8 @@
  * /aramiza-katil temsilcilik başvurusudur, genel okur için doğru yer değildir.
  * Kampanya kodu (CONTEXT.md) için kodda bir atıf düzeneği yok;
  * bağlantılara parametre EKLENMEZ (yeni düzenek icat edilmedi).
+ * "Ücretsiz katıl" dokunuşu anonim sayılır (`data-katil`, features/posts/harita.ts): üyelik değil, niyet;
+ * kişi tanımlanmaz (kitap-reels otomasyon/gelistirme/02-olcum.md).
  */
 import { R } from "@/lib/routes.ts";
 
@@ -38,6 +40,7 @@ const { kutuphane } = Astro.props;
     }
     <a
       href={R.uye.hosgeldin}
+      data-katil
       class={`inline-flex min-h-11 items-center rounded-full px-5 text-sm font-medium ${
         kutuphane ? "border border-accent text-accent hover:bg-surface-raised" : "bg-accent text-surface hover:opacity-90"
       }`}
@@ -46,3 +49,8 @@ const { kutuphane } = Astro.props;
     </a>
   </div>
 </section>
+
+<script>
+  import { haritaIzle } from "@/features/posts/harita.ts";
+  haritaIzle();
+</script>
