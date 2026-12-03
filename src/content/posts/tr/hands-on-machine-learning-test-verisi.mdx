@@ -1,0 +1,163 @@
+---
+title: "Hands-On Machine Learning: Sınavı ezberleyen modele dört adım"
+description: "Aurélien Géron'un kitabına göre makine öğrenmesi test verisini kilitlemekle başlar. Dört adımlık uçuş planı ve yarın sabah atılacak beş adım burada."
+pubDate: 2026-12-03
+category: "ai"
+tags: ["kitap", "makine-ogrenmesi", "pytorch", "scikit-learn"]
+lang: "tr"
+liste: false
+kod: "KOKPİT"
+kutuphaneNode: "a7d2fb84-f094-4ec2-ba63-6c6e81e426c1"
+kitap:
+  ad: "Hands-On Machine Learning with Scikit-Learn and PyTorch"
+  yazar: "Aurélien Géron"
+  yayinevi: "O'Reilly"
+  yil: 2025
+  resmiSayfa: "https://www.oreilly.com/library/view/hands-on-machine-learning/9798341607972/"
+  kapak: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-hands-on-ml-kitap.jpg"
+teslimat:
+  baslik: "Makine Öğrenmesi Uçuş Planı"
+  gorsel: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-hands-on-ml-teslimat.png"
+podcast:
+  url: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-hands-on-ml-podcast.mp3"
+  sureSn: 864
+  spotify: "https://open.spotify.com/episode/4flLWoG5JBbNNuuwgZdZCw"
+slaytlar:
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-hands-on-ml-slayt-01.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-hands-on-ml-slayt-02.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-hands-on-ml-slayt-03.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-hands-on-ml-slayt-04.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-hands-on-ml-slayt-05.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-hands-on-ml-slayt-06.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-hands-on-ml-slayt-07.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-hands-on-ml-slayt-08.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-hands-on-ml-slayt-09.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-hands-on-ml-slayt-10.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-hands-on-ml-slayt-11.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-hands-on-ml-slayt-12.webp"
+sss:
+  - soru: "Bu kitabı okumak için ileri düzey matematik gerekir mi?"
+    cevap: "Hayır. Kitap makine öğrenmesi hakkında neredeyse hiçbir şey bilmediğini varsayıyor. Algoritmaların iç yüzünü anlamak için vektör, matris çarpımı ve biraz türev bilgisi öneriliyor."
+  - soru: "Neden doğrudan derin öğrenmeyle başlamıyoruz?"
+    cevap: "Géron temeli atlamayı önermiyor. Pek çok gerçek problem rastgele ormanlar ya da topluluk yöntemleri gibi daha az veri ve işlem gücü isteyen klasik yöntemlerle iyi çözülüyor."
+  - soru: "Test verisini en başta ayırmak neden bu kadar önemli?"
+    cevap: "İnsan beyni örüntü yakalamada çok iyidir; test verisine bakınca farkında olmadan ona göre model seçersin. Kitap buna veri gözetleme yanlılığı diyor ve sonuçta gerçek başarı testtekinden düşük çıkıyor."
+  - soru: "Eğitim hatası düşük, yeni verideki hata yüksekse sorun ne?"
+    cevap: "Model eğitim verisini ezberlemiş, yani aşırı öğrenme var. Çözüm modeli sadeleştirmek (düzenlileştirme), daha çok veri toplamak ya da verideki gürültüyü temizlemek."
+  - soru: "Önceki baskılar TensorFlow kullanıyordu, bu neden PyTorch?"
+    cevap: "Kitaba göre PyTorch sadeliği, esnekliği ve açıklığıyla araştırmayı ve açık kaynağı ele geçirdi; yeni modeller önce PyTorch'ta yayımlanıyor ve endüstri de oraya kayıyor."
+  - soru: "Her veri setinde en iyi çalışan tek bir algoritma var mı?"
+    cevap: "Yok. Kitabın andığı No Free Lunch teoremine göre veri hakkında varsayım yapmadıkça hiçbir model önsel olarak üstün değil. Bir veri setinde doğrusal model, ötekinde derin ağ kazanabilir."
+kaynaklar:
+  - baslik: "Hands-On Machine Learning with Scikit-Learn and PyTorch (O'Reilly)"
+    url: "https://www.oreilly.com/library/view/hands-on-machine-learning/9798341607972/"
+    tur: "kitap"
+  - baslik: "Scikit-Learn, resmî site"
+    url: "https://scikit-learn.org/"
+    tur: "makale"
+  - baslik: "PyTorch, resmî site"
+    url: "https://pytorch.org/"
+    tur: "makale"
+---
+
+Reel'in altına **KOKPİT** yazıp geldiysen, söz verdiğim Makine Öğrenmesi Uçuş Planı aşağıda. Altında kitabın ne dediği, kimin için olduğu ve yarın sabah atabileceğin beş adım var.
+
+<Callout type="ipucu" baslik="Kısa cevap">
+Aurélien Géron'a göre makine öğrenmesi, bilgisayara kural yazmak yerine veriden öğrenmesini sağlamaktır ve bu iş teoriyle değil uçtan uca bir proje akışıyla öğrenilir. Kitap Python bilen ama makine öğrenmesine yeni başlayan yazılımcılar için. Okurdan istediği ilk değişiklik basit: test verisini ilk gün kilitle, modeli ona bakarak seçme.
+</Callout>
+
+<Teslimat {...frontmatter.teslimat} />
+
+Haritanın içeriği:
+
+- Kilitli kasa (test seti): önce problemi ve metriği seç, veriyi alır almaz yüzde 20'sini ayır, model seçimi bitene kadar bakma, sonda bir kez ölç.
+- Temiz kayıt (pipeline): eksik değeri doldur, kategoriyi sayıya çevir, ölçekle; eğitimde ve canlıda aynı adımları çalıştır.
+- Simülatör (çapraz doğrulama): üç dört basit modelle başla, K katlı çapraz doğrula, en iyi bir iki modeli seç, ayar aramasını araca devret.
+- Kara kutu (izleme): girdi dağılımını kaydet, tahmin başarısını izle, sapmayı fark et, düzenli yeniden eğit.
+
+## Hands-On Machine Learning ne anlatıyor?
+
+Kitap, makine öğrenmesinin bir proje disiplini olduğunu anlatıyor: problemi çerçevele, veriyi hazırla, modeli seç, ince ayar yap, canlıya al ve izle. Kitabın kendi tanımı kısa: makine öğrenmesi, bilgisayarları veriden öğrenecek biçimde programlama bilimi ve sanatıdır.
+
+Reel'deki benzetme şuydu: bir pilota sınavın cevaplarını önceden verirsen tam not alır, ama fırtınada ne yapacağını bilmez. Modeli test verisine bakarak seçmek tam olarak budur. Kitabın örneğinde bir ayar için 100 değer doğrudan test setinde deneniyor; testte yüzde 5 hata çıkan model canlıda yüzde 15 hata veriyor. Model sınavı ezberlemiş.
+
+Kitap veriye güvenmenin tek başına yetmediğini de tarihten bir örnekle gösteriyor. 1936 ABD başkanlık seçiminde Literary Digest dergisi yaklaşık 10 milyon kişiye anket gönderdi, 2,4 milyon yanıt aldı ve Landon'ın oyların yüzde 57'sini alacağını öngördü. Roosevelt yüzde 62 ile kazandı. Sebep örneklemdi: dergi adresleri telefon rehberlerinden ve kulüp listelerinden toplamış, zengin ağırlıklı bir kitleye sormuştu. Veri çok, ama yanlış veri.
+
+Bir başka vurgu da etiketsiz veri üzerine. Géron, Yann LeCun'un pasta benzetmesini aktarıyor: zekâ bir pasta olsaydı gözetimsiz öğrenme pastanın kendisi, gözetimli öğrenme kreması, pekiştirmeli öğrenme de kirazı olurdu. Dünyadaki verinin büyük kısmı etiketsiz; kitap bu yüzden kümeleme ve boyut indirgeme gibi yöntemlere de yer ayırıyor.
+
+## Aurélien Géron kim, neden dinlemeli?
+
+Géron, Google'da YouTube'un video sınıflandırma ekibini yönetmiş bir makine öğrenmesi danışmanı ve eğitmeni. Kitabın yazar tanıtımına göre Wifirst, Polyconseil ve Geron AI şirketlerini kurmuş, CTO olarak çalışmış; finans, savunma ve sağlık alanlarında mühendislik yapmış.
+
+Dinlemeye değer olmasının nedeni teoriyi üretimdeki sistemlerle birleştirmesi. Aynı serinin TensorFlow odaklı üç baskısı 2017, 2019 ve 2022'de çıkmıştı; bu kitap PyTorch serisinin ilk baskısı.
+
+## Bu kitap neden şimdi önemli?
+
+Çünkü herkes derin öğrenmeye koşarken temel atlanıyor. Kitap, Kasım 2022'de ChatGPT'nin beş günde bir milyon, iki ayda yüz milyon kullanıcıya ulaştığı dönemin ardından yazıldı. Aynı dönemde sektör TensorFlow'dan PyTorch'a kaydı; yazar dördüncü baskı yerine sıfırdan bir PyTorch baskısı başlattı.
+
+Kitabın uyarısı bu ortama karşı: her probleme doğrudan derin ağla gitmek bir yanılgı. Veri hazırlığı, basit modeller ve dürüst ölçüm atlanınca model ne kadar güçlü olursa olsun canlıda düşüyor.
+
+## Kimler okumalı, kimler okumamalı?
+
+Python bilen ve makine öğrenmesini kodla öğrenmek isteyen herkes için uygun.
+
+Okumalı:
+
+- Makine öğrenmesini sıfırdan, uygulayarak öğrenmek isteyen yazılımcılar ve öğrenciler.
+- NumPy, pandas ve Matplotlib'e aşina olan ya da öğrenmeye istekli olanlar.
+- Temel lineer cebir ve olasılığa göz atmayı göze alanlar.
+
+Okumamalı:
+
+- Python bilmeyenler; kitap programlama öğretmiyor.
+- Yalnız ispat ve teorem arayıp kod yazmak istemeyenler; kitap Colab ve Jupyter'de kod çalıştırarak ilerliyor.
+- Temeli zaten çok iyi bilenler ilk bölümü atlayabilir.
+
+## Uçuş planı: 4 yapı taşı
+
+Kitabın kurduğu sistem dört parçada toplanıyor; Reel'deki kokpit benzetmesi bu parçalara karşılık geliyor.
+
+| Yapı taşı | Ne demek | Kitaptaki örnek | Bugün atılacak adım |
+| --- | --- | --- | --- |
+| **Kilitli kasa** | Test seti (test set) yalnız son ölçüm için saklanır; ayarlar doğrulama verisiyle seçilir. | 100 ayarı test setinde deneyen model: testte yüzde 5, canlıda yüzde 15 hata. | Veriyi alır almaz `train_test_split` ile ayır ve dokunma. |
+| **Temiz kayıt** | Veri hazırlığını tek bir boru hattında (pipeline) toplamak; eğitimde ve canlıda aynı dönüşümler çalışır. | Kaliforniya konut verisinde eksik değeri medyanla dolduran, ölçekleyen bir `ColumnTransformer`. | Dağınık temizleme hücrelerini tek bir `Pipeline` nesnesinde birleştir. |
+| **Simülatör** | Çapraz doğrulama (cross-validation) veriyi parçalara bölüp her modeli tarafsız ölçer. | `GridSearchCV` ile rastgele orman modelinin ayarlarını K katlı çapraz doğrulamayla bulmak. | Ayarları elle deneme; `GridSearchCV` ya da `RandomizedSearchCV`'ye devret. |
+| **Kara kutu** | Canlıdaki modeli izlemek; dünya değiştikçe performans düşer (data drift). | Kedi köpek ayıran model, kameralar ve modalar değiştikçe bozuluyor. | Girdi dağılımını ve tahmin başarısını kaydeden basit bir izleme kur. |
+
+## Yarın sabah ne yapmalı?
+
+Kitabın uçtan uca akışından çıkan beş adım:
+
+1. Problemi çerçevele: denetimli mi, regresyon mu sınıflandırma mı, hangi metrik.
+2. Test verisini hemen ayır ve kilitle: yüzde 20'yi kenara koy, bir daha bakma.
+3. Veriyi bir boru hattıyla temizle: eksik değer, aykırı değer, ölçekleme.
+4. Basit modellerle başla: üç dört standart algoritmayı çapraz doğrulamayla dene.
+5. En iyi bir iki modeli ayarla, kilitli test setinde tek bir kez ölç.
+
+Kendi projene uyarlamak için kontrol listesi:
+
+```text
+[ ] Problem türü ve metrik yazıldı (ör. regresyon, RMSE)
+[ ] Test seti ilk gün ayrıldı, tohum sabitlendi, kimse bakmadı
+[ ] Temizleme adımları tek bir Pipeline içinde
+[ ] En az üç basit model çapraz doğrulamayla karşılaştırıldı
+[ ] Ayar araması GridSearchCV / RandomizedSearchCV ile yapıldı
+[ ] Test setinde tek ölçüm yapıldı, sonuç not edildi
+[ ] Canlıda girdi dağılımı ve başarı kaydediliyor
+```
+
+## Kitabın zayıf noktası ne?
+
+Kitap, temel seviyedeki birinin birkaç satır kodla büyük dil modelleri ve difüzyon modelleri gibi son teknolojiyi uygulayabileceğini söylüyor. Ama bu modelleri büyük ölçekte eğitmenin ve üretimde işletmenin hesaplama maliyeti, veri altyapısı ve donanım ihtiyacı kapsam dışında kalıyor.
+
+Yazar bunu açıkça kabul ediyor: büyük altyapı ve MLOps ayrı bir kitabın konusu. Kitap bunun yerine hazır eğitilmiş modelleri indirip Colab'de ince ayar yapmayı öğretiyor. Öğrenmek için yeterli, ama kendi büyük modelini canlıda işletmek isteyen için yarım kalıyor.
+
+## Slaytlar
+
+NotebookLM ile üretilmiş bir özettir, kitabın yerine geçmez.
+
+<Slaytlar gorseller={frontmatter.slaytlar} />
+
+## Sık sorulan sorular
+
+<SSS sorular={frontmatter.sss} />
