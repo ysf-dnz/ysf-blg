@@ -1,0 +1,185 @@
+{
+  "surum": 1,
+  "dil": "tr",
+  "sureSn": 980,
+  "kaynak": "Yerel konuşma tanıma (ggml-large-v3-turbo)",
+  "olusturuldu": "2026-12-04",
+  "paragraflar": [
+    {
+      "sn": 0,
+      "metin": "Hepimizin zihninin içinde konuşan o küçük bir ses var değil mi? Hem de nasıl. Bazen en büyük destekçimiz, bazen de en acımasız eleştirmenimiz. İşte bugün o sesin aslında hayatımızın nasıl şekillendirdiğini mercek altına alıyoruz. Elimizdeki temel kaynak Stanford Üniversitesi'nden psikolog Carol Dweck'in Mindset yani Zihniyet adlı, gerçekten de insanın kendine bakışını değiştiren kitabı."
+    },
+    {
+      "sn": 28,
+      "metin": "Harika bir kaynak. Bu kaynak üzerinden temel inançlarımızın potansiyelimizi nasıl açığa çıkardığını ya da nasıl kilitlediğini, yani bizi başarıya veya başarısızlığa nasıl hazırladığını anlamaya çalışacağız. Kısacası zihnimizin içindeki o fısıltının gücünü keşfedeceğiz. Aynen öyle."
+    },
+    {
+      "sn": 48,
+      "metin": "Konuya çok temel ama bir o kadar da derin bir soruyla başlamak ilginç olabilir bence. Nedir o soru? İnsanlar neden birbirinden bu kadar farklı? Yani neden bazıları zorluklar karşısında yılmazken bazıları en ufak bir engelde pes ediyor? Yetenek dediğimiz şey doğuştan gelen değiştirilemez bir mühür mü yoksa?"
+    },
+    {
+      "sn": 70,
+      "metin": "Yoksa zamanla geliştirilen bir kas mı? Tam olarak bu. Ve bu sorunun en şaşırtıcı cevaplarından biri, ironik bir şekilde IQ testinin mucidi Alfred Binet'ten geliyor. Bir dakika, IQ testinin mucidinden mi? Çoğumuz o testlerin insanların sabit doğuştan gelen zekasını ölçtüğünü düşünürüz."
+    },
+    {
+      "sn": 91,
+      "metin": "Kesinlikle genel kanı o yönde. Bir nevi zeka röntgeni gibi. Evet. Ama Binet'in asıl amacı tam tersiydi. O, bu testi Paris'teki okullarda zorlanan çocukları tespit edip, onların zihinsel yeteneklerini nasıl geliştirebileceğini anlamak için geliştirmiş. Yani amacı etiketlemek değil, yardım etmekmiş."
+    },
+    {
+      "sn": 112,
+      "metin": "Aynen öyle. Hatta kendisinin kaynakta geçen şu sözü, Dweck'in tüm teorisinin de temelini oluşturuyor diyebiliriz. Pratik, eğitim ve yöntemle, kelimenin tam anlamıyla eskisinden daha zeki oluruz. Düşünsenize, IQ testinin mucidi bile zekanın sabit olmadığına inanıyordu. Bu gerçekten de ezber bozan bir bilgi."
+    },
+    {
+      "sn": 135,
+      "metin": "Peki, Binet'in bu fikri Dweck'in teorisinde nasıl bir temel oluşturuyor? Dweck bunu nereye bağlıyor? İşte tam olarak meselenin kalbine geldik. Dweck, Binet'in bu sezgisini alıp, yıllar süren araştırmalarla iki temel zihniyete indirgiyor. Sabit zihniyet ve gelişim zihniyeti."
+    },
+    {
+      "sn": 155,
+      "metin": "Fixed Mindset ve Growth Mindset. Evet, aslında bütün hikaye bu iki farklı bakış açısının hayatımızı nasıl yönettiği üzerine kurulu. Bu iki tanım kağıt üzerinde basit görünüyor ama sanırım gündelik hayattaki yansımaları çok daha derin. Sabit zihniyet dediğimizde zekamızın, yeteneğimizin adeta taşa kazındığına inanmaktan bahsediyoruz değil mi?"
+    },
+    {
+      "sn": 178,
+      "metin": "Evet, değiştirilemez olduğuna inanmaktan. Bu zihniyete sahip biri için de hayat bitmek bilmeyen bir sınav gibi. Her an, her durumda kendine şunu soruyor. Yeterince zeki görünüyor muyum? Başarılı mıyım yoksa çuvalladım mı? Kesinlikle. Sürekli bir kendini kanıtlama ihtiyacı var. Her an bir karne alma telaşı."
+    },
+    {
+      "sn": 198,
+      "metin": "Gelişim zihniyeti ise bunun tam tersi. Tam karşı kutupta. Bu zihniyete göre en temel yeteneklerimiz bile sadece bir başlangıç noktası. Çaba, doğru stratejiler ve başkalarından öğrenme yoluyla her zaman geliştirilebilir. Yani bir insanın gerçek potansiyeli aslında bilinmezdir diyor. Bilinemez."
+    },
+    {
+      "sn": 218,
+      "metin": "Çünkü kimse yıllar süren tutkunun, emeğin ve eğitimin bir insanı nereye götüreceğini önceden tahmin edemez. Bu noktada insan merak ediyor. Kaynaklarda Darwin ve Tolstoy gibi isimlerin çocukken sıradan kabul edildiğini okuyunca çok şaşırdım. Evet, o çok ilginç bir detay. Veya gelmiş geçmiş en büyük golfçülerden Ben Hogan'ın çocukken inanılmaz derecede sakar olduğu bilgisi."
+    },
+    {
+      "sn": 242,
+      "metin": "Eğer birileri onlara bakıp senden olmaz etiketini yapıştırsaydı dünya nelerden mahrum kalırdı? Çok doğru bir nokta. Ve bu iki zihniyet arasındaki belki de en keskin fark işler ters gittiğinde yani başarısızlıkla yüzleştiklerinde ortaya çıkıyor. Evet. Dweck'in kaynakta kullandığı çok canlı bir senaryo var. Şöyle düşünelim, üniversitede çok önem verdiğiniz bir dersten C plus aldınız."
+    },
+    {
+      "sn": 265,
+      "metin": "Kötü bir not. Evet. Aynı gün arabanıza yanlış parktan ceza kesildiğini gördünüz ve tüm bunları anlatmak için en yakın arkadaşınızı aradığınızda sizi geçiştirdi. Kısacası berbat bir gün. Tam anlamıyla. İşte bu noktada zihniyetler devreye giriyor. Sabit zihniyete sahip biri için bu kişisel bir felakettir. Beynindeki ses hemen etiketleri yapıştırır."
+    },
+    {
+      "sn": 286,
+      "metin": "Ben bir başarısızım. Ben sevimsiz biriyim. Aynen. Hayat bana karşı sonuç genellikle geri çekilmeyi seçer. İşte yatağa kapanmak, çikolata yemek veya sarhoş olmak gibi eylemler. O küçük aksilikler kalıcı bir yetersizlik kanıtına dönüşüyor. Evet. Olayların kendisinden çok, olayların onun kimliği hakkında ne söylediğine odaklanıyor."
+    },
+    {
+      "sn": 309,
+      "metin": "Dürüst olmak gerekirse bu senaryoyu okuyunca kendi tepkilerimi düşündüm. O yatağa kapanıp çikolata yeme eğilimi çok tanıdık geliyor. Hepimize tanıdık geliyor. O an kendini başarısız hissetmek, durumu analiz etmekten çok daha kolay bir tepki gibi. Peki gelişim zihniyetindeki biri nasıl tepki veriyor bu felaketler zincirine?"
+    },
+    {
+      "sn": 329,
+      "metin": "İşte fark burada. Gelişim zihniyetindeki biri, durumu bir etiket olarak değil, bir geri bildirim olarak görüyor. Yani. Onun iç sesi şöyle der. Tamam, bu derse daha fazla ve belki daha farklı çalışmalıyım. Anladım. Arabamı park ederken daha dikkatli olmalıyım. Arkadaşım neden böyle davrandı acaba?"
+    },
+    {
+      "sn": 349,
+      "metin": "Belki kötü bir gün geçiriyordur. Onunla bir konuşmalıyım. Gördüğünüz gibi felaketi bir kimlik krizine dönüştürmek yerine çözülmesi gereken bir dizi probleme indirgiyor. Bu başarısızlığa bakışı temelden değiştiriyor. Biri için bir yargı, diğeri için bir ders. Peki ya çaba kavramı o nasıl farklılaşıyor?"
+    },
+    {
+      "sn": 370,
+      "metin": "Bu da çok ilginç bir ayrım. Kesinlikle. Hatta belki de en ilginç ayrım bu. Sabit zihniyet için çaba utanç verici bir şeydir. Bir zayıflık işaretidir. Yani eğer gerçekten yetenekli olsaydın bu kadar çabalamana gerek kalmazdı diyor. Tam olarak bunu diyor. Çabalamak foyanın ortaya çıkması demek onun için."
+    },
+    {
+      "sn": 391,
+      "metin": "Evet, kaynaklardaki Calvin ve Hobbes karikatürü bu durumu o kadar güzel özetliyor ki. Calvin, dersine çalışan arkadaşına bakıp diyor ki, Ne? Bütün bu işi yapıyor musun? Eskiden senin akıllı olduğunu sanırdım. Çalışıyorsan demek ki yeterince akıllı değilsin. Bu çarpık mantık. Aynen. Gelişim zihniyetindeyse durum tam tersi."
+    },
+    {
+      "sn": 414,
+      "metin": "Çaba, sizi aptal yapan şey değil, aksine daha akıllı yapan şey. Beyninizi çalıştıran yakıtın ta kendisi. Peki insanlar ne zaman kendilerini zeki hissediyor? Bu sorunun cevabı da farklı mı? Çok farklı. Sabit zihniyetliler genellikle şöyle cevap veriyor. Hiç hata yapmadığımda veya bir şey benim için çok kolayken başkaları yapamadığında."
+    },
+    {
+      "sn": 438,
+      "metin": "Yani başkalarından üstün olduklarını hissettiklerinde. Aynen. Gelişim zihniyetlilerin cevabı ise bambaşka. Gerçekten zor bir şeyi çok uğraştıktan sonra nihayet yapabildiğimde. Onlar için zeki hissetmek bir meydan okumanın üstesinden gelmek demek. Bu farkın iş dünyasındaki yansımaları da müthiş olmalı. Kaynaktaki Enron örneği mesela tüyler ürpertici."
+    },
+    {
+      "sn": 461,
+      "metin": "Evet o çok çarpıcı bir örnek. Bir zamanların dev şirketi tamamen yetenek zihniyetine yani sabit zihniyetin kurumsal versiyonuna takıntılıymış. Sadece en parlak, doğuştan en yetenekli insanları işe alıp onlara tapınan bir kültür. Ama bir dakika en yeteneklileri işe almak her şirketin rüyası değil midir?"
+    },
+    {
+      "sn": 484,
+      "metin": "Hata nerede başlıyor? Harika bir soru. Sorun en iyileri istemekte değil, yetenek kavramını kutsallaştırmakta başlıyor. Enron'da yaratılan kültürde yetenekli olduğunuz için oradasınız. Bu yüzden asla hata yapmamalısınız. Anladım. Asla bir şey bilmediğinizi söylememelisiniz. Asla yardım istememelisiniz."
+    },
+    {
+      "sn": 505,
+      "metin": "Çünkü bunlar sizin o doğuştan yetenekli imajınızı zedeler. Sonuç ne oluyor peki? Kimsenin hata kabul etmediği, herkesin sürekli kendini kanıtlamaya çalıştığı, eleştiriye kapalı, devasa egolardan oluşan bir yapı. Ve sonu, tarihin en görkemli iflaslarından biri oldu. Çok çarpıcı. Buna karşılık, Jim Collins'ın iyiden mükemmele araştırmasındaki şirketlerin liderleri ise tam birer gelişim zihniyeti örneği."
+    },
+    {
+      "sn": 533,
+      "metin": "Evet, onlar odadaki en zeki kişi olduklarını kanıtlamaya çalışmıyorlar. Tam aksine sürekli soru soruyorlar, en acımasız gerçeklerle bile yüzleşiyorlar ve başarısızlıkları bir öğrenme fırsatı olarak görüyorlar. Ego yerine merak. Bu doğuştan yetenek saplantısı sporda da çok yaygındır herhalde. Ama kaynaklardaki örnekler bunun da pek öyle olmadığını gösteriyor."
+    },
+    {
+      "sn": 558,
+      "metin": "Michael Jordan örneği mesela. Evet, hepimiz onu doğuştan gelen inanılmaz bir yetenek olarak görüyoruz. Ama o, başarısını her zaman zihinsel gücüne, meydan okumaları sevmesine ve çalışma ahlakına bağlıyor. Hani bir playoff serisinde elendikten sonra bütün yazı tek başına spor salonunda geçiriyor ya. Ve sonraki üç yıl üst üste şampiyon oluyor."
+    },
+    {
+      "sn": 580,
+      "metin": "Tamamen gelişim zihniyetinin bir ürünü. Kesinlikle. Ve onun tam tersi bir örnek de var. Kaynakta Moneyball filmiyle de tanınan Billy Beane. Aa evet, Billy Beane. Kağıt üzerinde mükemmel bir yetenek. Her şeye sahip. Ama sabit zihniyeti o kadar baskın ki her hatasını kişisel bir aşağılanma olarak görüyor."
+    },
+    {
+      "sn": 601,
+      "metin": "Başarısızlığa o kadar tahammülsüz ki sonunda potansiyeline asla ulaşamadan kariyeri sönüp gidiyor. Efsanevi koç John Wooden'ın dediği gibi. Yetenek sizi zirveye taşıyabilir. Ama orada kalmanızı sağlayan karakterdir. İşte o karakter tam olarak gelişim zihniyetinden doğuyor. Peki bu zihniyetler sadece başarı, kariyer gibi alanlarda mı geçerli?"
+    },
+    {
+      "sn": 625,
+      "metin": "Yoksa daha kişisel mesela romantik ilişkilerimize de sızıyor mu? Hem de nasıl? Sabit zihniyetli biri ilişkiyi de bir oldu ya da olmadı meselesi olarak görür. Mükemmel ve anlık bir uyum arar. Yani eğer üzerinde çalışmamız gerekiyorsa demek ki bu doğru ilişki değil diye mi düşünüyor? Tam olarak bu."
+    },
+    {
+      "sn": 645,
+      "metin": "Bir sorun çıktığında bunu onarılamaz bir kusur olarak görür. Suçlama eğilimi de çok yüksektir. Çünkü sorun varsa birinin hatalı olması gerekir. Gelişim zihniyetli biri ise ilişki, birlikte inşa edilen, geliştirilebilen bir bağ. Canlı bir bağ. Anlaşmazlıklar ve sorunlar ilişkinin bittiğinin değil, tam aksine birbirini daha iyi anlamak ve birlikte büyümek için birer fırsat olduğunun işaretidir."
+    },
+    {
+      "sn": 672,
+      "metin": "Tüm bunları dinledikten sonra akla gelen en önemli soru şu, tamam diyelim ki birinde sabit zihniyet baskın, bu bir kader mi yoksa bu kadar köklü bir inanç sistemi değiştirilebilir mi? Milyon dolarlık soru bu ve neyse ki Dweck'in araştırmalarına göre cevap kocaman bir evet. Sadece bu iki zihniyetin varlığından haberdar olmak bile bir başlangıç sanırım."
+    },
+    {
+      "sn": 695,
+      "metin": "Kesinlikle, değişimin ilk adımı o. Ama işin daha da heyecan verici bir bilimsel temeli var. Nörobilim bize gösteriyor ki, beynimiz de tıpkı bir kas gibi. Yeni ve zorlayıcı bir şey öğrendiğimizde, beynimizdeki nöronlar arasında kelimenin tam anlamıyla yeni ve daha güçlü bağlantılar kuruluyor. Yani kendimizi zorladıkça beynimiz fiziksel olarak daha akıllı hale geliyor."
+    },
+    {
+      "sn": 719,
+      "metin": "Bu bir metafor değil, biyolojik bir gerçek. Tam olarak öyle. Dweck'in bir çalışmasında okulda zorlanan bir grup öğrenciye bu basit bilimsel gerçek anlatılıyor. Beynin nasıl çalıştığı, zorlandıkça nasıl güçlendiği öğretiliyor. Ve sonuç ne oluyor? Sonuç inanılmaz. Çalışmadaki en umutsuz, en az çaba gösteren öğrencilerden biri olan Jimmy, bunu duyduktan sonra gözleri dolarak öğretmene şu soruyu soruyor."
+    },
+    {
+      "sn": 746,
+      "metin": "Yani aptal olmak zorunda değilim demek mi bu? Çok dokunaklı bir an. O an hayatında ilk defa durumunun kalıcı bir etiket olmadığını anlıyor. Ve kaynakta anlatıldığına göre o günden sonra ödevlerini bitirmek için gecelere kadar çalışmaya başlıyor. Bu değişimin ne kadar basit bir farkındalıkla başlayabileceğinin canlı bir kanıtı."
+    },
+    {
+      "sn": 770,
+      "metin": "Aptal olmak zorunda değilim cümlesi. Peki bu değişimi kendi hayatımızda veya etrafımızdakilerin hayatında nasıl başlatabiliriz? Özellikle kullandığımız dil burada kilit bir rol oynuyor sanırım. Kesinlikle. Özellikle de övgü şeklimiz. Bu Dweck'in en önemli bulgularından biri. Bir çocuğa sürekli çok zekisin, sen bir dahisin gibi yeteneği öven sözler söylediğimizde."
+    },
+    {
+      "sn": 794,
+      "metin": "İyi niyetle de olsa onlara aslında sabit zihniyeti aşılıyoruz. Çünkü çocuğa verdiğimiz mesaj şu. Senin değerin bu zeki etiketine bağlı. Bu etiketi korumak için hata yapmaktan kaçınmalısın. Yani onu aslında daha ürkek ve maceradan uzak bir yola itmiş oluyoruz. Peki alternatif ne? Çabayı mı övmeliyiz? Sadece çabayı değil süreci övmeliyiz."
+    },
+    {
+      "sn": 817,
+      "metin": "Örneğin bu problem üzerinde gerçekten çok çalıştın veya bu sorunu çözmek için denediğin farklı stratejiler harikaydı. Anladım. Sonuçtan çok sürece odaklanmak. Evet. Bu tür övgüler başarının zekanın bir sonucu değil, stratejinin, adanmışlığın ve sebatın bir sonucu olduğu mesajını verir."
+    },
+    {
+      "sn": 837,
+      "metin": "Bu da gelişim zihniyetini besler. Aynı şey başarısızlık anları için de geçerli o zaman. Hakem hatalıydı gibi bahaneler üretmek yerine. Dürüst ve yapıcı geri bildirim vermek çok daha değerli. Kaynaktaki jimnastik yarışmasını kaybeden Elizabeth'in babasının tepkisi buna mükemmel bir örnek. Evet. Kızının hayal kırıklığını görüyor ama ona yalan söylemiyor."
+    },
+    {
+      "sn": 858,
+      "metin": "Yanına oturup şöyle diyor. Biliyorum çok hayal kırıklığına uğradın ama henüz bunu kazanmayı hak etmedin. Çok güçlü bir cümle. Orada senden daha uzun süredir çalışan kızlar vardı. Eğer bunu gerçekten istiyorsan, bunun için gerçekten çok çalışman gerekecek. Bu ilk başta kulağa sert gelebilir ama aslında kızına verebileceği en büyük hediye bu."
+    },
+    {
+      "sn": 881,
+      "metin": "Başarısızlığın kalıcı bir damga olmadığını, aksine bir yol haritası olduğunu gösteriyor. Henüz kelimesi burada sihirli. Henüz başaramadın demek, gelecekte başarabileceğin bir yol olduğu anlamına geliyor. Aynen öyle, ona kontrolün kendisinde olduğu mesajını veriyor. Bu derinlemesine incelemenin sonuna yaklaşırken, dinleyicimize bir soru sormak istiyorum."
+    },
+    {
+      "sn": 904,
+      "metin": "Tüm bu konuşulanları düşündüğünüzde, sizin hayatınızda sabit zihniyet genellikle ne zaman ortaya çıkıyor? Hangi durumlarda? Evet, sizi zorlu bir mücadeleden alıkoyan veya bir hatadan sonra kendinizi acımasızca etiketlemenize neden olan o iç ses en çok ne zaman konuşuyor?"
+    },
+    {
+      "sn": 924,
+      "metin": "Belki yeni bir dil öğrenmeye çalışırken, belki işte zor bir projeyle karşılaşınca. O anı fark etmek değişimin ilk adımı olabilir. Ve şunu da unutmamak gerek, zihniyet değiştirmek sadece kişisel başarıyı artırmakla ilgili değil. Bu aynı zamanda bir özgürleşme süreci. Kendimizi ve başkalarını sürekli yargılama tuzağından kurtulup, herkesin içindeki o inanılmaz gelişim potansiyeline odaklanmakla ilgili."
+    },
+    {
+      "sn": 949,
+      "metin": "Kesinlikle. Bu yüzden size üzerinde düşüneceğiniz son bir soru bırakıyoruz. Eğer potansiyelin, doğuştan gelen sabit bir özellik değil de, tutku, doğru stratejiler ve çabayla sonsuzca geliştirilebilecek bir şey olduğunu tam olarak kalpten kabul etseydiniz? Sadece kendiniz için değil, etrafınızdaki insanlar, çocuklarınız, eşiniz, arkadaşlarınız, çalışanlarınız için de neleri farklı yapardınız?"
+    },
+    {
+      "sn": 976,
+      "metin": "Onların potansiyeline olan inancınız nasıl değişirdi?"
+    }
+  ]
+}
