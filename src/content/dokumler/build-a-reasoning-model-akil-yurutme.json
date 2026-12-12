@@ -1,0 +1,281 @@
+{
+  "surum": 1,
+  "dil": "tr",
+  "sureSn": 1633,
+  "kaynak": "Yerel konuşma tanıma (ggml-large-v3-turbo)",
+  "olusturuldu": "2026-12-12",
+  "paragraflar": [
+    {
+      "sn": 0,
+      "metin": "Ekrandaki o yanıp sönen imlece bakarken, hani ChatGPT'nin ya da DeepSeek'in sana cevap vermeden önce o ekranda beliren düşünülüyor ibaresinin arkasında, saniyelerce ne yaptığını hiç merak ettin mi? Evet, eskiden bir soru sorardık ve kelimeler anında takır takır ekrana dökülmeye başlardı."
+    },
+    {
+      "sn": 21,
+      "metin": "Aynen öyle ama şimdi bu sistemler duraksıyor, sanki zihinlerinde bir şeyleri tartıyor, siliyor, yeniden yazıyor ve ancak ondan sonra o kusursuz cevabı önümüze sunuyorlar. Ki bu da yapay zekanın evrimindeki en büyük sıçramalardan biri aslında. Kesinlikle, işte bugün yapay zeka dünyasında kuralları baştan yazan bu, hani akıl yürütme dediğimiz yeteneğin motor kapağını açıyoruz."
+    },
+    {
+      "sn": 49,
+      "metin": "Bu derinlemesine inceleme de elimizde harika bir kaynak var. Sebastian Raschka'nın yazdığı, sıfırdan bir akıl yürütme modeli geliştirmeyi anlatan o kapsamlı rehber. Gerçekten muazzam bir rehber o. Öyle ve bugün amacımız bu devasa sistemlerin o karmaşık görünen mimarisini en temel, en anlaşılır parçalarına ayırmak."
+    },
+    {
+      "sn": 72,
+      "metin": "Hem de öyle teknik jargonun içinde falan boğulmadan. O yanıp sönen imleç ve bekleme süresi şey demek aslında, sadece istatistiksel olarak kelime dizen bir yapıdan… Bir problemi adım adım çözen bir sisteme geçiş. Aynen öyle. Ancak bu motor kapağını açıp akıl yürütme modellerini inşa etmeye başlamadan önce masadaki temel kavramları doğru oturtmamız şart."
+    },
+    {
+      "sn": 96,
+      "metin": "Neden? Çünkü yapay zeka bağlamında o akıl yürütme dediğimiz şey bizim biyolojik veya felsefi anlamda anladığımız düşünme eyleminden tamamen farklı bir mekanizma. Tamam. Hadi bunu biraz açalım. En temelden standart bir modelin o imlecin arkasındaki dünyasından başlayalım. Hani bizim o düşünüyor sandığımız şeyin aslında devasa bir veri yığını ile başladığını biliyoruz değil mi?"
+    },
+    {
+      "sn": 120,
+      "metin": "Evet, standart bir büyük dil modelinin yani LLM'in eğitim boru hattı tam olarak o devasa veri yığını anlamlandırmakla başlar. Buna ilk aşamada ön eğitim yani pre-training diyoruz. İnternetin tamamını okutmak gibi bir şey yani? Tam olarak öyle. Modeli terabaytlarca internet metni, kitap, makale, işte kod falan bunlarla baş başa bırakıyoruz."
+    },
+    {
+      "sn": 146,
+      "metin": "Ama bak burada çok önemli bir detay var. Ona kuralları veya dil bilgisini öğretmiyoruz. Sadece metinleri veriyoruz. Evet ve ona sadece tek bir görev veriyoruz. Bir cümleyi okuyup bir sonraki kelimeyi tahmin etmek. O kadar mı? Sadece bu. Model milyarlarca kez bu tahmini yapıyor ve dilin yapısını, kelimeler arasındaki o ilişkileri ve dünyayla ilgili istatistiksel gerçekleri kendi kendine hani bir harita gibi çıkarıyor."
+    },
+    {
+      "sn": 175,
+      "metin": "Yani model aslında metnin anlamını falan kavramıyor. Sadece bu kelimeden sonra istatistiksel olarak en çok hangi kelime gelir oyununu oynuyor? Kesinlikle. Sadece dev bir istatistik motoru. Ancak sadece bir sonraki kelimeyi tahmin eden bir model seninle oturup sohbet edemez. Mantıklı. Yani sana rastgele bir ansiklopedi maddesi okumaya başlayabilir."
+    },
+    {
+      "sn": 198,
+      "metin": "Aynen. Veya bir forum yorumunu kopyalayıp bırakabilir. İşte bu yüzden ikinci aşama olan talimat yani instruction ince ayarı devreye giriyor. Asistana dönüştürdüğümüz yer burası o zaman. Doğru. Burada modele o soru cevap formatını öğretiyoruz. Onu o rastgele metin üreten istatistik makinesinden alıp verilen bir emre veya soruya yanıt veren bir asistana dönüştürüyoruz."
+    },
+    {
+      "sn": 222,
+      "metin": "Ve bir de o ünlü son dokunuş var. Hani RLHF dediğimiz süreç. İnsan geri bildirimiyle pekiştirmeli öğrenme. Tercih ince ayarı da deniyor. İnsanlar oturup modelin ürettiği farklı cevapları puanlıyor. Böylece modelin daha kibar, daha güvenli ve hani bizim o hangi beklentilerimize daha uygun bir tonda konuşması sağlanıyor."
+    },
+    {
+      "sn": 242,
+      "metin": "Yani bu noktada o zaman şu meşhur ezberci öğrenci analojisine geliyoruz. Bak o analoji bu durumu çok iyi açıklıyor. Şöyle ki standart bir dil modeli aslında matematikten hiç ama hiç anlamadığı halde daha önce internetteki milyonlarca çözülmüş matematik testini o ön eğitim aşamasında tamamen yuttuğu için Testteki soruların hepsini gördüğü için Aynen."
+    },
+    {
+      "sn": 268,
+      "metin": "Önüne yeni bir test koyduğunda A, B, C şıklarından hangisinin doğru olabileceğini o istatistiksel haritasına bakarak mükemmel tahmin eden inanılmaz yetenekli bir öğrenci gibi. Değil mi? Formülü bilmiyor. Sadece doğru şıkkın neye benzediğini hatırlıyor. Bu analoji sistemi gerçekten tam 12'den vuruyor."
+    },
+    {
+      "sn": 290,
+      "metin": "İşte yapay zekadaki akıl yürütme veya teknik adıyla düşünce zinciri hani o chain of thought tam olarak bu ezberci yapının üzerine inşa ediliyor. Yani aslında o kadar da zeki değil sadece çok iyi bir kopyacı. Bu anlarda ne oluyor içeride? Nihai cevabı vermeden önce o eğitim verilerinde gördüğü adım adım çözüm örüntülerini taklit ederek ara adımlar üretiyor."
+    },
+    {
+      "sn": 313,
+      "metin": "Yani modelin o duraksayıp düşündüğü anlarda aslında yaptığı şey bizim görmediğimiz o ekstra tokenleri yani parçaları üreterek doğru sonuca ulaşma ihtimalini istatistiksel olarak artırmak. Şunu netleştirelim eğer bu sistemler sadece kelimeleri istatistiksel olarak tahmin ediyorsa ve içeride kuralcı bir mantık motoru yoksa Yok kesinlikle."
+    },
+    {
+      "sn": 336,
+      "metin": "O zaman nasıl oluyor da karmaşık mantık bulmacalarını çözmüş gibi görünüyorlar? Mesela kaynaklarda o meşhur penguen paradoksu var. Bence burada harika bir test vakası o. Kesinlikle öyle. Önermemiz şu bütün kuşlar uçar penguen bir kuştur o halde penguen uçabilir mi? Burada büyüleyici olan şey şu aslında klasik bir yapay zeka ile modern bir dil modelinin farkını en iyi anlatan örneklerden biri bu penguen örneği."
+    },
+    {
+      "sn": 363,
+      "metin": "Eski nesil sistemler olsa ne yapardı mesela? Eğer içeride o kural tabanlı deterministik çalışan eski usul bir mantık motoru olsaydı bu öncüleri direkt alırdı. A eşittir B, B eşittir C düz mantığıyla ilerler ve evet bütün kuşlar uçtuğuna ve penguen de kuş olduğuna göre penguen uçar sonucunu çıkarırdı şak diye."
+    },
+    {
+      "sn": 385,
+      "metin": "Çünkü kuralları takip ediyor. Gerçek dünyayı bilmiyor. Aynen. Sonra da muhtemelen kendi veri tabanındaki penguenler uçamaz gerçeğiyle çarpışıp bir hata kodu falan verirdi. Sistemi kilitlerdi yani. Çelişkiyi çözemezdi. Ama bugünün dev modelleri hata vermiyor. GPT-4 veya DeepSeek gibi modeller bu çelişkiyi nasıl aşıyor kural motoru olmadan?"
+    },
+    {
+      "sn": 407,
+      "metin": "Çünkü modelin mantığı tamamen internetin istatistiğine dayanıyor. Eğitim verilerinde penguenler uçamaz gerçeğini milyarlarca kez görmüş. Ve bu gerçeğin o sinir ağındaki matematiksel ağırlığı o an ona senin verdiğin iki satırlık önermenin ağırlığından çok daha fazla. Yani senin koyduğun o kuralı aslında ezip geçiyor."
+    },
+    {
+      "sn": 427,
+      "metin": "Doğru. Dolayısıyla model kural tabanlı o çelişkiye resmen es geçer ve istatistiksel olarak daha güvenli olan yolu seçip hayır penguenler uçamaz onlar uçamayan kuşlardır şeklinde gerçeğe uygun bir cevap üretir. Mantık falan yürütmez. Dünyadaki en olası örüntüyü senin önermene tercih edip eşleştirir."
+    },
+    {
+      "sn": 449,
+      "metin": "İyi de bu örüntü eşleştirmenin çok ölümcül bir zayıf noktası var o zaman. Ne gibi? Ya modele eğitim verilerinde yani o devasa internetin tamamında daha önce hiç karşılaşmadığı bir şey sorarsam. Diyelim ki kendi kurguladığım tamamen yeni çok katmanlı ve kurallarını sırf benim belirlediğim fantastik bir mantık senaryosu verdim."
+    },
+    {
+      "sn": 471,
+      "metin": "İşte o zaman işler değişir. Standart bir LLM ezberledi ve referans alabileceği bir örüntü bulamayacağı için o istatistiksel ağırlıklara güvenemeyecek ve muhtemelen çuvallayacaktır. Doğru mu? Klasik örüntü eşleştirmenin tamamen çöktüğü yer. Tam olarak burası zaten. Ezberinde o spesifik bağlantı yoksa sistem sadece en olası kelimeyi seçmeye çalışırken mantıksal olarak resmen uçuruma yuvarlanır. Saçmalar yani."
+    },
+    {
+      "sn": 498,
+      "metin": "O yüzden de bu modellerin sınırına gelmiş olduk. Kesinlikle. Teknoloji devlerinin o devasa bütçeleri standart modellerden çekip bugün bu akıl yürütme sistemlerine kaydırmasının ana nedeni de bu. Bilineni iyi taklit eden değil, hiç bilinmeyen, tamamen yeni ve karmaşık problemleri adım adım çözebilecek sistemlere ihtiyacımız var."
+    },
+    {
+      "sn": 520,
+      "metin": "O zaman örüntü eşleştirmenin sınırlarını ve tıkandığı noktayı çok iyi anladık. Peki bu ezberci standart modelleri nasıl gerçekten ara adımlar atarak mantık yürüten bir sisteme dönüştürüyoruz? Kaynağımıza göre performansı arttırmanın ve modeli daha zeki yapmanın üç temel yolu var. Üç ana strateji kullanılıyor, evet."
+    },
+    {
+      "sn": 542,
+      "metin": "Bunlardan ilkiyle, hani şu modele aslında hiç dokunmadan yapılan numarayla başlayalım. Bahsettiğin o ilk yöntem, çıkarım zamanı hesaplama ölçeklendirmesi. İngilizce tabiriyle inference compute scaling. Bu çok havalı bir isim ama ne yapıyor tam olarak? Bu yöntemde modelin mimarisiyle veya içerideki eğitim ağırlıklarıyla hiç oynamıyoruz."
+    },
+    {
+      "sn": 563,
+      "metin": "Temel fikir şu, eğer modele sana o nihai yanıtı vermeden önce arka planda bir karalama defteri tutma izni verirsek ne olur? Kendi kendine not alması gibi bir şey mi? Aynen. Model soruyu alır, görünmez bir şekilde kendi kendine alternatif yolları üretir, bu yolları değerlendirir, çıkmaz sokaklara girdiğini fark ederse bir adım geri döner ve ancak o en mantıklı yolu bulduğunda cevabı ekrana yansıtır."
+    },
+    {
+      "sn": 589,
+      "metin": "Yani modele sadece biraz daha fazla zaman veriyoruz. Zaman ve işlem gücü, modelin daha uzun süre işlem yapmasına yani daha fazla compute harcamasına izin vererek o standart ezberci yapısıyla tek seferde bulamayacağı kadar karmaşık cevapları bulmasını sağlıyoruz. Peki ya modeli sıfırdan, hani bu karalama defterini çok daha iyi kullanacak şekilde baştan eğitmek istersek?"
+    },
+    {
+      "sn": 613,
+      "metin": "İşte işin gerçekten ilginçleştiği nokta burası. Çünkü ikinci yöntem RLVR tam olarak burada devreye giriyor. Doğruluğu kanıtlanabilir ödüllerle pekiştirmeli öğrenme. Evet, kelime anlamı çok ağır ama işin mantığı bana doğrudan lisedeki matematik öğretmenimi hatırlatıyor. Lisedeki matematik öğretmenimi, o nasıl bir benzerlik öyle?"
+    },
+    {
+      "sn": 636,
+      "metin": "Şöyle düşün, sınıftayız ve öğretmen bir öğrenciyi tahtaya kaldırıp zor bir denklem soruyor. Öğrenci tıkanıp kaldığında iyi bir öğretmen ona cevabın 42 olduğunu direkt söylemez değil mi? Söylemez, evet. Çözümü görmek ister. Der ki, hadi çözüme giden o adımları tek tek tahtaya yaz. Öğrenci her doğru adım attığında, bir formülü doğru uyguladığında öğretmenden bir onay, bir ödül alır."
+    },
+    {
+      "sn": 664,
+      "metin": "Yanlış yaptığındaysa o kısmı silip o adıma tekrar döner. Hani şu demin konuştuğumuz standart dil modellerini eğitirken kullandığımız o RLHF var ya, hani insanların puanladığı süreç. O şiir veya makale yazdırırken harika bir şey. Çünkü şiir yazmak öznel bir konu. Aynen öyle. Şiir özneldir. Bunu beğendim, bunu beğenmedim dersin biter. Ama matematik nesneldir. Bir kodun çalışıp çalışmadığı veya bir denklemin sonucunun doğru olup olmadığı kesindir, kanıtlanabilir."
+    },
+    {
+      "sn": 696,
+      "metin": "Zaten arele füyerin bütün büyüsü de burada yatıyor, biliyor musun? İnsanların saatlerce ekran başında oturup bu modelin yazdığı şiiri daha çok sevdim diye etiketleme yapması inanılmaz yavaş ve korkunç pahalı bir süreç. Bir de yani insanın hatası da işin içine girer. Tabii ki. Ancak matematik veya kodlama gibi nesnel görevlerde model kendi ürettiği o çözümün sağlamasını kendi kendine yapabilir."
+    },
+    {
+      "sn": 721,
+      "metin": "Kendi yazdığı o karmaşık kodu sanal bir ortamda çalıştırır, hata almazsa o adıma kendi kendine bir ödül verir. Sanki o tahtadaki öğrencinin kendi kağıdından cevabı kontrol etmesi gibi. Tam olarak öyle. Bu sayede insanlara hiç ama hiç ihtiyaç duymadan, hani o kendi kendine milyonlarca kez satranç oynayıp ustalaşan eski yapay zekalar vardı ya, onlar gibi sadece doğru adımları pekiştirerek muazzam bir hızla akıl yürütmeyi öğreniyor bu modeller."
+    },
+    {
+      "sn": 751,
+      "metin": "Kendi kendini doğrulayarak öğrenen bu sistemler bir noktada devasa boyutlara ulaşıyor tabii. Bu da bizi aslında o listedeki üçüncü yöntemi yani damıtma, distillation dediğimiz kavrama getiriyor. Evet, sektörün en sevdiği yöntemlerden biri. İsminden bile hani o büyük ve devasa bir modelin özünü alıp çok daha küçük bir modele aktardığımızı hissedebiliyorum."
+    },
+    {
+      "sn": 775,
+      "metin": "Damıtma süreci en güzel satranç ustasıyla çırağı arasındaki ilişkiyle anlatılır aslında. Hali hazırda devasa kaynaklar, paralar harcanarak eğitilmiş, çok katmanlı düşünebilen milyarlarca parametrelik bir modelimiz var diyelim. Usta modelimiz. Evet, bir de cebimizde hatta telefonumuzda bile taşıyabileceğimiz kadar küçük, hızlı çalışacak yeni bir modelimiz var."
+    },
+    {
+      "sn": 798,
+      "metin": "O da çırak. Bu küçük model, büyük modelin verdiği o doğru cevabı sadece ezberlemez, büyük modelin o sonuca ulaşırken karalama defterine yazdığı tüm o ara adımları, yani düşünce zincirini adım adım izler ve taklit eder. Yani ustanın o gözlerinin tahtada nasıl gezindiğini, hamleleri nasıl planladığını öğreniyor."
+    },
+    {
+      "sn": 820,
+      "metin": "Harika bir benzetme. Böylece küçük model, büyük modelin o devasa verisine ve hesaplama gücüne sahip olmasa bile, onun o problem çözme mantığını resmen damıtmış olur. Kendi çapında akıl yürütmeye başlar. Dev modellerden bahsetmişken işin maliyet boyutuna girmeden edemeyeceğiz tabii. Hani bu damıtma yöntemini anlattığında insanın aklına şu soru geliyor hemen."
+    },
+    {
+      "sn": 843,
+      "metin": "Neden doğrudan o devasa modelleri her yerde kullanmıyoruz da küçük modellere bir şeyleri öğretmeye, usta-çırak ilişkisi kurmaya çalışıyoruz? Sebebi tamamen maddi, yani para ve enerji. İncelenen kaynaklarda özellikle DeepSeek V3'ün o eğitim maliyetlerine dair inanılmaz veriler var gerçekten."
+    },
+    {
+      "sn": 863,
+      "metin": "Rakamlar gerçekten çarpıcı. DeepSeek V3'ün o en temel versiyonunu, yani henüz üzerine bahsettiğimiz bu akıl yürütme yetenekleri bile eklenmemiş, o devasa zemin modelini eğitmek için... Bak burası çok uçuk. 2048 adet o endüstriyel standarttaki dev ekran kartı tam 11 hafta boyunca 1 saniye bile durmadan çalıştı."
+    },
+    {
+      "sn": 886,
+      "metin": "İnanılmaz bir donanım gücü. Ve bu donanımın sadece bu 11 haftalık sürecinin elektrik faturası ve işlem maliyeti 5.5 milyon doları buluyor. Tüketilen enerji tam 620 megawatt saat. Ya 620 megawatt saat ne demek biliyor musun? Bu ortalama büyüklükte bir evin aralıksız 55 yıllık elektrik tüketimine eşdeğer."
+    },
+    {
+      "sn": 910,
+      "metin": "Sadece temel bir modelin, bir başlangıç modelinin eğitimi için harcanan enerjiden bahsediyoruz. Ve bunu büyük resimle ilişkilendirirsek bu sadece işin başlangıç maliyeti. Asıl devasa sorun sen bu modeli kullanmaya başladığında yani çıkarım o inference aşamasında ortaya çıkıyor."
+    },
+    {
+      "sn": 930,
+      "metin": "O da karalama defteri yüzünden değil mi? Aynen öyle. Akıl yürütme modelleri o bahsettiğimiz görünmez ara adımları atarken arka planda binlerce ekstra token üretirler. Her bir ekstra token sunucularda ekstra bir hesaplama işlemi ve ekstra bir elektrik tüketimi demektir. Yani benim o yanıp sönen imlece bakıp beklediğim her saniye dünyanın bir yerindeki devasa veri merkezlerinde dönen fanlar ve katlanan maliyetler anlamına geliyor."
+    },
+    {
+      "sn": 961,
+      "metin": "Hem de ne katlanma. Bu yüzden her görev için o devasa modelleri çalıştırmak akıl kârı değil. İşte tam da bu astronomik maliyetler ve şeffaflık ihtiyacı yüzünden dev bir Ferrari motorunun o karmaşası içinde kaybolmak yerine sıfırdan ve çok daha sade bir yapıyla çalışmak gerekiyor. Evet kaynağımızın yazarı Sebastian Raschka tam olarak bunu yapıyor."
+    },
+    {
+      "sn": 984,
+      "metin": "Yazarın araba analojisi var ya çok hoşuma gitti o bir araba motorunun yakıtını nasıl yaktığını o pistonların nasıl hareket ettiğini öğrenmek istiyorsan içi elektronik sensörlerle, çiplerle ve kapalı sistemlerle dolu bir Ferrari motorunu parçalayarak işe başlamazsın. İçinden çıkamazsın çünkü."
+    },
+    {
+      "sn": 1004,
+      "metin": "Aynen her parçası göz önünde olan mekaniği çok net bir klasik Volkswagen Beetle ile başlarsın. Bizim bu incelediğimiz Qwen3 modelimiz var ya 0.6 milyar parametreli o da tam olarak bu Beetle işte. Görev model uyumu açısından da çok doğru bir tercih o. Eğer amacımız o karmaşık bir kuantum fiziği problemini çözmek değil de sadece uzun bir e-postayı özetlemekse ya da basit bir metni çevirmekse…"
+    },
+    {
+      "sn": 1031,
+      "metin": "Ki genelde günlük hayatta bunları yapıyoruz. Kesinlikle. Arka planda binlerce adım atıp devasa işlem gücü harcayan çok pahalı bir akıl yürütme modeline, yani o Ferrari'ye ihtiyacımız yok. O bahsettiğin Beetle, yani bu küçük ve verimli motorlar günlük işler için çok daha hızlı, şeffaf ve inanamayacağın kadar ekonomik."
+    },
+    {
+      "sn": 1053,
+      "metin": "Madem motorumuz olarak o Volkswagen Beetle'ı yani Qwen3'ü seçtik, biraz da bu motorun içine koyduğumuz yakıttan konuşalım bence. Çünkü bu modeller metinleri bizim gibi bütün kelimeler veya o uzun cümleler halinde algılamıyor. Sistemi çalıştıran o en küçük yapı taşlarına, token dediğimiz parçalara inmemiz gerekiyor."
+    },
+    {
+      "sn": 1076,
+      "metin": "Tabii, çünkü biz bir cümleye baktığımızda direkt kelimeleri görürüz. Ama yapay zeka modelleri genellikle o BPE, yani Byte Pair Encoding adını verdiğimiz bir parçalama algoritması kullanır. Bu BPE metni nasıl bölüyor tam olarak? Bu algoritma metinleri token adı verilen küçük alt birimlere böler."
+    },
+    {
+      "sn": 1098,
+      "metin": "Çok yaygın kullanılan kelimeler tek bir token olabilir ama modelin ilk kez karşılaştığı karmaşık veya yabancı bir kelime hecelere hatta bazen inip tek tek harflere kadar parçalanabilir. Heceleme gibi bir şey aslında. Biraz öyle. Burada bizim o küçük Beetle'ın, Qwen3 modelinin mühendislik açısından çok dikkat çekici bir özelliği var."
+    },
+    {
+      "sn": 1122,
+      "metin": "Tam 151 bin farklı parçadan oluşan devasa bir sözlüğe, yani token dağarcığına sahip. 151 bin parça. Peki eski modellere kıyasla bu rakam bize ne ifade ediyor? Yani mesela GPT-2 döneminde eski nesilde bu sözlük ne kadardı? Sadece 50 bin civarındaydı. Yani Qwen3'nin kelime dağarcığı eski nesle göre tam 3 kat daha büyük."
+    },
+    {
+      "sn": 1147,
+      "metin": "Bak, kelime dağarcığının büyük olması kulağa hep harika bir şeymiş gibi geliyor. Sonuçta kelimeleri daha az parçaya bölerek okuyabilir ve anlayabilir. Ama her mühendislik kararında olduğu gibi burada bir ödünleşim, bir bedel ödememiz gerekmeli. Tam isabet. Tabii ki bir bedeli var. Dağarcık büyük olduğunda model karmaşık bir kelimeyi parçalamadan tek bir büyük token olarak bir çırpıda yutabilir."
+    },
+    {
+      "sn": 1173,
+      "metin": "Bu da işlenecek toplam metin uzunluğunu, yani o diziyi kısaltır, model o uzun cümleyi daha hızlı okumuş olur. E harika bir şey bu. Bedeli ne o zaman? Bedeli hesaplama anında ortaya çıkar. Model o bir sonraki adımı tahmin edeceği zaman, eskiden 50 bin seçenek arasından bir seçim yapıp ilerlerken, şimdi her adımda, bak istisnasız her kelimede, 151 bin farklı olasılık üzerinden yoğun bir matematiksel hesaplama yapmak zorunda kalıyor."
+    },
+    {
+      "sn": 1200,
+      "metin": "Seçenekleri 3 katına çıkardık. Aynen öyle. Daha kısa bir metin elde edersiniz okuma anlamında. Ama her tek bir adımın işlem yükü ve o arka plandaki bellek ihtiyacı devasa oranda artar. Sürekli 151 bin ihtimali tartıyorsun. Anladım. O zaman motorumuzu anladık. Yakıtımızın yani tokenların da nasıl parçalanıp o sisteme girdiğini, işlendiğini de gördük."
+    },
+    {
+      "sn": 1224,
+      "metin": "Şimdi asıl o büyünün gerçekleştiği ana gelelim. Ekranda belirdikleri an. Evet, o siyah ekranda kelimelerin böyle görünmez bir daktiloyla yazılıyormuş gibi tek tek tak tak tak belirdiği saniyelere gelelim. Çünkü teknik metinler, rehberler bu süreci sürekli olarak otoregresif üretim diye tanımlıyor."
+    },
+    {
+      "sn": 1247,
+      "metin": "Veya öz bağlanımlı üretim. Evet. Öz bağlanımlı. Kontak çevrildiğinde içerideki o çarklar tam olarak nasıl dönüyor da bu otoregresif yapı bize o metni veriyor? Otoregresif üretim aslında büyük dil modellerinin tam atan kalbidir. Adım adım inanılmaz mekanik bir döngüyle işler."
+    },
+    {
+      "sn": 1267,
+      "metin": "Sisteme bir soru sordun diyelim. Büyük dil modellerini açıkla yazdım mesela. Bu senin başlangıç metnindir. Hani şu meşhur prompt. Model bu metni alır, içindeki o milyarlarca parametrelik devasa matematiksel matrislerden böyle süzerek geçirir. Tüm bu devasa mühendisliğin, o dev sunucuların, fanların falan tek bir amacı vardır o an."
+    },
+    {
+      "sn": 1290,
+      "metin": "Nedir o? Sadece ve sadece bir sonraki kelimenin ne olması gerektiğini bulmak. Geleceği falan planlamaz. İki kelime sonrasını düşünmez. Sadece geçmişe, o verdiğin bağlama bakar ve sıradaki tek kelimeyi tahmin eder. Bekle. Yani sadece o kelimeyi buluyor. Peki sonra? Bulduğu kelimeyi alır, senin yazdığın metni sonuna ekler."
+    },
+    {
+      "sn": 1313,
+      "metin": "Sonra elde ettiği bu yeni ve uzamış metni tekrar alır, süreci en baştan başlatır. Her seferinde sadece bir adım ileri gider. Okur, bir kelime ekler. Tekrar okur, bir kelime daha ekler. Bu kadar devasa bir matrisin, bu kadar büyük bir teknolojinin sadece tek bir sonraki kelimeyi araması ve sürekli başa sarması gerçekten inanılmaz."
+    },
+    {
+      "sn": 1338,
+      "metin": "Peki, tüm bunlar ne anlama geliyor? Yani o devasa 151 binlik kelime havuzunda sıradaki kelimenin hangisi olacağına o an tam olarak nasıl karar veriyor? Seçimi nasıl yapıyorsun diyorsun? Evet. Çünkü incelediğimiz kaynakta sistemin tam kalbinde duran bir puanlama sisteminden bahsediliyor. Ve o teknik dokümanlarda sürekli karşımıza çıkan bir argmax fonksiyonu var."
+    },
+    {
+      "sn": 1363,
+      "metin": "Bu argmax nedir? Bu seçim matematiği nasıl çalışıyor? İşin o kısmını o karmaşık matrislerden arındırıp basit bir seçim sistemi olarak düşünelim beraber. Modelin elinde Qwen3 örneğindeki gibi 151 bin farklı kelime veya token var değil mi? Evet. Masada 151 bin ihtimal var. Senin cümleni okuduktan sonra model bu 151 bin seçeneğin istisnasız her birine matematiksel bir puan yani bir olasılık değeri atıyor."
+    },
+    {
+      "sn": 1393,
+      "metin": "Bütün kelimeler için o an devasa bir karne çıkıyor. Şunun gelme ihtimali %2, şunun %90 gibi. Kesinlikle. Kimi kelimelerin ihtimali o bağlamda %0'a yakınken kimileri mantıklı olduğu için öne çıkıyor. İşte argmax fonksiyonu dediğimiz şey bu devasa olasılık listesinin içine dalıp o an en yüksek puana sahip olan o tek bir kelimeyi çekip alan matematiksel komuttur."
+    },
+    {
+      "sn": 1421,
+      "metin": "Sadece en yüksek puanlıyı alıyor yani. Evet. En yüksek olan argümanı maksimize eden fonksiyon. Ve bu komut o kelimeyi seçip dizimize ekliyor. Sonra döngü tamamen başa sarıyor. Yeniden 151 bin kelimeye not veriyor. En yükseğini tekrar çekiyor. Kesinlikle öyle dönüyor çarklar. Hatta buna mühendislikte aç gözlü kod çözme."
+    },
+    {
+      "sn": 1441,
+      "metin": "Greedy decoding derler. Aç gözlü mü? Neden? Model bir sonraki adımı cümlenin sonunu veya o büyük anlam bütünlüğünü hiç ama hiç düşünmeden o anlık listedeki en cazip, en yüksek olasılıklı kelimeye saldırıp onu seçer. Akıl yürütme veya o konuştuğumuz karalama defteri gibi teknikler olmadan standart bir modelin üretimi böylesine soğuk ve tamamen mekanik bir argmax döngüsüdür aslında."
+    },
+    {
+      "sn": 1469,
+      "metin": "O zaman yani o yapay zeka şu an düşünüyor diye hayranlıkla izlediğimiz süreç özünde dev bir olasılık tablosundaki en yüksek sayıyı bulup ekrana yazdıran ve bunu saniyede onlarca kez tekrar eden bir hesap makinesinden ibaret. Büyüyü bozmak gibi olmasın ama teknik olarak evet durum tam olarak bu."
+    },
+    {
+      "sn": 1489,
+      "metin": "İnanılmaz. Bugün o yanıp sönen imlecin arkasındaki sis perdesini tamamen araladık gerçekten. Artık hani o devasa teknoloji şirketlerinin önümüze sunduğu bizi büyüleyen o sistemlerin aslında arka planda insan gibi bir kural mantığı falan yürütmediklerini çok net görüyorsun. Her şeyin istatistiksel olduğunu kavradık evet."
+    },
+    {
+      "sn": 1509,
+      "metin": "O muazzam cevaplar internetin dev istatistiksel örüntülerini haritalandıran o astronomik elektrik faturaları ödenerek eğitilmiş modellerden çıkıyor. Ve hepsi o adım adım çalışan argmax döngüsüyle en yüksek ihtimalli kelimeyi seçen otoregresif bir motordan geliyor. O milyar dolarlık akıl yürütme teknikleri dediğimiz şeyler de gizli bir karalama defteri kullanarak veya o matematik öğretmeninin öğrencisine yaptırdığı gibi doğrulanabilir ödüller vererek bu istatistiksel tahmin oyununu sadece daha az hatayla oynamaya yarayan mühendislik stratejileri."
+    },
+    {
+      "sn": 1548,
+      "metin": "Aynen öyle. Peki tüm bunları anladıktan sonra iş dönüp dolaşıp nereye varıyor sence? Bu mekanik gerçekler yapay zekanın ötesinde bizim kendi zihnimize dair oldukça kışkırtıcı bir soruyu beraberinde getiriyor bence. Gerçekten de öyle. Madem yapay zekanın o düşünce zincirini oluşturan yapı taşlarını bugün bu kadar net bir şekilde masaya yatırdık."
+    },
+    {
+      "sn": 1571,
+      "metin": "Seni bugün şu düşünceyle baş başa bırakıyoruz. Eğer yapay zekanın bugün bizi dehşete düşüren o karmaşık akıl yürütmesi temelinde sadece devasa bir veri kümesinden alınan istatistiksel ağırlıkların adım adım işlenmesinden ve en olası sonucun seçilmesinden ibaretse. Evet. O zaman bizim o çok güvendiğimiz adına içgüdü işte hayat tecrübesi veya insan sezgisi falan dediğimiz o büyülü yapı gerçekten bu sistemden çok mu farklı çalışıyor?"
+    },
+    {
+      "sn": 1602,
+      "metin": "Yoksa? Yoksa biz insanlar da her gün karşılaştığımız yepyeni bir problemi çözerken o kendi geçmiş tecrübelerimizin devasa veri tabanında zihnimizin derinliklerinde kendi biyolojik argmax fonksiyonumuzu mu çalıştırıyoruz? Bence üzerine düşünmeye değer bir soru. Kesinlikle çok derin bir soru bu. Bugün bize katıldığın ve bu mühendislik laboratuvarının kapılarından içeri bizimle adım attığın için teşekkür ederiz."
+    },
+    {
+      "sn": 1628,
+      "metin": "Öğrenme yolculuğunda yeni kapıları aralamak üzere şimdilik hoşçakal."
+    }
+  ]
+}

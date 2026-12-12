@@ -1,0 +1,156 @@
+---
+title: "Model Context Protocol: Her araca ayrı kablo yazma"
+description: "Naveen Krishnan yapay zekâ ajanlarını araçlara ve verilere tek standartla bağlamayı anlatıyor. MCP'nin beş parçası, cheatsheet'i ve podcast'i burada."
+pubDate: 2026-12-12
+category: "ai"
+tags: ["kitap", "yapay-zeka", "mcp", "ajanlar"]
+lang: "tr"
+liste: false
+kod: "KABLO"
+kitap:
+  ad: "Model Context Protocol for LLMs"
+  yazar: "Naveen Krishnan"
+  yayinevi: "Packt"
+  yil: 2026
+  resmiSayfa: "https://www.packtpub.com/en-us/product/model-context-protocol-for-llms-9781806662272"
+  kapak: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-model-context-protocol-kitap.jpg"
+  sinif: 1
+teslimat:
+  baslik: "Model Context Protocol Cheatsheet"
+  gorsel: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-model-context-protocol-teslimat.png"
+podcast:
+  url: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-model-context-protocol-podcast.mp3"
+  sureSn: 1159
+  bolumler:
+    - sn: 0
+      baslik: "Penceresiz odaya kilitlenen profesör"
+    - sn: 115
+      baslik: "Kırılgan entegrasyonlar ve evrensel otoyol"
+    - sn: 190
+      baslik: "Ajanlığın dört sütunu"
+    - sn: 260
+      baslik: "Talebi işleme, bağlamı anla"
+    - sn: 359
+      baslik: "Restoran menüsü: kaynak sağlayıcı"
+    - sn: 429
+      baslik: "Orkestra: orkestratör ve pazar yeri desenleri"
+    - sn: 660
+      baslik: "Kurumsal bilgi ve kademeli açıklama"
+    - sn: 864
+      baslik: "Beliren davranış ve sıfır güven"
+sss:
+  - soru: "MCP sadece başka bir REST API değil mi?"
+    cevap: "Teknik olarak bir API sunucusu, ama doğrudan yapay zekâ sistemleri için tasarlanmış. Geleneksel API'de istemci uç noktaları önceden bilmek zorunda; MCP'de istemci araçları, kaynakları ve girdi biçimlerini çalışma anında keşfediyor."
+  - soru: "MCP kullanınca güvenlik ve gizlilik kendiliğinden sağlanıyor mu?"
+    cevap: "Hayır. MCP kullanıcı onayı ve izin için mekanizmalar tanımlıyor ama güvenliği ya da yetkilendirmeyi zorunlu kılmıyor. Kimlik doğrulama, erişim kuralları ve OAuth 2.1 ya da mTLS gibi önlemleri geliştiricinin protokolün üzerine kurması gerekiyor."
+  - soru: "Zaten LangChain ya da AutoGen kullanıyorsam MCP'ye neden ihtiyacım var?"
+    cevap: "LangChain uygulamalarında en çok zamanı dış araç ve bellek entegrasyonları alıyor; AutoGen ajanları ise varsayılan olarak korumalı bir ortamda çalıştığı için gerçek veritabanlarına ve API'lere doğrudan ulaşamıyor. MCP ikisinde de araçları, belgeleri ve belleği standart uç noktalarla keşfedilebilir yapıyor."
+  - soru: "İstemci yeni MCP sunucularını kendi başına bulabilir mi?"
+    cevap: "Şimdilik hayır. Bağlandığı sunucunun içindeki araçları ve kaynakları listeleyebiliyor; ama tamamen yeni sunucuları bulacak merkezi bir kayıt defteri temel protokolün parçası değil."
+  - soru: "Çoklu ajan sistemlerinde MCP'nin bir performans bedeli var mı?"
+    cevap: "Var. Bileşenleri koordine etmek, bağlamı eşitlemek ve ajanlar arası iletişimi yönetmek bir koordinasyon yükü ve art arda eklenen bir gecikme zinciri yaratıyor. Krishnan bu yüzden tek bir sunucuyu hızlandırmak yerine bütün akışı uçtan uca ölçmeyi öneriyor."
+  - soru: "Kitabı takip etmek için hangi ön bilgi gerekiyor?"
+    cevap: "Uygulamalar için Python (pip, sanal ortam, asyncio), temel büyük dil modeli kavramları ve LangChain ya da AutoGen gibi araçlarla çalışma becerisi gerekiyor. Teknik olmayan okurlar için 3. bölüm jargonsuz bir özet sunuyor."
+kaynaklar:
+  - baslik: "Model Context Protocol for LLMs (Packt, 2026)"
+    url: "https://www.packtpub.com/en-us/product/model-context-protocol-for-llms-9781806662272"
+    tur: "kitap"
+  - baslik: "Anthropic: Introducing the Model Context Protocol (25 Kasım 2024)"
+    url: "https://www.anthropic.com/news/model-context-protocol"
+    tur: "makale"
+  - baslik: "Model Context Protocol for LLMs kapak görseli, ISBN 9781806662272 (Bookshop.org, Ingram)"
+    url: "https://images-us.bookshop.org/ingram/9781806662272.jpg"
+    tur: "kitap"
+---
+
+Reel'in altına **KABLO** yazıp geldiysen, söz verdiğim tek sayfalık Model Context Protocol Cheatsheet hemen aşağıda. Podcast sayfanın en üstündeki sesli özet kartında.
+
+<Callout type="ipucu" baslik="Kısa cevap">
+Naveen Krishnan'a göre yapay zekâ projelerinin asıl derdi model değil, bağlantı. Her ekip modelini araçlara ve verilere kendi özel koduyla bağladıkça bağlam kayboluyor, güvenlik açığı çoğalıyor. Model Context Protocol (MCP) bu bağlantıyı tek bir standarda indiriyor: istemci düşünür ve yönetir, sunucu araçları ve veriyi aynı dille sunar.
+</Callout>
+
+<Teslimat {...frontmatter.teslimat} />
+
+Cheatsheet'te olanlar, metin olarak:
+
+- İstemci ve sunucu: istemci düşünür ve planlar, sunucu aleti ve veriyi sunar, sorumluluk ayrıdır.
+- Araçlar: eylem ve hesap yetenekleri, çalışırken keşfedilir, uç noktayı ezberlemek gerekmez.
+- Kaynaklar: bağlamsal bilgi, modele doğru veriyi taşır, bağlam kaybını önler.
+- İstemler: hazır şablonlar, ekipler arası tutarlılık, kalıbı sunucu tutar.
+- Güvenlik: kimlik doğrulama, kullanıcı onayı, sınırlar ve kayıt.
+
+## Model Context Protocol for LLMs ne anlatıyor?
+
+Kitabın iddiası şu: büyük dil modelleri güçlü ama yalnız. Araçlardan, veri kaynaklarından ve bağlamdan kopuk çalışıyorlar; Krishnan buna "bağlantısız model sorunu" diyor. MCP onları dış dünyaya bağlayan standart, modüler ve açık bir protokol.
+
+Reel'deki benzetme şuydu: çekmecen kablo dolu, ama telefonun yine şarjsız. Çünkü her cihazın ucu ayrı. Krishnan aynı durumu yapay zekâda "Babil Kulesi sorunu" diye anlatıyor: güçlü sistemler var, ama birbirinin dilinden anlamıyorlar. Sistemler arasında kaybolan bağlamı da "milyon dolarlık iş kararlarıyla oynanan bir kulaktan kulağa oyunu" diye tarif ediyor.
+
+Çözüm de benzetmenin içinde: çekmeceyi tek uca indirmek. Tek fişi takıyorsun, her araç çalışıyor. Kitaptaki benzetmeyle: her cihazla çalışan bir evrensel kumanda.
+
+## Naveen Krishnan kim, neden dinlemeli?
+
+Krishnan, Microsoft'ta yapay zekâ lideri. Perakende, bankacılık, sağlık ve imalat gibi sektörlerde kurumsal sistemler kurmada 17 yılı aşkın deneyimi var. LangChain, AutoGen ve MCP ile büyük ölçekli RAG (bilgi getirmeyle güçlendirilmiş üretim) ve çoklu ajan sistemleri tasarlayıp canlıya almış. BCS üyesi (Fellow), kıdemli IEEE üyesi; NASA Space Apps ve Microsoft hackathon'larında jürilik yapmış, 35'ten fazla teknik yayını var.
+
+Dinlenmesinin nedeni anlattığı sorunu kendi projelerinde yaşamış olması. Bir projesinde kodun yüzde 70'inin yalnız farklı yapay zekâ servislerini birbirine konuşturmaya giden "yapıştırıcı kod" olduğunu yazıyor.
+
+## Bu kitap neden bugün önemli?
+
+Çünkü kurumlar yapay zekâyı denemeden üretime taşırken tam bu noktada tıkanıyor. Model kod yazabiliyor, görev yürütebiliyor; ama her yeni araç, her yeni veri kaynağı için ekipler sıfırdan entegrasyon yazıyor. Sonuç: bağlam kaybı, tekrarlanan iş, tutarsız deneyim ve güvenlik açıkları.
+
+Krishnan MCP'yi geleneksel API'den ayıran şeyin keşif olduğunu söylüyor. Geleneksel bir API'de istemci uç noktaları önceden bilmek zorunda. MCP'de istemci, sunucunun hangi araçları, kaynakları ve girdi biçimlerini sunduğunu çalışma anında soruyor. Kitabın cümlesiyle: "If servers are the heart of MCP systems, then clients are the brain."
+
+## Kimler okumalı, kimler okumamalı?
+
+Kime göre:
+
+- Büyük dil modeli tabanlı uygulama geliştiren yapay zekâ ve yazılım mühendisleri.
+- Ajanları araçlara ve verilere bağlamanın standart bir yolunu arayan çözüm mimarları.
+- Yapay zekâ altyapısı kuran bulut ve platform mühendisleri.
+
+Kime göre değil:
+
+- Python ve yazılım temeli olmayanlar. Kitabın gövdesi orta düzey Python, API ve sistem tasarımı bilgisi bekliyor.
+- Yalnız fikir düzeyinde okumak isteyenler kitabın 3. bölümüyle yetinebilir; o bölüm teknik olmayan okur için jargonsuz bir özet.
+
+## Tek uç, dört parça
+
+Reel'de dört parça saydım: sunucu, araçlar, kaynaklar, istemler. Kitapta bunların yanında bir de güvenlik katmanı var.
+
+| Yapı taşı | Ne demek | Kitaptaki örnek | Bugün atılacak adım |
+| --- | --- | --- | --- |
+| **İstemci ve sunucu** (Client-Server) | Sunucu veri erişimini ve araç yürütmeyi yönetir; istemci yetenekleri keşfeder, bağlamı yönetir, işi yönlendirir. Her istemci tek sunucuyla oturum kurar, sunuculara yalnız gereken bağlamı iletir. | 1. bölümdeki "Hello World": küçük bir sunucu greet adlı tek bir aracı sunuyor, test istemcisi araçları listeleyip onu çalıştırıyor. | Tek araç sunan basit bir sunucu ve onu çağıran bir test istemcisi kur. |
+| **Kaynaklar** (Resources) | İstemcinin bağlam için eriştiği, çoğunlukla salt okunur bilgi kaynakları. Öncelik ve güncellik gibi bilgiler taşıyabilir. | 4. bölümdeki görev yöneticisinde bütün görevleri sunan kaynak; 12. bölümde konuşma geçmişini tutan bellek sunucusu. | Belgelerini modelin bağlamına gömmek yerine listelenip okunabilen bir kaynak olarak sun. |
+| **Araçlar** (Tools) | Modelin hesap yapmasını ve dış dünyada iş görmesini sağlayan çalıştırılabilir yetenekler. İstemci adlarını, açıklamalarını ve girdi şemalarını çalışırken öğrenir. | 13. bölümde AutoGen ajanlarının korumalı ortamdan çıkıp dış sistemlere ulaşmasını sağlayan arama ve analiz araçları. | Sık kullandığın bir fonksiyonu açık bir açıklama ve girdi şemasıyla tanımla. |
+| **İstemler** (Prompts) | Kaynak ve araçlarla nasıl çalışılacağını anlatan yeniden kullanılabilir şablonlar; istemci sunucudan çeker. | Kitap bu parçayı kavram düzeyinde anlatıyor; ayrı bir kod örneği vermiyor. | Kodunun içine dağılmış tekrar eden istem metinlerini tek bir şablon katmanına topla. |
+| **Güvenlik** (Sampling, Roots, Elicitation) | Kritik anda kullanıcıdan onay ya da bilgi isteyen, başlangıç bağlamını ve çıktı üretimini yöneten katman; kimlik doğrulama ve en az yetki. | 4. bölümde araç çağrısı sırasında sunucu onay istiyor, istemci modeli durdurup kullanıcıdan ödeme onayı alıyor, sonra devam ediyor. | Kalıcı değişiklik yapan her araçtan önce kullanıcı onayı isteyen bir durak ekle. |
+
+## Yarın sabah ne yapmalı?
+
+Kitabın önerdiği sırayla beş adım:
+
+1. Ortamı kur ve ilk sunucunu çalıştır: tek araç sunan bir sunucu, onu çağıran bir test istemcisi.
+2. Projendeki özel bağlantı kodlarından birini seç ve kendini tanıtabilen tek bir MCP sunucusunun arkasına al.
+3. Ajan çerçeveni dinamik keşfe bağla: araçları koda sabitlemek yerine başlangıçta keşfettir (LangChain için kitabın kullandığı adaptörlerle).
+4. Kullanıcı onayı ve merkezi kayıt ekle: hassas işlemler için açık onay, en az yetki, izlenebilir kayıt.
+5. Performansı uçtan uca ölç: tek sunucunun hızına değil, bütün akıştaki birikmiş gecikmeye ve koordinasyon yüküne bak.
+
+Kopyalayıp mevcut bağlantılarını dökebileceğin kısa liste:
+
+```text
+Bağlantı (araç / veri)  | Şu an nasıl bağlı | MCP'de hangi parça | Onay gerekir mi
+------------------------|-------------------|--------------------|----------------
+                        |                   | araç / kaynak      |
+                        |                   |                    |
+```
+
+## Kitabın zayıf noktası ne?
+
+Kitabın en tartışmalı yanı, MCP'yi "tak çalıştır" bir keşif ve standart güvenlik vaadiyle sunması; çünkü kendi ilerleyen bölümleri ikisinin de büyük ölçüde uygulayıcıya kaldığını gösteriyor. Protokol kullanıcı onayı için mekanizma tanımlıyor ama güvenliği ya da yetkilendirmeyi zorunlu kılmıyor; kimlik doğrulama, erişim kuralları ve kayıt biçimi geliştiricinin işi. Yeni sunucuları kendiliğinden bulacak yerleşik bir kayıt defteri de yok; istemci sunucu adreslerini önceden bilmek zorunda.
+
+Bir not daha: kitabın ilk bölümündeki MCP tarihçesi kamuya açık kayıtla örtüşmüyor. Kitap ilk spesifikasyon taslağını 2024'ün başına koyuyor; oysa Anthropic MCP'yi [Kasım 2024'te açık kaynak bir standart olarak duyurdu](https://www.anthropic.com/news/model-context-protocol). Tarihçeyi okurken bunu akılda tut.
+
+MCP'yi LangChain tarafında kullanacaksan [Learning LangChain yazısı](/yazilar/learning-langchain), ajanla günlük çalışma düzeni için [Claude Code yazısı](/yazilar/claude-code-up-and-running) iyi bir devam.
+
+## Sık sorulan sorular
+
+<SSS sorular={frontmatter.sss} />

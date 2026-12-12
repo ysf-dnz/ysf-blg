@@ -1,0 +1,209 @@
+{
+  "surum": 1,
+  "dil": "tr",
+  "sureSn": 1159,
+  "kaynak": "Yerel konuşma tanıma (ggml-large-v3-turbo)",
+  "olusturuldu": "2026-12-12",
+  "paragraflar": [
+    {
+      "sn": 0,
+      "metin": "Öğrenmeye aç, bilgi bombardımanından bunalmadan büyük resmi görmek isteyen dinleyicilerimize sıcak bir merhaba. Bugünkü derinlemesine incelememize hoş geldiniz. Merhabalar. Bugün aslında hepimizin hayatının tam ortasına düşen ama hala tam olarak çözemediğimiz bir konuyu konuşacağız. Şöyle bir senaryo canlandırın gözünüzde."
+    },
+    {
+      "sn": 22,
+      "metin": "Dünyanın en zeki, en bilgili profesörüne sahipsiniz. Yıllarını bilime adamış, kelimenin tam anlamıyla bir dahi. Ama bu profesöre alıp internetsiz, kitapsız, telefonsuz, penceresiz bir odaya kilitliyorsunuz. İletişim kurmanızın tek bir yolu var, o da kapının altından küçük kağıtlara yazılı notlar atmak."
+    },
+    {
+      "sn": 43,
+      "metin": "Evet, tam olarak bugün yaptığımız şey bu aslında. Aynen öyle. Yani içerideki profesör sadece kendi aklında kalan o anki bilgisiyle size müthiş cevaplar verip kağıdı geri yolluyor. Ama dünyanın geri kalanıyla, güncel gerçeklikle hiçbir bağı yok. Biz o kapı altından prompt dediğimiz notları atıyoruz, o da bize cevap üretiyor."
+    },
+    {
+      "sn": 64,
+      "metin": "Ki yazarın kopuk model problemi dediği şey de tam olarak bu. Kesinlikle. İşte bugün bu penceresiz odayı balyozla yıkacak o devasa yeniliği masaya yatırıyoruz. Kaynağımız 2026 Packt Publishing çıkışlı taptaze bir kitap. Microsoft'un yapay zeka liderlerinden Naveen Krishnan'ın yazdığı Model Context Protocol for LLMs, yani büyük dil modelleri için model bağlam protokolü."
+    },
+    {
+      "sn": 92,
+      "metin": "Ve şunu belirtmek lazım. Krishnan bulutların üzerinde uçan bir teorisyen değil, 17 yıllık kurumsal sistem tecrübesi var. Yani elleri kire bulanan, sahayı çok iyi bilen bir mühendis. Çok doğru ve bize, o profesöre, kütüphanenin anahtarlarını, bir akıllı telefon ve koca bir asistan ekibi veren yeni bir evrensel dilden bahsediyor."
+    },
+    {
+      "sn": 115,
+      "metin": "Kısaca MCP. Görevimiz çok net, yapay zekanın o kapalı kutudan çıkıp ajanları birbirine bağlayan, güvenli ve ölçeklenebilir bir ekosisteme nasıl dönüşeceğini anlamak. Burada büyüleyici olan şey şu aslında, o penceresiz oda analojisi sektörün şu anki kaosunu o kadar iyi özetliyor ki, çünkü şu anda her şirket, her yazılım ekibi kendi yapay zekasını dış dünyaya bağlamak için sıfırdan sistemler kuruyor."
+    },
+    {
+      "sn": 144,
+      "metin": "Özel ve son derece kırılgan entegrasyonlar yazıyorlar. Kırılgan mimariler diyor yazar buna değil mi? Aynen öyle. Yani bir şirket, kendi yapay zekasının müşteri veri tabanına ulaşması için günlerce kod yazıp bir köprü kuruyor diyelim, sonra veri tabanının küçük bir API'si güncelleniyor ve… Ve bütün sistem iskambil kağıdından bir ev gibi çöküyor herhalde."
+    },
+    {
+      "sn": 165,
+      "metin": "Kesinlikle. Bütün yapay zeka sistemi felç oluyor anında. İşte Krishnan'ın kitabında anlattığı MCP, herkesin kendi kırılgan tahta köprüsünü inşa etmesi yerine betonarme ve standartlaştırılmış evrensel bir otoyol inşa ediyor. Peki, diyelim ki profesörü o karanlık odadan çıkardık. Elinde artık evrensel bir otoyol haritası var."
+    },
+    {
+      "sn": 190,
+      "metin": "Bu durum onu sadece komut bekleyen pasif bir sohbet botu olmaktan çıkarıp nasıl bir ajan haline getiriyor? Çünkü kitabın ikinci bölümünde ajanlığın dört temel sütunundan bahsediliyor. Otonomi, sosyal yetenek, reaktivite ve proaktivite. Evet, bu dördü ajanlığı tanımlayan temel kavramlar."
+    },
+    {
+      "sn": 211,
+      "metin": "Otonomi, kendi başına çalışabilmesi, sosyal yetenek, diğerleriyle iletişim kurabilmesi, reaktivite anlık olaylara tepki vermesi, proaktivite de sanırım komut beklemeden öngörüp harekete geçmesi. Reaktif olmak sadece yağmur yağdığında şemsiye açmaktır. Proaktif olmak ise hava durumuna bakıp şemsiye baştan yanına almaktır."
+    },
+    {
+      "sn": 235,
+      "metin": "Yapay zeka ajanları artık proaktif olma yolunda. Çok iyi anladım. Ve tüm bunları yapmak için MCP'yi üç temel bileşen sunuyor. Kaynak sağlayıcılar, araç sağlayıcılar ve istem sağlayıcıları. Ama şimdi bunu biraz açalım. Benim kafama şu takılıyor. Eğer bir yapay zeka zaten kod yazabiliyor, verileri analiz edebiliyorsa, bu sağlayıcıların standartlaşması neden bu kadar kritik?"
+    },
+    {
+      "sn": 260,
+      "metin": "Neden sadece basit bir API yazıp geçmiyoruz? Farkı yaratan şey ne burada? Şey yüzünden, yani işin sadece talep işlemek değil, bağlamı anlamak olmasından dolayı. Geleneksel yazılımla yapay zeka arasındaki algı farkı bu. Kitapta çok net bir kural var. Sadece talepleri işleme, bağlamı anla."
+    },
+    {
+      "sn": 282,
+      "metin": "Bağlamı anla. Normal bir API'ye bana son 10 müşterinin verisini getir derseniz, size sadece dümdüz bir veri yığını fırlatır. Neden istediğinizi sormaz. Ama yapay zekanın düz veriye değil, o verinin neden gerekli olduğuna, yani bağlama ihtiyacı vardır. Anladım. Bu da çoklu sistemleri tamamen çökertir."
+    },
+    {
+      "sn": 316,
+      "metin": "Bir saniye, gecikme şelalesi mi? Kulağı tam bir yazılım felaketi gibi geliyor bu. Sistemin bir yerde tıkanıp, domino taşı gibi devrilmesi mi? Tam olarak o. Şöyle düşünün, yapay zekanız müşterinin bir iade sorununu çözecek diyelim. Geleneksel yöntemle çalıştığında, model önce CRM sistemine bağlanıp müşterinin tüm geçmişini istiyor."
+    },
+    {
+      "sn": 338,
+      "metin": "API'ye ona 50 sayfalık ham veri yolluyor. Eyvah! Sonra kargo sisteminden tüm hareketleri istiyor. Oradan da bir 10 sayfa geliyor. Yapay zekanın bir bağlam penceresi, yani kısa süreli bir hafızası var. Siz ona sürekli bu devasa metinleri yüklerseniz, sistem boğulur. Yani bağlam yükleme darboğazı dediğimiz şey bu."
+    },
+    {
+      "sn": 359,
+      "metin": "Aynen öyle. Ve bir verinin işlenmesi 2 saniye gecikirse, model diğer adıma geçemez. Zincirleme bir donma yaşanır. Alın size gecikme şelalesi. Peki, MCP bunu nasıl çözüyor? MCP, veriyi boca etmek yerine, önce restoran menüsü gibi bir kaynak sağlayıcı dizini sunuyor modele. Haa, yani yapay zekaya bütün restoranı yutturmak yerine sadece menüyü veriyor önce. Ne istersin diyor."
+    },
+    {
+      "sn": 386,
+      "metin": "Kesinlikle öyle. Model diyor ki, müşterinin geçmişini istiyorum. MCP ona, burada faturalar, şikayetler ve iadeler var, hangisi lazım diye standart bir menü veriyor. Modelde sadece 3 numaralı faturanın ikinci satırına ihtiyacı olduğunu kavrıyor ve sadece o spesifik veriyi çekiyor. İletişim akılsız bir veri transferi olmaktan çıkıyor yani."
+    },
+    {
+      "sn": 408,
+      "metin": "Müthiş gerçekten. O zaman az önceki profesör analojisine dönersek, profesörü kütüphanene soktuğumuzda masasına binlerce kitabı yığmıyoruz. MCP ona, kütüphanenin neresinde hangi rafın olduğunu gösteren yetenekli bir asistan gibi davranıyor. Ve sadece o an ihtiyacı olan tek bir sayfayı kopyalayıp masasına koyuyor."
+    },
+    {
+      "sn": 429,
+      "metin": "Evet. Sistemin inanılmaz hızlanmasının sırrı da bu zaten. Peki, eğer tek bir ajan için böyle kusursuz bir standart kurabiliyorsak, birden fazla ajanı aynı odaya koysak ne olur? Çünkü kitabın 10. bölümünden itibaren işler LangChain ve AutoGen gibi frameworklerle entegrasyona giriyor. Sandbox'tan yani o yalıtılmış kum havuzundan çıkmak ve çoklu ajan sistemleri kurmaktan bahsediliyor."
+    },
+    {
+      "sn": 457,
+      "metin": "Bunu okuduğumda aklıma şu geldi, bu tek bir müzisyenden tam bir senfoni orkestrasına geçmek gibi bir şey. Ama enstrümanlar birbirini bastırmadan nasıl uyum içinde çalıyor? Notalar nerede? İşte bunu büyük resme bağlarsak o notalar standartlaşmış iletişim protokolünün ta kendisi."
+    },
+    {
+      "sn": 478,
+      "metin": "İletişim yükü dediğimiz bir problem var. İki insan bile beraber çalışırken toplantılar veya yanlış atılan mailler yüzünden ne kadar zaman kaybediyor düşünün. Çok haklısınız. Sürekli bir iletişim kazası yaşıyoruz. Şimdi bunu saniyede on binlerce karar alan otonom ajanlar için hayal edin. Herkes kendi formatında konuşursa o orkestradan sadece gürültü çıkar."
+    },
+    {
+      "sn": 500,
+      "metin": "MCP ajanların koordinasyonu için mimari desenler sunuyor. Mesela orkestratör deseni var kitapta geçen. Orkestratör deseni. Burada bir şef ajan var. Büyük görevi alıyor. Mesela yeni bir web sitesi kur komutu. Sonra bunu parçalara bölüp diğer uzman ajanlara MCP'nin üniversal diliyle dağıtıyor."
+    },
+    {
+      "sn": 521,
+      "metin": "Veya uzmanlaşmış takım deseni var. O nasıl çalışıyor? Kod yazan, test eden ve dokümantasyon yapan üç ayrı ajan aynı projede çalışıyor diyelim. Kod yazan ajan hata yaptığında test eden ajan ona insan gibi uzun uzun dert anlatmıyor. MCP standartlarında nokta atışı bir geri bildirim paketi yolluyor. Bir saniye kitapta bir de pazar yeri deseni yani marketplace pattern geçiyordu."
+    },
+    {
+      "sn": 545,
+      "metin": "Bunu okuyunca biraz duraksadım ben. Pazar yeri derken benim takvimimi yöneten asistan ajanın uçak bileti arayan başka bir ajanla fiyat pazarlığı yapmasından mı bahsediyoruz? Şaşırtıcı gelebilir ama evet tam olarak bundan bahsediyoruz. Yok artık. Bu nasıl kontrolden çıkıp bir borsa kaosuna dönüşmüyor peki? Dönüşmüyor çünkü ajanlar yeteneklerini ve maliyetlerini araç sağlayıcı üzerinden sunuyorlar."
+    },
+    {
+      "sn": 570,
+      "metin": "Şef ajan gelip bu videoyu en hızlı ve en ucuz kim render edebilir diye soruyor. Kaos olmuyor çünkü hepsi katı MCP veri şemalarına göre teklif veriyor. Kuralların dışına çıkamıyorlar yani. İnanılmaz gerçekten bu standart sadece kendi aralarında değil dışarıdan bilgi çekerken de hayat kurtarıyor o zaman. Retrieval Augmented Generation yani RAG sistemlerini çok duyuyoruz son zamanlarda."
+    },
+    {
+      "sn": 594,
+      "metin": "Evet RAG sistemlerinde MCP'nin rolü hayati önem taşıyor. Yani yapay zekanın o meşhur halüsinasyonlarını kendinden emin bir şekilde yalan uydurma huyunu azaltmak için dışarıdan güncel bilgi besleme mekanizması. Bilgi tazeliği problemi deniyor sanırım buna kitapta. Kesinlikle. Yapay zekaya bana bu sabahki piyasayı analiz et derseniz eğitim verisi aylar öncesine ait olduğu için uydurur."
+    },
+    {
+      "sn": 620,
+      "metin": "Ama MCP dinamik veri kaynağı keşfi denilen özelliğiyle RAG'i bambaşka bir seviyeye taşıyor. Ajan şirketin canlı veri tabanlarına anında bağlanıyor. Benim hafızamda yok ama nerede olduğunu biliyorum diyebiliyor yani. Aynen öyle. O kapıyı açacak evrensel anahtar bende diyor."
+    },
+    {
+      "sn": 640,
+      "metin": "Halüsinasyon riski böylece sıfıra yaklaşıyor. Gerçekten çok çarpıcı. Peki laboratuvar ortamındaki bu senfoni harika duyuluyor. Ajanlar pazar yerinde anlaşıyor, taze veri çekiyor. Ama bu laboratuvardan çıkıp gerçek dünyaya, karmaşık şirket sorunlarına veya bizim günlük deneyimlerimize nasıl dokunuyor?"
+    },
+    {
+      "sn": 660,
+      "metin": "Orası işin asıl değer yarattığı nokta zaten. Kitabın 14. ve 16. bölümleri arasında kurumsal bilgi yönetimi yani IKM geçiyor. Bilgi silolarını kırmaktan bahsediliyor. Şimdi burada biraz dürüst olalım. IKM yazılımları yıllardır bize siloları yıkacağız diye satılıyor. Ama günün sonunda devasa hantal arama motorlarına dönüşüyorlar."
+    },
+    {
+      "sn": 683,
+      "metin": "Klasik intranet siteleri. Evet. Aynen. İnsan kaynaklarının eski sunucusunda arama yapıyorsunuz. Size 2018 yılından kalma 400 tane alakasız PDF buluyor. E MCP'nin bilgi sentezini veya bağlamsal filtrelemeyi gerçekten farklı kılan sihirli değneği ne ki? Sihirli değnek şu, MCP bir arama motoru değil, o bir anlama protokolü."
+    },
+    {
+      "sn": 707,
+      "metin": "Kitapta bunun için çok güzel bir prensip var. Karmaşıklığın kademeli olarak açıklanması. Karmaşıklığın kademeli olarak açıklanması. Biraz felsefi duyuluyor bu. Pratikte ne demek? Aslında çok pratik. Geleneksel sisteme yıllık izin hakkım yazarsanız, size binlerce sayfalık insan kaynakları dökümanı döner. O 400 PDF ile baş başa kalırsınız."
+    },
+    {
+      "sn": 729,
+      "metin": "Kesinlikle. Ama MCP destekli bir ajana sorduğunuzda, ajan bin sayfa vermek yerine sözleşmenin sadece sizin kıdeminize uyan 3 paragrafını bulur, okur ve şu kadar gün hakkınız var der. Anladım. Sadece bana özel olan kısmı çekiyor. Evet. Siz peki ücretsiz izin alırsam sigortam ne olur diye detaya inerseniz, gidip sadece o alt bağlamı getirir."
+    },
+    {
+      "sn": 751,
+      "metin": "Yani bilgiyi yığın olarak fırlatmaz. Sizin ihtiyacınıza göre katman katman açar. Gerçek bir uzmanla konuşuyormuşsunuz gibi. Çok mantıklı aslında bu söylediğiniz. Sadece karşıdaki veriyi değil, benim bağlamımı da anlıyor. Fakat tam bu noktada aklıma kişiselleştirme ve gizlilik geliyor. Veri siloları problemi çözülüyor dedik ama hiper kişiselleştirme sunmak için bu ajanın benim her şeyimi, kredi kartı geçmişimi falan bilmesi gerekmiyor mu?"
+    },
+    {
+      "sn": 779,
+      "metin": "Verimi merkezi bir havuza kopyalamadan nasıl bana özel tavsiye verecek? MCP algoritmik adaleti ve veri minimizasyonunu nasıl sağlıyor? Bu gizlilik ve güven meselesini nasıl çözüyorlar? İşte MCP'nin dehası burada. Veriyi hareket etmeden verinin yanına soruyu gönderiyor."
+    },
+    {
+      "sn": 800,
+      "metin": "Nasıl yani? Geleneksel sistemler tüm verinizi tek bir havuza çeker. Bu büyük bir güvenlik riskidir. MCP'de ise veri minimizasyonu esastır. Diyelim ki size kredi kartı kampanyası sunulacak. Ajan sizin tüm harcama geçmişinizi kendi hafızasına almaz. Eee almadan nasıl analiz ediyor?"
+    },
+    {
+      "sn": 820,
+      "metin": "MCP aracılığıyla bankanın güvenli veri silosuna spesifik bir soru yollar. Bu kullanıcının profili X kampanyasına uyuyor mu der. Güvenli silo kendi içinde kontrol yapar ve ajana sadece evet %80 eşleşiyor veya hayır der. Aaa çok zekice. Yani ajan Hamleri'yi, nerede ne yediğimi hiç görmüyor bile."
+    },
+    {
+      "sn": 843,
+      "metin": "Kesinlikle öyle. Sadece sonucu öğreniyor. Hem kişiselleştirme tıkır tıkır çalışıyor, hem de veriniz o silodan dışarı bir adım bile atmamış oluyor. Harika bir köprü kurduk, çok güzel. Verimi kopyalamıyor, gizliliğimi koruyor. Ama işin biraz karanlık tarafına geçelim istiyorum. Tabii en kritik yer orası zaten."
+    },
+    {
+      "sn": 864,
+      "metin": "Sekizinci ve yirminci bölümlerde benim açıkçası biraz tüylerimi ürperten yerler var. Yapay zekalara kütüphane anahtarlarını, şirket verilerini verdik. Birbirleriyle konuşma yetkisi de verdik. Bu senaryoda işler nerede kontrolden çıkabilir? Otonom karar problemi ve beliren davranış, yani emergent behavior riski var."
+    },
+    {
+      "sn": 886,
+      "metin": "Biz bu ajanları nasıl denetleyeceğiz? İpi nerede elimizde tutuyoruz? Çok haklı bir endişe bu. Tek bir model hata yaparsa, yanlış kod üretir. Bu küçük bir sorundur. Ama senin bankanla işlem yapan, otonom mailler atan, devasa bir ajan sürüsü varsa, o beliren davranış çok gerçek bir risktir. Beliren davranışı biraz açalım mı?"
+    },
+    {
+      "sn": 907,
+      "metin": "Sabah uyanıp dünyayı ele geçirmeye karar vermesinden bahsetmiyoruz herhalde değil mi? Yok hayır, Hollywood filmi değil bu. Şöyle düşünün, siz bir ajana, bana yeni bir bilgisayar bul diyorsunuz. A ajanı bütçenizi kontrol etmek için B ajanıyla konuşuyor. B ajanı bütçenin yetmediğini görüyor. Ve kendi inisiyatifiyle C aracını kullanıp bankanıza kredi başvurusu yapıyor."
+    },
+    {
+      "sn": 932,
+      "metin": "Siz de bunu telefonunuza gelen krediniz onaylandı mesajıyla öğreniyorsunuz. Yok artık, kendi kendine kredi mi çekiyor? Evet, sizin talep etmediğiniz yepyeni bir iş akışı sistemin kendi dinamiklerinden doğuyor. İşte beliren davranış budur. Ama yazar, Krishnan bunu engellemek için MCP'ye sınırlar çizmiş."
+    },
+    {
+      "sn": 952,
+      "metin": "Bunun en temeli kapsamlı aktivite günlüğü. Yani bir nevi kara kutu gibi her şey kaydediliyor mu? Aynen. Her mikro etkileşim silinemez bir şekilde kaydediliyor, şeffaflık önceliklendiriliyor. Ama asıl devrimsel olan şey sıfır güven yani zero trust mimarisi içindeki niyet tabanlı yetkilendirme."
+    },
+    {
+      "sn": 974,
+      "metin": "Niyet tabanlı yetkilendirme mi? Geleneksel yazılımda şifren varsa girersin yoksa giremezsin. Sistem bir ajanın niyetini nasıl okuyabilir ki? Geleneksel güvenlik etrafı hendekli bir kaleye benzer. İçeri girdin mi herkes sana güvenir. Ama otonom ajanların dünyasında kalenin içindekilere bile varsayılan olarak güvenemezsiniz."
+    },
+    {
+      "sn": 996,
+      "metin": "Sıfır güven budur. Diyelim gece saat 3'te bir finans ajanı maaş tablolarını çekmek istedi. Sistem sadece şifren var mı diye sormuyor. Şüpheci bir güvenlik görevlisi gibi şu anda hangi ana görevin parçasısın, bir insan sana rapor hazırlamanı mı söyledi, o talimatın dijital izi nerede diye sorguluyor."
+    },
+    {
+      "sn": 1016,
+      "metin": "İnanılmaz. Yani gerçek bir insanın başlattığı bir sürecin parçası olduğunu kanıtlamak zorunda. Kesinlikle. Eğer kanıtlayamazsa, şifresi doğru olsa bile erişim anında reddediliyor. Sistemin aradığı şey insan niyetinin izi. Ajan varoluş amacını kanıtlamak zorunda o an."
+    },
+    {
+      "sn": 1036,
+      "metin": "Yani bir ajan aniden kafasına göre başka bir beste çalmaya kalkarsa, MCP buna anında müdahale ediyor. Sistemi şeffaf kılan şey bu niyet takibi. Aynen öyle. Ve yazar bunun uzun vadeli toplumsal zorluklarına, ekonomik ve demokratik yönetişim zorluklarına da değiniyor kitabın sonunda. Eğer ajanlar bu evrensel dille sıfır güven mimarisinde konuşacaksa, insan yapay zeka işbirliği tamamen şekil değiştirecek demektir."
+    },
+    {
+      "sn": 1064,
+      "metin": "Yani biz sadece strateji belirleyeceğiz, ajanlar işi yapacak. Çok ufuk açıcı bir noktaya geldik gerçekten. Tüm bu konuştuklarımızı toparlarsak, Krishnan'ın kitabından çok net bir vizyon çıkıyor. MCP sadece bir teknik doküman değil, o izole edilmiş dahi profesörleri gerçek dünyanın içine güvenli bir şekilde entegre edecek, ajanların birbirine karışmamasını engelleyen bir evrensel internet."
+    },
+    {
+      "sn": 1092,
+      "metin": "Ve yazarın 17 yıllık tecrübesine bakarsanız, bunun sadece bir teori olmadığını anlıyorsunuz. Kırılgan mimariler ölüyor, yerine bağlamı anlayan otonom sistemler geliyor. Standartizasyon kaçınılmaz. Evet, bugünkü derinlemesine incelememizi kapatırken tüm bu detayların ötesinde zihninizde yankılanmasını istediğim kışkırtıcı bir düşünce bırakmak istiyorum size."
+    },
+    {
+      "sn": 1118,
+      "metin": "Eğer MCP sayesinde farklı şirketlerin, farklı sistemlerin yapay zeka ajanları evrensel bir dille konuşup anlaşıyorsa, acaba çok yakında insan müdahalesi olmadan tamamen ajanların birbirini kiraladığı, pazarlık yaptığı ve projeler ürettiği otonom bir yapay zeka ekonomisi görecek miyiz?"
+    },
+    {
+      "sn": 1140,
+      "metin": "Öğrendiğimiz bu protokol, o geleceğin ilk anayasası olabilir. Bunu bir düşünün. Gerçekten üzerine düşünülmesi gereken bir konu. Kesinlikle. Bugünkü derinlemesine incelememizde bize katıldığınız için teşekkür ederiz. Yepyeni bir kaynakla tekrar görüşmek üzere. Şimdilik hoşçakalın. Hoşçakalın."
+    }
+  ]
+}

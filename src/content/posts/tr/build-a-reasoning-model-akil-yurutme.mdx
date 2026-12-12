@@ -1,0 +1,157 @@
+---
+title: "Build a Reasoning Model: Yapay zekân ezberden konuşuyor"
+description: "Sebastian Raschka küçük bir modele akıl yürütmeyi dört aşamada öğretiyor: küçük model, hakem, adım adım düşünme, ödül. Cheatsheet'i ve podcast'i burada."
+pubDate: 2026-12-12
+category: "ai"
+tags: ["kitap", "yapay-zeka", "llm", "reasoning"]
+lang: "tr"
+liste: false
+kod: "PAPAĞAN"
+kitap:
+  ad: "Build a Reasoning Model (From Scratch)"
+  yazar: "Sebastian Raschka"
+  yayinevi: "Manning"
+  yil: 2026
+  resmiSayfa: "https://www.manning.com/books/build-a-reasoning-model-from-scratch"
+  kapak: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-build-a-reasoning-model-kitap.jpg"
+  sinif: 1
+teslimat:
+  baslik: "Build a Reasoning Model Cheatsheet"
+  gorsel: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-build-a-reasoning-model-teslimat.png"
+podcast:
+  url: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-build-a-reasoning-model-podcast.mp3"
+  sureSn: 1633
+  bolumler:
+    - sn: 0
+      baslik: "Yanıp sönen imlecin arkası"
+    - sn: 242
+      baslik: "Ezberci öğrenci ve düşünce zinciri"
+    - sn: 336
+      baslik: "Penguen paradoksu"
+    - sn: 542
+      baslik: "Karalama defteri: çıkarım zamanı ölçekleme"
+    - sn: 613
+      baslik: "RLVR ve matematik öğretmeni"
+    - sn: 775
+      baslik: "Damıtma: usta ve çırak"
+    - sn: 984
+      baslik: "Ferrari yerine Volkswagen Beetle"
+    - sn: 1224
+      baslik: "Otoregresif üretim ve argmax"
+sss:
+  - soru: "Bu kitabı anlamak için Build a Large Language Model'ı okumak şart mı?"
+    cevap: "Hayır. Kitap kendi içinde bütün; sıfırdan bir temel model kurmak yerine hazır Qwen3 0.6B modelini yükleyip üzerine akıl yürütme tekniklerini ekliyor. Sağlam Python bilgisi yeterli; ileri düzey PyTorch ya da derin matematik şart değil."
+  - soru: "Kodları sıradan bir dizüstü bilgisayarda çalıştırabilir miyim?"
+    cevap: "Evet, kodlar tüketici donanımı için tasarlanmış. Çıkarım ve değerlendirme bölümleri (2-4) işlemcide rahat çalışıyor. 5-8. bölümlerdeki örnekleme, GRPO eğitimi ve damıtmayı büyük veriyle tekrarlamak istersen yerel ya da bulutta bir GPU gerekiyor."
+  - soru: "Akıl yürütme modelleri gerçekten insan gibi düşünüyor mu?"
+    cevap: "Hayır. Raschka \"akıl yürütme\"yi felsefi değil, pratik bir mühendislik terimi olarak kullanıyor: modelin son cevaptan önce ara adımlar üretmesi. Model yine olasılıkla bir sonraki tokeni üretiyor; ara adımlar ne kadar ikna edici görünse de mantıksal tutarlılıkları garanti değil."
+  - soru: "Her görevde akıl yürütme modeli kullanmak daha mı iyi?"
+    cevap: "Hayır. Yazarın kuralı: görev için doğru aracı kullan. Özetleme, çeviri ya da basit bilgi sorularında akıl yürütme modelleri gereksiz; çok daha fazla token ürettikleri için pahalı ve yavaşlar, basit sorularda aşırı düşünüp hata da yapabiliyorlar."
+  - soru: "Küçük bir model için GRPO mu daha iyi, damıtma mı?"
+    cevap: "Kitaptaki deneylerde 50 adımlık GRPO yüzde 47,4'e, Qwen3 235B'den damıtma yüzde 45,0'a ulaşıyor (DeepSeek-R1'den damıtma yüzde 33,6). Damıtma, öğretmen çıktıları bir kez üretildikten sonra çok daha az bellek (yaklaşık 15 GB'a karşı 70 GB) ve süreyle (yaklaşık 3 saate karşı 12 saat) eğitildiği için tekrarlaması daha kolay."
+  - soru: "ChatGPT ya da Claude'un çıktılarıyla damıtma yapabilir miyim?"
+    cevap: "Teknik olarak yalnız ürettikleri metin üzerinden \"sert damıtma\" mümkün, çünkü bu modeller olasılık dağılımlarını paylaşmıyor. Ama Raschka, OpenAI ve Anthropic gibi sağlayıcıların kullanım koşullarının çıktıları başka bir model eğitmek için kullanmayı kısıtlayabileceği konusunda uyarıyor; önce koşulları kontrol et."
+kaynaklar:
+  - baslik: "Build a Reasoning Model (From Scratch) (Manning, 2026)"
+    url: "https://www.manning.com/books/build-a-reasoning-model-from-scratch"
+    tur: "kitap"
+  - baslik: "Kitabın kod deposu (rasbt/reasoning-from-scratch)"
+    url: "https://github.com/rasbt/reasoning-from-scratch"
+    tur: "makale"
+  - baslik: "Build a Reasoning Model kapak görseli, ISBN 9781633434677 (Bookshop.org, Ingram)"
+    url: "https://images-us.bookshop.org/ingram/9781633434677.jpg"
+    tur: "kitap"
+---
+
+Reel'in altına **PAPAĞAN** yazıp geldiysen, söz verdiğim tek sayfalık Build a Reasoning Model Cheatsheet hemen aşağıda. Podcast sayfanın en üstündeki sesli özet kartında.
+
+<Callout type="ipucu" baslik="Kısa cevap">
+Sebastian Raschka'ya göre akıl yürütme modellerini anlamanın en iyi yolu birini kendin kurmak. Kitap dev bir model eğitmek yerine küçük bir modelle başlıyor: önce cevabı denetleyen bir hakem kuruyor, sonra modeli eğitmeden adım adım düşündürüyor, en son doğru cevaba ödül vererek ve büyük bir modelden damıtarak eğitiyor.
+</Callout>
+
+<Teslimat {...frontmatter.teslimat} />
+
+Cheatsheet'te olanlar, metin olarak:
+
+- Temel: küçük bir hazır modelle başla (Qwen3 0.6B), metni adım adım üret, önbellek ve derlemeyle hızlandır.
+- Hakem: cevabı metinden ayıkla, matematiksel denkliği denetle, ölçmeden iyileştirme yapma.
+- Eğitmeden düşünme: adım adım düşündüren istem, birden çok cevap üretip oylama, modelin kendi cevabını düzeltmesi.
+- Eğitimle düşünme: doğrulanabilir ödülle pekiştirme (GRPO), büyük modelden küçüğe damıtma, basit soruda aşırı düşünmeye dikkat.
+
+## Build a Reasoning Model ne anlatıyor?
+
+Kitabın iddiası şu: akıl yürütme modelleri kara kutu değil. Önceden eğitilmiş küçük bir modelin üzerine sırasıyla bir doğrulayıcı, eğitim gerektirmeyen çıkarım teknikleri, doğrulanabilir ödüllerle pekiştirmeli öğrenme ve damıtma kodlandığında, bu modellerin nasıl çalıştığı adım adım görülebiliyor.
+
+Reel'deki benzetme şuydu: muhasebeni bir papağana emanet ettin. "İki kere iki dört" diyordu, hem de çok güzel. Ama ilk gerçek faturada ses aynı, hesap yanlış. Kitap aynı yanılgıyı kendi örneğiyle anlatıyor: "Bütün kuşlar uçar, penguen bir kuştur, penguen uçar mı?" sorusuna GPT-4o doğru cevabı veriyor. Raschka'ya göre bunun nedeni açık bir çelişki denetimi değil; eğitim verisinde "penguenler uçamaz" ifadesinin istatistiksel olarak çok güçlü yer alması. Akıcı cevap, doğru hesap demek değil.
+
+Çözüm de benzetmenin içinde: papağanı kafese kapatmıyorsun, ona hesap öğretiyorsun. Önce küçük bir model, sonra defteri denetleyen bir hakem, sonra adım adım hesap, en son doğru hesaba ödül.
+
+## Sebastian Raschka kim, neden dinlemeli?
+
+Raschka, yapay zekâ alanında on yılı aşkın deneyimi olan bir büyük dil modeli araştırma mühendisi. Daha önce Lightning AI'da kıdemli mühendis olarak çalışmış, University of Wisconsin–Madison'da istatistik profesörü olarak araştırma yapıp ders vermiş. Build a Large Language Model (From Scratch), Machine Learning with PyTorch and Scikit-Learn ve Machine Learning Q and AI kitaplarının yazarı.
+
+Dinlenmesinin nedeni anlattığını kodla göstermesi. Bu kitap için Qwen3 mimarisini saf PyTorch ile yeniden yazmış ve kitabın kodunu açık bir depoda topluyor. Ön sözdeki cümlesi kitabın özeti gibi: "I strongly believe that the best way to understand reasoning models is to build one yourself."
+
+## Bu kitap neden bugün önemli?
+
+Çünkü modeller kısa sürede "cevap veren" araçlardan "önce düşünen" araçlara geçti. Kitabın aktardığı tarihler şöyle: OpenAI 12 Eylül 2024'te yanıt vermeden önce daha fazla düşünmek için tasarlanmış o1 modelini duyurdu. 22 Ocak 2025'te DeepSeek, o1 ile yarışan açık bir model olan DeepSeek-R1'i ve onu nasıl eğittiğini anlatan raporunu yayımladı.
+
+Ama bu geçişin bir bedeli var. Raschka her görev için akıl yürütme modeli kullanmanın gereksiz yere pahalı ve yavaş olduğunu, basit sorularda aşırı düşünmenin hataya bile yol açabildiğini söylüyor. Kitaptaki örneğe göre o1'i yedi popüler kıyaslamada değerlendirmek yaklaşık 1.500 dolar tutuyor. Kuralı tek cümle: "Here, the simple rule applies: use the right tool (or type of LLM) for the task."
+
+## Kimler okumalı, kimler okumamalı?
+
+Kime göre:
+
+- Akıl yürütme modellerinin nasıl çalıştığını özetlerin ötesinde kodla görmek isteyen geliştiriciler ve mühendisler.
+- Makine öğrenimi öğrencileri ve araştırmacılar.
+- Python bilen, kendi dizüstü bilgisayarında deney yapmak isteyen meraklılar.
+
+Kime göre değil:
+
+- Python bilmeyenler. Sağlam Python deneyimi kitabın en önemli ön koşulu.
+- Kodsuz, yalnız fikir düzeyinde bir okuma arayanlar. Kitap baştan sona kod öncelikli.
+- Sıfırdan bir temel model eğitmeyi ya da Transformer'ın içini öğrenmek isteyenler. Raschka bunun için önceki kitabını işaret ediyor.
+
+## Papağana hesabı öğretmenin dört aşaması
+
+Reel'de dört adım saydım: küçük model, hakem, adım adım hesap, ödül. Kitapta bunlar dört aşamaya karşılık geliyor; son aşamada damıtma da var.
+
+| Aşama | Ne demek | Kitaptaki örnek | Bugün atılacak adım |
+| --- | --- | --- | --- |
+| **Temel** (LLM basics) | Pahalı bir ön eğitim yerine küçük, açık ağırlıklı bir modeli (Qwen3 0.6B) yükleyip adım adım metin üretmek. Önbellek ve derlemeyle hızlandırmak. | Raschka bunu bir benzetmeyle anlatıyor: arabaları öğrenmek isteyen işe Ferrari yaparak başlamaz, motoru net görmek için Volkswagen Beetle üzerinde çalışır. | Kitabın deposunu kurup küçük modeli indir, ilk metin üretimini çalıştır. |
+| **Hakem** (Measuring performance) | Cevabın akıcı görünüp görünmediğine değil, gerçekten doğru olup olmadığına bakan bir doğrulayıcı. Sonucu ayıklar, sembolik matematikle denetler. | 500 soruluk MATH-500'de küçük temel model yüzde 15,3 alıyor; resmî akıl yürütme sürümü yüzde 50,8 alıyor ama süre 13,3 dakikadan 185,4 dakikaya çıkıyor. | Değerlendirme betiğini 10 soruluk küçük bir alt kümede çalıştır, başlangıç doğruluğunu not et. |
+| **Eğitmeden düşünme** (Inference-time scaling) | Ağırlıklara dokunmadan daha çok hesap harcamak: adım adım düşündüren istem, birden çok cevap üretip oylama, modelin kendi cevabını düzeltmesi. | Yalnız "Explain step by step." eklemek doğruluğu yaklaşık yüzde 15'ten 40,6'ya çıkarıyor; 10 örnekli oylamayla 52,0 oluyor, ama süre 862,6 dakikaya çıkıyor. | Bir isteminin sonuna "Explain step by step." ekle, aynı soruyu üç kez sorup cevapları karşılaştır. |
+| **Eğitimle düşünme** (RLVR, GRPO, damıtma) | Doğrulayıcıdan gelen doğru/yanlış ödülüyle modeli güncellemek. Ardından büyük bir öğretmen modelin akıl yürütme izlerini küçük öğrenciye aktarmak. | Kitap GRPO'yu bir şef benzetmesiyle anlatıyor: farklı lazanya tarifleri dener, müşterinin puanına göre öğrenir, eski yemek kitabından fazla uzaklaşmaz. Yalnız 50 adımlık eğitim doğruluğu yüzde 15,2'den 47,4'e çıkarıyor. | Kitabın hazır 50 adımlık kontrol noktasını indirip aynı alt kümede dene, farkı ölç. |
+
+## Yarın sabah ne yapmalı?
+
+Kitabın deposunu izleyen beş adımlık sıra:
+
+1. Ortamı kur: uv paket yöneticisini yükle, kitabın deposunu klonla, Jupyter Lab'i aç.
+2. Küçük modeli indir ve cihazına göre (CPU, Apple, NVIDIA) önbellekli metin üretimini çalıştır.
+3. Başlangıç ölçümünü al: değerlendirme betiğini 10 soruda çalıştır, doğruluğu ve süreyi yaz.
+4. Ağırlıkları değiştirmeden iyileştir: adım adım istemi, örnekleme ve üçlü oylamayı dene; doğruluk artışının süre bedelini gör.
+5. Eğitilmiş kontrol noktalarını dene: GRPO ya da damıtma çıktısını aynı sorularda ölç, tarayıcıdaki sohbet arayüzünde konuş.
+
+Kopyalayıp deney defterine yapıştırabileceğin kısa tablo:
+
+```text
+Yöntem                    | Doğruluk | Süre  | Not
+--------------------------|----------|-------|-----------------
+Temel model               |          |       |
++ "Explain step by step." |          |       |
++ 3'lü oylama             |          |       |
+GRPO kontrol noktası      |          |       |
+```
+
+## Kitabın zayıf noktası ne?
+
+En belirgin sınırı alanı. Yöntemler neredeyse tamamen kesin olarak denetlenebilen matematik problemlerinde kalıyor. Kod çalıştırarak ödül veren eğitim güvenli bir izole ortam gerektirdiği için kitabın dışında bırakılmış. Ödül de yalnız son cevaba veriliyor; doğru cevaba yanlış bir yoldan varan akıl yürütme denetlenmiyor.
+
+Bir de ölçek. Deneylerin hepsi 0,6 milyar parametreli küçük modelde yapılmış ve Raschka kaynak kısıtı yüzünden deneyleri birden çok kez tekrarlayıp ortalamasını alamadığını, sonuçların dikkatle yorumlanması gerektiğini açıkça yazıyor. Temel GRPO formülasyonu da 50 adımın ötesinde kararsızlaşıp doğruluğu düşürebiliyor.
+
+Modeli ölçerken sınav sorularını eğitimden ayrı tutmanın neden önemli olduğunu [Hands-On Machine Learning yazısında](/yazilar/hands-on-machine-learning-test-verisi) anlattım.
+
+## Sık sorulan sorular
+
+<SSS sorular={frontmatter.sss} />
