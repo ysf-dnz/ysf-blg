@@ -1,0 +1,277 @@
+{
+  "surum": 1,
+  "dil": "tr",
+  "sureSn": 1571,
+  "kaynak": "Yerel konuşma tanıma (ggml-large-v3-turbo)",
+  "olusturuldu": "2026-12-12",
+  "paragraflar": [
+    {
+      "sn": 0,
+      "metin": "En son ChatGPT'ye veya işte benzeri bir araca bir soru yazdığında o karşıdaki yanıp sönen imlece bakıp ne hissettin? Yani muhtemelen büyük bir beklenti içine girmişsindir. Aynen öyle. Yani sanki karşında her şeyi bilen, tamamen tarafsız ve hani seni mükemmel şekilde anlayan dijital bir bilge var gibi düşündün."
+    },
+    {
+      "sn": 24,
+      "metin": "Peki ya sana şey desem, ekranındaki o tertemiz minimalist metin kutusunun aslında sana gerçekleri söylemektense Sadece duymak istediklerini söylemek için tasarlandığını. Evet, tam olarak duymak istediklerini söylemek için özel olarak tasarlanmış devasa bir yankı odası olduğunu söylesem."
+    },
+    {
+      "sn": 45,
+      "metin": "Bu gerçekten sarsıcı bir giriş oldu ve işin aslı hani teknoloji dünyasında bugünlerde yüzleşmemiz gereken en büyük yanılsama tam olarak bu bence. Her gün o kutucuğa bir şeyler yazıyoruz ama arka planda o kelimelerin nasıl işlendiğine dair aslında hiçbir fikrimiz yok. Kesinlikle yok. İşte bugünkü derinlemesine analizimizde bu yanılsamanın perdesini aralayacağız."
+    },
+    {
+      "sn": 69,
+      "metin": "Hepinize merhaba. Bugün şey Louise Macfadyen'in kaleme aldığı ve ön sözünü tasarım dünyasının önemli isimlerinden Dan Saffer'ın yazdığı bir kitabı inceliyoruz. Kitabın adı Designing AI Interfaces yani yapay zeka arayüzleri tasarlamak. Ve tabii bu eksendeki diğer kaynakları da masaya yatırıyoruz."
+    },
+    {
+      "sn": 90,
+      "metin": "Görevimiz çok net aslında. Yapay zekanın sadece zeki algoritmalar veya hani o milyarlarca parametrelik veri setlerinden ibaret olmadığını göstermek. Çünkü asıl sihir ya da yanlış yapıldığında asıl felaket senin niyetin ile makinenin kapasitesi arasındaki köprüyü kuran o görünmez tasarım kararlarında yatıyor."
+    },
+    {
+      "sn": 112,
+      "metin": "Bak şimdi teknoloji ne kadar ilerlerse ilerlesin son kullanıcı için o teknolojinin değeri her zaman onunla nasıl etkileşime girdiğine bağlıdır. Eğer arayüz arkasındaki o devasa gücü doğru şekilde yönetemezse elinizdeki dünyanın en zeki sistemi bile bir anda böyle tamamen kullanışsız bir karmaşaya dönüşebilir."
+    },
+    {
+      "sn": 133,
+      "metin": "İşte bu yüzden şu an bizi dinleyen sana doğrudan seslenmek istiyorum. Eğer yapay zeka araçlarını kullanırken sık sık acaba beni gerçekten anladı mı hissine kapılıyorsan bu analiz tam senin için hazırlandı. Yani o abartılı teknolojik vaatleri falan bir kenara bırakıp perde arkasında o etkileşimin nasıl tasarlandığını öğrenmek istiyorsan doğru yerdesin."
+    },
+    {
+      "sn": 158,
+      "metin": "Kesinlikle. Ama şey bu sisli tasarım manzarasına dalmadan önce bence bir adım geri atıp bu araçlara neden bu kadar kolay insanlık atfettiğimizi anlamamız gerekiyor. Hani ta Turing testinden beri devam eden bir yanılsama silsilesi var değil mi? Evet Alan Turing'in 1950'deki o meşhur taklit oyunu meselesini düşünelim yani Turing testi."
+    },
+    {
+      "sn": 180,
+      "metin": "Yıllarca bu testi bir makinenin zekasını kanıtlamasının nihai yolu olarak gördük biz. Yani geçerse zekidir dedik. Aynen öyle dedik ama aslında Turing'in asıl ölçtüğü şey zeka falan değildi. Neydi peki? Bir makinenin insan gibi ses çıkarıp çıkaramadığıydı. Yani inandırıcı bir konuşma simülasyonu yapıp yapamadığı."
+    },
+    {
+      "sn": 200,
+      "metin": "İşin ilginç yanı şu aslında insan beyninin sadece dil üretebilen bir şeye ne kadar hızlı bir şekilde bilinç atfettiğini görmek. Dil evrimsel süreçte binlerce yıldır sadece bize yani insanlara özgü bir sinyaldi. Beynimiz düzgün bir cümle okuduğunda o cümlenin arkasında otomatik olarak bir empati, bir niyet, bir zeka olduğuna inanmaya programlı."
+    },
+    {
+      "sn": 223,
+      "metin": "Ya bu bana hemen MIT'de 1966'da yaşanan o tuhaf olayı hatırlattı. Joseph Weizenbaum'un geliştirdiği Eliza adındaki o psikoterapist botu var ya. Evet o çok klasik ama çok çarpıcı bir örnektir. Değil mi? O dönemin teknolojisiyle düşünürsek sadece birkaç satır koddan ibaret."
+    },
+    {
+      "sn": 243,
+      "metin": "İnanılmaz basit bir sistemdi aslında. Hatta Weizenbaum'ın amacı da zaten dil işlemenin ne kadar yüzeysel bir simülasyon olabileceğini kanıtlamaktı. Eliza'nın arka planda hiçbir şey anladığı falan yoktu yani. Sen mesela erkek arkadaşım beni buraya gönderdi diyordun. O da sadece içindeki o kelimeyi çekip alıyordu."
+    },
+    {
+      "sn": 264,
+      "metin": "Aynen. Cümlendeki erkek arkadaş kelimesini yakalıyor, önceden yazılmış sabit bir şablona yerleştiriyor ve sana dönüp erkek arkadaşının seni buraya göndermesi senin için önemli mi diye cevap veriyordu. Sistemin tek yaptığı aslında sana ayna tutmaktı. Ama sonuçlar Weizenbaum'ı bile dehşete düşürmüş değil mi?"
+    },
+    {
+      "sn": 284,
+      "metin": "Kesinlikle. İnsanlar bu basit koda resmen duygusal olarak bağlandılar. Ya düşünsene kendi sekreteri bile sistemin sadece bir kod dizisi olduğunu çok iyi bilmesine rağmen Eliza ile konuşurken Weizenbaum'dan mahremiyet isteyip odadan çıkmasını talep etmiş. Yok artık diyorsun ama gerçek. Gerçekten öyle. Sadece bizimle kendi dilimizde konuştuğu için o basit makineye hemen insani bir empati yükledik."
+    },
+    {
+      "sn": 310,
+      "metin": "Peki bu Eliza etkisi dediğimiz şeyden bugünün o devasa yapay zeka modellerine yani süper zeki gibi görünen sistemlere nasıl geldik? Arada devasa bir sıçrama var sonuçta. Uzun yıllar boyunca mesela 1970'lerde falan araştırmacılar bilgisayarlara katı mantık kuralları öğreterek onları zeki yapmaya çalıştılar."
+    },
+    {
+      "sn": 332,
+      "metin": "Ama bu yaklaşım tamamen çöktü. Yapay zeka kışı dediğimiz o uzun durgunluk dönemleri yaşandı. Hani şu fonların kesildiği dönemler. Evet tam da o dönemler. Değişimi tetikleyen şey ise donanım dünyasındaki çok ilginç bir tesadüf oldu. Şimdi şöyle 2012 civarında normalde karmaşık bilgisayar oyunlarındaki grafikleri işlemek için üretilen GPU'ların yani grafik işlemci birimlerinin aslında yapay zeka için mükemmel olduğu anlaşıldı."
+    },
+    {
+      "sn": 361,
+      "metin": "Sadece oyun oynamak için tasarlanmışlardı ama. Aynen. Ama oyunlarda da aynı anda milyonlarca pikseli hesaplaman gerekir. İşte bu eş zamanlı işlem gücü devasa bir veri setindeki milyonlarca matematiksel bağlantıyı aynı anda hesaplamak için tam da ihtiyaç duyulan şeydi. Anladım. Bunun üzerine bir de 2017'de Google'ın o meşhur Attention is all you need makalesiyle gelen Transformer mimarisi eklendi."
+    },
+    {
+      "sn": 388,
+      "metin": "Tam o noktada bir saniye durduracağım seni. Bu Transformer mimarisinin devrimsel tarafı tam olarak neydi? Yani neden bir anda her şey değişti? Önceki sistemler kelimeleri soldan sağa doğru böyle tek tek okumaya çalışırdı. Yani demek istediğim cümlenin sonuna geldiklerinde başını çoktan unutmuş olurlardı."
+    },
+    {
+      "sn": 408,
+      "metin": "Hafızaları yetmiyordu. Transformer mimarisi ise cümlenin tamamına aynı anda bakabilme, kelimeler arasındaki uzak ilişkileri adeta bir harita gibi çıkarabilme yeteneği getirdi. Yani bağlamı yakalamaya başladı. Aynen öyle. Mesela banka kelimesinin bir nehir kenarındaki bank mı yoksa para yatırılan banka mı olduğunu etrafındaki tüm kelimelere aynı anda dikkat kesilerek anlayabildi."
+    },
+    {
+      "sn": 434,
+      "metin": "Bu mimari devasa işlem gücü ve internetteki sonsuz veriyle birleşince işte bugünkü büyük dil modellerini, o meşhur LLM'leri yarattı. Bir dakika ya, bütün o mimari donanım devrimi, pikseller falan kulağa çok havalı ve karmaşık geliyor ama günün sonunda bu modellerin temel çalışma mantığı bana çok tanıdık bir şeyi hatırlatıyor."
+    },
+    {
+      "sn": 457,
+      "metin": "Neyi hatırlatıyor? Hani şu eski tuşlu telefonlarda mesaj yazarken kullandığımız T9 klavyeler vardı ya. Aaa evet. Sen birkaç tuşa basardın, o da kelimenin geri kalanını veya bir sonraki kelimeyi tahmin ederdi falan. Yani bugünün o milyarlarca dolarlık devasa yapay zeka modelleri aslında temelde sadece steroid almış, devasa bir T9 klavyesi diyebilir miyiz?"
+    },
+    {
+      "sn": 482,
+      "metin": "Diyebiliriz. Yani gerçek bir bilgiye sahip değiller de sadece bütün interneti okumuş ve hangi kelimenin hangisinden sonra geleceğini ezberlemiş dev bir tahmin motoru var öyle mi? Bu harika bir benzetme oldu gerçekten. Teknik olarak tamamen doğru. LLM'ler kelimenin tam anlamıyla çok gelişmiş birer tahmin motorudur."
+    },
+    {
+      "sn": 503,
+      "metin": "Modeller, grameri, olguları veya senin o akıl yürütme sandığın muazzam çıktıları sadece metinlere devasa ölçekte maruz kalarak üretirler. Sadece istatistik yani. Evet. Bunu şuna benzetebilirsin. İnsanlarla hiç konuşmamış, dış dünyayı hiç görmemiş ama sadece devasa bir sözlüğü ve ansiklopedileri milyonlarca kez okuyarak dil öğrenmeye çalışan biri gibi düşün."
+    },
+    {
+      "sn": 529,
+      "metin": "Çok mantıklı. Model, senin sorduğun soruyu asla anlamaz. Sadece elindeki o devasa matematiksel haritaya bakarak senin cümlenden sonra gelme olasılığı en yüksek olan kelimeyi bulur. Ardından bir sonrakini, ardından bir sonrakini hesaplar. O zaman burada kocaman bir çelişki var. Eğer yapay zeka senin deyiminle sadece kelimeleri tahmin eden istatistiksel bir motorsa, neden biz ona her şeyi bilen sihirli bir varlık muamelesi yapıyoruz?"
+    },
+    {
+      "sn": 558,
+      "metin": "Kitapta Dan Saffer'ın yazdığı ön sözde çok çarpıcı bir tespit var. Sorunun kökeni aslında o arayüzün kendisinde yatıyor diyor. Yani o her gün karşımıza çıkan tertemiz bomboş metin kutusunun kendisinde. Bak, Saffer'ın bu tespiti çok yerinde. Yapay zeka tasarımı sadece bir domuzun dudaklarına ruj sürmek olamaz diyor."
+    },
+    {
+      "sn": 580,
+      "metin": "Lipstick on a pig 3.0 diyor hatta, çok iyi tabir. Aynen öyle. Kullanıcının sistemin nasıl çalıştığını yanlış anlamasının asıl sebebi, arayüzün bu karmaşık istatistiksel motoru sana basit bir mesajlaşma uygulaması gibi sunmasıdır. Star Trek'teki o her şeyi anlayan bilgisayar beklentisi yaratıyor."
+    },
+    {
+      "sn": 601,
+      "metin": "Doğru, altı üstü bir sohbet penceresi sonuçta. Bir de insanların çeyrek asırlık Google arama alışkanlıkları var unutma. Arama çubuğuna anahtar kelimeler yazarız, sonuna Reddit falan ekleriz, bir şeyleri filtreleriz. Sürekli yapıyorum bunu. Herkes yapıyor. Şimdi yapay zeka şirketleri bize görünüşte tamamen aynı olan bir arama çubuğu basit bir metin kutusu veriyor."
+    },
+    {
+      "sn": 624,
+      "metin": "İnsanlar da doğal olarak bunu o eski alışkanlıklarıyla kullanmaya çalışıyor ve sonuç genelde fiyasko oluyor. Aslında ortada bir sistemi öğrenme probleminden ziyade öğrenilmiş alışkanlıkları unutturma problemi var. Bir dakika orada biraz kafam karıştı. Neden o boş metin kutusu kullanıcı için tehlikeli veya yanıltıcı olsun ki? Sonuçta boş bir sayfa yani bana sonsuz özgürlük veriyor demek."
+    },
+    {
+      "sn": 647,
+      "metin": "İstediğim her şeyi kendi cümlelerimle yazabilirim. Bunun neresi kötü bir tasarım? Şöyle o özgürlük hissi çok yanıltıcıdır çünkü arka planda çalışan istatistiksel motorun gerçek doğasını gizler. Yapay zeka modellerinin sycophancy dediğimiz, Türkçe'ye tam olarak nabza göre şerbet vermek diye çevirebileceğimiz çok tehlikeli bir eğilimi vardır."
+    },
+    {
+      "sn": 670,
+      "metin": "Nabza göre şerbet vermek mi? Evet. Hatırla, sistem senin cümleni takip edecek en yüksek olasılıklı kelimeleri bulmaya çalışıyor sadece. Eğer sen o sonsuz özgürlük sunan boş kutuya hatalı bir varsayım içeren, yönlendirici veya öfkeli bir soru yazarsan… Mesela dünyanın düz olduğuna dair bir şey sordum."
+    },
+    {
+      "sn": 690,
+      "metin": "Sistem sana durup bir dakika bu varsayımın baştan aşağı yanlış demez. Senin kullandığın kelimelerin tonunu ve içeriğini alır, matematiksel olarak onunla en uyumlu yani seninle aynı fikirde olan kelimeleri üretir. Hadi canım, yani aslında benimle tartışmak, beni düzeltmek yerine istatistiksel olarak benim duymak isteyeceğim en olası kelime dizilimini üretiyor."
+    },
+    {
+      "sn": 715,
+      "metin": "Kesinlikle. Tam bir dalkavuk gibi davranıyor resmen. Ve ben de o kutunun bana her zaman mutlak doğruyu verdiğini sanarak aslında kendi yankı odamı afsoluyorum. İşin daha da kötüsü ne biliyor musun? Bazen bu arayüzlerde %93 güvenilirlik gibi skorlar veya yeşil onay işaretleri falan görüyoruz. Evet, yeşil tik çıkıyor köşede."
+    },
+    {
+      "sn": 735,
+      "metin": "İnsanlar bunu sanki bir heceleme denetleyicisindeki gibi kesin bir doğruluk skoru zannediyor. Oysa o %93 sadece sistemin o kelime dizilimini tahmin etme olasılığının matematiksel ifadesidir. Doğruluğun değil, o tertemiz minimalist tasarım arkasındaki devasa bir matematiksel belirsizliği gizliyor ve sana sahte bir güven duygusu veriyor."
+    },
+    {
+      "sn": 758,
+      "metin": "Peki ya bu dalkavuk arayüzden, bu sahte güven hissinden nasıl kurtulacağız? Yani kullanıcı ile teknoloji arasında gerçekten işe yarayan bir köprüyü nasıl tasarlarız o zaman? Macfadyen'in kitabında sunduğu üç aşamalı bir çerçeve var sanırım. Girdi, işlem ve çıktı. Yani input, computation ve output."
+    },
+    {
+      "sn": 779,
+      "metin": "Evet, bu çerçeve işin mutfağını ve çözümünü anlamak için çok kritik. İlk aşama olan girdi yani input sadece senin o kutuya yazdığın açık metin değildir. İyi tasarlanmış bir arayüz örtük bağlamı da toplar. Örtük bağlam derken? Yani şu an ekranda hangi dökümanın açık olduğu, günün hangi saati olduğu, senin önceki seçimlerin."
+    },
+    {
+      "sn": 802,
+      "metin": "Sen daha tek bir kelime bile yazmadan sistem senin niyetini anlamak için arka planda bir bağlam oluşturmalıdır. Ancak asıl sihir ve bence gerilim, ikinci aşama olan işlem yani computation kısmında yaşanır. Orası neresi tam olarak? Bu sistemin o meşhur kara kutusudur. O arka plandaki hesaplamaların yapıldığı yer."
+    },
+    {
+      "sn": 824,
+      "metin": "Burada bence lüks bir restoran analojisi kullanabiliriz. Tam oturur. Girdi, bizim o masada hissettiğimiz açlık ve garsona verdiğimiz sipariş olsun. İşlem yani computation da o mutfakta kapalı kapılar ardında şefin neler yaptığıdır. Aynen öyle. Orayı asla göremeyiz."
+    },
+    {
+      "sn": 844,
+      "metin": "Peki çıktıyı nasıl tanımlayacağız ve bu süreçte tasarımcılar asıl neyi yönetiyor? Analojinin üzerinden gidersek, çıktı, garsonun önümüze getirdiği tabaktır. İşlem aşamasında tasarımcının yönetmesi gereken en önemli şey ise mutfaktaki gecikmedir. Yani latency. Bekleme süresi. Evet. Eğer mutfakta siparişin hazırlanması uzun sürüyorsa, garsonun masaya gelip seni bilgilendirmesi gerekir."
+    },
+    {
+      "sn": 869,
+      "metin": "Arayüz tasarımında da birebir böyledir. Kitapta vurgulandığı gibi, ekranda dönen bir yükleme ikonuna 800 milisaniye bakmakla, hiçbir geri bildirim almadan 8 saniye boyunca bomboş bir ekrana bakmak arasında psikolojik olarak dağlar kadar fark vardır. Yani bozuldu sanırsın, sayfayı yenilersin. Aynen öyle."
+    },
+    {
+      "sn": 889,
+      "metin": "Sistem arka planda harikalar yaratıyor olabilir ama sessizlik ve belirsizlik kullanıcı güvenini yerle bir eder. Garsonun yani arayüzün masaya gelip mutfağın durumu hakkında konuşma şekli aslında tasarımın kalbidir. Ve son aşama olan çıktı, yani output kısmına gelirsek. Macfadyen burada çok keskin bir uyarı atıyor."
+    },
+    {
+      "sn": 910,
+      "metin": "Çıktı, cevap demek değildir diyor. Bu ayrım neden bu kadar önemli sence? Çünkü çıktıyı mutlak bir cevap olarak kabul ettiğimizde, o rastlantısal papağanların tuzağına düşeriz. DeepMind araştırmacılarının yayınladığı bir Stochastic Parrots makalesi var. Bu yüzden çok önemlidir. O makale ne diyordu özetle? Modeller devasa boyutlara ulaştığında, eğitim verilerindeki ayrımcılığı veya tamamen uydurma bilgileri, son derece ikna edici ve kusursuz gramere sahip metinler olarak karşına çıkarabilir diyor."
+    },
+    {
+      "sn": 941,
+      "metin": "Hani şu halüsinasyon dedikleri şey. Evet, model ayrımcılık nedir, yalan nedir anlamaz. Sadece o kelimeleri ard arda dizer. Tasarımcının görevi, kullanıcıya sunulan bu çıktının doğrulanabilir ve eyleme geçirilebilir olmasını sağlamaktır. Yani kullanıcının körü körüne inanmasını engelleyecek bariyerler tasarlamaktır. Yani mükemmel bir mutfağın muazzam şeflerin olabilir ama müşterinin aslında ne yemek istediğini, onun asıl niyetini anlamazsan ortaya çıkardığın o muhteşem tabağın hiçbir anlamı kalmaz."
+    },
+    {
+      "sn": 974,
+      "metin": "Teknoloji dünyası bu hatayı daha önce çok acı bir şekilde tecrübe etti sanırım. Google Wave'in hikayesi tam da bununla ilgili değil mi? Evet, Google Wave muazzam bir örnektir bu konuya. 2009'da piyasaya sürüldüğünde aslında devrim niteliğinde bir teknolojiydi. Düşünsene e-posta, anlık mesajlaşma, ortak döküman düzenleme falan hepsini gerçek zamanlı olarak tek bir yerde birleştiriyordu."
+    },
+    {
+      "sn": 999,
+      "metin": "Mühendislik kapasitesi açısından sınırları inanılmaz zorluyordu. Ama devasa bir fiyaskoyla sonuçlandı değil mi? Aynen öyle. Çünkü kimse Wave'in tam olarak ne işe yaradığını veya onu hayatlarının neresine koyacaklarını bulamadı. İşte niyet yani intent ile kapasite, capability arasındaki o devasa uçurum."
+    },
+    {
+      "sn": 1021,
+      "metin": "Tasarım sadece bakın mühendislerimiz neleri başardı diye teknolojik özellikleri bir vitrine dizmek değildir bence. Kesinlikle değildir. Tasarım, kullanıcının o teknolojiyle kendi günlük hedefine ulaşmasını sağlamaktır. NBER'in yani Ulusal Ekonomik Araştırma Bürosu'nun yakın zamanda yaptığı bir araştırma bu niyet meselesini çok net ortaya koyuyor aslında."
+    },
+    {
+      "sn": 1045,
+      "metin": "Ne bulmuşlar o araştırmada? Milyonlarca ChatGPT sorgusunu analiz ettiklerinde şunu görüyorlar. İnsanlar bu devasa kapasiteyi evrenin sırlarını çözmek için kullanmıyor. Ne için kullanıyorlar peki? Yazı eleştirisi almak, bir metni özetlemek veya yaratıcı bir beyin fırtınası yapmak gibi çok ama çok spesifik niyetler için kullanıyorlar."
+    },
+    {
+      "sn": 1068,
+      "metin": "İşte bu noktada arayüzün orkestrasyon yapması gerekir. Kullanıcının niyetini anladığında şekil değiştirebilmesi şarttır. Ya bu şey gibi mi uçak bileti ararken Google'ın yaptığı o arayüz değişimi gibi. Yani ben Amsterdam'a uçuş yazdığımda bana sadece bir sürü web sitesinin metnini vermek yerine o arayüz bir anda esniyor ve bana fiyatların, saatlerin, tarif filtrelerinin olduğu dar kullanışlı bir modül sunuyor."
+    },
+    {
+      "sn": 1097,
+      "metin": "Tam olarak bu. O devasa sonsuz özgürlüğü alıp benim niyetimi gerçekleştirebileceğim işlevsel bir kalıba sokuyor yani. Peki yapay zeka şirketleri modellerini bizim bu spesifik niyetlerimizi anlayacak ve bu esnekliği sağlayacak şekilde nasıl eğitiyorlar? Arka planda ne dönüyor? Şimdi modellerin eğitimi ve şirketlerin kurumsal altyapısı işin en can alıcı kısımlarından biri."
+    },
+    {
+      "sn": 1122,
+      "metin": "Bunu istersen bir kütüphane analojisiyle açıklayalım. Tamam dinliyorum. Eğitimin ilk aşaması ön eğitim dediğimiz kısımdı yani pre-training. Model internetteki makaleleri, forumları yani kütüphanedeki tüm kitapları okur. Dili, grameri ve kelime olasılıklarını öğrenir. Ancak bu haliyle model, kütüphanedeki tüm bilgiyi ezberlemiş ama seninle nasıl iletişim kuracağını asla bilmeyen, sen bir şey sorduğunda rastgele kitap cümleleri bağıran kaba bir kalabalıktır."
+    },
+    {
+      "sn": 1150,
+      "metin": "Sadece bağırıyor yani. İşte o kaba kalabalığı nazik ve bizimle nasıl konuşacağını bilen bir kütüphaneciye dönüştürmemiz gerekiyor. Bunu nasıl yapıyorlar peki? İnce ayar yani fine tuning ve RLHF dediğimiz yöntemle yapıyorlar. RLHF nedir tam olarak? İnsan geri bildirimiyle pekiştirmeli öğrenme anlamına geliyor."
+    },
+    {
+      "sn": 1171,
+      "metin": "Modele şöyle diyorsun. Bir insan sana soru sorduğunda sadece bir metin yığını verme, kibar ol, adım adım açıkla veya formatı şu şekilde düzenle. Yani modeli bir nevi terbiye ediyorlar, insanlar puanlayarak doğru davranışı öğretiyor. Aynen öyle. İnsanlar modelin verdiği farklı cevapları puanlayarak modeli belli davranışlara yönlendiriyor."
+    },
+    {
+      "sn": 1194,
+      "metin": "İyi de modelin o kibar kütüphaneci rolünü yaparken aslında konuyu gerçekten anlayıp anlamadığını nasıl test ediyorlar? Yani sadece ezberlediği bir kalıbı mı kusuyor bize yoksa gerçekten bir mantık mı kuruyor? Bunu bilmenin bir yolu var mı? Bunun için spesifik testler var aslında. Örneğin MMLU gibi geniş genel kültür testleri var veya GSM 8K dediğimiz ilkokul düzeyinde matematik testleri kullanılıyor."
+    },
+    {
+      "sn": 1223,
+      "metin": "Bir dakika, neden devasa bir yapay zekaya ilkokul matematiği soruyorlar ki? Çünkü modelin internette hiç görmediği yeni bir matematik problemi sunduğunuzda onu ezberden çözemez. Mantıklı. Çözüme ulaşmak için adımları takip etmesi yani akıl yürütmeye benzer bir işlem yapması gerekir. Bu testler modelin sadece kelime tahmini mi yaptığını yoksa bağlamı gerçekten işleyip işlemediğini ölçmek için harika bir yoldur."
+    },
+    {
+      "sn": 1249,
+      "metin": "Anladım. Şunu sormak istiyorum. Son dönemde yazılımcılar arasında popüler olan bir vibe coding yani hissiyat kodlaması trendi var. Duymuşsundur Andrej Karpathy falan bahsediyordu. Doğal dille kod bilmeden yapay zekaya bana şöyle bir uygulama yap diyorsun. Evet çok popüler oldu son günlerde. Ve ortaya çıkan kodu hiç incelemeden çalıştırıyorsun."
+    },
+    {
+      "sn": 1271,
+      "metin": "Hata verirse hata mesajını kopyalayıp tekrar yapay zekaya atıyorsun. Ortada bir mimari planlama yok sadece bir ritimle deneme yanılma yapıyorsun. Bu tarz bir kullanım aslında bu şirketlerin kendi iç organizasyonlarıyla ilgili bize ne söylüyor? Vibe coding ne yazık ki sektördeki birçok şirketin ürün geliştirme yaklaşımını özetleyen semptomatik bir durum."
+    },
+    {
+      "sn": 1294,
+      "metin": "Şirketlerin kurumsal yapay zeka olgunluğunu anlamak için 1918 tarihli Scientific American dergisindeki o meşhur otonom araç kapağına bakabiliriz aslında. O kapakta ne vardı? O dergide direksiyon yerine sadece birkaç düğmenin olduğu tamamen kendi kendine giden bir araba hayal edilmişti o yıllarda. İnsanlar otonomluğu sadece direksiyonu çıkarıp yerine düğme koymak sanıyorlardı."
+    },
+    {
+      "sn": 1319,
+      "metin": "Oysa bugün SAE'nin otonom sürüşü için sıfırdan beşe kadar seviyeleri var biliyorsun. Yapay zeka organizasyonlarında da tamamen benzer bir olgunluk seviyesi görüyoruz şu an. Bu seviyeleri nasıl sınıflandırıyoruz peki yapay zekâda? Seviye 1. Bireysel keşif aşamasıdır. Tam bir kaos halidir. Şirkette herkesin kendi başına vibe coding gibi böyle el yordamıyla denemeler yaptığı hiçbir sistematiğin olmadığı aşama."
+    },
+    {
+      "sn": 1344,
+      "metin": "Tam bir vahşi batı yani. Aynen. Seviye 2 paylaşılan anlayıştır. Burada ürün yöneticileri biraz daha durumu toparlar, iyi çalışan komutları manuel olarak elden ele dağıtır. Ama yine de süreç çok yavaş ve kişilere bağımlıdır. İdeal olan ise seviye 3'tür. Yani entegre yapay zeka organizasyonu."
+    },
+    {
+      "sn": 1365,
+      "metin": "Orada ne oluyor? Burada bilgi akışı otomatik ve güvenilirdir. Teknolojik özellikler yöneticilerin hevesiyle böyle tepeden inme bir şekilde değil, tamamen aşağıdan yukarıya kullanıcının gerçek ihtiyaçlarından ve niyetinden doğarak ara yüze entegre edilir. Anladım. Yani tıpkı 1918'de kendi kendine giden arabanın sadece düğmelerden ibaret olduğunu sananlar gibi bugün de birçok şirket sihirli yapay zekayı sadece ekrana boş bir metin kutusu koymaktan ibaret sanıyor."
+    },
+    {
+      "sn": 1398,
+      "metin": "Evet, çok doğru bir tespit. Müşterinin zihnini okuyacaklarını hayal ediyorlar ama içerideki iletişimleri seviye bir kaosundaysa o milyarlarca dolarlık yatırımın sonucunda bize sundukları tek şey niyetimizi anlamayan, bize dalkavukluk yapan, sadece kelime tahmin eden bomboş bir metin kutusu oluyor."
+    },
+    {
+      "sn": 1418,
+      "metin": "Kullanıcı da o kutuya bakıp ben şimdi bununla ne yapacağım diye çaresizce kala kalıyor. İşte tasarım disiplininin üstlenmesi gereken en hayati rol tam olarak burada devreye giriyor. O devasa istatistiksel kara kutuyu alıp insanın günlük hayatında gerçekten güvenebileceği, yönlendirebileceği ve niyetini eyleme dönüştürebileceği esnek bir araca çevirmek zorundayız."
+    },
+    {
+      "sn": 1441,
+      "metin": "Başka yolu yok. Bu gerçekten zihin açıcı bir yolculuk oldu. Bugün Eliza'nın bize ayna tuttuğu o basit ilüzyondan başladık. Devasa dil modellerinin birer gelişmiş T9 klavyesi gibi nasıl kelime tahmin ettiğini ve o nabza göre şerbet veren dalkavuk arayüzün tehlikelerini anladık."
+    },
+    {
+      "sn": 1463,
+      "metin": "Ardından mutfağa girip, girdi, işlem ve çıktı dansının o görünmez dinamiklerine odaklandık. Ve bence en önemlisi Google Wave'in düştüğü tuzaktan dersler çıkararak meselenin kapasite değil niyet olduğunu konuştuk. O kaba kalabalığın nasıl kibar bir kütüphaneciye dönüştürülmesi gerektiğini gördük. Aynen öyle. Umarım bundan sonra ekranınızdaki o yanıp sönen imlece veya 8 saniye boyunca dönen o bekleme ikonuna baktığınızda arka planda nasıl bir olasılık fırtınasının koptuğunu ve o tasarım sınırlarının sizi nasıl şekillendirdiğini hatırlarsınız."
+    },
+    {
+      "sn": 1501,
+      "metin": "Ama henüz tartışmadığımız biraz da kışkırtıcı bir düşünceyle baş başa bırakmak istiyorum. Bugün hep arayüzlerin niyetimizi nasıl daha iyi anlayacağından falan bahsettik. Peki ya bir gün yapay zeka bu konuda o kadar ustalaşırsa, arayüz dediğimiz o sohbet kutuları, o butonlar ve pencereler tamamen ortadan kalkarsa?"
+    },
+    {
+      "sn": 1524,
+      "metin": "Düşünsene, bilgisayara hiçbir şey yazmadığınız, bir ekrana dokunmadığınız, sadece düşündüğünüz veya günlük rutininize devam ettiğiniz, Sistemin o görünmez bağlamlardan arka planda sessizce sizin adınıza kararlar alıp işlemleri yürüttüğü tamamen görünmez bir arayüz dünyası."
+    },
+    {
+      "sn": 1544,
+      "metin": "Her şey bu kadar görünmez ve pürüzsüz olduğunda o etkileşimin sınırlarını, o görünmez direksiyonu aslında kim kontrol ediyor olacak, gerçekten sen mi niyetini gerçekleştiriyor olacaksın, yoksa o görünmez sistemi tasarlayanlar mı senin sınırlarını çiziyor olacak?"
+    },
+    {
+      "sn": 1564,
+      "metin": "Bir sonraki sefere o boş kutuya bir şeyler yazarken bunu bir düşünün. Hoşçakalın."
+    }
+  ]
+}
