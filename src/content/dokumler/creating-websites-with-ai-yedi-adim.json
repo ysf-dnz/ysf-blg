@@ -1,0 +1,301 @@
+{
+  "surum": 1,
+  "dil": "tr",
+  "sureSn": 1651,
+  "kaynak": "Yerel konuşma tanıma (ggml-large-v3-turbo)",
+  "olusturuldu": "2026-12-12",
+  "paragraflar": [
+    {
+      "sn": 0,
+      "metin": "Bugünlerde hani yapay zeka ile bir web sitesi kurmak şeyden daha kısa sürüyor bir kahve demlemekten. Kesinlikle. Ara yüzü açıyorsun birkaç kelime yazıp enter tuşuna basıyorsun ve bam karşında fena görünmeyen bir site duruyor. İçi tamamen stok fotoğraflarla dolu ama değil mi? Aynen öyle stok fotoğraflarla dolu ama aslında hiçbir ruha hani hiçbir amaca hizmet etmeyen jenerik bir site. Eskiden bu hız gerçekten bir mucize sayılırdı."
+    },
+    {
+      "sn": 22,
+      "metin": "Tabii 10 yıl önce olsa hepimiz aklımızı kaçırırdık. İşin aslı bugün ise bu durum internetin en büyük bilgi kirliliği kaynağı oldu. Yani asıl mesele dakikalar içinde bir site üretmek değil artık. Ziyaretçilerin gerçekten ne istediğini anlayan, arama motorlarının mantığına oturan ve en önemlisi senin için spesifik hedefleri olan bir dijital varlık yaratabilmek."
+    },
+    {
+      "sn": 42,
+      "metin": "Tam olarak bu yüzden sadece o daha hızlı sonuç almakla daha iyi sonuç almak arasındaki o devasa uçurumu konuşmamız gerekiyor seninle. Çünkü herkesin elinde aynı hızlandırıcı algoritmalar var artık. Yani kimsenin kimseden teknolojik bir üstünlüğü yok. Yok evet. Seni rakiplerinden ayıracak olan şey yapay zekanın hızı değil kesinlikle. Senin kurduğun o mimarinin stratejisidir."
+    },
+    {
+      "sn": 63,
+      "metin": "İşte bu stratejiyi oturtmak için bugünkü derinlemesine analizimizde Jens Jacobsen'in Creating Websites with AI kitabını masaya yatırıyoruz. Amacımız öyle o yedi adımlı klasik sistemleri falan körü körüne ezberlemek değil. Zaten internette her yerde var o listeler. Aynen. Bizim asıl görevimiz sıfırdan canlı yayına giden o yolculuğun arka planındaki mantığı çözmek."
+    },
+    {
+      "sn": 84,
+      "metin": "Yapay zeka ile içerik üretme tekniklerini o mekanikleri ve rahat SEO dediğimiz o yeni nesil kavramı gerçekten anlamak istiyoruz. Çünkü günün sonunda yapay zeka senin yerine düşünen bir sihirbaz falan değil. O sadece senin vizyonunu hayata geçiren bir araç. Ama doğru yönetilmezse her şeyi batırabilecek çok yetenekli bir asistan gibi düşünebilirsin."
+    },
+    {
+      "sn": 105,
+      "metin": "Jacobsen'in stratejisi de tam olarak bu asistanı nasıl yöneteceğimizle başlıyor zaten. O yedi adımlı sistemden bahsediyoruz değil mi? Evet. Kitaptaki o yapı işte hedef kitle, araç seçimi, yapı, tasarım, içerik, test ve tanıtım aşamaları bunu başarıyla uygulayabilmenin tek yolu en başta yani sıfırıncı adımda yapay zekanın psikolojisini anlamaktan geçiyor."
+    },
+    {
+      "sn": 126,
+      "metin": "Bak o sıfırıncı adım meselesi inanılmaz kritik. Yani kod yazmaya veya bir CMS seçmeye falan başlamadan önce neden durup bu algoritmanın nasıl çalıştığını anlamak zorundayız sence? Çünkü neyle dans ettiğini bilmezsen sürekli ayaklarına basarsın. Burada Wharton School'dan Profesör Ethan Mollick'in harika bir tespiti var. Tırtıklı sınır yani jagged frontier diye bir kavramdan bahsediyor."
+    },
+    {
+      "sn": 148,
+      "metin": "Tırtıklı sınır derken? Yani zekası düz ilerlemiyor mu? Aynen öyle bir insanınki gibi düz ve öngörülebilir bir çizgi halinde ilerlemiyor. Şöyle düşün çok karmaşık yani doktora seviyesinde bir veri analizi problemini saniyeler içinde büyük bir zarafetle çözebiliyor. Ki bunu gördüğümüzde hepimiz şok oluyoruz. Kesinlikle. Ama hemen ardından 5 yaşındaki bir çocuğun yapabileceği çok basit bir mantık yürütme görevinde tamamen çuvallıyor."
+    },
+    {
+      "sn": 173,
+      "metin": "Nasıl yani nerede çuvallıyor mesela? İşin aslı şu ki yapay zeka bizim anladığımız anlamda düşünmüyor. Kitapta bunu göstermek için çok çarpıcı bir örnek var. Bir dil modeline gidip banana kelimesinde kaç tane A harfi olduğunu soruyorsun. E 3 tane var çok basit. Bize göre basit. Model sana muazzam bir İngilizce ile harfleri adım adım nasıl analiz ettiğini anlatan inanılmaz özgüvenli koca bir paragraf yazıyor."
+    },
+    {
+      "sn": 197,
+      "metin": "Tam bir profesör gibi. Aynen. Ama cümlenin sonunda bam diye toplamda 2 tane A harfi var deyip tamamen uydurma bir sonuç veriyor. Yok artık. Peki neden? Yani grameri, dili bu kadar kusursuz kuran bir sistem nasıl 3'e kadar sayamıyor? Çünkü bu büyük dil modelleri harfleri veya dünyayı bizim gibi görmez. Onlar kelimeleri token dediğimiz veri parçacıkları olarak algılıyor."
+    },
+    {
+      "sn": 221,
+      "metin": "Ve tek yaptıkları şey bir sonraki kelimenin istatistiksel olarak ne olması gerektiğini tahmin etmek. Anladım. Yani mantık yürüterek bir sayma işlemi falan yapmıyorlar aslında. Yapmıyorlar. Devasa bir veri tabanından en uygun kelime dizilimlerini çekiyorlar sadece. Mesela Midjourney'nin ödüllük harika bir fotoğraf üretip. Elleri yanlış çizmesi. Kesinlikle."
+    },
+    {
+      "sn": 241,
+      "metin": "Masadaki kahve fincanına absürt bir kulp çizmesi veya bir ele altıncı bir parmak eklemesi de tam olarak bu yüzden. Deseni anlıyor sistem ama mantığı anlamıyor. Yani aslında karşımızda dünyanın en hızlı, en çok kitap okumuş ama bağlamdan tamamen kopuk stajeri var. Eğer ona net bir sınır çizmezsek çok yanlış bir yöne doğru gerçekten ışık hızında koşmaya başlıyor."
+    },
+    {
+      "sn": 264,
+      "metin": "Çok doğru bir benzetme. Bu stajeri yönetmenin yolu da ona en başından doğru çerçeveyi vermekten geçiyor. Şunu unutmamak lazım. Yapay zeka doğası gereği her zaman ortalama olanı üretmek üzere optimize edilmiştir. Ne demek ortalama olanı üretmek? İnternetteki milyarlarca verinin ortalamasını alır. Eğer sen ona sıradan dümdüz bir komut verirsen sana internetin en sıkıcı, en jenerik çorbasını sunar."
+    },
+    {
+      "sn": 290,
+      "metin": "İlk başta bahsettiğimiz o ruhsuz siteler gibi. Aynen öyle. Mükemmel olanı, o sıra dışı olanı ortaya çıkaracak olan şey senin vereceğin o spesifik direktiflerdir. O zaman tam burada o direktifleri nasıl vereceğimizi, yani şu prompt mühendisliğin temelini biraz konuşalım. Kitapta MARE prensibi, MARE framework diye bir formülü var. Sanırım bu jenerik çorbadan kurtulmanın anahtarı bu."
+    },
+    {
+      "sn": 312,
+      "metin": "Bunu biraz deşelim seninle. Nedir bu M-A-R-E? MARE aslında komutunu yapılandırman için kullanacağın bir iskelet. M harfi motivasyon veya misyon anlamına geliyor. Yani bu işi neden yapıyoruz, asıl amacımız ne? Tamam, M harfi bizim nedenimiz. Peki A? A harfi aksiyon. Tam olarak hangi görevi yerine getirmesini istiyorsun cihazın?"
+    },
+    {
+      "sn": 336,
+      "metin": "R harfi ise rol. Yapay zekanın tam olarak hangi kimliğe bürünmesi gerekiyor? Yani ona bir karakter veriyoruz. Kesinlikle. Ve son olarak E harfi, o da beklentiler veya ekstralar. Yani çıktı için koyduğun o kesin kurallar, ton, sınırlar falan. Bunu biraz somutlaştıralım dinleyenler için. Mesela ben girip bana bir berber dükkanı için web sitesi metni yaz dediğimde bu bir M-A-R-E komutu olmuyor galiba."
+    },
+    {
+      "sn": 362,
+      "metin": "Bu sadece başarısız bir aksiyon komutu. Aynen öyle. Çok zayıf bir komut bu. Eğer bu jenerik komutu verirsen yapay zeka sana şey yazar. Modern vizyonumuzla saçlarınıza değer katıyoruz falan gibi hiçbir anlam ifade etmeyen tamamen ruhsuz cümleler yazar. Her yerde gördüğümüz o sıkıcı metinler. Tabii. Ama M-A-R-E'yi uygularsan iş tamamen değişir."
+    },
+    {
+      "sn": 383,
+      "metin": "Bak şöyle düşün. M kısmı için diyorsun ki amacımız yoğun çalışan erkeklerin randevu falan almadan hızlıca gelip saç kestirebilecekleri pratik bir dükkan yaratmak. Misyonumuz çok net oldu. Sonra A kısmına geçiyorsun. Bunun için bir ana sayfa metni ve bir iletişim bölümü oluştur. R için de rol veriyorsun. Sen 20 yıllık esnaf kültürüyle yetişmiş ama dijital pazarlamayı da bilen böyle doğrudan ve net konuşan bir ustasın."
+    },
+    {
+      "sn": 410,
+      "metin": "Bu harika. Peki E kısmı? Beklentiler? E kısmında da diyorsun ki metin çok kısa olsun, gereksiz pazarlama jargonu içermesin, sadece fiyat ve hız odaklı son derece dürüst bir ton kullan. Aradaki fark gerçekten inanılmaz. Yani yapay zekaya devasa bir okyanusta öylece nereye yüzeceğini değil, sadece hangi adaya çıkıp tam olarak kiminle konuşacağını söylemiş oluyoruz."
+    },
+    {
+      "sn": 433,
+      "metin": "Kesinlikle öyle. Bu da bizi doğrudan sitenin kimin için yapıldığına yani hedef kitleye getiriyor. Çünkü biz kodları ve metinleri makinelere yazdırıyor olabiliriz ama günün sonunda o sitedeki iletişim formunu dolduracak olanlar makineler değil gerçek insanlar. İşte tam da bu noktada kullanıcı merkezli tasarım devri kapanıyor diyebiliriz. İnsan merkezli tasarım yani human centered design başlıyor."
+    },
+    {
+      "sn": 457,
+      "metin": "İnsanı merkeze almak, sadece tıklayan bir el olarak görmemek yani. Jacob Nielsen'ın kitapta vurguladığı en önemli şey şu, ekrana bakan kişiyi sadece butonlara tıklayan soyut bir kullanıcı veya bir istatistik, bir demografik veri olarak görmemeliyiz. Tabii onların da hayatları var. Evet, onların sabahları işe yetişme telaşları var, kredi kartı bilgilerini girerken yaşadıkları o güvensizlik hisleri var, estetik algıları zaafları var."
+    },
+    {
+      "sn": 482,
+      "metin": "Sen siteyi yaparken bu bağlamı düşünmek zorundasın. Sanırım hedef kitle belirlerken şirketlerin ya da işte site kuranların en çok düştüğü tuzak bu demografik ezberler. Hani bizim kitlemiz 18-25 yaş arası, teknoloji meraklısı genç erkekler falan diyerek işin içinden sıyrılmaya çalışmak. Bu hem çok çağ dışı bir yaklaşım artık hem de resmen bütçeyi çöpe atmak demek."
+    },
+    {
+      "sn": 504,
+      "metin": "Kitapta bununla ilgili Almanya'dan bir örnek var, Haarte Zeiten Hamburg adlı bir berber dükkanının hikayesi. Evet, Lars Usta galiba dükkanın sahibi. Aynen, Lars Usta. O hedef kitlesini demografik klişelerle değil, tamamen insan davranışlarıyla tanımlıyor. Onun müşterileri öyle trend havalı saç kesimleri falan isteyen hipsterlar değil. Kim peki onun kitlesi?"
+    },
+    {
+      "sn": 524,
+      "metin": "Sadece iş çıkışı geçerken uğrayıp ucuz, hızlı ve hiçbir sorun yaşamadan saçını kestirmek isteyen yorgun erkekler. Peki bunun web tasarımına yansıması nasıl oluyor ki? Çünkü normalde böyle bir işletme atıyorum, bir ajansa gitse ona hemen şey derler. Sana harika bir online randevu sistemi kuralım, siteye 3D animasyonlar, videolar ekleyelim. İşte Lars Usta tam da bunu reddediyor baştan."
+    },
+    {
+      "sn": 545,
+      "metin": "Diyor ki, eğer benim müşterim randevu sistemiyle falan uğraşmak istemiyorsa, sadece geçerken uğramak istiyorsa, ben neden siteye o karmaşık altyapıyı kurayım ki? Mantıklı. Sitesinde bilerek ve isteyerek hiçbir online randevu sistemi yok. Karmaşık göz yoran menüler yok. Sadece ne var peki? Sadece dükkanın adresi, net çalışma saatleri, açık bir fiyat listesi ve birkaç tane dürüst sıradan fotoğraf var. O kadar."
+    },
+    {
+      "sn": 570,
+      "metin": "İhtiyaca tam oturan bir israfsızlık durumu var yani. Ve biliyor musun bu yaklaşım sayesinde sitenin kurulum ve tasarım maliyeti geleneksel standartlara göre çok makul bir seviyede tutulmuş. Yaklaşık 2400 euro civarında bir maliyette işi çözmüşler. Çok iyi bir rakam. Yani bazen en iyi tasarım neleri ekleyeceğini değil, aslında neleri dışarıda bırakacağını bilmektir diyebilir miyiz?"
+    },
+    {
+      "sn": 591,
+      "metin": "Kesinlikle diyebiliriz. Tasarım demişken aklımdan çıkmayan bir örnek var kitapta. Linkscars. Eğer amaç sadece kullanıcının psikolojisine oynamaksa, Linkscars bunun en uç, en kaotik örneği herhalde. İngiltere'deki o araç kiralama sitesi değil mi? Evet. Site bilerek felaket derecede çirkin tasarlanmış."
+    },
+    {
+      "sn": 614,
+      "metin": "Gerçekten göz yoran neon renkler var. Her yerden sürekli fırlayan o eski tip 90'lardan kalma hareketli gifler, devasa fontlar. Ama gel gör ki sektörünün en başarılı, dönüşüm oranı en yüksek sitelerinden biri. Neden peki? Bu kadar çirkin bir site nasıl başarılı oluyor? Linkscars gerçekten tam bir dijital fenomen."
+    },
+    {
+      "sn": 635,
+      "metin": "Oradaki mantık şu, rakiplerin o pürüzsüz, aşırı şık ve dolayısıyla sıkıcı tasarımlarından sıyırılarak ziyaretçide bilişsel bir şok yaratmak. Şok etkisi yani. Aynen öyle. İnsanlar o kusursuz, steril, kurumsal sitelere o kadar alıştılar ki internette, hepsi birbirinin aynısı gibi geliyor artık. Gözümüz görmüyor bile. Doğru, logoyu değiştirsem farkı anlamazsın."
+    },
+    {
+      "sn": 657,
+      "metin": "Linkscars ise insan psikolojisindeki o merak ve kaos duygusunu tetikliyor. Bu örnek bize şunu kanıtlıyor aslında. İnsan merkezli tasarım her zaman güzel veya minimalist olmak zorunda değil. Asıl mesele kullanıcının zihninde bir iz bırakmak ve hedefine ulaşmak. Çok haklısın. Peki, burada aklıma eleştirel bir soru takılıyor benim. Madem biz tasarımda insan psikolojisini, o duyguları ve bağlamı bu kadar çok önemsiyoruz ki bence gerçekten öyle olmalı."
+    },
+    {
+      "sn": 682,
+      "metin": "O zaman kitabın bahsettiği diğer bir kavrama geçelim. Sentetik kullanıcılar mı? Evet. ChatGPT gibi araçlarla sentetik kullanıcılar yaratma fikri var ya, yapay zeka tarafından simüle edilen test kişileri hani. Eğer yapay zeka bu kadar iyiyse, rol yapmada biz neden hala gerçek insanlara siteyi test ettirmek için para ve zaman harcıyoruz?"
+    },
+    {
+      "sn": 704,
+      "metin": "Çok mantıklı bir soru. Yani ben ChatGPT'ye bana 40 yaşında işte teknolojiyle arası kötü, stresli bir anne gibi davran deyip sitemin o ilk prototipini ona yorumlatamaz mıyım? Bu baştan beri konuştuğumuz empati kavramıyla çelişmez mi? Bak bu gerçekten çok harika bir yakalama. Çünkü bu endüstrinin şu anki en büyük kör noktalarından en büyük tuzaklarından biri."
+    },
+    {
+      "sn": 725,
+      "metin": "Öyle mi diyorsun? Kesinlikle. Sentetik kullanıcılar az önce en başta bahsettiğimiz o algoritmik ortalama tuzağının ta kendisidir aslında. Nasıl yani? Biraz açar mısın? Sen yapay zekaya bana stresli bir anne profili çiz dersen o sana gerçek bir anneyi getirmez. İnternetteki blog yazılarından, işte televizyon dizilerinden, eski pazarlama verilerinden derlediği en klişe, en ortalama anne prototipini sunar."
+    },
+    {
+      "sn": 748,
+      "metin": "Anladım. Yani aslında ben karşıma gerçek bir insanı değil, internetin oluşturduğu o stresli anne karikatürünü almış oluyorum testi yaparken. Kesinlikle öyle. Sentetik kullanıcılar başlangıç aşamasında faydalı mudur? Evet. Sitedeki o en temel mantık hatalarını bulmak, beyin fırtınası yapmak falan için inanılmaz faydalı bir filtredir."
+    },
+    {
+      "sn": 768,
+      "metin": "İlk aşama için tamam o zaman. Ama onlar asla bir empati filtresi değildir. Gerçek bir insanın cep telefonundan senin sitene girdiği o an var ya. O kaotik anlar. Evet. Otobüste sarsılırken o küçücük butonu bulamaması, formu doldururken orada okuduğu tek bir kelime yüzünden aniden kredi kartını vermekten vazgeçmesi veya beklenmediği küçük bir tasarım detayı karşısında yüzünde beliren o hafif tebessüm."
+    },
+    {
+      "sn": 791,
+      "metin": "Yapay zeka bunu yapamaz tabii. Yapay zeka bu kaotik ve o derinden insani yanları asla simüle edemez. Bu yüzden o prototipi eninde sonunda mutlaka gerçek insanların önüne koymak zorundasın. Yani sentetik kullanıcılar bizim için yolu aydınlatıyor ama o yolda beraber yürüdüğün kişinin gerçekten nabzını tutmak için göz teması kurmak şart diyorsun."
+    },
+    {
+      "sn": 811,
+      "metin": "Kesinlikle çok güzel özetledin. Peki hedef kitleyi anladık. Sırada onlara ne söyleyeceğimiz yani yapı ve o içerik üretim aşaması var. Yedi adımlı sistemde. Yapay zeka ile içerik üretirken o tırtıklı sınırdan uçuruma düşmemek için ne yapıyoruz? İçerik stratejisinde yapay zekayı bence en verimli kullanmanın yollarından biri scamper metodudur."
+    },
+    {
+      "sn": 832,
+      "metin": "Scamper. Evet. Nedir o? Beyin fırtınası aşamasında hani tıkanırsın ya işte orada hayat kurtarır. İngilizce kelimelerin baş harfleri. S. Substitute yani yerine koy. C. Combine birleştir. Tamam. A. Adapt uyarla. M. Modify değiştir. P. Put to another use yani başka bir amaca yönelik kullan."
+    },
+    {
+      "sn": 853,
+      "metin": "Geriye E ve R kaldı. E. Eliminate yok et. Ve R. Reverse tersine çevir. Biraz teorik kaldı sanki. Bana bunu somut bir örnekle anlatsana. Mesela benim bir e-ticaret sitem var ve oradaki o klasik, sıkıcı, sıkça sorulan sorular sayfasını ben bu scamper ve yapay zeka ile nasıl dönüştürebilirim? Tamam. Diyelim ki Claude'a veya ChatGPT'ye sitenin içeriğini verdin."
+    },
+    {
+      "sn": 875,
+      "metin": "Ona diyorsun ki bu SSS sayfasını scamper metodundaki combine yani birleştir ve eliminate yani yok et prensiplerine göre benim için yeniden kurgula. Tam bir MARE komutu verdik aslında. Aynen. Yapay zeka sana dönüp şöyle harika bir öneride bulunabilir. Kullanıcılar kargo ücretini öğrenmek için tam ödeme yapacakken sepeti terk edip o SSS sayfasına gidiyorlar."
+    },
+    {
+      "sn": 896,
+      "metin": "SSS sayfasını tamamen yok et yani eliminate ve o soruların cevaplarını doğrudan ödeme adımındaki o sepetin içine entegre et yani combine. İnanılmaz mantıklı. Böylece kullanıcının o ödeme sayfasından ayrılmasını yani satışı kaybetmeyi engellemiş oluyorum. Kesinlikle. Sürtünmeyi sıfıra indiriyorsun. Peki içeriği oluştururken hangi yapay zeka aracını kullandığımız da fark ediyor mu sence?"
+    },
+    {
+      "sn": 919,
+      "metin": "Çünkü işin içinde uzun metinler var, görseller var, kodlar var. Araçların karakterleri cidden birbirinden çok farklı. Mesela yaratıcı, doğal hissettiren ve o bağlamı uzun süre koparmayan metinlerde Claude modeli şu an gerçekten mimari bir deha gibi çalışıyor. Görsellerde zaten Midjourney herhalde. Evet Midjourney'nin o sanatsal kapasitesi tartışılmaz."
+    },
+    {
+      "sn": 941,
+      "metin": "Ancak metni kime yazdırırsan yazdır araca mutlaka gazetecilikteki o meşhur ters piramit kuralını öğretmen şart. Ters piramit kuralı yani en vurucu, en önemli bilginin piramidin en tepesinde yani daha ilk satırda olması kuralı değil mi? Ta kendisi. Senin şirketinin tarihçesi, o derin vizyonu veya arka plan detayları falan siteye ilk giren ziyaretçinin zerre kadar umrunda değil."
+    },
+    {
+      "sn": 965,
+      "metin": "Maalesef hepimiz onu okuyacaklar sanıyoruz. Sayfaya girdiği ilk o 3 saniyede kullanıcının aklında tek bir soru var. Benim sorunumu çözecek şey burada var mı yok mu? Senin bu cevabı en tepeye koyup detayları aşağıya doğru daraltarak inmen gerekiyor. Peki tam burada durup şu klasik SEO paradoksuna girelim seninle. Eyvah en zor konu. Eğer biz bu metinleri az önce dediğin gibi tamamen ziyaretçi psikolojisine yani insanlara göre yazarsak, Google'ın o meşhur algoritmaları bizi nasıl bulacak?"
+    },
+    {
+      "sn": 993,
+      "metin": "Mesela ben ayakkabı satıyorsam o sayfaya 50 kere zorla, ucuz ayakkabı al yazmadan o algoritmalara nasıl yaranacağım? O eski anahtar kelime doldurma devri çoktan temelli kapandı. Jacobsen kitapta burada çok güzel bir kavram kullanıyor. Rahat SEO yani relaxed SEO dediği bir zihniyet değişiminden bahsediyor. Rahat SEO. İsim çok iyiymiş."
+    },
+    {
+      "sn": 1015,
+      "metin": "Arama motorları artık o kadar akıllandı ve gelişti ki sayfadaki kelimeleri tek tek saymıyorlar. Onlar arama niyetini yani search intenti ve o semantik bağlamı okuyorlar. Niyeti nasıl okuyorlar ki? İnsanlar sitenize bir problemi çözmek için mi geldi? Bir karar vermek için mi geldiler? Yoksa sadece genel bir bilgi almak için mi? Sistem bunu anlıyor."
+    },
+    {
+      "sn": 1035,
+      "metin": "Yani Google artık bizim için bir kelime sayıcısı değil, bildiğin bir niyet okuyucusu oldu. Kesinlikle öyle. Ve dahası Google'ın algoritmalarında şu an EEAT prensibi var. Artık her şeyin merkezinde bu yatıyor. EEAT ne demek bu harflar? Deneyim yani experience, uzmanlık yani expertise, otoriterlik yani authoritiveness ve güvenilirlik yani trustworthiness."
+    },
+    {
+      "sn": 1062,
+      "metin": "Anladım. O zaman yapay zekaya sadece bana koşu ayakkabıları hakkında SEO uyumlu standart bir makale yaz diyemeyiz artık. Diyemezsin dersen algoritma bunun yapay zeka çorbası olduğunu anlar ve seni gerilere atar. Peki nasıl bir komut vermeliyim ki bu EEAT kriterlerini yani o uzmanlık ve güvenilirliği karşılasın? Yine o MARE komutunu hatırlayalım."
+    },
+    {
+      "sn": 1084,
+      "metin": "Şöyle bir komut verebilirsin. Sen 10 yıldır düz taban koşucularla çalışan uzman bir ortopedisin. Sadece kendi klinik tecrübelerinden yola çıkarak düz taban koşucuların ayakkabı seçerken yaptığı en büyük 3 ölümcül hatayı yaz. Detaya bak. Bitmedi. Bunu yazarken gerçek metrikler kullan ve öyle sıkıcı akademik bir dille değil karşında bir hastayla konuşur gibi güven verici bir ton kullan."
+    },
+    {
+      "sn": 1108,
+      "metin": "Gerçekten müthiş. Google'ın algoritması sayfayı taradığında yazarın gerçekten derin bir deneyime sahip olduğunu o spesifik problem çözme yaklaşımından anlıyor o zaman. Aynen öyle. Farkı yaratan o derinlik oluyor. Rahat SEO diyoruz, niyete odaklanıyoruz falan ama teknik kısımları da tamamen boşlamıyoruzdur herhalde. O teknik ev ödevi dediğimiz şeyler, etiketler falan hala geçerli mi?"
+    },
+    {
+      "sn": 1129,
+      "metin": "Elbette geçerli. Altyapı olmazsa olmaz. Arama motorlarının sitenin o mimarisini düzgün anlayabilmesi için teknik SEO hala şarttır. Mesela neler var bunun içinde? Sitenin haritasını çıkaran o sitemap.xml dosyası var ya o sonra h1 ve h2 başlıklarının doğru hiyerarşisi, görsellerin arkasına eklenen ve ne olduğunu anlatan o alt metinler yani alt textler."
+    },
+    {
+      "sn": 1151,
+      "metin": "Ki bunları manuel yapmak inanılmaz sıkıcı bir iş. İşte yapay zeka asıl burada devleşiyor. Angarya işleri ona vereceksin. Bana bu sayfa için kusursuz bir şema markup kodu yaz. Veya bu 20 tane görsel için SEO uyumlu açıklayıcı alt metinler oluştur dediğinde. Dam diye hallediyor mu? O senin saatlerini alacak angarya işi saniyeler içinde hatasız hallediyor."
+    },
+    {
+      "sn": 1173,
+      "metin": "Harika. O zaman hedeflerimiz belli. Kitlemizi anladık. İçeriğimiz Scamper'la zenginleşti ve rahat SEO planımız da hazır. 7 adımın sonlarına geliyoruz. Geldik vizyonu kodlara döküp canlı yayına geçmeye. Burada da hani HTML, CSS ve JavaScript'i de yapay zekaya yazdırırız biter deyip geçmek istemiyorum. Geliştirme aşamasında yapay zeka ile nerede takılıyoruz?"
+    },
+    {
+      "sn": 1196,
+      "metin": "Kodlama aşamasına girdiğinde o konuştuğumuz tırtıklı sınırı çok net görürsün. Yüzüne çarpar. Web sitelerinin temelde 3 katmanı vardır biliyorsun. HTML iskelettir. İşte başlık burada duracak. Resim şurada olacak der. CSS sitenin makyajı, kıyafetidir. Renkler, fontlar, boşluklar falan. JavaScript ise sitenin kaslarıdır. Kasları derken hareketleri mi sağlıyor?"
+    },
+    {
+      "sn": 1217,
+      "metin": "Evet. Bir butona bastığında açılan o dinamik menünün veya sepete ürün eklemenin arkasındaki mantığı kurar. Peki yapay zeka bunlardan hangisinde iyi, hangisinde feci çuvallıyor? Yapay zeka CSS ve HTML'de inanılmaz iyidir. Neden biliyor musun? Çünkü CSS tamamen görsel kalıplar ve örüntülerle yani pattern'larla ilgilidir. Ezberden yapabiliyor yani. Model o milyarlarca modern tasarım kalıbını zaten ezberlemiştir."
+    },
+    {
+      "sn": 1240,
+      "metin": "Sana saniyeler içinde kusursuz görünen harika bir arayüz kodu verir. Ama iş o JavaScript ile karmaşık bir mantık zinciri kurmaya gelince işte orada işler sarpa sarar. Neden ki? Sonuçta JavaScript de bir kod dili değil mi? Onu da ezberlememiş mi? Evet ama JavaScript'te durum yönetimi yani state management vardır. O da nedir? Mesela kullanıcı sepete bir şey eklediğinde o verinin sitedeki 3 farklı sayfada eş zamanlı ve doğru şekilde güncellenmesi gerekir."
+    },
+    {
+      "sn": 1266,
+      "metin": "Büyük dil modelleri kodu kafasında derleyip bizim gibi baştan sona çalıştırmaz. Sadece bir sonraki doğru kelimeyi tahmin ederler. Yani cümlenin başını unutup sonuna doğru saçmalayabiliyorlar. Kesinlikle. Uzun ve karmaşık bir JavaScript kodu yazdırırken model bir süre sonra kendi yazdığı o mantığın bağlamını unutur ve sistem çöker. Buna hallucination yani halüsinasyon diyoruz."
+    },
+    {
+      "sn": 1288,
+      "metin": "Bu yüzden yapay zekadan devasa bir uygulamayı böyle tek seferde bana yaz diye isteyemezsin. Adım adım gideceğiz o zaman. Modül modül ilerlemelisin her zaman. Ya da kodla hiç uğraşmayıp WordPress veya Squarespace gibi içerik yönetim sistemleri kullanacağız. O da çok geçerli bir yol. Kitap zaten bu hazır platformlarda yapay zekayı nasıl kullanacağımızı da detaylıca anlatıyor."
+    },
+    {
+      "sn": 1309,
+      "metin": "Tema seçerken, sayfa bloklarını oluştururken o teknik sürtünmeleri yapay zeka ile gerçekten sıfıra indirebiliyoruz. Tabii. İçerik doldurma da falan çok hızlı. Diyelim ki iskelet kuruldu, kodlar çalışıyor, tasarımımız da harika oldu. İşte o yayınla butonuna basmadan hemen önceki o derin nefes anındayız test aşaması."
+    },
+    {
+      "sn": 1329,
+      "metin": "Çok hayati bir adım. Tasarımının sen ne kadar harika olduğunu düşünürsen düşün, kullanıcı testlerinden geçmeyen her site sadece bir varsayımdır. Doğru. Kitap çok pratik iki test öneriyor burada, lansman öncesi. İlki ilk tıklama testi. First click test deniyor. Nasıl yapıyoruz bunu? Ziyaretçiye sayfayı gösteriyorsun ve sadece tek bir şey soruyorsun. Fiyat listesini bulmak için sence ilk nereye tıklaman gerek?"
+    },
+    {
+      "sn": 1353,
+      "metin": "Çok net bir soru. Eğer senin o devasa tasarladığın şık butona değil de gidip refleks olarak sayfanın en altındaki küçük alakasız bir linke tıklıyorsa tasarımı başarısız demektir. Yani mantığı yanlış kurmuşsun. Peki ikincisi ne? Benim mutlak favorim olan 5 saniye testi. Sayfayı bir insana sadece 5 saniye gösteriyorsun. Sonra ekranı tak diye kapatıyorsun. Ve soruyorsun. Bu şirket ne satıyor? Sayfaya baktığında hangi duyguyu hissettin?"
+    },
+    {
+      "sn": 1380,
+      "metin": "Bir saniye bekle. Sadece 5 saniye gösterip kapatıyor musun? Evet. E bu bildiğin web siteleri için Tinder ya. Ekranda sayfayı görüyorsun ve sadece 5 saniye içinde sağa veya sola kaydırma kararı veriyorsun. İnanılmaz doğru bir teşhis oldu bu. Gerçekten tam da bu yüzden yapıyoruz bu testi. İnsan beyni internette gezinirken tam olarak o bir flört uygulamasındaki o acımasız, o hızlı bilişsel yargılamayı kullanır."
+    },
+    {
+      "sn": 1403,
+      "metin": "Çok acımasız gerçekten. 5 saniye içinde şuna karar verir ziyaretçi. Bu site profesyonel mi? Benim sorunumu gerçekten çözebilir mi? Burada kalmalı mıyım? Eğer o 5 saniyenin sonunda ziyaretçi senin ne iş yaptığını anlayamadıysa anında başka bir sekmeye yani başka bir rakibe kaydırır. Ve orada kaybettiğin birini bir daha asla geri getiremezsin."
+    },
+    {
+      "sn": 1424,
+      "metin": "Asla. Çok acımasız ama çok gerçekçi bir durum. Peki, lansmanı da yaptık. Testleri başarıyla geçtik. Ziyaretçileri sitemize çekmek için o tanıtım ve pazarlama kısmında yapay zeka son olarak nerede devreye giriyor? Pazarlamada artık içerik üretimi inanılmaz hızlandı. Kitap bu noktada heycen gibi yapay zeka video avatarlarından bahsediyor."
+    },
+    {
+      "sn": 1445,
+      "metin": "Şu kendi kopyamızı yaptığımız sistemler mi? Evet. Kendi videonu bir kez sisteme yüklüyorsun. Sesini, mimiklerini kullanıyorsun. Artık sitene yazdığın her yeni blog yazısını veya yeni bir duyuruyu kameranın karşısına bile geçmeden sunabiliyorsun. Tamamen senin sesin ve kendi görüntünle konuşan çok gerçekçi bir dijital kopyan oluşuyor. İnanılmaz bir zaman tasarrufu."
+    },
+    {
+      "sn": 1465,
+      "metin": "Maliyet neredeyse sıfır, hız ise inanılmaz seviyelerde. O zaman bu yedi adımlı detaylı yolculuğumuzun hepimiz için ne anlama geldiğini toparlayalım yavaş yavaş. Bugün gerçekten gördük ki yapay zeka elinde sallayacağın sihirli bir değnek değil. Kesinlikle değil. Eğer sen MARE prensibiyle ona doğru vizyonu en baştan çizmezsen, o da sana sadece çöp üretir."
+    },
+    {
+      "sn": 1487,
+      "metin": "Başarılı bir web sitesi sadece böyle iyi kodlanmış bir sistemden ibaret değildir. Çok doğru. İnsan merkezli tasarımı anlayan, ziyaretçinin o acımasız 5 saniyelik flört testini geçen ve E-E-A-T uyumlu, rahat SEO stratejisiyle algoritmaların güvenini de kazanan, yaşayan, organik bir yapıdır web sitesi."
+    },
+    {
+      "sn": 1507,
+      "metin": "Harika bir özet oldu. Fakat tüm bunları yaparken kitapta satır aralarında geçen ve bence geleceğin dijital dünyasını kökünden sarsacak bir fikri cebimize koyup öyle bitirmemiz lazım bence. Neymiş o? Üzerinde çok düşünülmesi gereken, çok kışkırtıcı bir paradoks bu. Merak ettim. Nedir o paradoks? Şimdi düşünün. Büyük dil modelleri, işte ChatGPT, Claude, Perplexity gibi asistanlar giderek bizim ana tarayıcılarımız haline geliyor değil mi?"
+    },
+    {
+      "sn": 1533,
+      "metin": "Evet, hepimiz Google yerine onlara soruyoruz artık çoğu şeyi. İnsanlar artık bir şey ararken Google'da arama yapıp sekme sekme web sitelerinde falan gezmiyorlar. Doğrudan bu yapay zekaya soruyorlar. Ve yapay zeka arka planda o web sitelerini okuyup bilgiyi kullanıcıya kendi özetliyor. Yani siteye girmeden cevabı alıyorlar. Aynen. Yakın gelecekte belki de senin o renklerine saatler harcadığın, insan merkezde olsun diye uğraştığın o güzel siteyi hiçbir insan ziyaret etmeyecek."
+    },
+    {
+      "sn": 1559,
+      "metin": "Bir dakika, bir dakika. Sen diyorsun ki siteleri artık insanlar hiç okumayacak. Bizim sitelerimizi sadece diğer yapay zeka ajanları okuyacak. Onlar tarayacak, bilgiyi çekecek ve kendi insan kullanıcılarına o saf bilgiyi sunacaklar. Yok artık. O zaman? E o zaman asıl soru şu. Eğer senin siteni bir insandan çok bir algoritma okuyup analiz edecekse, sitenize eklediğiniz o ince insanlık dokunuşunu, o bahsettiğimiz empatiyi, Lars Usta'nın berber dükkanındaki o dürüstlüğü korumak sana ne kazandıracak?"
+    },
+    {
+      "sn": 1591,
+      "metin": "Gerçekten beyin yakan bir soru. İnsanların web sitelerine girmediği, makinelerin bizim adımıza internette surf yaptığı bir dünyada bir marka olarak müşterinle o bağı nasıl kuracaksın? Müthiş, zihin açıcı bir nokta. Başlarken şey demiştik, yapay zeka ile jenerik bir site kurmak artık sıradanlaştı. Asıl mesele hedefi olan bir site kurmak. Şimdi ise hedefin kim olduğu tamamen değişiyor gibi."
+    },
+    {
+      "sn": 1612,
+      "metin": "Kesinlikle değişiyor. Yani makinenin analiz edebileceği kadar yapısal ama insanın, hani eğer o özetin ötesine geçip de sana bir şekilde ulaşırsa, seveceği kadar da organik bir şey inşa etmek zorundayız artık. İşimiz eskisinden daha bile zor diyebiliriz. Kesinlikle öyle. İşte sana üzerinde uzun uzun düşüneceğin yepyeni bir problem. Kendi dijital varlığını kurarken o 5 saniyelik flört testini sadece sabırsız insanlara karşı değil, arka planda saniyede milyonlarca siteyi tarayan o görünmez yapay zeka ajanlarına karşı da verdiğini lütfen unutma."
+    },
+    {
+      "sn": 1642,
+      "metin": "Şimdilik bugünkü analizimizin sonuna geldik. O asistanı yanına al, MARE komutlarını hazırla ve inşa etmeye başla. Görüşmek üzere. Görüşmek üzere."
+    }
+  ]
+}
