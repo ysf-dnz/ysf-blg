@@ -1,0 +1,192 @@
+---
+title: "Agent Skills: Ajanınıza her şeyi baştan yüklemeyin"
+description: "Lucas B. Nicolosi Soares'in Agent Skills kitabı uzmanlığı ajanın belleğine yapıştırmıyor, klasöre paketliyor. Tek sayfalık cheatsheet ve podcast burada."
+pubDate: 2026-12-12
+category: "ai"
+tags: ["kitap", "yapay-zeka", "ai-ajanlari", "claude-code"]
+lang: "tr"
+liste: false
+kod: "BECERİ"
+kitap:
+  ad: "Agent Skills"
+  yazar: "Lucas B. Nicolosi Soares"
+  yayinevi: "O'Reilly Media"
+  yil: 2027
+  resmiSayfa: "https://learning.oreilly.com/library/view/skills-for-ai/0642572327590/"
+  kapak: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-skills-for-ai-agents-kitap.jpg"
+  sinif: 1
+teslimat:
+  baslik: "Agent Skills Cheatsheet"
+  gorsel: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-skills-for-ai-agents-teslimat.png"
+podcast:
+  url: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-skills-for-ai-agents-podcast.mp3"
+  sureSn: 1245
+  bolumler:
+    - sn: 0
+      baslik: "Yetenekli şef, basit omlet ve ansiklopedi"
+    - sn: 148
+      baslik: "SKILL.md: becerinin anayasası ve büyük harf"
+    - sn: 227
+      baslik: "YAML: becerinin adı ve ne zaman tetikleneceği"
+    - sn: 415
+      baslik: "Bağlam penceresi ve 50 bin token'lık yük"
+    - sn: 538
+      baslik: "Aşamalı açıklama: üç seviye"
+    - sn: 625
+      baslik: "Üç klasör: Scripts, References, Assets"
+    - sn: 882
+      baslik: "Bağlam çürümesi ve Chroma Research raporu"
+    - sn: 1114
+      baslik: "Kendi hayatımızdaki bağlam çürümesi"
+slaytlar:
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-skills-for-ai-agents-slayt-01.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-skills-for-ai-agents-slayt-02.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-skills-for-ai-agents-slayt-03.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-skills-for-ai-agents-slayt-04.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-skills-for-ai-agents-slayt-06.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-skills-for-ai-agents-slayt-07.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-skills-for-ai-agents-slayt-08.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-skills-for-ai-agents-slayt-09.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-skills-for-ai-agents-slayt-10.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-skills-for-ai-agents-slayt-11.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-skills-for-ai-agents-slayt-12.webp"
+sss:
+  - soru: "Neden yalnız iyi bir istem yazmak ajanın işi bitirmesine yetmiyor?"
+    cevap: "İstem, modeli işi akıcı biçimde tarif eden ama dünyaya dokunamayan bir beyin olarak bırakır. Dosya yazacak, veritabanı sorgulayacak araçlar ve bu araçları bir hedefe kadar döngüde çalıştıran ajan yapısı olmadan model eyleme geçemez."
+  - soru: "Becerileri ajanın sistem istemine doğrudan yapıştırsam ne olur?"
+    cevap: "Tek beceride çalışır. Beceri sayısı arttıkça konuşma başlamadan binlerce alakasız token belleği doldurur; bu talimatlar ajanın çalışma alanını daraltır ve dikkatini dağıtır."
+  - soru: "SKILL.md adı neden büyük harfle yazılıyor?"
+    cevap: "Ajan araçları bu dosyayı dosya sisteminde sabit bir kuralla arayıp okur. Küçük ya da karışık harfle yazılan dosya standart biçimde tanınmayabilir."
+  - soru: "Bir işi araç olarak mı, betik olarak mı kurmalıyım?"
+    cevap: "Takvim ya da harici bir veritabanı gibi dış dünyayla konuşan yapı araç olur ve sistem isteminde yer kaplar. Ajanın elindeki veriyi biçimlendiren ya da doğrulayan, her seferinde aynı çalışan iş betik olur ve scripts klasörüne konur."
+  - soru: "Bağlam çürümesi tam olarak nedir?"
+    cevap: "Bağlam penceresi dolmasa bile içeri giren token arttıkça modelin muhakemesinin ölçülebilir biçimde bozulmasıdır. Chroma Research'ün 2025 araştırması, ilgisiz bilgi doğru bilginin etrafını sardığında modellerin kısa metinde kolayca çözdüğü soruları bile yanlış yanıtladığını gösterdi."
+  - soru: "references klasörü ile assets klasörü arasındaki fark ne?"
+    cevap: "Referans dosyaları iş başlamadan önce okunur ve ajanın üslubunu, kararlarını biçimlendirir. Varlık dosyaları ise okunmaz; logo ya da şablon gibi hazır parçalar olarak çıktının içine doğrudan yerleştirilir."
+kaynaklar:
+  - baslik: "Agent Skills (O'Reilly, erken erişim adıyla Skills for AI Agents)"
+    url: "https://learning.oreilly.com/library/view/skills-for-ai/0642572327590/"
+    tur: "kitap"
+  - baslik: "Agent Skills, EAN 9798341673991 (Browns Books dağıtımcı kaydı)"
+    url: "https://www.brownsbfs.co.uk/Product/Soares-Lucas/Agent-Skills/9798341673991"
+    tur: "kitap"
+  - baslik: "Context Rot: How Increasing Input Tokens Impacts LLM Performance (Chroma Research, 2025)"
+    url: "https://research.trychroma.com/context-rot"
+    tur: "makale"
+---
+
+Reel'in altına **BECERİ** yazıp geldiysen, söz verdiğim tek sayfalık Agent Skills Cheatsheet hemen aşağıda. Podcast sayfanın en üstündeki sesli özet kartında: kitabı yaklaşık yirmi dakikada dinleyebilirsin.
+
+<Callout type="ipucu" baslik="Kısa cevap">
+Lucas B. Nicolosi Soares'e göre ajanların sorunu zekâ eksikliği değil, uzmanlığı taşıyacak düzenin eksikliği. Her talimatı ajanın belleğine baştan yapıştırmak yerine uzmanlığı bir klasöre koyuyor ve ajana yalnız gerektiği anda açtırıyor. Kitap, kendi iş yapma biçimini bir ajana devretmek isteyen herkese yazılmış.
+</Callout>
+
+<Teslimat {...frontmatter.teslimat} />
+
+Cheatsheet'te olanlar, metin olarak:
+
+- Etiket (YAML frontmatter): `name` ve `description` yaz, hangi istekte açılacağını söyle. Her zaman bellekte duran tek kısım budur.
+- Talimat (`SKILL.md`): sıra, girdi, kalite kuralı ve göndermeden önceki kontrol adımı.
+- Betik (`scripts/`): her seferinde aynı çalışan iş. Kod belleğe girmez, çıktısı girer.
+- Kaynakça (`references/`): üslup rehberi ve istisnalar. Yalnız gerektiğinde okunur.
+- Varlıklar (`assets/`): logo, şablon, yazı tipi. Çıktıya olduğu gibi girer, ajan yeniden çizmez.
+
+## Agent Skills ne anlatıyor?
+
+Kitabın iddiası şu: yapay zekâ sistemlerinde darboğaz artık genel zekâ değil, bağlam penceresini şişirmeden insan uzmanlığını eyleme çeviren bir dosya ve klasör düzeninin yokluğu. Soares bu düzene beceri (skill) diyor.
+
+Reel'deki benzetme şuydu: sınav sabahı sırana bütün kütüphaneyi yığdığını düşün. Kalem kaybolur, soru kâğıdı duman olur, saat buhar olur. Sonra bir bakmışsın en kolay soruyu bile yapamamışsın. Ajanlara yaptığımız bu: bilsin diye her şeyi önüne yığıyoruz. Kitabın çözümünde kütüphane rafa döner, kitap yalnız gerektiğinde açılır.
+
+Kitap bu ilkeye kademeli açıklama (progressive disclosure) diyor. Ajan önce yalnız etiketi görür, işe o beceri gerekiyorsa talimatı okur, ek dosyaları ise ancak o adıma gelince açar. Yazarın cümlesiyle: "Context isn't free, even when it fits."
+
+## Lucas B. Nicolosi Soares kim, neden dinlemeli?
+
+Soares, O'Reilly'de canlı eğitimler veren bir eğitmen. Kitapta öğrenci değerlendirme ortalamasını üç yıldır 10 üzerinden 9,5'in üzerinde tuttuğunu ve kendi bilgisayarında Claude Code ile ajanlar çalıştırdığını yazıyor.
+
+Dinlenmesinin nedeni yöntemi kendi işinde denemiş olması. Her kurs döneminden sonra not defterlerini, slaytları ve alıştırmaları güncellemek beş gününü, yaklaşık 25 saatini alıyordu. Hazırlama ve öğretme biçimini bir `SKILL.md` dosyasına yazıp ajana bağlayınca aynı iş 20 ila 40 dakikaya indi; öğrenci puanı düşmedi. Claude Code'u hiç kullanmadıysan önce [Claude Code'la düzenli çalışmayı anlatan kitabın yazısına](/yazilar/claude-code-up-and-running) bakabilirsin.
+
+## Bu kitap neden şimdi önemli?
+
+Çünkü ajanlar eylem yapabilir hâle geldi ama onlara uzmanlık verme alışkanlığımız eskide kaldı. Kitap kırılmayı üç tarihle anlatıyor.
+
+30 Kasım 2022'de ChatGPT yayınlandı ve insan dili makineye komut vermenin yolu oldu. 13 Haziran 2023'te OpenAI fonksiyon çağırmayı (function calling) duyurdu; modeller dış dünyadaki kodu tetikleyebildi. Ardından yaygın bir yanılgı geldi: hazırlanan bütün talimatları ajanın sistem istemine kopyalayıp yapıştırmak.
+
+2025'te Chroma Research bu alışkanlığın bedelini ölçtü. On sekiz güncel modelde, bağlam penceresi dolmasa bile girdi uzadıkça ve alakasız bilgi biriktikçe modelin basit görevlerdeki muhakemesi bozuluyordu. Kitap buna bağlam çürümesi (context rot) diyor. Kitaptaki örnek çarpıcı: sistemine elli becerinin talimatı yapıştırılmış bir ajana Portekiz'in başkentini sorsan bile, aradaki satış ve e-posta kuralları dikkatini dağıtır ve temiz bir modelden daha kötü yanıt verir.
+
+## Kimler okumalı, kimler okumamalı?
+
+Kime göre:
+
+- Kendi alan bilgisini ve iş yapma biçimini ajana devretmek isteyen ürün yöneticileri, analistler, hukukçular, öğretmenler.
+- Sınırlı bağlam penceresini yöneterek güvenilir ajan kurmak isteyen yazılım mühendisleri.
+- Aynı işi her seferinde ajana baştan anlatmaktan yorulan herkes.
+
+Kime göre değil:
+
+- Modeli yalnız metin okumak ya da kitabın örneğiyle kötü bir şiir yazdırmak için kullananlar.
+- Model eğitimiyle uğraşan akademik araştırmacılar. Kitap modeli değil, modelin etrafındaki düzeni anlatıyor.
+- Muhakemenin yazıya dökülemediği, insan gözetiminin şart olduğu yüksek riskli işler.
+
+## Beceri klasörü: beş yapı taşı
+
+Reel'de dört katmanı saydım: etiket, talimat, betik, kaynakça. Kitaptaki klasörde bir parça daha var: varlıklar. Cheatsheet beşini birlikte gösteriyor.
+
+| Yapı taşı | Ne demek | Kitaptaki örnek | Bugün atılacak adım |
+| --- | --- | --- | --- |
+| **Etiket** (YAML frontmatter) | Dosyanın en üstünde, üç çizgi arasındaki kısa kimlik. Ajan beceriyi ne zaman açacağını buradan anlar. | "Kullanıcı e-posta yazmak istediğinde bu beceriyi kullan" diyen açıklama. | Bir işin için tek cümlelik "ne zaman" tarifi yaz. |
+| **Talimat** (SKILL.md) | Becerinin gövdesi: adım adım kurallar. Adı büyük harfle yazılır. | İç ve dış e-postanın uzunluğunu ve tonunu belirleyen `email-writing/SKILL.md`. | Toplantı notu gibi sık yaptığın bir işin adımlarını tek dosyada topla. |
+| **Betik** (scripts/) | Her seferinde aynı çalışması gereken kod. Bağlama kod girmez, yalnız çıktısı girer. | Ajanın ürettiği veriyi sabit düzenli bir PDF'e çeviren `create-handout.py`. | Biçimlendirme ya da doğrulama işini küçük bir betiğe taşı. |
+| **Kaynakça** (references/) | Ana dosyayı şişirmemek için kenarda duran derin kurallar. Yalnız gerektiğinde okunur. | Kurumsal ses tonunu ve yasaklı sözcükleri tutan `style-guide.md`. | Nadiren gereken ayrıntıyı ayrı bir dosyaya al. |
+| **Varlıklar** (assets/) | Çıktıya doğrudan giren hazır parçalar. Ajan bunları okumaz, yerleştirir. | PDF'in altına ve üstüne konan logo dosyaları. | Ajanın yeniden üretmemesi gereken logo ve şablonları bir klasöre koy. |
+
+## Yarın sabah ne yapmalı?
+
+Tek bir beceriyle başla. Kitabın önerdiği sıra şöyle:
+
+1. Tekrarlayan bir uzmanlık işini seç. İyi gününde nasıl yapıldığını bildiğin ama yorgunken aksayan bir iş olsun: müşteri yanıtı, toplantı notu, ürün gereksinim belgesi.
+2. İşin adını taşıyan bir klasör aç ve içine adı büyük harfle yazılmış bir `SKILL.md` koy.
+3. Dosyanın başına, üç çizgi arasına `name` ve `description` alanlarını yaz. Açıklama, ajanın bu beceriyi hangi istekte tanıyacağını söylesin.
+4. Altına gövdeyi yaz: izlenecek sıra, beklenen girdi, kalite kuralları, göndermeden önceki kontrol.
+5. Sabit görsellerin varsa `assets/`, uzun üslup kuralların varsa `references/`, çalışacak kodun varsa `scripts/` klasörüne ayır ve ana dosyadan onlara bağlantı ver.
+
+Kopyalayıp kendi işine uyarlayabileceğin iskelet:
+
+```text
+---
+name: toplanti-notu
+description: Kullanıcı bir toplantının notunu ya da özetini istediğinde bu beceriyi kullan.
+---
+
+# Toplantı notu
+
+Girdi: toplantının dökümü ya da ham notlar.
+
+Adımlar:
+1. Kararları ayrı bir başlıkta topla.
+2. Her işi sahibi ve tarihiyle yaz.
+3. Açık kalan soruları sona koy.
+
+Kalite kuralları:
+- En çok bir sayfa.
+- Kimin ne dediğini değil, neye karar verildiğini yaz.
+
+Göndermeden önce:
+- Sahibi olmayan iş kaldı mı?
+- Üslup için references/uslup.md dosyasına bak.
+```
+
+## Kitabın zayıf noktası ne?
+
+En zayıf yanını yazar kendisi söylüyor: beceriler son durak değil, şimdilik geçerli bir ara durak. İki sınır çiziyor. Birincisi, kusursuz yazılmış bir beceri dosyasına rağmen ajan yine hata yapabilir; insan muhakemesi her zaman yazıya dökülemez ve yüksek riskli işler devredilemez. İkincisi, makine kodunun ve istem yazmanın başına geldiği gibi, beceri klasörleri de ileride adını henüz bilmediğimiz daha zengin bir biçimin içinde eriyebilir.
+
+Bir de pratik bir eksik var. Kitap hâlâ erken erişimde ve bu sürümde yalnız ilk iki bölüm yayında. İleri düzey şablonların ve uygulamaların olduğu bölümler henüz çıkmadı. Bugün okuyan biri fikri ve iskeleti alır, ayrıntılı örnekleri bekler.
+
+## Slaytlar
+
+NotebookLM ile üretilmiş bir özettir, kitabın yerine geçmez.
+
+<Slaytlar gorseller={frontmatter.slaytlar} />
+
+## Sık sorulan sorular
+
+<SSS sorular={frontmatter.sss} />

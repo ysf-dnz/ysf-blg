@@ -1,0 +1,229 @@
+{
+  "surum": 1,
+  "dil": "tr",
+  "sureSn": 1245,
+  "kaynak": "Yerel konuşma tanıma (ggml-large-v3-turbo)",
+  "olusturuldu": "2026-12-12",
+  "paragraflar": [
+    {
+      "sn": 0,
+      "metin": "Düşünsene, yeni bir restoranı açmışsın ve mutfağına böyle dünyanın en yetenekli, en vizyoner şefini işe almışsın. Hayali bile güzel. Yani gerçekten kusursuz. Bıçak kullanma becerisi inanılmaz. İşte moleküler gastronomiden tut da geleneksel sokak lezzetlerine kadar her şeye hakim. Her egzotik malzemeyi falan da tanıyor muhtemelen. Aynen öyle. Ama ondan sadece yani restoranının imza yemeği olan o çok basit özel omleti yapmasını istiyorsun."
+    },
+    {
+      "sn": 26,
+      "metin": "Evet, alt tarafı bir omlet. Ve adama gidip de böyle 5000 sayfalık içinde mutfak tarihinden tarım devrimine kadar bahseden devasa bir gastronomi ansiklopedisi fırlatmazsın herhalde. Kesinlikle fırlatmazsın. Yani o ansiklopediye okumaya zorlanırsa muhtemelen o basit omleti yakar zaten. Çok doğru. Çünkü insan zihni de bir operasyon sırasında odaklanmaya ihtiyaç duyar."
+    },
+    {
+      "sn": 46,
+      "metin": "Ortada muazzam bir potansiyel olsa bile o potansiyeli spesifik bir göreve yönlendirmek için net ve sınırları çizilmiş bir tarife ihtiyacın vardır. İşte bugün masamızdaki konu tam olarak bu odaklanma meselesi. Bizim o süper yetenekli ama yönlendirilmeye muhtaç şefimiz var ya. İşte onlar bugünün yapay zeka ajanları. Çok doğru bir benzetme oldu."
+    },
+    {
+      "sn": 68,
+      "metin": "Sürekli yeni şeyler öğrenmeyi seven, böyle bilgiyi filtreleyip en can alıcı noktaları yakalamak isteyen senin için hazırladığımız bu derinlemesine analizde bugün harika bir kaynak var elimizde. Evet, Lucas B. Nicolosi Soares'in o meşhur kitabı. Aynen. Henüz erken erişim aşamasında olan Skills for AI Agents adlı kitabından çok çarpıcı bölümleri konuşacağız bugün."
+    },
+    {
+      "sn": 88,
+      "metin": "Ki bu kitap şimdiden teknoloji dünyasının arka odalarında epey yankı uyandırmış durumda. Gerçekten öyle. Ve görevimiz çok net. Yapay zeka ajanlarına otonom iş yapmayı öğretirken onların sınırsız gibi görünen zihinsel kapasitelerini devasa bir bilgi yığınıyla çökertmeden gerçek bir uzmanlığı nasıl aktaracağımızı çözmek. Aslında bu sadece bir yazılım meselesi de değil. Yani biraz felsefi bir eşik diyebiliriz."
+    },
+    {
+      "sn": 112,
+      "metin": "Nasıl yani? Biraz açsana bunu. Şöyle düşün. Yapay zekaya uzmanlık aktarmanın temelinde aslında binlerce yıllık bir insan geleneği yatıyor. Usta-çırak ilişkilerinden tut, fabrika montaj, el kitaplarına, oradan modern kurumsal prosedürlere kadar hep aynı şeyi yapmaya çalıştık aslında. Bir uzmanın kafasındaki soyut bilgiyi başkasının alıp uygulayabileceği somut bir formata sokmak."
+    },
+    {
+      "sn": 135,
+      "metin": "Evet, işi standartlaştırmak diyoruz buna. Aynen öyle. Şimdi tek fark o talimatları okuyan tarafın artık bir insan değil, sentetik bir akıl olması ve bu akıl bilgiyi bizim gibi değil, kendi mimarisinin kurallarına göre işliyor. O zaman bu mimarinin içine doğrudan dalalım derim. Yani bir uzmanın kafasındaki o değerli bilgiler, yılların getirdiği o ince içgüdüler yapay zekaya böyle havada uçuşan günlük konuşmalarla değil de kalıcı bir şekilde nasıl aktarılıyor?"
+    },
+    {
+      "sn": 161,
+      "metin": "İşte Soares'in kitabında bizi ilk karşılayan şey her şeyin merkezindeki o dosya yapısı oluyor. Becerilerin yani skills kavramının kalbinde yatan o somut dosya değil mi? Evet, SKILL.md dosyası. Ve kaynak metinde çok özellikle vurgulanan bir detay var burada. Adının tamamen büyük harflerle yazılması meselesi. Kesinlikle. Yani bu dosya adının skill kısmının komple büyük harflerle yazılması gerekiyor."
+    },
+    {
+      "sn": 185,
+      "metin": "Bunun sadece görsel bir tercih olmadığını da biliyoruz aslında. Değil tabii ki. Bilgisayar sistemlerinde ve komut satırı mimarilerinde her ince detayın deterministik bir işlevi vardır. Deterministik derken? Yani şansa veya yoruma yer bırakmayan demek istiyorum. Büyük harflerle yazılmış bir dosya adı sisteme son derece net bir sinyal gönderiyor. Sistem o klasöre girdiğinde diğer yardımcı dosyalar arasında kaybolmadan ana şalteri bulmalı."
+    },
+    {
+      "sn": 210,
+      "metin": "Anladım. SKILL.md yapay zeka için işletim talimatı buradadır. Bu becerinin anayasası bu dosyadır anlamına geliyor. Deterministik olmalı diyoruz. Yani sistem bu dosyayı okurken hiçbir inisiyatif kullanmamalı, tereddüt etmemeli. Direkt sabit bir kural olarak bu hedefe yönelmeli. Dosyanın içine girdiğimizde de kaynak materyalde oldukça ilginç bir yapılandırma çıkıyor karşımıza."
+    },
+    {
+      "sn": 231,
+      "metin": "Evet. En tepedeki o özel alan. Aynen. YAML frontmatter denen o bölüm 3 tire işaretiyle yani yan yana 3 eksi işaretiyle altındaki metinden tamamen izole edilmiş küçük bir alan var orada. Sadece en temel bilgilerin durduğu yer. Evet. Burada becerinin sadece adı ve bir iki cümlelik kısa bir açıklaması bulunuyor. İnsanın aklına direkt şu soru geliyor tabii."
+    },
+    {
+      "sn": 252,
+      "metin": "Madem bu dosya becerinin anayasası neden bütün kuralları o tepe noktasına o YAML kısmına yığmıyoruz? Çünkü YAML kısmı yapay zekanın ilk ve en ucuz temas noktasıdır da ondan. Ucuz derken maliyet anlamında mı? Hem işlem gücü hem de karmaşıklık anlamında. O 3 tire işaretinin arası ajanın o beceriyle ilgili bilmesi gereken üst veri yani metadata dediğimiz bilgiyi barındırıyor."
+    },
+    {
+      "sn": 275,
+      "metin": "Yapay zeka bir görevle karşılaştığında henüz işi nasıl yapacağını düşünmez. Önce hangi aletleri kullanmalıyım diye düşünür. Mantıklı. O kısa açıklama sadece şu sorulara yanıt verir. Bu becerinin adı nedir ve hangi durumlarda tetiklenmelidir? Eğer bütün kuralları o tepe noktasına yığarsak sistem daha hangi aleti seçileceğine karar verme aşamasındayken bütün aletlerin kullanım kılavuzunu aynı anda okumak zorunda kalır."
+    },
+    {
+      "sn": 299,
+      "metin": "Bunu biraz daha somutlaştırmak için kaynaktaki o tanıdık e-posta yazma örneğine bakalım o zaman. Hepimizin iş hayatında geliştirdiği o refleksler var ya. Evet dış müşteriye yazarken falan. Aynen. Kaynak metinde mesela dış müşteriye yazarken umarım iyisindir gibi klişelerden kaçınılması, doğrudan konuya girilmesi ve en sonda tek bir net aksiyon adımıyla bitirilmesi gerektiği söyleniyor."
+    },
+    {
+      "sn": 320,
+      "metin": "Çok net bir kural seti. Öte yandan iç yazışmada kendi ekibine yazıyorsan işte mesaja küçük harfle başlanması, gereksiz saygı sözcüklerinin atılması ve ekibin bağlamı zaten bildiğinin varsayılması tavsiye ediliyor. Ki bunlar yıllar içinde deneme yanılmayla kazandığımız profesyonel içgüdüler aslında. Kesinlikle. Ve biz bu içgüdüleri SKILL.md'nin içine bir reçete gibi yazıyoruz."
+    },
+    {
+      "sn": 342,
+      "metin": "Peki demin bahsettiğimiz o YAML kısmı bu reçetenin neresinde kalıyor? Bu çok kritik bir ayrım noktası işte. O e-postayı nasıl yazacağın, o profesyonel içgüdülerin tamamı SKILL.md dosyasının gövde kısmında yer alır. YAML kısmındaysa sadece şuna benzer bir ifade vardır. Adı e-posta yazma."
+    },
+    {
+      "sn": 364,
+      "metin": "Açıklama. Kullanıcı e-posta yazmak, bir yanıta taslak oluşturmak veya ileti dizisini yanıtlamak istediğinde bu beceriyi kullan. Yani gövde kısmı işin nasıl yapılacağını anlatırken, YAML kısmı o işin ne zaman devreye gireceğini belirliyor. Aynen öyle. O zaman YAML kısmını aslında bir kitabın arka kapağındaki o kısa tanıtım yazısı gibi düşünebiliriz."
+    },
+    {
+      "sn": 386,
+      "metin": "Kesinlikle. Çok güzel bir analoji oldu bu. Yapay zekaya o an bütün kitabı okutmak yerine sadece bu kitap senin şu anki işine yarar mı sorusunun cevabını veriyoruz. Eğer cevap evetse o zaman kitabı açıp sayfalarını karıştırmaya başlıyor. Evet, kütüphanede araştırma yapan birini düşünelim. Bütün kitapları baştan sona okuyarak doğru kitabı bulamazsın. Tabii ki imkansız."
+    },
+    {
+      "sn": 406,
+      "metin": "Önce kapaklarına, indekslerine, o bahsettiğin arka kapak yazılarına bakarsın. Yapay zeka ajanları da kendi beceri kütüphanelerinde tam olarak bu taramayı yapıyor işte. Peki burada konuyu biraz zorlamak istiyorum. Dinliyorum. Madem bu SKILL.md içindeki e-posta kuralları, toplantı notu alma şablonları falan bu kadar hayati önem taşıyor. Neden bu klasör yapısıyla, YAML kısımlarıyla falan uğraşıyoruz ki?"
+    },
+    {
+      "sn": 429,
+      "metin": "Nasıl yani? Yani kullanıcının sahip olduğu diyelim ki 50 farklı becerinin tüm kurallarını kopyalayıp doğrudan yapay zekanın o sistem komutu dediğimiz, system prompt dediğimiz ana beynine yapıştırmıyoruz. Hepsini en başta verelim, hepsini her an bilsin. Neden bilgi saklıyoruz ki ondan? Çok güzel bir noktaya değindin ama burada karşımıza yapay zeka mimarisinin çok fiziksel ve maliyetli bir sınırı çıkıyor."
+    },
+    {
+      "sn": 452,
+      "metin": "Nedir o? Bağlam penceresi. Namı diğer Context Window. Bunu çok basite indirgersek, yapay zekanın seninle konuşurken aynı anda zihninde aktif olarak tutabilecek kelime veya işlem hacmidir bu. Ve bu hacim token denilen birimlerle ölçülüyor. Token kavramını da bir yandan açalım istersen. Dinleyicimiz bunu zihninde tam olarak nasıl canlandırmalı?"
+    },
+    {
+      "sn": 473,
+      "metin": "Token'ı yapay zekanın zihinsel çalışma belleğinin para birimi gibi ya da bir kelimenin hecesi veya kökü gibi düşünebiliriz. Ortalama olarak her kelime bir veya birkaç token'dan oluşuyor. Tamamdır. Eğer biz o bahsettiğin 50 farklı becerinin tüm detaylı kurallarını, marka rehberlerini, kod parçacıklarını alıp doğrudan ana sistem komutuna yapıştırırsak, daha kullanıcı merhaba bile demeden yapay zekanın hafızasına 30 bin ile 50 bin token'lık devasa bir yük bindirmiş oluruz."
+    },
+    {
+      "sn": 501,
+      "metin": "İnanılmaz. Yani yapay zekaya sadece Lisbon'un başkentin neresi diye en basit o tek cümlelik soruyu sorduğumda bile. O soruyu cevaplamak için bile arka planda kriz yönetimi kurallarını, kurumsal e-posta dilini ve bütçe raporlama formatlarını falan aynı anda okumak zorunda kalır. Ciddi misin? Gerçekten öyle. Çünkü sistem komutuna ne koyarsan yapay zeka her işlem döngüsünde o komutun tamamını baştan sona yeniden okur ve işler."
+    },
+    {
+      "sn": 526,
+      "metin": "Düşünsene karşındaki insanın saatin kaç olduğunu soruyorsun ve sana cevap vermeden önce zihninden şirketin tüm yangın tahliye planını, geçen yılın vergi beyannamesini falan geçirmesi gerekiyor. Kesinlikle korkunç bir yorgunluk bu. Müthiş bir zihinsel kaynak israfı gerçekten. İşte kaynak metnin önerdiği ve kitabın da aslında kalbini oluşturan çözüm burada devreye giriyor. Aşamalı açıklama."
+    },
+    {
+      "sn": 547,
+      "metin": "Evet. Progressive Disclosure kavramı. Arayüz tasarımcılarının yıllardır kullanıcıları boğmamak için kullandığı o bilindik hile var ya, şimdi yapay zekanın zihnini korumak için kullanılıyor. Kaynağa göre de bu sistemin üç seviyesi var. Bu üç seviye aslında bilginin ne kadar derine inildiğinde çağrılacağını belirliyor. Peki birinci seviyeyle başlayalım."
+    },
+    {
+      "sn": 567,
+      "metin": "Birinci seviye biraz önce konuştuğumuz o sadece YAML kısmıdır. O üst veriler her zaman hafızada kalıyor. Yani yapay zeka hangi becerilere sahip olduğunu her zaman bilir. İkinci seviye. İkinci seviye ise SKILL.md dosyasının asıl gövdesidir. O gövde sadece ve sadece yapay zeka o anki iş için o becerinin gerekli olduğuna karar verirse hafızaya yükleniyor."
+    },
+    {
+      "sn": 591,
+      "metin": "Süper. Ve geldik asıl karmaşık olan üçüncü seviyeye. Ekli dosyalar seviyesi. Aynen. Yani sadece spesifik görevler sırasında tam ihtiyaç anında çağrılan dosyalar. Çünkü SKILL.md ana rehber olsa da işler karmaşıklaştığında o düz metnin yetmediği yerler oluyor illa ki. Tabii ki yetmez. Diyelim ki yapay zekadan şirketimizin kurumsal kimliğine ve marka renklerine tam olarak uyan mükemmel tasarlanmış bir PDF eğitim broşürü hazırlamasını istedik."
+    },
+    {
+      "sn": 619,
+      "metin": "Bu noktada Soares'in uzmanlığın iskelesi, scaffolding dediği yapı devreye giriyor değil mi? Evet. Becerinin etrafında ihtiyaca göre şekillenen üç tane opsiyonel klasörümüz var orada. Scripts, References ve Assets. Bu üç klasör yapısı o bahsettiğimiz aşamalı açıklamanın en zarif şekilde çalıştığı yer aslında."
+    },
+    {
+      "sn": 640,
+      "metin": "Biraz açalım bunları. İlk klasörümüz Scripts yani Betikler. Betikler klasörü tekrarlanabilir, adım adım yapılması gereken ve her çalıştığında aynı sonucu vermesi beklenen işlemler için kullanılan kod parçacıklarıdır. Örneğin benim o bahsettiğim PDF'i oluşturacak olan bir Python kodu diyebiliriz buna. Mesela create-handout.py isimli bir dosya."
+    },
+    {
+      "sn": 661,
+      "metin": "Aynen öyle. Ve burada çok kritik, genelde de çok yanlış anlaşılan bir detay var. O kodun kendisi asla ama asla yapay zekanın bağlam penceresine yani zihnine girmez. Bir saniye bunu biraz daha detaylandıralım çünkü kulağa oldukça paradoksal geliyor. Sistem o kodu çalıştırıyor ama kodun içeriğini bağlam penceresine almıyor mu gerçekten?"
+    },
+    {
+      "sn": 682,
+      "metin": "Tam olarak böyle çalışıyor işte. Eğer o Python kodunun içindeki yüzlerce satırlık teknik detayı, işte o kütüphane bağlantılarını falan yapay zekanın okumasını beklersek, yine binlerce token israf etmiş oluruz. Doğru. Oysa yapay zekanın o kodu anlamasına hiç gerek yoktur. Sadece onu bir araç olarak çağırması gerekir. Yani ben düğmeye basıyorum ama makinenin içindeki dişlilerin nasıl çalıştığını bilmeme gerek yok durumu."
+    },
+    {
+      "sn": 707,
+      "metin": "Tam isabet. Sistemin kendi mimarisi arka planda o kodu çalıştırıyor ve yapay zeka sadece kodun ürettiği çıktısıyla ilgileniyor. Yani o betik çalışana kadar hafızada sıfır token maliyeti yaratıyor. Sadece işin sonucunu görüyor. İnanılmaz mantıklı. O zaman ikinci klasörümüze geçelim. Referanslar yani referanslar klasörü. Anladığım kadarıyla bu ana tarifin içine sığmayacak kadar derin uç durumlar ve genel çerçeveyi çizen kurallar için kullanılıyor."
+    },
+    {
+      "sn": 734,
+      "metin": "Mesela o pdf broşürü hazırlarken kullanacağı marka stil rehberimiz style-guide.md dosyası burada yer alıyor. Referanslar klasörünün işleyişindeki o kilit nokta da şu aslında. Yapay zeka bu dosyaları işe yani üretime başlamadan önce okuyor. Üretim sırasında değil de önce. Aynen. O broşürdeki metinleri oluşturmaya başlamadan önce markanın ses tonunun nasıl olması gerektiğini, hangi kelimelerin veya kalıpların kesinlikle kullanılmaması gerektiğini falan bu referans dosyasından öğreniyor."
+    },
+    {
+      "sn": 764,
+      "metin": "Ve bütün üretim sürecini bu kurallara göre kurguluyor. Aynen öyle. Bilgiyi baştan alıyor ve davranışına ona göre modifiye ediyor. Ve son olarak üçüncü klasörümüz assets yani varlıklar klasörü. Bunlar anladığım kadarıyla metin olmayan çıktının bizzat içinde yer alacak somut parçalar. Mesela logomuz olan bir vektörel dosya veya sayfaların en altında kullanılacak o spesifik bir görsel gibi."
+    },
+    {
+      "sn": 787,
+      "metin": "Kesinlikle. Ve burada o referanslar klasörüyle varlıklar klasörü arasındaki fark çok bariz. Yapay zeka referans dosyasını okuyup anlamak ve kendi davranışını ayarlamak zorundadır. Ancak varlıklar klasöründeki bir görseli okuyup analiz etmesine hiç gerek yok. Bunlar iş bitiminde doğrudan ürünün içine entegre edilecek ham maddeler aslında."
+    },
+    {
+      "sn": 809,
+      "metin": "Ya bütün bu anlattıklarımızı dinleyicimizin zihninde somutlaştırmak için o en baştaki mutfak analojisine geri dönelim bence. Aslında bütün bu klasör yapısı profesyonel bir mutfağın işleyişiyle birebir aynı çalışıyor. Kesinlikle çok iyi oturuyor o örnek. Bizim o SKILL.md dosyamız şefin tezgahındaki ana tarif. References klasörü çekmecede duran ve şefin yemeğe başlamadan önce o markanın kalite standartlarını hatırlamak için göz attığı detaylı kültür ansiklopedisi."
+    },
+    {
+      "sn": 837,
+      "metin": "Evet. Assets klasörü yemeğe fiziksel olarak katacağımız o son dakika taze baharatı veya tabak kenarına koyacağımız somut bir garnitür. Ve script ise fırının tam 180 derecede 40 dakika çalışmasını sağlayan o arka plandaki otomatik zamanlayıcı. Harika özetledin. Şefin zamanlayıcının içindeki elektronik devrelerin nasıl çalıştığını bilmesine gerek yok."
+    },
+    {
+      "sn": 859,
+      "metin": "Sıfır zihinsel maliyetle sadece o aracı kullanıyor. Bu benzetme sistemin parçalarının birbirleriyle nasıl iletişim kurduğunu mükemmel açıklıyor gerçekten. SKILL.md ana akışı yönetiyor. Referanslar stili belirliyor. Betikler işin teknik kısmını sessizce arka planda hallediyor ve varlıklar son dokunuşu yapıyor. Her şeyi birbirinden izole ve sadece sırası geldiğinde masaya konuyor."
+    },
+    {
+      "sn": 881,
+      "metin": "Aynen öyle. Yalnız uzmanım tüm bu aşamalı yapı, klasörler falan çok mantıklı geliyor kulağa. Ama dürüst olmak gerekirse zihnimi kurcalayan çok temel bir çelişki var burada. Nedir o çelişki? Şimdi biz 2026 yılındayız. Kaynakların da gösterdiği kadarıyla Claude 4, GPT 4.1, Gemini 2.5 veya Qwen gibi devasa kapasiteli milyonlarca tokenlık bağlam pencerelerine sahip modeller var piyasada."
+    },
+    {
+      "sn": 906,
+      "metin": "Doğru çok güçlü modeller. Sınırlarımız bu kadar genişlemişken yani on binlerce token bizim için denizdeki bir damlayken neden hala bu kadar cimriyiz? Çok haklı bir soru. Neden klasörlere, dosyalara ve bu aşamalı açıklama bürokrasisine bu kadar takıntılıyız? Sistemin kapasitesi varsa her şeyi aynı anda tutmasının bilmediğimiz gizli bir bedeli mi var?"
+    },
+    {
+      "sn": 928,
+      "metin": "Bu soru var ya, bugünün yapay zeka mühendisliğindeki en büyük yanılgıyı hedef alıyor aslında. Sırf devasa bir kapasiteye sahibiz diye onu sonuna kadar doldurmamız gerektiği inancı. Değil mi? Hepimizde var bu inanç. Kaynak metnimiz burada bütün bu klasör sisteminin asıl varoluş sebebini açıklayan o çarpıcı kavramı önümüze koyuyor işte. Bağlam çürümesi. Yani context rot."
+    },
+    {
+      "sn": 949,
+      "metin": "Ve bu kavramı destekleyen çok taze de bir veri var elimizde. 2025 tarihli o Chroma Research raporundan bahsediyoruz. Evet. Rapordaki bulgular gerçekten sarsıcı yalnız. Claude 4, GPT 4.1, Gemini 2.5 ve Qwen gibi bahsettiğimiz o 18 farklı son teknoloji model üzerinde yapılan testler hep aynı karanlık tabloyu çiziyor."
+    },
+    {
+      "sn": 971,
+      "metin": "O tablonun özü şu aslında girdi metni uzadıkça yani bağlam penceresine ne kadar çok bilgiyi yığarsan bu son teknoloji modellerin performansı dramatik ve son derece güvenilmez bir biçimde düşüşe geçiyor. Yani hata yapmaya başlıyorlar. Aynen. Burada bir hafıza yetersizliğinden de bahsetmiyoruz bu arada. İngilizce'de accumulation dedikleri."
+    },
+    {
+      "sn": 991,
+      "metin": "Yani ajanın her bir araç kullandığında, yeni bir arama yaptığında, her yeni dosyayı okuduğunda o bilgileri böyle sürekli biriktirmesi ve yığması durumu var. Haa anladım. Yani yapay zeka o bilgileri aslında unutmuyor. Hafıza kapasitesi yetiyor ama bilginin miktarı arttıkça muhakeme yeteneği felç oluyor resmen. Tam olarak bu."
+    },
+    {
+      "sn": 1011,
+      "metin": "Modeller böyle kısa metinlerde kusursuzca çözebildikleri en basit mantık yürütme görevlerini bile eğer o bilginin etrafına binlerce kelimelik alakasız veri yerleştirilirse yapamaz hale geliyorlar. İnanılmaz. Sorun iğneyi samanlıkta bulmak falan değil artık. Nedir peki? Sorun samanlığın içinin binlerce başka tür iğneyle dolu olması."
+    },
+    {
+      "sn": 1032,
+      "metin": "Ooo çok iyiydi. Yapay zeka sorunun cevabını aslında biliyor ama etrafındaki o gürültü, işte kriz yönetimi kuralları olsun başka bir projenin marka rehberi falan derken dikkati öylesine dağılıyor ki doğru iğneyi çekip çıkaramıyor. O halde bütün bu teknik detayları tek bir büyük cümlede toparlayabiliriz bence. Dinliyorum."
+    },
+    {
+      "sn": 1052,
+      "metin": "Bilginin sadece bağlam penceresinde bulunması yapay zekanın o işi doğru yapacağı anlamına gelmiyor. O bilginin yanında ne olduğu, etrafındaki o ilgisiz dikkat dağıtıcıların varlığı çok daha belirleyici. Kesinlikle öyle. Muazzam yetenekli bir modele, sırf kapasitesi var diye gereksiz bilgi yüklemek, ilgisiz detaylarla zihnini bulandırmak onu kelimenin tam anlamıyla daha aptal yapıyor diyebilir miyiz?"
+    },
+    {
+      "sn": 1075,
+      "metin": "Çok rahat diyebiliriz. Beceriler yani bu skills, klasör yapısı falan sadece düzgün görünmesi için tasarlanmış bir depolama biçimi değil. Bu sistem ajanın zihnini gereksiz kalabalıktan koruyan, performansın çürümesini engelleyen son derece aktif bir zihinsel kalkan aslında. Bir bağlam yönetimi mekanizması. Soares'in kitabında anlatmak istediği devrim de tam olarak bu galiba."
+    },
+    {
+      "sn": 1098,
+      "metin": "Yeni nesil bir donanım üretmekten ziyade elimizdeki gücü doğru yönetme sanatı. Bir klasör ve içindeki bir markdown dosyasının aslında bilgiyi filtrelenmiş, doğru zamanda ve sadece gerektiği kadar sunma felsefesini temsil ettiğini anlıyoruz. Evet, çok değerli bir felsefe bu. Bugün Lucas B. Nicolosi Soares'in Skills for AI Agents kitabından yola çıkarak yapay zekanın zihninde nasıl bir mimari kurduğumuzu inceledik."
+    },
+    {
+      "sn": 1123,
+      "metin": "O koca ansiklopediyi kafasına fırlatmak yerine aşamalı açıklamayla sadece ihtiyaç duyulanı nasıl sunduğumuzu gördük hep beraber. Ve bunu yapmadığımızda da o bağlam çürümesi dediğimiz kaçınılmaz zihin bulanıklığının 2026'nın o devasa modellerini bile nasıl çökerttiğini çok net anladık. Aynen öyle. Fakat dinlerken eminim senin de fark ettiğin gibi bu felsefe sadece öyle kod satırlarından veya klasör dizinlerinden ibaret değil."
+    },
+    {
+      "sn": 1148,
+      "metin": "Bu zihniyet senin kendi öğrenme sürecin, iletişim biçimin ve çalışma hayatın içinde ne kadar kurtarıcı bir filtre bir düşün istersen. Sohbetimizi kapatırken teknoloji dünyasından biraz çıkıp sana kendi hayatınla ilgili oldukça kışkırtıcı bir soru bırakmak istiyorum. Bugün yapay zekanın performansını düşüren o devasa aklı sıradan hatalara sürükleyen bağlam çürümesinden bahsettik ya."
+    },
+    {
+      "sn": 1171,
+      "metin": "Evet. Peki ya kendi hayatımızdaki bağlam çürümesi? Sırf zamanımız var, sırf o an konuşabiliyoruz diye karşımızdakine yüzlerce gereksiz detay yüklediğimiz o bitmek bilmeyen uzun e-postaları bir düşün. Ya da asıl konuya, asıl soruna gelmeden önce 40 dereden su getirdiğimiz o saatler süren toplantı sunumlarını. Gerçekten hepimizin yaptığı şeyler bunlar."
+    },
+    {
+      "sn": 1191,
+      "metin": "Acaba diyorum insan ilişkilerinde, iş hayatında veya hatta kendi içsel kararlarımızda da sürekli kendi ellerimizle bir bağlam çürümesi yaratıyor olabilir miyiz? Çok iddialı ve güzel bir soru. Karşımızdaki insanın veya kendi zihnimizin o değerli kapasitesini ilgisiz gürültülerle yorup, asıl mesajı samanlıktaki iğnelere mi dönüştürüyoruz? Bir dahaki sefere birine bir şey anlatırken veya ondan bir şey yapmasını isterken mutfaktaki o şefi hatırla."
+    },
+    {
+      "sn": 1216,
+      "metin": "Karşındakine koca bir ansiklopedi fırlatmak yerine, önce sadece o kısacık net YAML özetini verip veremeyeceğini bir düşün. Bırak detaylar, sadece onlara gerçekten ihtiyaç duyulduğunda ortaya çıksın. Belki de hem senin hem de etrafındakilerin ihtiyacı olan tek şey, zihni o gürültüden arındıracak doğru yazılmış bir SKILL.md dosyasıdır."
+    },
+    {
+      "sn": 1240,
+      "metin": "Bugünlük bizden bu kadar. Bir sonraki analizimizde görüşmek üzere. Görüşmek üzere."
+    }
+  ]
+}
