@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=794" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'" />
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" />
+  <style>html{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{size:A4 portrait;margin:0}</style>
+  
+  <title>Build a Reasoning Model (From Scratch): Görsel Öğrenme Sayfası</title>
+  
+  
+  
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    html, body {
+      background-color: #000000;
+      color: #FFFFFF;
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+    }
+
+    .page {
+      position: relative;
+      width: 210mm;
+      height: 297mm;
+      padding: 12mm;
+      background-color: #000000;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    /* Tek seferlik dairesel arka plan parıltısı */
+    .bg-glow {
+      position: absolute;
+      top: -28mm;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 190mm;
+      height: 110mm;
+      background: radial-gradient(circle at 38% 45%, #5A1025 0%, #4B175F 42%, rgba(0, 0, 0, 0) 72%);
+      opacity: 0.9;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .content {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      height: 100%;
+    }
+
+    /* Bölüm etiketi: beyaz hap rozet içinde mor->macenta gradyan yazı */
+    .pill-label {
+      display: inline-block;
+      background-color: #FFFFFF;
+      border-radius: 999px;
+      padding: 3px 11px;
+      margin-bottom: 5px;
+      width: fit-content;
+    }
+
+    .pill-label span {
+      font-size: 8.5pt;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: #702FF5;
+    }
+
+    /* 1. Kapak Kartı (gradyanlı ve 2 derece eğik) */
+    .cover-card {
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 52%, #D02CC0 100%);
+      border-radius: 24px;
+      padding: 14px 20px;
+      transform: rotate(-2deg);
+      margin: 2px 4px 4px 4px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .cover-text {
+      flex: 1;
+    }
+
+    .cover-author {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #FFFFFF;
+      opacity: 0.9;
+      margin-bottom: 3px;
+    }
+
+    .cover-title {
+      font-size: 16.5pt;
+      font-weight: 800;
+      line-height: 1.15;
+      color: #FFFFFF;
+      margin-bottom: 5px;
+    }
+
+    .cover-thesis {
+      font-size: 10pt;
+      font-weight: 700;
+      line-height: 1.3;
+      color: #FFFFFF;
+    }
+
+    .cover-mascot {
+      width: 66px;
+      height: 66px;
+      flex-shrink: 0;
+    }
+
+    /* 2. Neden Önemli */
+    .why-card {
+      background-color: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 10px 16px;
+    }
+
+    .why-text {
+      font-size: 9pt;
+      line-height: 1.4;
+      color: #FFFFFF;
+    }
+
+    /* 3. Yolculuk */
+    .journey-wrap {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+    }
+
+    .winding-road {
+      position: absolute;
+      top: 26px;
+      left: 20px;
+      width: 24px;
+      height: calc(100% - 34px);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .stops-list {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .stop-row {
+      display: flex;
+      align-items: stretch;
+      gap: 10px;
+    }
+
+    .stop-num-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 38px;
+      flex-shrink: 0;
+    }
+
+    .stop-num {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 52%, #D02CC0 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13pt;
+      font-weight: 800;
+      color: #FFFFFF;
+      flex-shrink: 0;
+    }
+
+    .bridge-word {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 7.5pt;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.7);
+      margin-top: auto;
+      padding-top: 3px;
+      background-color: #000000;
+      padding-inline: 3px;
+      border-radius: 6px;
+    }
+
+    .stop-card {
+      flex: 1;
+      background-color: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 8px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .stop-body {
+      flex: 1;
+    }
+
+    .stop-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 2px;
+    }
+
+    .stop-title {
+      font-size: 10pt;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+
+    .src-tag {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 7.5pt;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.7);
+      white-space: nowrap;
+    }
+
+    .stop-idea {
+      font-size: 9pt;
+      font-weight: 600;
+      line-height: 1.32;
+      color: #FFFFFF;
+      margin-bottom: 2px;
+    }
+
+    .stop-analogy {
+      font-size: 9pt;
+      font-weight: 500;
+      line-height: 1.32;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .stop-analogy strong {
+      color: #FFFFFF;
+      font-weight: 700;
+    }
+
+    .stop-svg {
+      width: 48px;
+      height: 48px;
+      flex-shrink: 0;
+    }
+
+    /* Alt Grid: Yarın Başla + Tuzaklar */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 9px;
+    }
+
+    .start-card {
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 52%, #D02CC0 100%);
+      border-radius: 24px;
+      padding: 11px 15px;
+    }
+
+    .start-title {
+      font-size: 11.5pt;
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-bottom: 5px;
+    }
+
+    .start-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .start-list li {
+      font-size: 9pt;
+      font-weight: 700;
+      line-height: 1.3;
+      color: #FFFFFF;
+    }
+
+    .pitfalls-card {
+      background-color: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 11px 15px;
+    }
+
+    .pitfalls-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .pitfalls-list li {
+      font-size: 9pt;
+      line-height: 1.3;
+      color: #FFFFFF;
+    }
+
+    /* 6. Akılda Kalacak Cümle & İmza */
+    .footer-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 2px;
+    }
+
+    .quote-card {
+      flex: 1;
+      background-color: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 9px 15px;
+    }
+
+    .quote-text {
+      font-size: 9.5pt;
+      font-weight: 700;
+      font-style: italic;
+      line-height: 1.3;
+      color: #FFFFFF;
+    }
+
+    /* Zorunlu İmza: sağ alt köşede beyaz hap rozet */
+    .signature-badge {
+      background-color: #FFFFFF;
+      border-radius: 999px;
+      padding: 5px 13px;
+      flex-shrink: 0;
+      margin-bottom: 2px;
+    }
+
+    .signature-badge span {
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      font-size: 9pt;
+      font-weight: 800;
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: #702FF5;
+      display: block;
+      line-height: 1;
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="bg-glow" aria-hidden="true"></div>
+
+    <div class="content">
+      <!-- 1. KAPAK KARTI -->
+      <header class="cover-card">
+        <div class="cover-text">
+          <div class="cover-author">Sebastian Raschka</div>
+          <h1 class="cover-title">Build a Reasoning Model (From Scratch)</h1>
+          <p class="cover-thesis">Küçük bir açık modeli doğrulama, çıkarım ölçekleme, GRPO ve damıtmayla adım adım akıl yürütme modeline dönüştür.</p>
+        </div>
+        <!-- Maskot: sade, yuvarlak hatlı, nokta gözlü özgün karakter -->
+        <svg class="cover-mascot" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+          <line x1="40" y1="8" x2="40" y2="18" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" />
+          <circle cx="40" cy="7" r="4" fill="#FFFFFF" />
+          <rect x="16" y="18" width="48" height="44" rx="18" fill="#000000" stroke="#FFFFFF" stroke-width="4" />
+          <circle cx="31" cy="38" r="3.5" fill="#FFFFFF" />
+          <circle cx="49" cy="38" r="3.5" fill="#FFFFFF" />
+          <path d="M33 48 Q40 53 47 48" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" />
+          <path d="M16 40 Q8 34 11 26" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" />
+          <path d="M64 40 Q72 34 69 26" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" />
+        </svg>
+      </header>
+
+      <!-- 2. NEDEN ÖNEMLİ -->
+      <section class="why-card">
+        <div class="pill-label"><span>NEDEN ÖNEMLİ</span></div>
+        <p class="why-text">
+          Geleneksel büyük dil modelleri (LLM) mantık kurmaktan çok istatistiksel örüntü eşleştirir; karmaşık problemlerde yanılır. Akıl yürütme modelleri ise kara kutu sanılır. Kitap, temel modeli baştan eğitmeden bu yeteneği adım adım nasıl kuracağımızı gösterir. <span class="src-tag">(B1)</span>
+        </p>
+      </section>
+
+      <!-- 3. YOLCULUK -->
+      <section class="journey-wrap">
+        <div class="pill-label"><span>YOLCULUK</span></div>
+
+        <!-- Kıvrılan yol çizgisi -->
+        <svg class="winding-road" viewBox="0 0 24 400" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="roadGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#702FF5" />
+              <stop offset="50%" stop-color="#9A20DD" />
+              <stop offset="100%" stop-color="#D02CC0" />
+            </linearGradient>
+          </defs>
+          <path d="M12 0 C22 45, 2 85, 12 130 C22 175, 2 215, 12 260 C22 305, 2 345, 12 400" stroke="url(#roadGrad)" stroke-width="3.5" stroke-linecap="round" fill="none" />
+        </svg>
+
+        <div class="stops-list">
+          <!-- Durak 1 -->
+          <div class="stop-row">
+            <div class="stop-num-col">
+              <div class="stop-num">1</div>
+              <span class="bridge-word">sonra</span>
+            </div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <div class="stop-head">
+                  <span class="stop-title">Temel Model (Qwen3 0.6B)</span>
+                  <span class="src-tag">(B2)</span>
+                </div>
+                <p class="stop-idea">Devasa model eğitmek yerine küçük Qwen3 0.6B temel modelini KV önbelleğiyle hızlandır.</p>
+                <p class="stop-analogy">Motoru öğrenmeye pahalı Ferrari ile değil, sade bir Volkswagen Beetle ile başlarsın.</p>
+              </div>
+              <!-- Maskot küçük sade araba sürüyor -->
+              <svg class="stop-svg" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <path d="M12 40 C12 28, 22 20, 32 20 C42 20, 52 28, 52 40 Z" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round" fill="#000000" />
+                <rect x="8" y="38" width="48" height="10" rx="5" fill="#702FF5" stroke="#FFFFFF" stroke-width="3" />
+                <circle cx="20" cy="50" r="6" fill="#000000" stroke="#FFFFFF" stroke-width="3.5" />
+                <circle cx="44" cy="50" r="6" fill="#000000" stroke="#FFFFFF" stroke-width="3.5" />
+                <circle cx="32" cy="29" r="6" fill="#D02CC0" stroke="#FFFFFF" stroke-width="2.5" />
+                <circle cx="30" cy="28" r="1.3" fill="#FFFFFF" />
+                <circle cx="34" cy="28" r="1.3" fill="#FFFFFF" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Durak 2 -->
+          <div class="stop-row">
+            <div class="stop-num-col">
+              <div class="stop-num">2</div>
+              <span class="bridge-word">böylece</span>
+            </div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <div class="stop-head">
+                  <span class="stop-title">Matematik Doğrulayıcı (Math Verifier)</span>
+                  <span class="src-tag">(B3)</span>
+                </div>
+                <p class="stop-idea">Modelin doğru çözdüğünü ölçmek için yanıtı ayıklayıp SymPy ile denetleyen doğrulayıcı kur.</p>
+                <p class="stop-analogy"><strong>Şöyle düşün:</strong> Sınav kağıdını yazıya değil, yalnızca sonuç kutusundaki doğru rakama göre puanlayan hesap makinesi.</p>
+              </div>
+              <!-- Maskot sonuç kutusunu büyüteçle kontrol ediyor -->
+              <svg class="stop-svg" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <rect x="10" y="12" width="28" height="36" rx="6" fill="#000000" stroke="#FFFFFF" stroke-width="3" />
+                <rect x="16" y="28" width="16" height="12" rx="3" stroke="#D02CC0" stroke-width="3" />
+                <circle cx="44" cy="30" r="10" fill="#702FF5" stroke="#FFFFFF" stroke-width="3" />
+                <circle cx="41" cy="29" r="1.5" fill="#FFFFFF" />
+                <circle cx="47" cy="29" r="1.5" fill="#FFFFFF" />
+                <line x1="36" y1="38" x2="29" y2="45" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Durak 3 -->
+          <div class="stop-row">
+            <div class="stop-num-col">
+              <div class="stop-num">3</div>
+              <span class="bridge-word">ama</span>
+            </div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <div class="stop-head">
+                  <span class="stop-title">Çıkarım Ölçekleme (Inference-Time Scaling)</span>
+                  <span class="src-tag">(B4–B5)</span>
+                </div>
+                <p class="stop-idea">Ağırlıkları değiştirmeden adım adım düşünme (CoT), çoklu oylama (self-consistency) ve öz-iyileştirme (self-refinement) uygula.</p>
+                <p class="stop-analogy"><strong>Şöyle düşün:</strong> Aynı soruyu karalama kağıdında çözmek, üç farklı yoldan deneyip en sık çıkan sonucu seçmek.</p>
+              </div>
+              <!-- Maskot üç dallanan yola bakıyor -->
+              <svg class="stop-svg" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="18" cy="32" r="10" fill="#000000" stroke="#FFFFFF" stroke-width="3" />
+                <circle cx="15" cy="31" r="1.5" fill="#FFFFFF" />
+                <circle cx="21" cy="31" r="1.5" fill="#FFFFFF" />
+                <path d="M28 32 L38 32 M38 32 L52 16 M38 32 L54 32 M38 32 L52 48" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+                <circle cx="54" cy="16" r="4" fill="#702FF5" />
+                <circle cx="56" cy="32" r="4.5" fill="#D02CC0" stroke="#FFFFFF" stroke-width="2" />
+                <circle cx="54" cy="48" r="4" fill="#702FF5" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Durak 4 -->
+          <div class="stop-row">
+            <div class="stop-num-col">
+              <div class="stop-num">4</div>
+              <span class="bridge-word">veya</span>
+            </div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <div class="stop-head">
+                  <span class="stop-title">Pekiştirmeli Öğrenme (RLVR &amp; GRPO)</span>
+                  <span class="src-tag">(B6–B7)</span>
+                </div>
+                <p class="stop-idea">Doğrulayıcı ödüllerini grup içi karşılaştıran GRPO ve KL cezasıyla modelin ağırlıklarını eğit.</p>
+                <p class="stop-analogy">Şef aynı siparişe farklı lazanyalar pişirir; tadım puanına göre tarifini günceller, ana kitaptan kopmaz.</p>
+              </div>
+              <!-- Maskot şef şapkasıyla tepsi tutuyor -->
+              <svg class="stop-svg" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <path d="M20 22 C18 14, 26 10, 32 13 C38 10, 46 14, 44 22 Z" fill="#FFFFFF" />
+                <circle cx="32" cy="32" r="11" fill="#000000" stroke="#FFFFFF" stroke-width="3" />
+                <circle cx="28" cy="31" r="1.5" fill="#FFFFFF" />
+                <circle cx="36" cy="31" r="1.5" fill="#FFFFFF" />
+                <rect x="14" y="47" width="36" height="7" rx="3.5" fill="#D02CC0" stroke="#FFFFFF" stroke-width="2.5" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Durak 5 -->
+          <div class="stop-row">
+            <div class="stop-num-col">
+              <div class="stop-num">5</div>
+            </div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <div class="stop-head">
+                  <span class="stop-title">Model Damıtma (Distillation)</span>
+                  <span class="src-tag">(B8)</span>
+                </div>
+                <p class="stop-idea">Dev öğretmen modelin (DeepSeek-R1) akıl yürütme izlerini küçük öğrenci modele aktar.</p>
+                <p class="stop-analogy"><strong>Şöyle düşün:</strong> Usta aşçının adım adım tariflerini deftere yazıp çırağa ezberletmesiyle hızlı servis almak.</p>
+              </div>
+              <!-- Büyük figürden küçük maskota aktarım -->
+              <svg class="stop-svg" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <rect x="8" y="14" width="22" height="24" rx="8" fill="#702FF5" stroke="#FFFFFF" stroke-width="3" />
+                <path d="M32 26 Q40 20 46 28" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 4" />
+                <circle cx="48" cy="40" r="10" fill="#000000" stroke="#FFFFFF" stroke-width="3" />
+                <circle cx="45" cy="39" r="1.4" fill="#FFFFFF" />
+                <circle cx="51" cy="39" r="1.4" fill="#FFFFFF" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. YARIN BAŞLA & 5. TUZAKLAR -->
+      <section class="bottom-grid">
+        <div class="start-card">
+          <h2 class="start-title">YARIN BAŞLA</h2>
+          <ol class="start-list">
+            <li>1. rasbt/reasoning-from-scratch deposunu kur ve Qwen3 0.6B temel modelini indir. (B2)</li>
+            <li>2. İstem sonuna "Explain step by step." ekleyip MATH-500 üzerinde doğrulayıcıyı çalıştır. (B3–B4)</li>
+            <li>3. Hazır 50 adımlık GRPO kontrol noktasını indirip temel modelle karşılaştır. (B6)</li>
+          </ol>
+        </div>
+
+        <div class="pitfalls-card">
+          <div class="pill-label"><span>TUZAKLAR</span></div>
+          <ul class="pitfalls-list">
+            <li>• Basit özetleme/çeviri işlerinde akıl yürütme modeli kullanmak: pahalı, yavaş ve aşırı düşünme (overthinking) hatasına açık. <span class="src-tag">(B1, B4)</span></li>
+            <li>• KL cezası ve oran kırpması (clipped policy ratios) olmadan uzun GRPO eğitimi çalıştırmak: ödül çöküşüne yol açabilir. <span class="src-tag">(B7)</span></li>
+            <li>• Ticari modellerin kullanım koşullarını kontrol etmeden çıktılarını damıtmada kullanmak. <span class="src-tag">(B8)</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 6. AKILDA KALACAK CÜMLE + İMZA -->
+      <footer class="footer-row">
+        <div class="quote-card">
+          <div class="pill-label"><span>AKILDA KALACAK CÜMLE</span></div>
+          <p class="quote-text">"...use the right tool (or type of LLM) for the task." <span class="src-tag">(B1)</span></p>
+        </div>
+
+        <div class="signature-badge">
+          <span>yusufdeniz.com</span>
+        </div>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>

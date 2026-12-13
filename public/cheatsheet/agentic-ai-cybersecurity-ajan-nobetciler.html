@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=794" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'" />
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" />
+  <style>html{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{size:A4 portrait;margin:0}</style>
+  
+  <title>Agentic AI for Cybersecurity: Öğrenme Sayfası</title>
+  
+  
+  
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    html, body {
+      background: #000000;
+      color: #ffffff;
+      font-family: "Plus Jakarta Sans", Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .page {
+      position: relative;
+      width: 210mm;
+      height: 297mm;
+      padding: 12mm;
+      background: #000000;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    /* Sayfada yalnızca bir kez, kapak kartının arkasında yumuşak dairesel parıltı */
+    .bg-glow {
+      position: absolute;
+      top: -18mm;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 190mm;
+      height: 85mm;
+      background:
+        radial-gradient(circle at 35% 45%, #5A1025 0%, transparent 62%),
+        radial-gradient(circle at 68% 40%, #4B175F 0%, transparent 65%);
+      filter: blur(22px);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .content {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 8.5px;
+      height: 100%;
+    }
+
+    /* Bölüm etiketi: beyaz hap rozet içinde mor->macenta gradyan kalın yazı */
+    .pill-label {
+      display: inline-block;
+      background: #ffffff;
+      border-radius: 999px;
+      padding: 3px 10px;
+      margin-bottom: 5px;
+      font-size: 7.8pt;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .pill-label span {
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    /* 1. KAPAK KARTI */
+    .cover-card {
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 52%, #D02CC0 100%);
+      border-radius: 26px;
+      padding: 13px 18px;
+      transform: rotate(-1.2deg);
+      margin: 2px 3px 4px 3px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .cover-text {
+      flex: 1;
+    }
+
+    .cover-author {
+      font-family: "JetBrains Mono", "Courier New", monospace;
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: 0.04em;
+      margin-bottom: 3px;
+    }
+
+    .cover-title {
+      font-size: 16.5pt;
+      font-weight: 800;
+      line-height: 1.15;
+      color: #ffffff;
+      margin-bottom: 5px;
+    }
+
+    .cover-thesis {
+      font-size: 10pt;
+      font-weight: 700;
+      line-height: 1.3;
+      color: #ffffff;
+    }
+
+    .cover-mascot {
+      width: 66px;
+      height: 66px;
+      flex-shrink: 0;
+    }
+
+    /* İçerik kartları: %6 beyaz dolgu, %12 beyaz çerçeve */
+    .card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 10px 14px;
+    }
+
+    .body-text {
+      font-size: 9pt;
+      font-weight: 500;
+      line-height: 1.36;
+      color: #ffffff;
+    }
+
+    .muted {
+      color: rgba(255, 255, 255, 0.70);
+    }
+
+    .src-tag {
+      font-family: "JetBrains Mono", "Courier New", monospace;
+      font-size: 7.5pt;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.70);
+      white-space: nowrap;
+    }
+
+    /* 3. YOLCULUK */
+    .journey-wrap {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      padding-left: 2px;
+    }
+
+    .journey-path-svg {
+      position: absolute;
+      left: 16px;
+      top: 26px;
+      width: 24px;
+      height: calc(100% - 52px);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .stop-row {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .stop-left {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 44px;
+      flex-shrink: 0;
+    }
+
+    .bridge-tag {
+      font-family: "JetBrains Mono", "Courier New", monospace;
+      font-size: 7pt;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.70);
+      background: #000000;
+      padding: 1px 4px;
+      margin-bottom: 3px;
+      border-radius: 6px;
+    }
+
+    .stop-num {
+      font-size: 16pt;
+      font-weight: 800;
+      line-height: 1;
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      background-color: #000000;
+      padding: 2px 4px;
+    }
+
+    .stop-card {
+      flex: 1;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 8px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .stop-copy {
+      flex: 1;
+    }
+
+    .stop-title {
+      font-size: 9.5pt;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 2px;
+    }
+
+    .stop-idea {
+      font-size: 9pt;
+      font-weight: 700;
+      line-height: 1.3;
+      color: #ffffff;
+      margin-bottom: 3px;
+    }
+
+    .stop-analogy {
+      font-size: 9pt;
+      font-weight: 500;
+      line-height: 1.3;
+      color: rgba(255, 255, 255, 0.70);
+    }
+
+    .stop-mascot {
+      width: 52px;
+      height: 52px;
+      flex-shrink: 0;
+    }
+
+    /* ALT BLOKLAR: YARIN BAŞLA & TUZAKLAR */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+    }
+
+    .action-card {
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 52%, #D02CC0 100%);
+      border-radius: 24px;
+      padding: 10px 13px;
+    }
+
+    .action-list, .trap-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .action-list li {
+      font-size: 9pt;
+      font-weight: 800;
+      line-height: 1.28;
+      color: #ffffff;
+    }
+
+    .trap-list li {
+      font-size: 9pt;
+      font-weight: 500;
+      line-height: 1.28;
+      color: #ffffff;
+    }
+
+    /* 6. AKILDA KALACAK CÜMLE + İMZA SATIRI */
+    .footer-row {
+      margin-top: auto;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 1px;
+    }
+
+    .quote-card {
+      flex: 1;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 8px 14px;
+    }
+
+    .quote-text {
+      font-size: 9.5pt;
+      font-weight: 700;
+      line-height: 1.3;
+      color: #ffffff;
+    }
+
+    .signature-pill {
+      background: #ffffff;
+      border-radius: 999px;
+      padding: 5px 12px;
+      flex-shrink: 0;
+      margin-left: 4px;
+    }
+
+    .signature-pill span {
+      font-family: "Plus Jakarta Sans", Arial, sans-serif;
+      font-size: 9pt;
+      font-weight: 800;
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      letter-spacing: 0.01em;
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="bg-glow" aria-hidden="true"></div>
+
+    <div class="content">
+      <!-- 1. KAPAK KARTI -->
+      <header class="cover-card">
+        <div class="cover-text">
+          <div class="cover-author">OMAR SANTOS · PEARSON (2026)</div>
+          <h1 class="cover-title">Agentic AI for Cybersecurity</h1>
+          <p class="cover-thesis">
+            Pasif sohbet botları bitti; otonom ajanlar araçlara bağlanıp siber savunmayı ve saldırıyı makine hızına taşıyor. (B1)
+          </p>
+        </div>
+        <!-- Özgün Maskot: Kapak Pozu (Nokta gözlü, yuvarlak hatlı koruyucu ajan) -->
+        <svg class="cover-mascot" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+          <circle cx="40" cy="44" r="24" fill="#000000" stroke="#FFFFFF" stroke-width="4" />
+          <path d="M40 20V11" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" />
+          <circle cx="40" cy="9" r="4" fill="#FFFFFF" />
+          <circle cx="32" cy="42" r="3.5" fill="#FFFFFF" />
+          <circle cx="48" cy="42" r="3.5" fill="#FFFFFF" />
+          <path d="M33 52C36 55 44 55 47 52" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" />
+        </svg>
+      </header>
+
+      <!-- 2. NEDEN ÖNEMLİ -->
+      <section class="card">
+        <div class="pill-label"><span>Neden Önemli?</span></div>
+        <p class="body-text">
+          Kurumsal güvenlik merkezleri (SOC) günde 10.000–100.000 alarm alır ama %10'undan azını inceler; saldırganlar 20 dakikanın altında yayılır. <span class="src-tag">(B7)</span>
+          Çoğu kurum yapay zekâyı pasif bir asistan sanır; oysa hedef odaklı ajanlar gerekir. <span class="src-tag">(B1)</span>
+        </p>
+      </section>
+
+      <!-- 3. YOLCULUK -->
+      <section aria-label="Düşünce Yolculuğu">
+        <div class="pill-label"><span>Yolculuk</span></div>
+        <div class="journey-wrap">
+          <svg class="journey-path-svg" viewBox="0 0 24 500" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="roadGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#702FF5" />
+                <stop offset="50%" stop-color="#9A20DD" />
+                <stop offset="100%" stop-color="#D02CC0" />
+              </linearGradient>
+            </defs>
+            <path
+              d="M12 0 C22 65, 2 125, 12 190 C22 255, 2 315, 12 380 C22 435, 6 470, 12 500"
+              stroke="url(#roadGrad)"
+              stroke-width="3.5"
+              stroke-linecap="round"
+              fill="none"
+            />
+          </svg>
+
+          <!-- Durak 1 -->
+          <div class="stop-row">
+            <div class="stop-left">
+              <div class="stop-num">01</div>
+            </div>
+            <div class="stop-card">
+              <div class="stop-copy">
+                <div class="stop-title">Otonom Çekirdek (Agentic RAG &amp; ReAct)</div>
+                <div class="stop-idea">Ajanlar ReAct döngüsüyle planlar, bellek kullanır ve Agentic RAG ile gerçeğe bağlanır. <span class="src-tag">(B1, B2)</span></div>
+                <div class="stop-analogy">Klasik RAG tek kitap getiren uzman kütüphaneci gibidir; Agentic RAG ise araştırma yapan uzman bir ekiptir. <span class="src-tag">(B2)</span></div>
+              </div>
+              <svg class="stop-mascot" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="28" cy="34" r="16" stroke="#FFFFFF" stroke-width="3.5" fill="#000000" />
+                <circle cx="23" cy="32" r="2.6" fill="#FFFFFF" />
+                <circle cx="33" cy="32" r="2.6" fill="#FFFFFF" />
+                <circle cx="47" cy="24" r="8" stroke="#9A20DD" stroke-width="3.5" />
+                <path d="M52 30L58 36" stroke="#D02CC0" stroke-width="4" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Durak 2 -->
+          <div class="stop-row">
+            <div class="stop-left">
+              <span class="bridge-tag">Bu yüzden</span>
+              <div class="stop-num">02</div>
+            </div>
+            <div class="stop-card">
+              <div class="stop-copy">
+                <div class="stop-title">Evrensel Bağlantı (MCP &amp; A2A)</div>
+                <div class="stop-idea">MCP ajanları araçlara bağlar; A2A protokolü ajanların birbiriyle konuşmasını sağlar. <span class="src-tag">(B2, B3)</span></div>
+                <div class="stop-analogy">MCP yapay zekânın evrensel USB-C girişidir; her araca ayrı kablo yazma kaosunu tek bağlantıyla bitirir. <span class="src-tag">(B2)</span></div>
+              </div>
+              <svg class="stop-mascot" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="24" cy="32" r="15" stroke="#FFFFFF" stroke-width="3.5" fill="#000000" />
+                <circle cx="20" cy="30" r="2.5" fill="#FFFFFF" />
+                <circle cx="28" cy="30" r="2.5" fill="#FFFFFF" />
+                <path d="M39 32H47" stroke="#9A20DD" stroke-width="4" stroke-linecap="round" />
+                <rect x="47" y="24" width="11" height="16" rx="5" stroke="#D02CC0" stroke-width="3.5" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Durak 3 -->
+          <div class="stop-row">
+            <div class="stop-left">
+              <span class="bridge-tag">Sonra</span>
+              <div class="stop-num">03</div>
+            </div>
+            <div class="stop-card">
+              <div class="stop-copy">
+                <div class="stop-title">Durum Bilgili Orkestrasyon (LangGraph, CrewAI, n8n)</div>
+                <div class="stop-idea">LangGraph, CrewAI ve n8n ajan adımlarını durum bilgili, döngüsel iş akışlarına dönüştürür. <span class="src-tag">(B4, B5)</span></div>
+                <div class="stop-analogy">Şöyle düşün: Her aşçı harikadır ama şef olmadan yemek çıkmaz; çerçeve sırayı ve kontrolü yönetir.</div>
+              </div>
+              <svg class="stop-mascot" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="26" cy="36" r="15" stroke="#FFFFFF" stroke-width="3.5" fill="#000000" />
+                <circle cx="22" cy="34" r="2.5" fill="#FFFFFF" />
+                <circle cx="30" cy="34" r="2.5" fill="#FFFFFF" />
+                <path d="M40 30L54 16" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" />
+                <circle cx="54" cy="16" r="4" fill="#D02CC0" />
+                <circle cx="48" cy="42" r="4" fill="#702FF5" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Durak 4 -->
+          <div class="stop-row">
+            <div class="stop-left">
+              <span class="bridge-tag">Böylece</span>
+              <div class="stop-num">04</div>
+            </div>
+            <div class="stop-card">
+              <div class="stop-copy">
+                <div class="stop-title">Sahada Savunma ve Güvenli Kod (Autonomous SOC &amp; CodeGuard)</div>
+                <div class="stop-idea">Otonom SOC analisti fidye yazılımını 27 saniyede durdurur; CodeGuard güvenli kod üretir. <span class="src-tag">(B6, B7)</span></div>
+                <div class="stop-analogy">Şöyle düşün: Gece bekçisi uyanana dek yangın büyür; otomatik fıskiye dumanı gördüğü an odayı izole eder.</div>
+              </div>
+              <svg class="stop-mascot" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="26" cy="34" r="15" stroke="#FFFFFF" stroke-width="3.5" fill="#000000" />
+                <circle cx="22" cy="32" r="2.5" fill="#FFFFFF" />
+                <circle cx="30" cy="32" r="2.5" fill="#FFFFFF" />
+                <path d="M44 20L56 25V35C56 42 50 47 44 49C38 47 36 42 36 35V25L44 20Z" stroke="#9A20DD" stroke-width="3.5" fill="#000000" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Durak 5 -->
+          <div class="stop-row">
+            <div class="stop-left">
+              <span class="bridge-tag">Ama</span>
+              <div class="stop-num">05</div>
+            </div>
+            <div class="stop-card">
+              <div class="stop-copy">
+                <div class="stop-title">Ajan Sistemlerini Güvenceye Alma (MAESTRO &amp; OWASP)</div>
+                <div class="stop-idea">Ajanlar da saldırıya uğrar; MAESTRO ve OWASP çok katmanlı koruma sağlar. <span class="src-tag">(B10)</span></div>
+                <div class="stop-analogy">Şöyle düşün: Çelik kasa yetmez; bekçiye sahte talimat veren notlara karşı da her katmanda kilit gerekir.</div>
+              </div>
+              <svg class="stop-mascot" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="24" cy="35" r="14" stroke="#FFFFFF" stroke-width="3.5" fill="#000000" />
+                <circle cx="20" cy="33" r="2.4" fill="#FFFFFF" />
+                <circle cx="28" cy="33" r="2.4" fill="#FFFFFF" />
+                <rect x="41" y="28" width="16" height="16" rx="4" stroke="#D02CC0" stroke-width="3.5" />
+                <path d="M45 28V23C45 20 53 20 53 23V28" stroke="#702FF5" stroke-width="3.5" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. YARIN BAŞLA & 5. TUZAKLAR -->
+      <section class="bottom-grid">
+        <div class="action-card">
+          <div class="pill-label"><span>Yarın Başla</span></div>
+          <ul class="action-list">
+            <li>1. Kodlama ajanına Project CodeGuard kurallarını ekle ve sıfır bulguya kadar tara. (B6)</li>
+            <li>2. Küçük bir siber güvenlik RAG hattını Chroma ve LangChain ile yerelde kur. (B2)</li>
+            <li>3. Kritik müdahaleler öncesi insan onayı (human-in-the-loop) ve en az yetki tanımla. (B7, B10)</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="pill-label"><span>Tuzaklar</span></div>
+          <ul class="trap-list">
+            <li>• Verimlilik yanılgısı: Geliştiriciler %20 hızlı hissederken %19 yavaşlayabilir. <span class="src-tag">(B6)</span></li>
+            <li>• Kör otonomi: LLM halüsinasyonlarına karşı deterministik kuralları atlamak. <span class="src-tag">(B7, B8)</span></li>
+            <li>• Varsayılan güvensizlik: OpenClaw gibi parolaları açık metin tutup portu açmak. <span class="src-tag">(B10)</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 6. AKILDA KALACAK CÜMLE + İMZA -->
+      <footer class="footer-row">
+        <div class="quote-card">
+          <div class="pill-label"><span>Akılda Kalacak Cümle</span></div>
+          <p class="quote-text">
+            “In short, SOCs must use AI to defend AI-powered attacks.” <span class="src-tag">(B8)</span>
+          </p>
+        </div>
+
+        <div class="signature-pill">
+          <span>yusufdeniz.com</span>
+        </div>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>

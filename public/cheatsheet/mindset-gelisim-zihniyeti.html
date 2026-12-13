@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=794" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'" />
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" />
+  <style>html{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{size:A4 portrait;margin:0}</style>
+  
+  <title>Mindset: Başarının Yeni Psikolojisi: Görsel Öğrenme Sayfası</title>
+  
+  
+  
+  <style>
+    :root {
+      --bg: #000000;
+      --purple: #702FF5;
+      --violet: #9A20DD;
+      --magenta: #D02CC0;
+      --white: #FFFFFF;
+      --white-70: rgba(255, 255, 255, 0.70);
+      --card-bg: rgba(255, 255, 255, 0.06);
+      --card-border: rgba(255, 255, 255, 0.12);
+      --glow-burgundy: #5A1025;
+      --glow-purple: #4B175F;
+      --grad: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      --grad-text: linear-gradient(90deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: #000000;
+      color: var(--white);
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      padding: 0;
+      margin: 0;
+    }
+
+    .page {
+      position: relative;
+      width: 210mm;
+      height: 297mm;
+      max-width: 794px;
+      max-height: 1123px;
+      background-color: var(--bg);
+      padding: 12mm;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 4.5mm;
+    }
+
+    /* Tek seferlik yumuşak dairesel arka plan parıltısı */
+    .bg-glow {
+      position: absolute;
+      top: -18mm;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 175mm;
+      height: 92mm;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 45%, var(--glow-burgundy) 0%, var(--glow-purple) 45%, rgba(0, 0, 0, 0) 75%);
+      filter: blur(26px);
+      opacity: 0.85;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .content-layer {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      justify-content: space-between;
+      gap: 3.5mm;
+    }
+
+    /* Beyaz hap (pill) bölüm etiketleri */
+    .pill-label {
+      display: inline-block;
+      background: var(--white);
+      border-radius: 999px;
+      padding: 3px 10px;
+      margin-bottom: 5px;
+    }
+
+    .pill-label span {
+      font-size: 7.5pt;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      background: var(--grad-text);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: var(--purple);
+      display: inline-block;
+    }
+
+    /* 1. Kapak Kartı */
+    .cover-card {
+      background: var(--grad);
+      border-radius: 26px;
+      padding: 14px 20px;
+      transform: rotate(-1.6deg);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin: 1mm 2mm 1mm 2mm;
+    }
+
+    .cover-text {
+      flex: 1;
+    }
+
+    .cover-author {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: var(--white);
+      letter-spacing: 0.04em;
+      margin-bottom: 3px;
+    }
+
+    .cover-title {
+      font-size: 19pt;
+      font-weight: 800;
+      line-height: 1.12;
+      color: var(--white);
+      margin-bottom: 6px;
+    }
+
+    .cover-thesis {
+      font-size: 10pt;
+      font-weight: 700;
+      line-height: 1.32;
+      color: var(--white);
+    }
+
+    .cover-mascot {
+      width: 66px;
+      height: 66px;
+      flex-shrink: 0;
+    }
+
+    /* 2. Neden Önemli */
+    .why-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 10px 16px;
+    }
+
+    .why-text {
+      font-size: 9.2pt;
+      font-weight: 500;
+      line-height: 1.42;
+      color: var(--white);
+    }
+
+    /* 3. Yolculuk */
+    .journey-section {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .journey-header {
+      margin-bottom: 2px;
+    }
+
+    .journey-track {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 2.2mm;
+    }
+
+    .winding-road-svg {
+      position: absolute;
+      top: 10px;
+      left: 16px;
+      width: 24px;
+      height: calc(100% - 20px);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .stop-row {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .stop-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--grad);
+      color: var(--white);
+      font-size: 11.5pt;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .stop-card {
+      flex: 1;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 8px 13px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .stop-body {
+      flex: 1;
+    }
+
+    .stop-idea {
+      font-size: 9.3pt;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--white);
+      margin-bottom: 3px;
+    }
+
+    .stop-analogy {
+      font-size: 9pt;
+      font-weight: 500;
+      line-height: 1.32;
+      color: var(--white-70);
+    }
+
+    .stop-analogy strong {
+      color: var(--white);
+      font-weight: 700;
+    }
+
+    .src-tag {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 7.5pt;
+      font-weight: 700;
+      color: var(--white-70);
+      margin-left: 4px;
+      white-space: nowrap;
+    }
+
+    .stop-illus {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+    }
+
+    .bridge-wrap {
+      padding-left: 44px;
+      margin: -1px 0;
+    }
+
+    .bridge-word {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 7.5pt;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--white-70);
+      text-transform: uppercase;
+    }
+
+    /* 4. Yarın Başla & 5. Tuzaklar */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 3.5mm;
+    }
+
+    .start-card {
+      background: var(--grad);
+      border-radius: 26px;
+      padding: 11px 15px;
+    }
+
+    .start-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .start-list li {
+      font-size: 9.2pt;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--white);
+    }
+
+    .start-list li .src-tag {
+      color: var(--white);
+    }
+
+    .traps-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 26px;
+      padding: 11px 15px;
+    }
+
+    .traps-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .traps-list li {
+      font-size: 9pt;
+      font-weight: 500;
+      line-height: 1.3;
+      color: var(--white);
+    }
+
+    .traps-list li strong {
+      font-weight: 700;
+    }
+
+    /* 6. Akılda Kalacak Cümle & İmza */
+    .footer-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .quote-card {
+      flex: 1;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 9px 15px;
+    }
+
+    .quote-text {
+      font-size: 9.5pt;
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--white);
+    }
+
+    .quote-tr {
+      font-size: 9pt;
+      font-weight: 500;
+      color: var(--white-70);
+    }
+
+    .signature-pill {
+      background: var(--white);
+      border-radius: 999px;
+      padding: 5px 13px;
+      flex-shrink: 0;
+      margin-bottom: 2px;
+    }
+
+    .signature-pill span {
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      font-size: 9pt;
+      font-weight: 800;
+      background: var(--grad-text);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: var(--purple);
+      display: inline-block;
+    }
+
+    @media print {
+      html, body {
+        padding: 0;
+        margin: 0;
+        background-color: #000000;
+      }
+      .page {
+        margin: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="bg-glow" aria-hidden="true"></div>
+
+    <div class="content-layer">
+      <!-- 1. KAPAK KARTI -->
+      <header class="cover-card">
+        <div class="cover-text">
+          <div class="cover-author">CAROL S. DWECK, PH.D.</div>
+          <h1 class="cover-title">Mindset: Başarının Yeni Psikolojisi</h1>
+          <p class="cover-thesis">Zekânızın sabit mi gelişebilir mi olduğuna dair basit inancınız, hayatta neyi başaracağınızı ve kim olacağınızı belirler.</p>
+        </div>
+        <!-- Özgün Maskot: Yuvarlak hatlı, nokta gözlü, el sallayan -->
+        <svg class="cover-mascot" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="40" cy="43" r="24" fill="#FFFFFF" />
+          <path d="M40 19C40 13 45 10 49 12" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" />
+          <circle cx="50" cy="12" r="4" fill="#FFFFFF" />
+          <circle cx="32" cy="40" r="3.2" fill="#000000" />
+          <circle cx="48" cy="40" r="3.2" fill="#000000" />
+          <path d="M34 49C37 53 43 53 46 49" stroke="#000000" stroke-width="3.2" stroke-linecap="round" />
+          <path d="M16 42C10 36 10 28 15 24" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" />
+          <path d="M64 44C69 47 71 52 67 56" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" />
+        </svg>
+      </header>
+
+      <!-- 2. NEDEN ÖNEMLİ -->
+      <section class="why-card">
+        <div class="pill-label"><span>NEDEN ÖNEMLİ</span></div>
+        <p class="why-text">Pek çok kişi başarısızlığı yeteneksizlik sanıp çabadan kaçar; çocuklara "çok zekisin" demek ise onları hata yapmaktan korkutur. Bu kitap, potansiyeli doğuştan gelen sabit bir kader değil, geliştirilebilir bir süreç olarak yeniden kurar. <span class="src-tag">(B1, B3)</span></p>
+      </section>
+
+      <!-- 3. YOLCULUK -->
+      <section class="journey-section">
+        <div class="journey-header">
+          <div class="pill-label"><span>YOLCULUK</span></div>
+        </div>
+
+        <div class="journey-track">
+          <!-- Kıvrılan gradyan yol çizgisi -->
+          <svg class="winding-road-svg" viewBox="0 0 24 400" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="roadGrad" x1="0" y1="0" x2="0" y2="400" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#702FF5" />
+                <stop offset="50%" stop-color="#9A20DD" />
+                <stop offset="100%" stop-color="#D02CC0" />
+              </linearGradient>
+            </defs>
+            <path d="M12 0 C22 45, 2 90, 12 135 C22 180, 2 225, 12 270 C22 315, 2 360, 12 400" stroke="url(#roadGrad)" stroke-width="4" stroke-linecap="round" />
+          </svg>
+
+          <!-- Durak 1 -->
+          <div class="stop-row">
+            <div class="stop-num">1</div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <p class="stop-idea">Sabit zihniyet (fixed mindset) kanıtlamaya, gelişim zihniyeti (growth mindset) öğrenmeye odaklanır.</p>
+                <p class="stop-analogy">Doğuştan gelen özelliklerin taşa kazınmış değil, oyuna başlarken sana dağıtılan ilk kartlardır. <span class="src-tag">(B1)</span></p>
+              </div>
+              <!-- Maskot 1: Elinde kartlar tutan -->
+              <svg class="stop-illus" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="26" cy="31" r="16" fill="#FFFFFF" />
+                <circle cx="21" cy="29" r="2.3" fill="#000000" />
+                <circle cx="31" cy="29" r="2.3" fill="#000000" />
+                <path d="M23 36C25 38 27 38 29 36" stroke="#000000" stroke-width="2.4" stroke-linecap="round" />
+                <rect x="35" y="13" width="14" height="19" rx="4" transform="rotate(10 35 13)" fill="#702FF5" stroke="#FFFFFF" stroke-width="2.2" />
+                <rect x="38" y="18" width="12" height="17" rx="4" transform="rotate(22 38 18)" fill="#D02CC0" stroke="#FFFFFF" stroke-width="2.2" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="bridge-wrap"><span class="bridge-word">ÇÜNKÜ</span></div>
+
+          <!-- Durak 2 -->
+          <div class="stop-row">
+            <div class="stop-num">2</div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <p class="stop-idea">Çaba yetersizlik işareti değildir; yeteneği ateşleyip ustalığa dönüştüren asıl güçtür.</p>
+                <p class="stop-analogy"><strong>Şöyle düşün:</strong> Ham bir elması kesip parlatan şey taşın kendisi değil, ustanın emeğidir. <span class="src-tag">(B2)</span></p>
+              </div>
+              <!-- Maskot 2: Elmas parlatan -->
+              <svg class="stop-illus" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="22" cy="33" r="15" fill="#FFFFFF" />
+                <circle cx="18" cy="31" r="2.2" fill="#000000" />
+                <circle cx="26" cy="31" r="2.2" fill="#000000" />
+                <path d="M20 38H24" stroke="#000000" stroke-width="2.4" stroke-linecap="round" />
+                <polygon points="41,14 50,23 41,34 32,23" fill="#9A20DD" stroke="#FFFFFF" stroke-width="2.4" stroke-linejoin="round" />
+                <path d="M35 28L30 33" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="bridge-wrap"><span class="bridge-word">BU YÜZDEN</span></div>
+
+          <!-- Durak 3 -->
+          <div class="stop-row">
+            <div class="stop-num">3</div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <p class="stop-idea">Gelişim zihniyetinde başarısızlık kalıcı bir kimlik değil, düzeltilecek bir bilgidir.</p>
+                <p class="stop-analogy"><strong>Şöyle düşün:</strong> Kötü bir fotoğrafı yakmazsın; ışığı ve açıyı düzeltip yeniden çekersin. <span class="src-tag">(B2)</span></p>
+              </div>
+              <!-- Maskot 3: Fotoğraf makinesi tutan -->
+              <svg class="stop-illus" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="24" cy="31" r="15" fill="#FFFFFF" />
+                <circle cx="20" cy="28" r="2.2" fill="#000000" />
+                <circle cx="28" cy="28" r="2.2" fill="#000000" />
+                <rect x="29" y="29" width="20" height="14" rx="5" fill="#702FF5" stroke="#FFFFFF" stroke-width="2.2" />
+                <circle cx="39" cy="36" r="4" fill="#D02CC0" stroke="#FFFFFF" stroke-width="2" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="bridge-wrap"><span class="bridge-word">AMA</span></div>
+
+          <!-- Durak 4 -->
+          <div class="stop-row">
+            <div class="stop-num">4</div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <p class="stop-idea">Zekâyı övmek çocukları kırılgan yapar; asıl övgü çaba ve stratejiye verilmelidir.</p>
+                <p class="stop-analogy"><strong>Şöyle düşün:</strong> Şoföre "harika araban var" dersen yolda kalır; "virajı iyi aldın" dersen ustalaşır. <span class="src-tag">(B3, B7)</span></p>
+              </div>
+              <!-- Maskot 4: Direksiyon tutan -->
+              <svg class="stop-illus" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="24" cy="28" r="15" fill="#FFFFFF" />
+                <circle cx="20" cy="26" r="2.2" fill="#000000" />
+                <circle cx="28" cy="26" r="2.2" fill="#000000" />
+                <path d="M21 33C23 35 25 35 27 33" stroke="#000000" stroke-width="2.2" stroke-linecap="round" />
+                <circle cx="40" cy="35" r="11" stroke="#D02CC0" stroke-width="3.5" />
+                <circle cx="40" cy="35" r="3" fill="#FFFFFF" />
+                <path d="M31 35H49M40 35V44" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="bridge-wrap"><span class="bridge-word">SONRA</span></div>
+
+          <!-- Durak 5 -->
+          <div class="stop-row">
+            <div class="stop-num">5</div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <p class="stop-idea">Sabit zihniyetli iç sesini (persona) tanı, adlandır ve öğrenme yolculuğuna kat.</p>
+                <p class="stop-analogy"><strong>Şöyle düşün:</strong> Korkak yolcuyu atamazsın; kemerini bağlayıp "ben sürüyorum" dersin. <span class="src-tag">(B8)</span></p>
+              </div>
+              <!-- Maskot 5: Küçük gölgesiyle el ele -->
+              <svg class="stop-illus" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="20" cy="29" r="13" fill="#FFFFFF" />
+                <circle cx="17" cy="27" r="2" fill="#000000" />
+                <circle cx="23" cy="27" r="2" fill="#000000" />
+                <path d="M17 33C19 35 21 35 23 33" stroke="#000000" stroke-width="2" stroke-linecap="round" />
+                <circle cx="42" cy="34" r="9.5" fill="#9A20DD" stroke="#FFFFFF" stroke-width="2" />
+                <circle cx="40" cy="33" r="1.5" fill="#FFFFFF" />
+                <circle cx="45" cy="33" r="1.5" fill="#FFFFFF" />
+                <path d="M30 34H34" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. YARIN BAŞLA & 5. TUZAKLAR -->
+      <section class="bottom-grid">
+        <div class="start-card">
+          <div class="pill-label"><span>YARIN BAŞLA</span></div>
+          <ol class="start-list">
+            <li>1. Personana ad ver: Seni yargılayan iç sesini yakala ve ona bir isim tak. <span class="src-tag">(B8)</span></li>
+            <li>2. Süreci öv: "Çok zekisin" yerine "kullandığın strateji işe yaradı" de. <span class="src-tag">(B7)</span></li>
+            <li>3. Somut plan kur: Zor işi "yarın, nerede, nasıl" yapacağını yaz. <span class="src-tag">(B8)</span></li>
+          </ol>
+        </div>
+
+        <div class="traps-card">
+          <div class="pill-label"><span>TUZAKLAR</span></div>
+          <ul class="traps-list">
+            <li><strong>Sahte gelişim zihniyeti:</strong> İlerleme yokken boş çabayı övmek. <span class="src-tag">(B7)</span></li>
+            <li><strong>Başarı rehaveti:</strong> "Artık oldum" deyip öğrenmeyi bırakmak. <span class="src-tag">(B7)</span></li>
+            <li><strong>İçi boş slogan:</strong> Strateji vermeden "her şeyi yaparsın" demek. <span class="src-tag">(B7)</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 6. AKILDA KALACAK CÜMLE & İMZA -->
+      <footer class="footer-row">
+        <div class="quote-card">
+          <div class="pill-label"><span>AKILDA KALACAK CÜMLE</span></div>
+          <p class="quote-text">“Becoming is better than being.” <span class="quote-tr">— Olmak, olmuş olmaktan daha iyidir.</span> <span class="src-tag">(B2)</span></p>
+        </div>
+
+        <div class="signature-pill">
+          <span>yusufdeniz.com</span>
+        </div>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>

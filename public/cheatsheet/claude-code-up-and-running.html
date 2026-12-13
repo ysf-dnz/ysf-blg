@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=794" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'" />
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" />
+  <style>html{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{size:A4 portrait;margin:0}</style>
+  
+  <title>Claude Code: Up and Running: Görsel Öğrenme Sayfası</title>
+  
+  
+  
+  <style>
+    :root {
+      --bg: #000000;
+      --grad: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      --white: #FFFFFF;
+      --muted: rgba(255, 255, 255, 0.70);
+      --card-bg: rgba(255, 255, 255, 0.06);
+      --card-border: rgba(255, 255, 255, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    html, body {
+      background: #111111;
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      color: var(--white);
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    .page {
+      position: relative;
+      width: 210mm;
+      height: 297mm;
+      margin: 0 auto;
+      padding: 12mm;
+      background: var(--bg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 9px;
+    }
+
+    /* Kapak kartı arkasındaki yumuşak dairesel parıltı (sayfada tek) */
+    .bg-glow {
+      position: absolute;
+      top: -18mm;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 190mm;
+      height: 85mm;
+      background: radial-gradient(ellipse at 35% 45%, #5A1025 0%, transparent 65%),
+                  radial-gradient(ellipse at 68% 45%, #4B175F 0%, transparent 68%);
+      filter: blur(22px);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .content-layer {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      height: 100%;
+    }
+
+    /* Bölüm etiketleri: beyaz hap rozet içinde mor->macenta gradyan yazı */
+    .pill-label {
+      display: inline-flex;
+      align-items: center;
+      background: var(--white);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 7.5pt;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      width: fit-content;
+    }
+
+    .pill-label span {
+      background: var(--grad);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: #702FF5;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .source-tag {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 7.5pt;
+      font-weight: 700;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    /* 1. KAPAK KARTI */
+    .cover-card {
+      background: var(--grad);
+      border-radius: 24px;
+      padding: 14px 18px;
+      transform: rotate(-1.5deg);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin: 2px 4px 4px 4px;
+    }
+
+    .cover-text {
+      flex: 1;
+    }
+
+    .cover-author {
+      font-size: 9.5pt;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 2px;
+      letter-spacing: 0.02em;
+    }
+
+    .cover-title {
+      font-size: 18pt;
+      font-weight: 800;
+      line-height: 1.1;
+      color: var(--white);
+      margin-bottom: 6px;
+    }
+
+    .cover-thesis {
+      font-size: 10.5pt;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--white);
+    }
+
+    .cover-mascot {
+      flex-shrink: 0;
+      width: 66px;
+      height: 66px;
+    }
+
+    /* 2. NEDEN ÖNEMLİ */
+    .why-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 10px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .why-text {
+      font-size: 9.2pt;
+      line-height: 1.38;
+      color: var(--white);
+    }
+
+    /* 3. YOLCULUK */
+    .journey-section {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .journey-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .journey-track {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .winding-path {
+      position: absolute;
+      top: 18px;
+      left: 16px;
+      width: 24px;
+      height: calc(100% - 36px);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .stop-row {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .stop-num {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--grad);
+      color: var(--white);
+      font-size: 12pt;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .stop-card {
+      flex: 1;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 8px 13px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .stop-body {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .stop-top {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .bridge-word {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 7.5pt;
+      font-weight: 700;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+
+    .stop-idea {
+      font-size: 9.4pt;
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.25;
+    }
+
+    .stop-analogy {
+      font-size: 9pt;
+      font-weight: 500;
+      color: var(--muted);
+      line-height: 1.28;
+    }
+
+    .stop-analogy strong {
+      color: var(--white);
+      font-weight: 700;
+    }
+
+    .stop-svg {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+    }
+
+    /* 4. YARIN BAŞLA & 5. TUZAKLAR */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: 10px;
+    }
+
+    .action-card {
+      background: var(--grad);
+      border-radius: 24px;
+      padding: 11px 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .action-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .action-list li {
+      font-size: 9.2pt;
+      font-weight: 800;
+      line-height: 1.28;
+      color: var(--white);
+    }
+
+    .traps-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 11px 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .traps-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .traps-list li {
+      font-size: 9pt;
+      font-weight: 500;
+      line-height: 1.28;
+      color: var(--white);
+    }
+
+    /* 6. AKILDA KALACAK CÜMLE + İMZA */
+    .footer-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 2px;
+    }
+
+    .quote-card {
+      flex: 1;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 9px 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .quote-text {
+      font-size: 9.2pt;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--white);
+    }
+
+    .signature-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--white);
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 9pt;
+      font-weight: 800;
+      flex-shrink: 0;
+      margin-left: 4px;
+    }
+
+    .signature-pill span {
+      background: var(--grad);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: #702FF5;
+      -webkit-text-fill-color: transparent;
+    }
+
+    @media print {
+      html, body {
+        background: #000000 !important;
+        width: 210mm;
+        height: 297mm;
+      }
+      .page {
+        margin: 0;
+        width: 210mm;
+        height: 297mm;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="bg-glow" aria-hidden="true"></div>
+
+    <div class="content-layer">
+      <!-- 1. KAPAK KARTI -->
+      <header class="cover-card">
+        <div class="cover-text">
+          <div class="cover-author">Ken Kousen</div>
+          <h1 class="cover-title">Claude Code: Up and Running</h1>
+          <p class="cover-thesis">Yapay zekâ kodu yazarken yazılımcının işi yön vermek, test etmek ve projenin ölçeğine göre karar almaktır.</p>
+        </div>
+        <!-- Özgün Maskot: Yuvarlak hatlı, nokta gözlü, sade ve sevimli robot-mimar figürü -->
+        <svg class="cover-mascot" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect x="12" y="18" width="40" height="34" rx="16" fill="#000000" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="32" y1="8" x2="32" y2="18" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="32" cy="7" r="3" fill="#FFFFFF"/>
+          <circle cx="24" cy="34" r="3" fill="#FFFFFF"/>
+          <circle cx="40" cy="34" r="3" fill="#FFFFFF"/>
+          <path d="M25 43C27.5 46 36.5 46 39 43" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+      </header>
+
+      <!-- 2. NEDEN ÖNEMLİ -->
+      <section class="why-card">
+        <div class="pill-label"><span>NEDEN ÖNEMLİ</span></div>
+        <p class="why-text">
+          Kodlama ajanları kodu hızla üretiyor; ancak yazılım maliyetinin %60–70'i bakımdır ve iki kat kod üretmek bakım faturasını da ikiye katlar <span class="source-tag">(B1)</span>. Kitap, "tek bir istemle her şey biter" yanılgısını yıkıp geliştiricinin yargısını merkeze koyuyor <span class="source-tag">(Önsöz)</span>.
+        </p>
+      </section>
+
+      <!-- 3. YOLCULUK -->
+      <section class="journey-section">
+        <div class="journey-header">
+          <div class="pill-label"><span>YOLCULUK — AGENT-DRIVEN DEVELOPMENT (AgDD)</span></div>
+        </div>
+
+        <div class="journey-track">
+          <!-- Kıvrılan yol çizgisi -->
+          <svg class="winding-path" viewBox="0 0 24 400" preserveAspectRatio="none" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="pathGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#702FF5"/>
+                <stop offset="50%" stop-color="#9A20DD"/>
+                <stop offset="100%" stop-color="#D02CC0"/>
+              </linearGradient>
+            </defs>
+            <path d="M12 0 C22 50, 2 100, 12 150 C22 200, 2 250, 12 300 C22 350, 2 380, 12 400" stroke="url(#pathGrad)" stroke-width="3.5" stroke-linecap="round"/>
+          </svg>
+
+          <!-- Durak 1 -->
+          <article class="stop-row">
+            <div class="stop-num">1</div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <div class="stop-top">
+                  <span class="bridge-word">ÇÜNKÜ</span>
+                  <span class="stop-idea">Ajan üretimi yürütür; sen yönü, başarı koşulunu ve yargıyı belirlersin. <span class="source-tag">(B1)</span></span>
+                </div>
+                <p class="stop-analogy"><strong>Şöyle düşün:</strong> İnşaatta tuğlayı robot örer, ama binanın planını ve sağlamlık onayını mimar verir.</p>
+              </div>
+              <!-- Maskot Poz 1: Pusula/plan tutarak yön gösteriyor -->
+              <svg class="stop-svg" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <rect x="8" y="14" width="26" height="24" rx="11" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="17" cy="25" r="2.2" fill="#FFFFFF"/>
+                <circle cx="25" cy="25" r="2.2" fill="#FFFFFF"/>
+                <path d="M34 22L42 15M42 15H36M42 15V21" stroke="#D02CC0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Durak 2 -->
+          <article class="stop-row">
+            <div class="stop-num">2</div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <div class="stop-top">
+                  <span class="bridge-word">BU YÜZDEN</span>
+                  <span class="stop-idea">Her proje aynı değildir; köpek kulübesi (doghouse), cabin ve skyscraper ayrılır. <span class="source-tag">(B1)</span></span>
+                </div>
+                <p class="stop-analogy"><strong>Şöyle düşün:</strong> Köpek kulübesine gökdelen ruhsatı aramazsın; ama gökdeleni de kulübe gibi plansız dikersen çöker. <span class="source-tag">(B1)</span></p>
+              </div>
+              <!-- Maskot Poz 2: Küçük kulübe ve büyük bina ölçeğini ölçüyor -->
+              <svg class="stop-svg" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <rect x="6" y="18" width="22" height="20" rx="9" stroke="#FFFFFF" stroke-width="2.5"/>
+                <circle cx="14" cy="27" r="2" fill="#FFFFFF"/>
+                <circle cx="20" cy="27" r="2" fill="#FFFFFF"/>
+                <path d="M31 38V24L37 19L43 24V38H31Z" stroke="#9A20DD" stroke-width="2.5" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Durak 3 -->
+          <article class="stop-row">
+            <div class="stop-num">3</div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <div class="stop-top">
+                  <span class="bridge-word">BUNUN İÇİN</span>
+                  <span class="stop-idea">Ajan dosya yazmadan önce Plan Mode ile adımları görmek gerekir. <span class="source-tag">(B3)</span></span>
+                </div>
+                <p class="stop-analogy"><strong>Şöyle düşün:</strong> Ustaya duvarı kırdırmadan önce çizimi masaya serdirir, yanlış yeri kalemle düzeltirsin.</p>
+              </div>
+              <!-- Maskot Poz 3: Plan kağıdına bakıp düşünüyor -->
+              <svg class="stop-svg" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <rect x="8" y="10" width="24" height="22" rx="10" stroke="#FFFFFF" stroke-width="2.5"/>
+                <circle cx="16" cy="20" r="2" fill="#FFFFFF"/>
+                <circle cx="24" cy="20" r="2" fill="#FFFFFF"/>
+                <rect x="24" y="28" width="16" height="12" rx="3" stroke="#702FF5" stroke-width="2.5"/>
+                <line x1="28" y1="34" x2="36" y2="34" stroke="#702FF5" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Durak 4 -->
+          <article class="stop-row">
+            <div class="stop-num">4</div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <div class="stop-top">
+                  <span class="bridge-word">AMA</span>
+                  <span class="stop-idea">Proje büyüyünce sadece gözle denemek yetmez; otomatik test şarttır. <span class="source-tag">(B4)</span></span>
+                </div>
+                <p class="stop-analogy"><strong>Şöyle düşün:</strong> Musluğu açıp bakmak demo olur; tesisatı basınç testine sokmak gerçek güvencedir.</p>
+              </div>
+              <!-- Maskot Poz 4: Onay işareti (test geçti) kaldırıyor -->
+              <svg class="stop-svg" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <rect x="8" y="14" width="24" height="22" rx="10" stroke="#FFFFFF" stroke-width="2.5"/>
+                <circle cx="16" cy="24" r="2" fill="#FFFFFF"/>
+                <circle cx="24" cy="24" r="2" fill="#FFFFFF"/>
+                <path d="M33 24L37 28L44 18" stroke="#D02CC0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Durak 5 -->
+          <article class="stop-row">
+            <div class="stop-num">5</div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <div class="stop-top">
+                  <span class="bridge-word">SONUÇTA</span>
+                  <span class="stop-idea">Oturumlar sıfırlanır; kuralları ve komutları CLAUDE.md dosyasına yazmalısın. <span class="source-tag">(B4)</span></span>
+                </div>
+                <p class="stop-analogy"><strong>Şöyle düşün:</strong> Her sabah gelen yeni ekibe işi sıfırdan anlatmamak için şantiye panosuna kuralları asarsın.</p>
+              </div>
+              <!-- Maskot Poz 5: Pano/defter tutuyor -->
+              <svg class="stop-svg" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <rect x="8" y="14" width="24" height="22" rx="10" stroke="#FFFFFF" stroke-width="2.5"/>
+                <circle cx="16" cy="24" r="2" fill="#FFFFFF"/>
+                <circle cx="24" cy="24" r="2" fill="#FFFFFF"/>
+                <rect x="33" y="16" width="10" height="16" rx="3" stroke="#9A20DD" stroke-width="2.5"/>
+                <line x1="36" y1="22" x2="40" y2="22" stroke="#9A20DD" stroke-width="2" stroke-linecap="round"/>
+                <line x1="36" y1="26" x2="40" y2="26" stroke="#9A20DD" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. YARIN BAŞLA & 5. TUZAKLAR -->
+      <section class="bottom-grid">
+        <div class="action-card">
+          <div class="pill-label"><span>YARIN BAŞLA</span></div>
+          <ul class="action-list">
+            <li>1. Kök dizinde /init ile test ve derleme kurallarını içeren kısa bir CLAUDE.md oluştur <span class="source-tag" style="color: #FFFFFF;">(B4)</span>.</li>
+            <li>2. Değişiklikten önce Plan Mode açıp ajanın dokunacağı dosyaları ve riskleri onayla <span class="source-tag" style="color: #FFFFFF;">(B3)</span>.</li>
+            <li>3. İş mantığını arayüzden ayırıp ajandan otomatik test yazmasını iste <span class="source-tag" style="color: #FFFFFF;">(B4)</span>.</li>
+          </ul>
+        </div>
+
+        <div class="traps-card">
+          <div class="pill-label"><span>TUZAKLAR</span></div>
+          <ul class="traps-list">
+            <li>• Belirsiz istemle ("hatayı düzelt") ajanı tahmine zorlayıp gereksiz token yakmak <span class="source-tag">(B3)</span>.</li>
+            <li>• Bağlam penceresi dolarken /context ve /compact kullanmadan kalitenin düşmesini izlemek <span class="source-tag">(B4)</span>.</li>
+            <li>• Köpek kulübesi projesine gökdelen töreni ya da gökdelene testsiz hız uygulamak <span class="source-tag">(B1)</span>.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 6. AKILDA KALACAK CÜMLE & İMZA -->
+      <footer class="footer-row">
+        <div class="quote-card">
+          <div class="pill-label"><span>AKILDA KALACAK CÜMLE</span></div>
+          <p class="quote-text">“The agent drives the production work. You drive the direction, verification, and judgment.” <span class="source-tag">(B1)</span></p>
+        </div>
+        <div class="signature-pill"><span>yusufdeniz.com</span></div>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
