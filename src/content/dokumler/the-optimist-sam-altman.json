@@ -1,0 +1,153 @@
+{
+  "surum": 1,
+  "dil": "tr",
+  "sureSn": 838,
+  "kaynak": "Yerel konuşma tanıma (ggml-large-v3-turbo)",
+  "olusturuldu": "2026-12-13",
+  "paragraflar": [
+    {
+      "sn": 0,
+      "metin": "Bugün teknoloji dünyasının belki de en çok konuşulan, en, evet, en tartışmalı ismini masaya yatırıyoruz. Sam Altman. Kesinlikle en tartışmalı isimlerden biri. Önümüzdeki kaynaklar Keach Hagey'in kaleme aldığı The Optimist adlı kapsamlı biyografiden derlendi. Görevimiz ise aslında oldukça net. Bu adam kim?"
+    },
+    {
+      "sn": 21,
+      "metin": "Onu harekete geçiren şey ne? Ve neden aynı anda hem bir kurtarıcı hem de bir tehlike olarak görülebiliyor? Aslında bütün meselenin, bütün hikayenin kilit noktası tam da bu. Kaynaklar bize tek bir Sam Altman portresi sunmuyor, hiç sunmuyor. İki farklı yüzü var gibi. Aynen öyle. Bir yanda insanlığı daha iyi bir geleceğe taşıma misyonuyla şey, yanıp tutuşan bir idealist, bir optimist var."
+    },
+    {
+      "sn": 46,
+      "metin": "Diğer yanda ise en yakın arkadaşlarının bile korkutucu derecede etkili olarak tanımladığı, hedefine ulaşmak için her yolu deneyebilecek bir güç oyuncusu. Vay canına, korkutucu derecede etkili. Ağır bir tanım. İşte bu ikili yapıyı çözmeden ne Sam'i ne de onun eseri OpenAI'ı tam olarak anlayamayız."
+    },
+    {
+      "sn": 68,
+      "metin": "O zaman en baştan başlayalım. Altman'ı Altman yapan yer yani Silikon Vadisi. Kaynaklar iki akıl hocasının altını özellikle çiziyor. Y Combinator'ın kurucusu Paul Graham ve... Ve tabii ki meşhur yatırımcı Peter Thiel. Bu ikili adeta onun DNA'sını kodlamış gibi. Kesinlikle."
+    },
+    {
+      "sn": 88,
+      "metin": "Her şey de ilk girişimi Loopt'la başlıyor sanırım. Evet, Loopt'la başlıyor. Kaynaklara göre Loopt finansal olarak dev bir başarı değil. Hani 40 milyon dolara satılıyor ki bu. Bir dakika, bir dakika. Dev bir başarı değil diyorsun ama 40 milyon dolar. Bu Silikon Vadisi'nde başarı tanımının bizimkinden ne kadar farklı olduğunu mu gösteriyor? Yani para sadece parayla ölçülmüyor mu orada?"
+    },
+    {
+      "sn": 110,
+      "metin": "Harika bir nokta. Tam olarak öyle. Vadi için başarı bir sonraki hamlen için sana ne kadar güç ve şey, network sağladığıyla ölçülür. Loopt, Altman'a tam olarak bunu verdi. Paul Graham'la tanıştı. Ve Graham'dan çok etkileniyor değil mi? Etkilenmek ne kelime? Kaynaklarda geçen ifade çok çarpıcı. Altman'la konuştuktan sadece 3 dakika sonra aklından şu cümle geçiyor."
+    },
+    {
+      "sn": 133,
+      "metin": "Bill Gates 19 yaşındayken herhalde böyle biriydi. İnanılmaz bir ilk izlenim bu. Peki Graham'dan ne öğreniyor? Felsefesi neydi onun? Graham'ın felsefesi basit ama bir o kadar da acımasız. Ne yapıyorsan yap, sonuna bir sıfır ekle. Hep daha fazlası. 10 milyon dolarlık bir şirket mi kuruyorsun?"
+    },
+    {
+      "sn": 153,
+      "metin": "Hayır, 100 milyonluk kur. 100 milyonluk mu? Hayır, 1 milyarlık kur. Sürekli daha büyük düşünme, acımasızca ölçeklenme fikrini Altman'a o aşılıyor. Anladım. Diğer akıl hocası Peter Thiel ise, denkleme başka bir boyut ekliyor. Evet, Thiel sadece büyük düşünmeyi değil, kimsenin düşünmediği gibi düşünmeyi yani aykırı olmayı öğütlüyor."
+    },
+    {
+      "sn": 175,
+      "metin": "Ona göre gerçek inovasyon, mevcut olanı birazcık iyileştirmek değil, tamamen yeni bir dünya, yepyeni bir pazar yaratmaktır. Yani bir yanda Paul Graham'dan gelen daha büyük yap baskısı, diğer yanda Peter Thiel'den gelen daha farklı yap vizyonu. Thiel'in, Altman için Silikon Vadisi ruhunun tam merkezinde demesi, şimdi daha anlamlı geliyor."
+    },
+    {
+      "sn": 198,
+      "metin": "Bu iki fikrin birleşimi gibi adeta. Ve bu birleşim Altman'ın Y Combinator'ın başına geçmesiyle zirveye ulaşıyor. Artık o sadece bir girişimci değil, Girişimcileri yaratan kişi. Aynen öyle. Vadi'nin yeni nesil krallarını seçen kişi konumunda. İşte bu muazzam güçle aklına Silikon Vadisi'nin o klasik kâr odaklı modelinden tamamen farklı bir fikir geliyor."
+    },
+    {
+      "sn": 223,
+      "metin": "OpenAI bir şirket gibi başlamıyor aslında. Evet, işin en tuhaf kısımlarından biri de bu. OpenAI'ın kuruluş misyonu kaynaklarda aynen şöyle geçiyor. Finansal getiri ihtiyacıyla kısıtlanmadan, dijital zekayı insanlığa en faydalı olacak şekilde ilerletmek. Bu bildiğimiz teknoloji şirketi tanımına hiç uymuyor."
+    },
+    {
+      "sn": 244,
+      "metin": "Neredeyse bir hayır kurumu gibi. Çünkü başlangıçta tam olarak öyleydi. Bu fikir büyük ölçüde Elon Musk gibi isimlerin yapay zeka korkusundan doğuyor. Musk o dönemde yapay zekayı... Şeytanı çağırmak diyor o meşhur lafı. Evet, tam olarak o. Ve Google gibi devlerin bu teknolojiyi kontrol etmesinden de ciddi endişe ediyor."
+    },
+    {
+      "sn": 266,
+      "metin": "OpenAI'ın amacı da bir yapay zeka silahlanma yarışını önlemekti. Bu gücü tek bir şirketin eline bırakmamaktı. Kaynaklar burada etkin fedakarlık yani efektif altruizm hareketinden bahsediyor. Bu felsefenin rolü neydi tam olarak? Etkin fedakarlık en basit haliyle dünyadaki en büyük sorunları çözmek için en etkili yolu bulma felsefesi."
+    },
+    {
+      "sn": 289,
+      "metin": "Sadece iyi niyetli olmak yetmez, kaynaklarını en çok etki yaratacak yere odaklamalısın der. Anladım. OpenAI'ın ilk misyonu da tam olarak buydu. İnsanlığın karşılaşabileceği en büyük varoluşsal risklerden biri olan kontrolsüz yapay zekayı, kâr amacı gütmeden güvenli bir şekilde geliştirmek."
+    },
+    {
+      "sn": 309,
+      "metin": "Tam bir teknoloji ütopyası yani. Teoride kulağa harika geliyor ama pratikte bir sorun var değil mi? Yani bu işler inanılmaz pahalı. İşte idealizmin duvara tosladığı yer tam olarak burası. Çok geçmeden anlıyorlar ki genel yapay zeka yani AGI yaratmak hayal bile edilemeyecek miktarda bilgisayar gücü ve dolayısıyla milyarlarca dolar gerektiriyor."
+    },
+    {
+      "sn": 335,
+      "metin": "Kâr amacı gütmeyen bir vakfın bu parayı bulması… İmkansız. İmkansız. İşte bu noktada o meşhur dönüşüm yaşanıyor. Yani o idealist misyondan vazgeçip normal bildiğimiz bir şirkete mi dönüşüyorlar? Tam olarak değil, çok daha kurnazca bir ara yol buluyorlar. Kârı sınırlı yani capped-profit bir model kuruyorlar."
+    },
+    {
+      "sn": 356,
+      "metin": "O nasıl işliyor? Şöyle ki bu modelde yatırımcılar yatırımlarının belirli bir katını, mesela yüz katını, geri aldıktan sonra geri kalan tüm kârın kâr amacı gütmeyen ana misyona yani insanlığa faydaya geri dönmesi hedefleniyordu. Hmm, ilginç bir denge."
+    },
+    {
+      "sn": 376,
+      "metin": "Teoride harika bir ara çözüm gibiydi. Hem yatırım çekebileceklerdi hem de ana misyonlarından sapmayacaklardı. Ama bu model Microsoft'un o 10 milyar dolarlık devasa yatırımıyla birlikte şirketi bambaşka bir yola soktu. İdealizm pragmatizme yenik düşmeye başladı. Peki bu kadar para, bu kadar güç Altman'ın asıl hedefi ne?"
+    },
+    {
+      "sn": 400,
+      "metin": "Sadece daha iyi bir sohbet robotu yapmak mı? Kaynakları okuyunca anlıyorsun ki hayır, hedef çok daha büyük. Paul Graham'ın dediği gibi onun hedefi geleceğin tamamını inşa etmek. Bu noktada yatırımlarına bakınca insanın ağzı açık kalıyor, liste önümde duruyor, nükleer füzyon, göz taramasıyla kripto para ve insan ömrünü uzatma."
+    },
+    {
+      "sn": 423,
+      "metin": "Bu bir teknoloji liderinin portföyü mü yoksa bir James Bond kötüsünün dünya hakimiyet planları mı? Kitap bu üçü arasındaki bağlantıyı nasıl kuruyor? İşte bu bağlantı Altman'ın düşünce yapısını anlamak için en önemli ipucu. Bu yatırımlar rastgele değil, asla değil. Hepsi merkezinde yapay zekanın olduğu tek bir büyük vizyonun bir medeniyet yığınının parçaları."
+    },
+    {
+      "sn": 449,
+      "metin": "Medeniyet yığını. Evet, şöyle düşünelim, gelecekteki süper zeki yapay zeka sistemleri neye ihtiyaç duyacak? Birincisi enerji. Akıl almaz miktarda enerji. Doğru. İşte nükleer füzyon şirketi Helion bu sorunu çözmek için var. Yapay zekaya temiz ve neredeyse sınırsız bir güç kaynağı sağlamak."
+    },
+    {
+      "sn": 471,
+      "metin": "Tamam, enerji mantıklı, bunu anladım. Peki Worldcoin ne alaka? İnsanların gözlerini tarayıp onlara dijital kimlik ve para vermek, bu hem biraz ürkütücü hem de alakasız duruyor. İlk bakışta öyle. Ama Altman'ın geleceğinde yapay zeka pek çok işi insanların elinden alacak. Bu durumda ne olacak?"
+    },
+    {
+      "sn": 491,
+      "metin": "Milyonlarca işsiz insan. İşte Worldcoin, bu senaryoda evrensel temel geliri dağıtmak için bir altyapı olabilir. Yani UBI için bir sistem. Aynen. Göz taramasıyla herkesin tek bir dijital kimliği olur ve yapay zekanın ürettiği zenginlik bu sistem üzerinden insanlara dağıtılabilir. Yani bu da ekonomi sorununu çözme hamlesi."
+    },
+    {
+      "sn": 513,
+      "metin": "Vay canına enerji ekonomi sırada ne var? Biyoloji. Retro Biosciences ile insan ömrünü 10 yıl uzatmayı hedefliyor. Yani resmen enerji, ekonomi ve yaşamın kendisi üzerine oynuyor. Aynen öyle. Altman sadece bir yazılım veya bir ürün yaratmıyor. O teknolojinin çalışacağı bütün bir medeniyeti, bütün bir işletim sistemini kurmaya çalışıyor."
+    },
+    {
+      "sn": 539,
+      "metin": "Kaynaklarda geçen Kaliforniya valiliğine aday olmayı düşünmesi gibi siyasi hevesleri de bu tablonun bir parçası. Sadece teknolojiyi değil, toplumu da şekillendirmek istiyor. Kesinlikle. Ama bu büyük vizyon aynı zamanda inanılmaz riskli. Helion, on yıllardır neredeyse başarılacak denen bir teknoloji üzerine kurulu."
+    },
+    {
+      "sn": 561,
+      "metin": "Worldcoin, gizlilik ve etik açısından devasa bir kabus olabilir. Yani bu büyük vizyon her an çökebilecek bir kağıttan kule gibi duruyor. Bu kusursuz bir master plan gibi görünüyor, her şey yolunda gidiyor, ta ki Kasım 2023'e kadar. Bir cuma akşamı bomba patlıyor. Sam Altman, kendi kurduğu ve yüzü olduğu şirketin yönetim kurulu tarafından kovuluyor."
+    },
+    {
+      "sn": 587,
+      "metin": "Herkes şok oldu. Kaynaklar bu olayın perde arkasına ışık tutuyor ve ilk başta düşünülenin aksine bunun bir yapay zeka güvenlik paniği, yani bir terminatör anı olmadığını söylüyor. Hatta tam tersi. Olayın temelinde teknoloji veya felsefe değil, çok daha insani bir şey var. Güven. Güven mi?"
+    },
+    {
+      "sn": 609,
+      "metin": "Evet, güven. Yönetim kurulu artık Sam Altman'a güvenmediklerine, onlara karşı samimi olmadığını ve manipülatif davrandığını düşünüyor. Zamanla biriken küçük güvensizlik anlarından bahsediliyor kitapta. Bu anlara dair spesifik bir örnek var mı? Yani bu güvensizlik nasıl oluşmuş? Evet, çok çarpıcı bir örnek var."
+    },
+    {
+      "sn": 630,
+      "metin": "Yönetim kurulu üyesi Helen Toner, bir toplantıda Altman'a GPT-4'ün bazı güvenlik testlerinden geçip geçmediğini soruyor. Altman, hani birkaç özelliğin onaydan geçtiğini söyleyerek geçiştiriyor. Ancak Toner, daha sonra durumu kendisi kontrol ettiğinde aslında sadece tek bir özelliğin onay aldığını ve diğerlerinin beklediğini görüyor."
+    },
+    {
+      "sn": 653,
+      "metin": "Bu tek başına kovulma sebebi değil belki. Ama bu tür gerçeği esnetme anları biriktikçe kurul üyeleri şunu düşünmeye başlıyor. Sam bize ne zaman doğruyu söylüyor, ne zaman söylemiyor artık ayırt edemiyoruz. Yani mesele yapay zeka tanrı mı olacak değil, Sam'e güvenebilir miyiz meselesi. Kesinlikle. Kitapta anlatılanlara göre Altman'ın insanları birbirine karşı kullandığı, bilgiyi kendi lehine kontrol ettiği ve çatışmalardan kaçmak için herkese duymak istediğini söylediği durumlar var."
+    },
+    {
+      "sn": 686,
+      "metin": "Bu da en sonunda yönetim kurulunun, bu şirketin misyonu tek bir kişinin kontrol edemeyeceği kadar önemli ve biz artık bu kişiye güvenemiyoruz demesine yol açıyor. Bu, o mükemmel kamu imajının arkasındaki ilk büyük çatlaktı. Profesyonel hayattaki bir çatlak. Ama kaynaklar kişisel hayatında da çok daha derin, çok daha sancılı bir çatışma olduğunu gösteriyor."
+    },
+    {
+      "sn": 711,
+      "metin": "Evet ve bu kısım beni okurken asıl şaşırtan yer oldu. Kız kardeşi Annie'nin kamuoyuna yansıyan ve kitapta da detaylandırılan iddiaları, aile içindeki kopukluk, bunlar Altman'ın o cilalı, herkesle iyi geçinen imajının arkasında ne kadar karmaşık dinamikler olduğunu gözler önüne seriyor. Bir çelişki var gibi."
+    },
+    {
+      "sn": 732,
+      "metin": "Hem de nasıl. Kaynaklar, Altman'ın en belirgin özelliklerinden birinin, herkes tarafından sevilme arzusu ve çatışmadan kaçınma olduğunu söylüyor. Ama aynı zamanda en yakınlarını, yani ailesini ve iş arkadaşlarını kendinden uzaklaştırabildiğini görüyoruz. Bu çok derin bir çelişki. Sonuç olarak elimizdeki kaynaklar, Sam Altman'ı dev bir çelişkiler yumağı olarak resmediyor."
+    },
+    {
+      "sn": 758,
+      "metin": "Bir yanda, insanlık için ütopik bir gelecek inşa eden bir optimist. Diğer yanda ise, en yakın çalışma arkadaşlarını bile manipüle edebilen, o korkutucu derecede etkili güç oyuncusu. Bu iki kimliği bir arada düşününce, kaynaklardaki son bir detay aklıma takılıyor ve her şeyi daha da tuhaf, daha da acayip bir hale getiriyor."
+    },
+    {
+      "sn": 780,
+      "metin": "Bu da insanın aklına o son soruyu getiriyor değil mi? Kaynaklarda Altman'ın, içinde yaşadığımız bu dünyanın zaten bir yapay zeka tarafından yaratılmış bir simülasyon olabileceği fikrine sempati duyduğu belirtiliyor. Evet, şimdi bir an için durup düşünelim. Tarihin en güçlü teknolojisini inşa eden kişi, gerçekliğin kendisinin bir yanılsama, bir oyun olabileceğine inanıyorsa, bu durum onun eylemlerini nasıl etkiler?"
+    },
+    {
+      "sn": 808,
+      "metin": "Eğer gerçekliğin bükülebilir olduğuna inanıyorsan, belki de bir yönetim kuruluna gerçeği biraz bükmek o kadar da büyük bir ahlaki suç gibi gelmez. Sadece oyunda bir sonraki seviyeye geçmek için yapılması gereken stratejik bir hamle olur. Aynen öyle. Bu üzerinde düşünmen için sana bıraktığımız bir soru. Eğer oyunu kuran kişi kendisinin de bir oyunun içinde olduğunu düşünüyorsa, bu oyunun kurallarına ne kadar sadık kalmasını bekleyebiliriz."
+    }
+  ]
+}

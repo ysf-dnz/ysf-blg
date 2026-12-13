@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=794" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'" />
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" />
+  <style>html{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{size:A4 portrait;margin:0}</style>
+  
+  <title>The Optimist: Görsel Öğrenme Sayfası</title>
+  
+  
+  
+  <style>
+    :root {
+      --bg: #000000;
+      --grad: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      --white: #FFFFFF;
+      --muted: rgba(255, 255, 255, 0.70);
+      --card-bg: rgba(255, 255, 255, 0.06);
+      --card-border: rgba(255, 255, 255, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    html, body {
+      background: var(--bg);
+      color: var(--white);
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      padding: 0;
+      margin: 0;
+    }
+
+    .page {
+      position: relative;
+      width: 210mm;
+      height: 297mm;
+      max-width: 794px;
+      max-height: 1123px;
+      padding: 12mm;
+      background: var(--bg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    /* Kapak kartının arkasındaki tek dairesel parıltı */
+    .ambient-glow {
+      position: absolute;
+      top: -18mm;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 175mm;
+      height: 82mm;
+      border-radius: 50%;
+      background: radial-gradient(circle, #5A1025 0%, #4B175F 48%, rgba(0, 0, 0, 0) 76%);
+      filter: blur(26px);
+      opacity: 0.85;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .content {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      gap: 10px;
+    }
+
+    /* 1. Kapak Kartı */
+    .cover-card {
+      background: var(--grad);
+      border-radius: 26px;
+      padding: 13px 20px;
+      transform: rotate(-1.5deg);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 2px;
+      flex-shrink: 0;
+    }
+
+    .cover-text {
+      flex: 1;
+    }
+
+    .cover-author {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 9pt;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 4px;
+      letter-spacing: 0.04em;
+    }
+
+    .cover-title {
+      font-size: 16pt;
+      font-weight: 800;
+      line-height: 1.15;
+      color: var(--white);
+      margin-bottom: 6px;
+    }
+
+    .cover-thesis {
+      font-size: 10.5pt;
+      font-weight: 700;
+      line-height: 1.32;
+      color: var(--white);
+    }
+
+    .cover-mascot {
+      flex-shrink: 0;
+      width: 64px;
+      height: 64px;
+    }
+
+    /* Bölüm Etiketi (Beyaz hap rozet + mor->macenta gradyan yazı) */
+    .pill-label {
+      display: inline-block;
+      background: var(--white);
+      border-radius: 999px;
+      padding: 3px 11px;
+      margin-bottom: 6px;
+    }
+
+    .pill-label span {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 8pt;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: #702FF5;
+      background: var(--grad);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      display: inline-block;
+    }
+
+    /* İçerik Kartları */
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 10px 16px;
+      flex-shrink: 0;
+    }
+
+    .why-text {
+      font-size: 9.5pt;
+      font-weight: 500;
+      line-height: 1.36;
+      color: var(--white);
+    }
+
+    /* 3. Yolculuk */
+    .journey-section {
+      position: relative;
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .journey-header {
+      margin-bottom: 4px;
+      flex-shrink: 0;
+    }
+
+    .journey-track {
+      position: relative;
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .winding-path {
+      position: absolute;
+      top: 16px;
+      bottom: 16px;
+      left: 16px;
+      width: 28px;
+      height: calc(100% - 32px);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .stop-row {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .stop-num {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: var(--grad);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13pt;
+      font-weight: 800;
+      color: var(--white);
+      flex-shrink: 0;
+    }
+
+    .stop-card {
+      flex: 1;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 22px;
+      padding: 8px 13px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .stop-body {
+      flex: 1;
+    }
+
+    .stop-idea {
+      font-size: 9.4pt;
+      font-weight: 700;
+      line-height: 1.26;
+      color: var(--white);
+      margin-bottom: 3px;
+    }
+
+    .bridge {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 8pt;
+      font-weight: 700;
+      color: var(--white);
+      background: rgba(255, 255, 255, 0.14);
+      padding: 1px 6px;
+      border-radius: 6px;
+      margin-right: 4px;
+    }
+
+    .stop-analogy {
+      font-size: 9pt;
+      font-weight: 500;
+      line-height: 1.26;
+      color: var(--muted);
+    }
+
+    .src-tag {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 7.8pt;
+      font-weight: 500;
+      color: var(--muted);
+      margin-left: 4px;
+      white-space: nowrap;
+    }
+
+    .stop-mascot {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+    }
+
+    /* 4 & 5. Alt İkili Izgara */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .start-card {
+      background: var(--grad);
+      border-radius: 24px;
+      padding: 11px 16px;
+    }
+
+    .start-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .start-list li {
+      font-size: 9.6pt;
+      font-weight: 800;
+      line-height: 1.24;
+      color: var(--white);
+    }
+
+    .traps-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 11px 16px;
+    }
+
+    .traps-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .traps-list li {
+      font-size: 9pt;
+      font-weight: 500;
+      line-height: 1.26;
+      color: var(--white);
+    }
+
+    /* 6. Akılda Kalacak Cümle & İmza */
+    .footer-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .quote-card {
+      flex: 1;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      padding: 9px 14px;
+    }
+
+    .quote-text {
+      font-size: 9.3pt;
+      font-weight: 700;
+      line-height: 1.28;
+      color: var(--white);
+    }
+
+    .signature-pill {
+      flex-shrink: 0;
+      background: var(--white);
+      border-radius: 999px;
+      padding: 5px 13px;
+      margin-bottom: 2px;
+    }
+
+    .signature-pill span {
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      font-size: 9pt;
+      font-weight: 800;
+      color: #702FF5;
+      background: var(--grad);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      display: inline-block;
+    }
+
+    @media print {
+      html, body {
+        padding: 0;
+        margin: 0;
+      }
+      .page {
+        width: 210mm;
+        height: 297mm;
+        max-width: 794px;
+        max-height: 1123px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="ambient-glow" aria-hidden="true"></div>
+
+    <div class="content">
+      <!-- 1. KAPAK KARTI -->
+      <header class="cover-card">
+        <div class="cover-text">
+          <div class="cover-author">KEACH HAGEY</div>
+          <h1 class="cover-title">The Optimist: Sam Altman, OpenAI, and the Race to Invent the Future</h1>
+          <p class="cover-thesis">Sam Altman teknik dehadan çok inanç satarak yapay zekâyı büyüttü; ama bu hız güven krizleri doğurdu.</p>
+        </div>
+        <!-- Maskot Poz 0: El sallayan iyimser karakter -->
+        <svg class="cover-mascot" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+          <rect x="18" y="18" width="44" height="46" rx="22" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="33" cy="36" r="3.2" fill="#000000" />
+          <circle cx="47" cy="36" r="3.2" fill="#000000" />
+          <path d="M35 45 C38 48, 42 48, 45 45" stroke="#000000" stroke-width="3" stroke-linecap="round" />
+          <path d="M18 40 C10 34, 9 25, 14 21" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" />
+          <path d="M62 42 C68 45, 70 50, 66 54" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" />
+          <path d="M31 64 L31 72 M49 64 L49 72" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" />
+          <path d="M40 8 L42 13 L47 15 L42 17 L40 22 L38 17 L33 15 L38 13 Z" fill="#FFFFFF" />
+        </svg>
+      </header>
+
+      <!-- 2. NEDEN ÖNEMLİ -->
+      <section class="card">
+        <div class="pill-label"><span>NEDEN ÖNEMLİ</span></div>
+        <p class="why-text">
+          Yapay zekâ çağını kimin yöneteceği sorusu acildir. Kitap, bu yükselişin yalnızca kodla değil, inanç satışı ve kırılgan yönetim dengeleriyle kurulduğunu göstererek "dahi yazılımcı" yanılgısını düzeltir <span class="src-tag">(Önsöz)</span>.
+        </p>
+      </section>
+
+      <!-- 3. YOLCULUK -->
+      <section class="journey-section">
+        <div class="journey-header">
+          <div class="pill-label"><span>YOLCULUK</span></div>
+        </div>
+
+        <div class="journey-track">
+          <svg class="winding-path" viewBox="0 0 28 400" preserveAspectRatio="none" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="pathGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#702FF5" />
+                <stop offset="50%" stop-color="#9A20DD" />
+                <stop offset="100%" stop-color="#D02CC0" />
+              </linearGradient>
+            </defs>
+            <path d="M14 0 C26 45, 2 95, 14 140 C26 185, 2 235, 14 280 C26 325, 2 365, 14 400"
+                  stroke="url(#pathGrad)" stroke-width="4" stroke-linecap="round" stroke-dasharray="7 6" />
+          </svg>
+
+          <!-- Durak 1 -->
+          <div class="stop-row">
+            <div class="stop-num">1</div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <p class="stop-idea">Altman koddan çok geleceğe dair inanç ve bağlantı ağı satarak yükseldi <span class="src-tag">(Önsöz, B4)</span>.</p>
+                <p class="stop-analogy">Şöyle düşün: Tuğlayı kendisi örmüyor; gökdelenin biteceğine herkesi inandırıp ustaları aynı şantiyeye topluyor.</p>
+              </div>
+              <!-- Maskot Poz 1: Planı işaret eden karakter -->
+              <svg class="stop-mascot" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <rect x="14" y="16" width="32" height="34" rx="16" fill="#702FF5" stroke="#FFFFFF" stroke-width="3" />
+                <circle cx="25" cy="29" r="2.5" fill="#FFFFFF" />
+                <circle cx="35" cy="29" r="2.5" fill="#FFFFFF" />
+                <path d="M46 32 L56 22" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" />
+                <circle cx="57" cy="20" r="3" fill="#D02CC0" />
+                <path d="M24 50 L24 56 M36 50 L36 56" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Durak 2 -->
+          <div class="stop-row">
+            <div class="stop-num">2</div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <p class="stop-idea"><span class="bridge">Bu yüzden</span>Dev modeller yüksek maliyet isteyince şirket kâr tavanlı yapıya geçti <span class="src-tag">(B13)</span>.</p>
+                <p class="stop-analogy">Şöyle düşün: Yol uzayınca yakıt pahalanıyor; ücretsiz yürüyüş bitip bilet kesilen otobüse geçiliyor.</p>
+              </div>
+              <!-- Maskot Poz 2: Bilet tutan karakter -->
+              <svg class="stop-mascot" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <rect x="16" y="16" width="32" height="34" rx="16" fill="#9A20DD" stroke="#FFFFFF" stroke-width="3" />
+                <circle cx="27" cy="29" r="2.5" fill="#FFFFFF" />
+                <circle cx="37" cy="29" r="2.5" fill="#FFFFFF" />
+                <rect x="44" y="26" width="12" height="9" rx="2.5" fill="#FFFFFF" />
+                <path d="M40 34 L45 31" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" />
+                <path d="M26 50 L24 56 M38 50 L40 56" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Durak 3 -->
+          <div class="stop-row">
+            <div class="stop-num">3</div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <p class="stop-idea"><span class="bridge">Ama</span>Güvenlik ekibi yavaşlatmak isterken ChatGPT piyasaya çıkıp yarışı başlattı <span class="src-tag">(B14, B15)</span>.</p>
+                <p class="stop-analogy">Şöyle düşün: Fren testi bitmeden gaza basılıyor; araba fırlayınca bütün rakipler peşinden yarışa dalıyor.</p>
+              </div>
+              <!-- Maskot Poz 3: İleri atılan hızlı karakter -->
+              <svg class="stop-mascot" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <rect x="18" y="16" width="32" height="34" rx="16" transform="rotate(10 34 33)" fill="#D02CC0" stroke="#FFFFFF" stroke-width="3" />
+                <circle cx="31" cy="28" r="2.5" fill="#FFFFFF" />
+                <circle cx="41" cy="30" r="2.5" fill="#FFFFFF" />
+                <path d="M8 28 L15 28 M6 36 L14 36" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+                <path d="M25 50 L20 56 M38 50 L44 55" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Durak 4 -->
+          <div class="stop-row">
+            <div class="stop-num">4</div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <p class="stop-idea"><span class="bridge">Sonuçta</span>Kurul güvensizlik yüzünden onu kovdu, ama çalışan isyanı geri getirdi <span class="src-tag">(B16)</span>.</p>
+                <p class="stop-analogy">Şöyle düşün: Kaptan rotayı gizleyince yönetim onu indiriyor; ama mürettebat gemiyi onsuz süremeyip geri çağırıyor.</p>
+              </div>
+              <!-- Maskot Poz 4: Dengede duran şaşkın karakter -->
+              <svg class="stop-mascot" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <rect x="16" y="14" width="32" height="34" rx="16" fill="#702FF5" stroke="#FFFFFF" stroke-width="3" />
+                <circle cx="27" cy="27" r="2.5" fill="#FFFFFF" />
+                <circle cx="37" cy="27" r="2.5" fill="#FFFFFF" />
+                <path d="M16 30 L8 24 M48 30 L56 24" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" />
+                <path d="M14 54 L50 50" stroke="#D02CC0" stroke-width="3.5" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- Durak 5 -->
+          <div class="stop-row">
+            <div class="stop-num">5</div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <p class="stop-idea"><span class="bridge">Bugün</span>Eski kurucular ayrılırken Altman şirketi dev bir kâr yapısına yöneltti <span class="src-tag">(B17)</span>.</p>
+                <p class="stop-analogy">Şöyle düşün: İlk yol arkadaşları gemiden iniyor; kaptan ise tekneyi dev bir ticari filoya dönüştürüyor.</p>
+              </div>
+              <!-- Maskot Poz 5: Dümen tutan karakter -->
+              <svg class="stop-mascot" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <rect x="14" y="16" width="32" height="34" rx="16" fill="#9A20DD" stroke="#FFFFFF" stroke-width="3" />
+                <circle cx="25" cy="29" r="2.5" fill="#FFFFFF" />
+                <circle cx="35" cy="29" r="2.5" fill="#FFFFFF" />
+                <circle cx="50" cy="36" r="8" stroke="#FFFFFF" stroke-width="3" />
+                <path d="M50 28 L50 44 M42 36 L58 36" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" />
+                <path d="M24 50 L24 56 M36 50 L36 56" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4 & 5. YARIN BAŞLA + TUZAKLAR -->
+      <section class="bottom-grid">
+        <div class="start-card">
+          <div class="pill-label"><span>YARIN BAŞLA</span></div>
+          <ul class="start-list">
+            <li>1. Vaat yerine altyapıyı sor: Enerji ve çip gücüne bak <span class="src-tag">(B17)</span>.</li>
+            <li>2. Yönetişimi incele: Kâr mı, kamu yararı mı öncelikli <span class="src-tag">(B13, B16)</span>.</li>
+            <li>3. İnançla ürünü ayır: Anlatıyı mevcut hatalardan ayrı tart <span class="src-tag">(Önsöz, B15)</span>.</li>
+          </ul>
+        </div>
+
+        <div class="traps-card">
+          <div class="pill-label"><span>TUZAKLAR</span></div>
+          <ul class="traps-list">
+            <li>Yükselişi yalnızca kod başarısı sanmak; oysa ikna ve sermaye belirleyicidir <span class="src-tag">(Önsöz)</span>.</li>
+            <li>Kovulma krizini yalnız "güvenlik–hız" kavgası görmek; asıl neden güven kaybıdır <span class="src-tag">(Önsöz, B16)</span>.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 6. AKILDA KALACAK CÜMLE & İMZA -->
+      <footer class="footer-row">
+        <div class="quote-card">
+          <div class="pill-label"><span>AKILDA KALACAK CÜMLE</span></div>
+          <p class="quote-text">“Altman was here, not so much to sell technology as to sell belief.” <span class="src-tag">(Önsöz)</span></p>
+        </div>
+
+        <div class="signature-pill">
+          <span>yusufdeniz.com</span>
+        </div>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
