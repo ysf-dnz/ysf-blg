@@ -1,0 +1,205 @@
+{
+  "surum": 1,
+  "dil": "tr",
+  "sureSn": 1160,
+  "kaynak": "Yerel konuşma tanıma (ggml-large-v3-turbo)",
+  "olusturuldu": "2026-12-13",
+  "paragraflar": [
+    {
+      "sn": 0,
+      "metin": "The Deep Dive'a hoş geldiniz. Bugün masamızda mühendisler arasında gerçekten de bir kült haline gelmiş bir kitap var. Teiva Harsanyi'nin The Coder Cafe'sinden bazı temel fikirleri konuşacağız. Amacımız aslında oldukça net, iyi bir yazılım mühendisini harika bir mühendisten ayıran o temel, zamana meydan okuyan kavramların özünü çıkarmak."
+    },
+    {
+      "sn": 22,
+      "metin": "Kesinlikle. Yazarın en başta Kaizen felsefesine değinmesi de çok hoşuma gitti. Hani bu sürekli küçük adımlarla kendini geliştirme fikri. Evet, bir anda dahi olmuyorsun. Aynen öyle, bir sabah uyanıp olmuyorsun. Her gün bir tuğla daha koyuyorsun. Bence bu, bugünkü sohbet için harika bir başlangıç noktası. Kesinlikle öyle."
+    },
+    {
+      "sn": 42,
+      "metin": "Bu sürekli öğrenme ve merak üzerine kurulu bir yolculuk. Bugünkü rotamız da belli gibi. En temelden başlayacağız. Nereden? Veriyi nasıl organize ettiğimizden, yani veri yapılarından. Hatta burada teorinin pratik dünyada nasıl duvara tosladığını gösteren çok ilginç bir örnek var."
+    },
+    {
+      "sn": 62,
+      "metin": "Harika. Harika. Oradan da daha karmaşık, birbirine bağlı problemleri, yani grafları ve onların güçlü algoritmalarını nasıl çözdüğümüze bakacağız. Tamamdır, o zaman en temelden belki de programlamaya ilk başladığımızda öğrendiğimiz o ikiliden başlayalım. Diziler ve bağlı listeler. Evet. İkisi de bir şeyleri bir arada tutuyor, bir koleksiyon saklıyor."
+    },
+    {
+      "sn": 84,
+      "metin": "Ama bunu yapma şekilleri geceyle gündüz gibi farklı değil mi? Kesinlikle. Diziler bellekte böyle askeri gür düzenli, yan yana, bitişik bir şekilde dururlar. Düzenli yani. Çok düzenli. Bu sayede herhangi bir elemana anında ulaşabilirsin. Çünkü nerede olduğunu matematiksel olarak biliyorsun. Beşinci eleman mı lazım?"
+    },
+    {
+      "sn": 104,
+      "metin": "Başlangıç adresine eleman boyutunun beş katını ekle, işte orada. Anladım. Bağlı listeler ise daha bohem bir yapıya sahip. Her eleman belleğin herhangi bir yerinde olabilir. Dağınık bir şekilde. Evet. Ve sadece bir sonraki elemanın nerede olduğunu gösteren bir işaretçi taşıyor. Bir hazine haritasındaki ipuçları gibi düşün."
+    },
+    {
+      "sn": 125,
+      "metin": "Teoride bu hazine haritası yapısı, yani bağlı listeler, araya bir eleman ekleme veya çıkarma konusunda çok esnek olmalı. Evet, teorik olarak öyle. Çünkü dizide araya birini sıkıştırmak istersen, o noktadan sonraki herkesin bir adım yana kayması lazım. Milyonlarca eleman varsa bu devasa bir operasyon."
+    },
+    {
+      "sn": 147,
+      "metin": "Korkunç bir maliyet. Ama bağlı listede sanki sadece iki kişinin elini bırakıp aradaki yeni kişinin ellerini tutması gibi. Sadece birkaç bağlantıyı değiştiriyorsun, işlem tamam. O(1)'e karşı O(n) gibi bir farktan bahsediyoruz. Aynen öyle. Teorik olarak durum bu. Üniversitedeki algoritma derslerinde hepimize böyle öğretildi."
+    },
+    {
+      "sn": 168,
+      "metin": "Evet. İşte bu yüzden kitaptaki deney çok çarpıcı. Yazar diyor ki bir deney yapalım. Bir dizi ve bir de bağlı liste alıyor. Tamam. Hatta hile yapmamak için bağlı listenin elemanlarını da bellekte ardışık olarak yerleştiriyor. Yani ona bir nevi avantaj sağlıyor. Ooo bir de avantaj veriyor. Aynen."
+    },
+    {
+      "sn": 188,
+      "metin": "Sonra ikisi üzerinde de basit bir döngüyle baştan sona geziyor. Bekle. Bu durumda bağlı listenin en azından dizi kadar hızlı olması hatta belki bir tık daha hızlı olması gerekmez mi? Çünkü işlemci yine de bir sonraki adresi atlayacak. Mantıken evet ama sonuç tam bir şok. Bağlı liste diziden tam yüzde iki yüz otuz daha yavaş çalışıyor."
+    },
+    {
+      "sn": 212,
+      "metin": "Ne? Yüzde iki yüz otuz mu? Evet inanılmaz bir fark ve sebebi de modern işlemcilerin çalışma şeklinde gizli. İşlemciler verinin bellekte ardışık geldiğini gördüklerinde yani bir dizide olduğu gibi son derece zeki bir tahminde bulunuyorlar. Nasıl bir tahmin? Sen madem ilk üç elemanı istedin diyor muhtemelen dördüncü, beşinci ve altıncıyı da isteyeceksin."
+    },
+    {
+      "sn": 237,
+      "metin": "Ve o verileri sen daha istemeden çok daha hızlı olan ön belleğe yani cache'e çekiyor. Veri ön getirme, prefetching denilen şey. Tam olarak o. Anladım. Yani dizi işlemciye bir sonraki adımının ne olacağına dair net bir sinyal veriyor. Ama bağlı listede… Sinyal yok."
+    },
+    {
+      "sn": 257,
+      "metin": "Her elemanın adresi bir önceki elemanın içinde saklı bir sır gibi. İşlemci bir sonraki adımını tahmin edemiyor. Dolayısıyla her seferinde ana belleğe mi gitmesi gerekiyor? Tam olarak bu. İşlemci her seferinde bir sonraki elemanın adresini öğrenmek için o işaretçiyi okumak ve ana belleğe geri dönmek zorunda kalıyor."
+    },
+    {
+      "sn": 280,
+      "metin": "Bu da sürekli ön bellek ıskaları yani cache miss'ler demek. Yani o süper hızlı ön belleğin hiçbir faydasını… Göremiyoruz. Göremiyoruz. Aynen. Bu otobanda son sürat giderken her yüz metrede bir durup haritaya bakmak gibi bir şey. Hızını tamamen kesiyor. Vay canına. Bu kod yazarken sadece teorik karmaşıklığa değil, donanımın nasıl çalıştığına da kafa yormamız gerektiğini gösteren harika bir ders."
+    },
+    {
+      "sn": 307,
+      "metin": "Kesinlikle. Peki buradan çıkarmamız gereken pratik sonuç ne? Bağlı listeleri tamamen çöpe mi atalım? Hayır, tabii ki değil. Ama varsayılan tercihinin neredeyse her zaman bir dizi veya vektör gibi dinamik bir dizi olması gerektiğini bilmelisin. Yani genel kullanım için dizi daha iyi."
+    },
+    {
+      "sn": 327,
+      "metin": "Çok daha iyi. Eğer gerçekten çok özel bir durumun varsa, mesela listenin ortasından sürekli ve yüksek frekansta eleman silip ekliyorsan ve listenin tamamında döngü yapma ihtiyacın azsa o zaman belki. O zaman bağlı liste mantıklı olabilir. Olabilir. Ama en önemli ders şu."
+    },
+    {
+      "sn": 348,
+      "metin": "Performans kritikse varsayımları değil, ölçümlere güven. Bir benchmark yap ve kendi gözlerinle gör. Anlaşıldı. Öngörülebilirlik performansı yeniyor. Peki ya problemimiz bir listede arama yapmak ya da sıralı gitmek değil de o listenin en önemli elemanını anında bulmaksa? Nasıl yani? Mesela bir hastanenin acil servisindeki en kritik durumdaki hasta veya bir sunucunun işlemesi gereken en yüksek öncelikli görev."
+    },
+    {
+      "sn": 376,
+      "metin": "Orada farklı bir yapıya ihtiyacımız var sanırım. Harika bir geçiş. İşte o noktada devreye ikili yığınlar yani binary heaps giriyor. Onların tek bir süper gücü var. Bir koleksiyondaki en küçük veya en büyük elemanı sana O(1) zamanda yani anında vermek. Anında? Anında. Bu yapı tam olarak bahsettiğin öncelik kuyruklarının yani priority queue'ların arkasındaki motordur."
+    },
+    {
+      "sn": 401,
+      "metin": "Peki bu sihir nasıl çalışıyor? Onu bu kadar verimli kılan ne? İki basit kuralı var. Birincisi yapısal olarak tam bir ikili ağaç olmak zorunda. Yani her seviye tamamen dolu. En alt seviye ise soldan sağa doğru doluyor. Bu neyi sağlıyor? Bu yapının her zaman dengeli ve kompakt kalmasını sağlıyor. İkincisi ise yığın özelliği. Yani ya her ebeveyn düğüm çocuklarından daha küçüktür bu min heap olur."
+    },
+    {
+      "sn": 428,
+      "metin": "Ya da daha büyüktür. Bunu bellekte tutmak da verimli. Hem de nasıl. En güzel tarafı da bu zaten. Bu ağaç yapısını bellekte basit bir dizi kullanarak çok verimli bir şekilde temsil edebiliyoruz. Bu da yine ön bellek dostu bir yapı demek. Bellekte verileri tek bir sırada veya basit bir ağaçta düzenlemenin inceliklerini gördük. Ama günümüzdeki en büyük problemler yani sosyal ağlar, lojistik ağları, bir projedeki görev bağımlılıkları."
+    },
+    {
+      "sn": 456,
+      "metin": "Evet. Bunlar tek bir sıradan ibaret değil. Her şeyin birbirine bağlı olduğu karmaşık bir ağ dünyasındayız. Bu da bizi doğal olarak graflara getiriyor. Evet, graflar her yerdeler. Bazen farkında bile olmuyoruz. Wikipedia'da bir makaleden diğerini atlayarak geçirdiğin o iki saat var ya. Evet, evet. O kayboluş. İşte o. Devasa bir graf üzerinde gezinmektir aslında. Temelde düğümlerden yani köşelerden ve onları birleştiren kenarlardan oluşurlar."
+    },
+    {
+      "sn": 486,
+      "metin": "Twitter ve Facebook arasındaki fark bu konudaki temel bir ayrımı çok güzel anlatıyor sanırım. Yönlü ve yönsüz graflar. Kesinlikle. Facebook'ta arkadaşlık karşılıklıdır. Yani kenar yönsüzdür. Ama Twitter'da sen birini takip edebilirsin ama o seni takip etmek zorunda değil. Yani benden ona doğru yönlü bir kenar var."
+    },
+    {
+      "sn": 508,
+      "metin": "Tam olarak. Bu senden ona doğru giden yönlü bir kenardır. Ve bu grafları kodda temsil etmenin de farklı yolları var. Yine bir takas söz konusu değil mi? Alan ve hız arasında. Aynen öyle. Bizi yine ilk konumuza dizi ve bağlı liste arasındaki o dengeye getiriyor. İki popüler yöntem var. Komşuluk matrisi ve komşuluk listesi."
+    },
+    {
+      "sn": 531,
+      "metin": "Matris nasıl çalışıyor? Komşuluk matrisi dev bir egzer tablosu gibi. Her satır ve sütunun bir düğümü temsil ettiği iki boyutlu bir dizi. İki düğüm arasında kenar varsa kesişimlerine bir yoksa sıfır yazarsın. Avantajı ne? Herhangi iki düğüm arasında bağlantı olup olmadığını anında O(1) zamanda kontrol edebilirsin."
+    },
+    {
+      "sn": 554,
+      "metin": "Ama düğüm sayısı arttıkça devasa bir yer kaplar. Anladım. Diğeri de muhtemelen daha az yer kaplayan seçenek. Evet, komşuluk listesi her düğüm için sadece doğrudan bağlı olduğu komşularının bir listesini tutar. Bu ne zaman daha iyi? Eğer grafın seyrek ise yani çok fazla bağlantı yoksa ki gerçek dünyadaki çoğu ağ böyledir, komşuluk listesi çok daha verimlidir."
+    },
+    {
+      "sn": 581,
+      "metin": "İnternetteki her web sayfası her web sayfasına link vermez değil mi? Hayır vermez. İşte bu yüzden komşuluk listesi genellikle daha pratik bir seçimdir. Peki bu graf yapıları üzerinde çalışan sihirli algoritmalardan birine gelelim. Kitapta topolojik sıralamadan bahsediliyor. İsmi biraz korkutucu gelse de çözdüğü problem çok tanıdık."
+    },
+    {
+      "sn": 602,
+      "metin": "Hem de çok. Bir sürü görevin var ve bazıları diğerlerine bağlı. Mesela sabah kahve yapacaksın, suyu kaynatmadan kahveyi fincana koyamazsın. Kahveyi koymadan da üzerine sıcak su ekleyemezsin. Aynen. Bu adımları hangi mantıklı sırayla yapmalısın? Problem bu. Tam olarak bu. Algoritma da aslında bizim sezgisel olarak yaptığımız şeyi yapıyor."
+    },
+    {
+      "sn": 625,
+      "metin": "Önce şu an yapabileceğim ne var? diye soruyor. Yani hiçbir ön koşulu olmayan, ona doğru gelen bir ok bulunmayan görevleri buluyor. Kahve örneğinde bu. Suyu kaynatmaya başla olabilir. Evet. O görevi listeye ekliyor ve graftan siliyor. Bu görevi sildiğinde ona bağlı olan diğer görevlerin ön koşullarından biri ortadan kalkmış oluyor."
+    },
+    {
+      "sn": 647,
+      "metin": "Anladım. Yani suyu kaynat görevi bitince kahveyi fincana koy görevinin artık bir engeli kalmıyor ve o da yapılabilir hale geliyor. Bu şekilde zincirleme devam ediyor. Aynen. Bu döngüyü grafta hiç görev kalmayana kadar tekrarlıyorsun. Elinde de görevlerin yapılması gereken geçerli bir sıra oluyor. Bu nerelerde kullanılıyor?"
+    },
+    {
+      "sn": 668,
+      "metin": "Bu sadece sabah rutinleri için değil. Bilgisayarınızda bir program kurarken hangi kütüphanenin önce kurulması gerektiğini belirleyen paket yöneticileri, homebrew gibi. Veya derleme sistemleri. Evet. Bir yazılım projesini derlerken hangi dosyanın önce derlenmesi gerektiğini anlayan Mac gibi sistemler tarafından da kullanılır."
+    },
+    {
+      "sn": 688,
+      "metin": "Tamam bu oldukça mantıklı ama şimdi kitabın bizi gerçekten zorladığı daha derin bir probleme geçelim. Maksimum akış. Evet. Max flow. Bir şehirdeki su borusu ağını veya internetteki veri akışını yönettiğini düşün. Bir kaynak noktadan, mesela barajdan, bir hedef noktasına, mesela şehir merkezine, boruların kapasitelerini aşmadan gönderebileceğin maksimum su miktarı nedir?"
+    },
+    {
+      "sn": 714,
+      "metin": "Ford Fulkerson algoritması bu soruyu çözüyor. Evet ve bu problemi ilk gördüğünde insanın aklına çok makul gelen açgözlü bir yaklaşım geliyor. Nedir o? Şöyle ki, kaynaktan hedefe giden herhangi bir yol bul, o yol üzerindeki en dar borunun kapasitesi kadar suyu gönder. Sonra bu yolu kullandığın için boruların kalan kapasitelerini güncelle ve başka yol bulabildiğin sürece bunu tekrarla."
+    },
+    {
+      "sn": 738,
+      "metin": "Kulağa mantıklı geliyor değil mi? Oldukça basit ve etkili gibi duruyor. Ama tahmin ediyorum ki bir tuzağı var. Hem de nasıl. Kitaptaki örnekte bu açgözlü yaklaşımın sizi nasıl optimalin altında bir çözümde sıkıştırıp bıraktığını gösteriyor. Gerçekten mi? Evet. Örneğin, gönderebileceğin maksimum miktar 6 birimken, ilk başta seçtiğin o bariz yollar yüzünden sadece 4 birim gönderebildiğin bir durumda takılıp kalabiliyorsun."
+    },
+    {
+      "sn": 765,
+      "metin": "Neden? Çünkü ilk seçimlerin daha sonra kullanılabilecek daha verimli yolları tıkamış oluyor. Peki algoritma bu açgözlülük tuzağına nasıl düşmüyor? Sırrı ne? Nasıl oluyor da fikrini değiştirebiliyor? İşte burası gerçekten dahice. Kavramın adı geri yönlü kenarlar. Backward edges. Geri yönlü kenarlar mı?"
+    },
+    {
+      "sn": 786,
+      "metin": "Evet. Algoritma bir yoldan, diyelim ki A'dan B'ye 5 birim akış gönderdiğinde, sadece A'dan B'ye giden borunun kapasitesini 5 birim azaltmakla kalmıyor. Ne yapıyor başka? Aynı zamanda B'den A'ya doğru 5 birim kapasiteli hayali sanal bir geri akış borusu oluşturuyor."
+    },
+    {
+      "sn": 806,
+      "metin": "Bir saniye, geri yönlü kenar mı? Bu kulağa çok tuhaf geliyor. Yani akış ileri giderken sanki geriye doğru bir boru daha mı açıyoruz? Gibi. Bu fiziksel olarak ne anlama geliyor? Sadece bir muhasebe hilesi gibi bir şey mi bu? Harika bir soru. Evet, bu bir nevi muhasebe hilesi ama çok akıllıca bir hile. Bu hayali geri yolun anlamı şu. Ben daha önce A'dan B'ye 5 birim su gönderdim. Ama eğer ileride daha iyi bir genel çözüm bulursan, bu 5 birimin bir kısmını geri almana ve başka bir yola yönlendirmene izin veriyorum."
+    },
+    {
+      "sn": 842,
+      "metin": "Anladım. Yani bu geri yönlü kenarı kullanmak aslında daha önce A'dan B'ye gönderdiğin akışı iptal edip o akışı başka bir yere, mesela C'ye yönlendirmek anlamına geliyor. Yani algoritma başlangıçtaki kötü seçimlerini telafi edebiliyor. Tam olarak. Bu mekanizma algoritmanın başlangıçta yaptığı ve kötü sonuç verebilecek açgözlü seçimlerini daha sonra telafi etmesini sağlıyor."
+    },
+    {
+      "sn": 866,
+      "metin": "Vay canına. Yani algoritma aslında kendine bir geri al, bir undo seçeneği bırakıyor. Bu çok zekice. Peki kaynaktan hedefe giden o yolu nasıl bulduğumuzun bir önemi var mı? Rastgele bir yol seçsek olur mu? İşte bu da işin bir diğer kritik detayı. Eğer yolu basit bir derinlik öncelikli arama, yani DFS ile ilk bulduğun yola balıklama dalarak seçersen, algoritmanın ne kadar süreceği bulacağın sonuca bağlı hale geliyor."
+    },
+    {
+      "sn": 897,
+      "metin": "Bu kötü bir şey. Çok kötü. Ne kadar süreceğini bilmek için problemi zaten çözmüş olman gerekiyor. Fakat yolu genişlik öncelikli arama, yani BFS ile en az adımdan oluşan en kısa yolu bularak seçersen... Ki bu Edmund-Scarp algoritması oluyor. Evet. O zaman çalışma zamanı öngörülebilir hale geliyor ve grafın boyutuna, yani düğüm ve kenar sayısına bağlanıyor. Bu da onu çok daha güvenilir ve pratikte kullanılabilir kılıyor."
+    },
+    {
+      "sn": 924,
+      "metin": "Bu algoritmalardan biraz uzaklaşıp daha yüksek seviyeli bir kavrama bakalım. Geliştiricilerin özellikle de benim sıkça birbirine karıştırdığı iki kelime. Eş zamanlılık ve paralellik. Concurrency ve paralelizm. Aynen. Bunların aynı şey olmadığını biliyorum ama aradaki farkı netleştirmekte her zaman zorlanırım."
+    },
+    {
+      "sn": 945,
+      "metin": "Kaynaktaki kahve dükkanı benzetmesi bu ayrımı anlamak için mükemmel. Hayal edelim. Edelim. Paralellik şu demek. Dükkanda iki barista var ve iki de kahve makinası. İkisi de aynı anda birbirinden bağımsız olarak farklı müşteriler için kahve hazırlıyor. Bu kelimenin tam anlamıyla aynı anda birden fazla iş yapmaktır."
+    },
+    {
+      "sn": 966,
+      "metin": "Yani daha fazla kaynağı, daha fazla işlemci çekirdeğine sahip olmakla ilgili. Tam olarak. Tamam. Bu net. Daha fazla işçi, daha fazla iş. Peki ya eş zamanlılık? Eş zamanlılık ise şu. Dükkanda tek bir barista var ve tek bir makine var. Ama barista çok akıllı çalışıyor. Nasıl? Bir müşterinin siparişini alıyor. Espresso makinesinin düğmesine basıyor. Makine kahveyi çekerken o boş durmuyor. Dönüp sıradaki müşterinin siparişini alıyor veya bir başkasının parasını alıyor."
+    },
+    {
+      "sn": 997,
+      "metin": "Yani bekleme sürelerini verimli kullanıyor. Aynen. Kahve hazır olunca geri dönüp onu müşteriye veriyor. Yani aynı anda birden fazla işle başa çıkıyor. İşleri bekleme sürelerini verimli kullanacak şekilde yapılandırıyor. Bu işin yapısıyla ilgili görevlerin birbirinden bağımsız ilerleyebilen parçalara bölünebilmesiyle ilgili."
+    },
+    {
+      "sn": 1017,
+      "metin": "Öyleyse şöyle özetleyebilir miyim? Eş zamanlılık, iş akışını akıllıca tasarlamakla ilgili bir yapı meselesi. Paralellik ise o yapıyı birden fazla işçiyle aynı anda çalıştırmakla ilgili bir yürütme meselesi. Mükemmel özet. Eş zamanlı bir yapı tasarlamak paralelliği mümkün kılar. Yani sen baristanın işini sipariş al, makineyi çalıştır, para al gibi bağımsız adımları ayırdığında, yani eş zamanlı bir yapı kurduğunda…"
+    },
+    {
+      "sn": 1046,
+      "metin": "Yarın dükkana ikinci bir barista ve makine ekleyebilirim. Aynen. Paralel çalışmanın kapısını açmış olursun. Ama eğer baristanın işi tek bir monolitik, bir müşteriyi baştan sona hallet süreci olsaydı, ikinci bir barista eklemek o kadar verimli olmazdı. Bugün konuştuğumuz bu derin konulardan aklımda kalan birkaç aydınlanma anı oldu."
+    },
+    {
+      "sn": 1068,
+      "metin": "Birincisi, teoride süper hızlı görünen bağlı listelerin pratikte işlemci ön belleği yüzünden nasıl sınıfta kalabildiği. Çok şaşırtıcıydı o. Kesinlikle. İkincisi, maksimum akış probleminde algoritmanın ilk hatalı kararlarından dönmesini sağlayan o dahiyane geri yönlü kenarlar fikri."
+    },
+    {
+      "sn": 1088,
+      "metin": "Gerçekten çok zekice. Ve son olarak eş zamanlılık ile paralellik arasındaki farkı akılda kalıcı kılan o kahve dükkanı benzetmesi. Ve tüm bunlar bizi en baştaki Kaizen felsefesine geri getiriyor. Bu kavramlarda ustalaşmak bir gecede gelen bir ilhamla olmuyor. Olmuyor. Bu fikirleri teker teker sabırla anlamak, aralarındaki bağlantıları kurmak ve bu bilgiyi her gün yazdığın kodda uygulamaya çalışmakla oluyor."
+    },
+    {
+      "sn": 1118,
+      "metin": "Her gün bu temel kavramlardan birini biraz daha derinden anlamak, uzun vadede seni harika bir mühendis yapıyor. O halde sizi son bir düşünceyle baş başa bırakalım. Kaynakta iyi yazılım tasarımının iki temel ilkesinden bahsediliyor. Yüksek bağlılık, yani cohesion. Ve düşük bağımlılık, yani coupling."
+    },
+    {
+      "sn": 1140,
+      "metin": "Evet, şimdi kahve dükkanı benzetmemize geri dönelim. Dükkanı daha da verimli hale getirmek için bu iki ilkeyi nasıl uygulardınız? Barista rolünün görevleri ne kadar birbiriyle alakalı olmalı, yani yüksek bağlılık. Barista ve kasiyer rolleri birbirinden ne kadar bağımsız çalışabilmeli, yani düşük bağımsızlık. Çözeceğiniz bir sonraki darboğaz ne olurdu?"
+    }
+  ]
+}
