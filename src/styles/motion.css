@@ -369,6 +369,97 @@ details[open] > ul {
   transform: rotateY(-8deg) translateY(-4px);
   box-shadow: 10px 12px 24px color-mix(in srgb, var(--ink) 18%, transparent);
 }
+/* Yazı kartı ve künyedeki üç boyutlu kitap (KitapKapagi.astro): Reel kapağındaki
+   gibi gerçek kapak, sola dönük kitap. Sol kenarda sayfa bloğu görünür.
+   Gölge kapağın kendi box-shadow'udur (3B öğeye filter verilmez: düzleştirir). */
+.kitap-3b {
+  --kitap-kalinlik: calc(var(--kitap-boy, 120px) * 0.13);
+  display: inline-block;
+  flex-shrink: 0;
+  perspective: 720px;
+  /* dönüşte sağ kenar geri çekilir; sayfa bloğuna solda yer aç */
+  padding-left: calc(var(--kitap-kalinlik) * 0.45);
+}
+.kitap-3b-govde {
+  position: relative;
+  display: block;
+  transform-style: preserve-3d;
+  transform: rotateY(24deg) rotateZ(-1.5deg);
+  transform-origin: 50% 55%;
+  transition: transform var(--dur-slow) var(--ease-out-expo);
+}
+/* Sayfa bloğu: kapağın sol kenarından arkaya uzanan yüz */
+.kitap-3b-govde::before {
+  content: "";
+  position: absolute;
+  top: 1.5%;
+  left: 0;
+  width: var(--kitap-kalinlik);
+  height: 97%;
+  transform-origin: left center;
+  transform: rotateY(90deg);
+  background:
+    linear-gradient(180deg, rgb(0 0 0 / 0.16), transparent 12%, transparent 88%, rgb(0 0 0 / 0.2)),
+    repeating-linear-gradient(90deg, #f6f1e7 0 1px, #d8d0c0 1px 2px);
+}
+/* Kapak üstü: sırt kıvrımı ve hafif parlama */
+.kitap-3b-govde::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 2px 4px 4px 2px;
+  background: linear-gradient(
+    90deg,
+    rgb(255 255 255 / 0.22) 0,
+    rgb(255 255 255 / 0) 5%,
+    rgb(0 0 0 / 0.14) 7%,
+    rgb(0 0 0 / 0) 11%,
+    rgb(255 255 255 / 0) 60%,
+    rgb(255 255 255 / 0.1) 100%
+  );
+  pointer-events: none;
+}
+.kitap-3b-kapak {
+  display: block;
+  height: var(--kitap-boy, 120px);
+  width: auto;
+  max-width: none;
+  border-radius: 2px 4px 4px 2px;
+  box-shadow:
+    0 1px 0 rgb(255 255 255 / 0.12) inset,
+    10px 14px 22px -10px rgb(0 0 0 / 0.55),
+    3px 4px 6px -2px rgb(0 0 0 / 0.3);
+}
+.kitap-3b-kapak--kutu {
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+/* Kartın üstüne gelince kitap okura döner ve hafif kalkar */
+.group:hover .kitap-3b-govde,
+.group:focus-within .kitap-3b-govde {
+  transform: rotateY(10deg) rotateZ(0deg) translateY(-3px) scale(1.04);
+}
+/* Kitabın arkasındaki sahne ışığı: kategori renginde yumuşak hale */
+.kitap-sahne {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.kitap-sahne::before {
+  content: "";
+  position: absolute;
+  inset: -14% -22%;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--sahne-renk, var(--accent)) 26%, transparent), transparent);
+  opacity: 0.85;
+  transition: opacity var(--dur-base) ease;
+  pointer-events: none;
+}
+.group:hover .kitap-sahne::before {
+  opacity: 1;
+}
+
 /* Kitap detay kapağı: tek seferlik yumuşak giriş (sonsuz süzülme,
    0.2 Hz vestibüler bandına düşer — kaldırıldı) */
 .cover-float {
@@ -497,6 +588,13 @@ footer a:hover svg {
   .menu-pop,
   .menu-pop > a {
     animation: none !important;
+  }
+  .kitap-3b-govde {
+    transition: none !important;
+  }
+  .group:hover .kitap-3b-govde,
+  .group:focus-within .kitap-3b-govde {
+    transform: rotateY(24deg) rotateZ(-1.5deg) !important;
   }
 }
 

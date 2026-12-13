@@ -16,6 +16,7 @@ import KitapCagri from "@/features/posts/KitapCagri.astro";
 import IlgiliYazilar from "@/features/posts/IlgiliYazilar.astro";
 import YazarKutusu from "@/features/posts/YazarKutusu.astro";
 import Podcast from "@/components/mdx/Podcast.astro";
+import CheatSheet from "@/components/mdx/CheatSheet.astro";
 import { ilgiliYazilar, siradakiKitap } from "@/lib/ilgili.ts";
 import { kampanyaAnahtari } from "@/lib/olcum.ts";
 import { sesNesnesi } from "@/lib/dokum.ts";
@@ -162,6 +163,8 @@ const kutuphaneHedefi = notebook
         {data.kitap && <Kunye kitap={data.kitap} reel={data.reel} />}
         {/* Sesli özet yazının en üstünde, künyenin altında: gövdeye ayrıca <Podcast> konmaz (yazi-dogrula bekçi) */}
         {kitapYazisi && data.podcast && <Podcast {...data.podcast} dokum={dokumAdresi} />}
+        {/* Tek sayfalık görsel özet sesli özetin hemen altında durur (podcast yoksa künyenin altında) */}
+        {kitapYazisi && data.cheatsheet && <CheatSheet {...data.cheatsheet} kitapAdi={data.kitap?.ad} />}
         {translation && (
           <a
             href={postPath(translation)}

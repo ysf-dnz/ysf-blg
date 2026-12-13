@@ -90,6 +90,16 @@ const posts = defineCollection({
             if (p.sureSn && b.some((x) => x.sn >= p.sureSn!)) ctx.addIssue({ code: z.ZodIssueCode.custom, message: "podcast.bolumler sesin süresi içinde olmalı" });
           }),
       ),
+      // Kitabın tek sayfalık görsel özeti: NotebookLM'in ürettiği HTML, kitap-reels `araclar/cheatsheet.mjs`
+      // ile temizlenip public/cheatsheet/<slug>.html olarak konur. `sayfa` yalnız sitenin kendi yoludur
+      // (dış adres olamaz: sayfa güvenilmez kaynaktan gelir, temizlenmiş kopyası burada durur).
+      cheatsheet: bosOlabilir(
+        z.object({
+          sayfa: z.string().regex(/^\/cheatsheet\/[a-z0-9]+(?:-[a-z0-9]+)*\.html$/),
+          gorsel: z.string().regex(/^(https:\/\/|\/)/),
+          baslik: z.string().min(1).optional(),
+        }),
+      ),
       slaytlar: bosOlabilir(z.array(z.string().regex(/^(https:\/\/|\/)/))),
       sss: bosOlabilir(z.array(z.object({ soru: z.string().min(1), cevap: z.string().min(1) }))),
       kutuphaneNode: z

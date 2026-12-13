@@ -3,6 +3,7 @@ import { experimental_AstroContainer as AstroContainer } from "astro/container";
 import { describe, expect, it } from "vitest";
 import Teslimat from "@/components/mdx/Teslimat.astro";
 import Podcast from "@/components/mdx/Podcast.astro";
+import CheatSheet from "@/components/mdx/CheatSheet.astro";
 import Slaytlar from "@/components/mdx/Slaytlar.astro";
 import SSS from "@/components/mdx/SSS.astro";
 import YazarKutusu from "@/features/posts/YazarKutusu.astro";
@@ -106,6 +107,67 @@ describe("Podcast bölümleri", () => {
     const icte = await render(Podcast, { url: "/p.mp3", sureSn: 600, bolumler, sesKoku: false });
     expect(icte).not.toMatch(/<figure[^>]*data-ses-kok/);
     expect(icte).toContain("data-bolumler");
+  });
+});
+
+describe("Podcast özel çalar", () => {
+  it("oynat düğmesi, konum çubuğu, sarma ve hız düğmeleri; başlangıç durumu durdu", async () => {
+    const html = await render(Podcast, { url: "/p.mp3", sureSn: 1465 });
+    expect(html).toMatch(/<figure[^>]*data-podcast[^>]*data-ses-durum="durdu"/);
+    expect(html).toMatch(/<figure[^>]*data-ses-sure="1465"/);
+    expect(html).toMatch(/<button[^>]*data-ses-oynat[^>]*aria-label="Oynat"/);
+    const cubuk = html.match(/<input[^>]*data-ses-konum[^>]*>/)?.[0] ?? "";
+    expect(cubuk).toContain('type="range"');
+    expect(cubuk).toContain('max="1465"');
+    expect(cubuk).toContain("aria-label=");
+    expect(html).toMatch(/<button[^>]*data-ses-atla="-15"[^>]*aria-label="15 saniye geri"/);
+    expect(html).toMatch(/<button[^>]*data-ses-atla="15"[^>]*aria-label="15 saniye ileri"/);
+    expect(html).toMatch(/<button[^>]*data-ses-hiz[^>]*>1×<\/button>/);
+    // Sarma ve hız düğmeleri bölüm düğmesi değildir: bölüme atlama mantığına girmez
+    expect(html).not.toMatch(/data-ses-atla[^>]*data-ses-git/);
+    expect(html).not.toContain("data-bolum");
+  });
+  it("çalan yine tek bir audio öğesidir ve sayfa açılırken inmez; dalga deseni adrese göre değişir", async () => {
+    const a = await render(Podcast, { url: "/a.mp3", sureSn: 600 });
+    const b = await render(Podcast, { url: "/b.mp3", sureSn: 600 });
+    expect(a.match(/<audio/g)?.length).toBe(1);
+    expect(a).toContain('preload="none"');
+    const desen = (h: string) => h.match(/--dalga:url\(([^)]*)\)/)?.[1];
+    expect(desen(a)).toBeTruthy();
+    expect(desen(a)).not.toBe(desen(b));
+    expect(desen(a)).toBe(desen(await render(Podcast, { url: "/a.mp3", sureSn: 600 })));
+  });
+  it("süresizse konum çubuğu yine çalışır, toplam süre boş kalır", async () => {
+    const html = await render(Podcast, { url: "/p.mp3" });
+    expect(html).not.toContain("data-ses-sure");
+    expect(html).toMatch(/<span[^>]*data-ses-toplam[^>]*><\/span>/);
+  });
+});
+
+describe("CheatSheet", () => {
+  const ozellik = { sayfa: "/cheatsheet/ornek-yazi.html", gorsel: "/cheatsheet/ornek-yazi.webp", kitapAdi: "Örnek Kitap" };
+  it("önizleme tam sayfayı yeni sekmede açar; görselin boyutları belli, tembel yüklenir", async () => {
+    const html = await render(CheatSheet, ozellik);
+    const a = html.match(/<a[^>]*data-cheatsheet-ac[^>]*>/)?.[0] ?? "";
+    expect(a).toContain('href="/cheatsheet/ornek-yazi.html"');
+    expect(a).toContain('target="_blank"');
+    expect(a).toMatch(/rel="[^"]*noopener[^"]*"/);
+    const img = html.match(/<img[^>]*>/)?.[0] ?? "";
+    expect(img).toContain('src="/cheatsheet/ornek-yazi.webp"');
+    expect(img).toContain('width="1588"');
+    expect(img).toContain('height="2246"');
+    expect(img).toContain('loading="lazy"');
+    expect(img).toMatch(/alt="Tek sayfada Örnek Kitap: [^"]+"/);
+    expect(html).not.toContain("<iframe");
+  });
+  it("sabit çapa tek; başlık kitabın adından kurulur ya da verilen başlık kullanılır; görsel indirilebilir", async () => {
+    const html = await render(CheatSheet, ozellik);
+    expect(html.match(/id="cheatsheet"/g)?.length).toBe(1);
+    expect(html).toContain("Tek sayfada Örnek Kitap");
+    expect(html).toMatch(/<a[^>]*href="\/cheatsheet\/ornek-yazi\.webp"[^>]*download="ornek-yazi\.webp"[^>]*data-cheatsheet-indir/);
+    const ozel = await render(CheatSheet, { ...ozellik, baslik: "Beceri klasörü tek sayfada" });
+    expect(ozel).toContain("Beceri klasörü tek sayfada");
+    expect(ozel).not.toContain("Tek sayfada Örnek Kitap");
   });
 });
 

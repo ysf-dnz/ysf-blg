@@ -8,6 +8,12 @@
  * `bolumler` verilirse kartta bölüm listesi çıkar: her bölüm bir düğme, dokununca çalar o saniyeye gider
  * (features/posts/ses.ts). `dokum` verilirse "Dökümü oku" bağlantısı (ayrı sayfa: döküm yazıyı şişirmez).
  * Döküm sayfası kendi kökünü kurar (`sesKoku={false}`): sayfadaki bütün zaman düğmeleri aynı çaları sürer.
+ *
+ * Görünüm (13 Aralık 2026, Yusuf: "podcasti daha belirgin öne çıkar, animasyon ekle"): kart yazının öne çıkan
+ * parçasıdır. Akan gradyan çerçeve, büyük oynat düğmesi (dururken halkalar atar), dalga biçimli konum çubuğu,
+ * çalarken oynayan ekolayzer, 15 saniye ileri geri ve hız düğmesi. Çalan yine tek bir <audio> öğesidir; özel
+ * denetimler onu sürer (features/posts/ses.ts). Betik kapalıysa tarayıcının kendi çaları görünür
+ * (`@media (scripting: none)`). Hareketler yalnız transform ve opacity ile; hareket azaltmada kapanır.
  */
 import { sureMetni, type Bolum } from "@/lib/dokum.ts";
 
@@ -26,23 +32,99 @@ const sure = sureSn && sureSn > 0 ? sureMetni(sureSn) : undefined;
 const dakika = sureSn && sureSn >= 90 ? Math.round(sureSn / 60) : undefined;
 const gorunenBaslik = baslik ?? (dakika ? `Kitabı ${dakika} dakikada dinle` : "Kitabı dinle");
 const sirali = [...bolumler].sort((a, b) => a.sn - b.sn);
-const listeKimligi = `bolumler-${Math.abs([...url].reduce((h, c) => (h * 31 + c.charCodeAt(0)) | 0, 7)).toString(36)}`;
+const tohum = Math.abs([...url].reduce((h, c) => (h * 31 + c.charCodeAt(0)) | 0, 7));
+const listeKimligi = `bolumler-${tohum.toString(36)}`;
+
+// Dalga çubuğu süstür (gerçek ses verisi değil): adresten türeyen sabit bir desen, her yazıda başka.
+// Tek öğede maske olarak kullanılır; ilerleme o öğenin zemin gradyanıyla boyanır (--ilerleme).
+const CUBUK = 56;
+let durum = tohum || 1;
+const rastgele = () => (durum = (durum * 1664525 + 1013904223) % 4294967296) / 4294967296;
+const cubuklar = Array.from({ length: CUBUK }, (_, i) => {
+  const zarf = 0.55 + 0.45 * Math.sin((i / CUBUK) * Math.PI * 3 + (tohum % 7));
+  return Math.max(0.2, Math.min(1, 0.25 + 0.75 * rastgele() * zarf));
+});
+const dalgaSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${CUBUK * 6} 40" preserveAspectRatio="none">${cubuklar
+  .map((h, i) => `<rect x="${i * 6 + 1.2}" y="${(20 - h * 18).toFixed(1)}" width="3.6" height="${(h * 36).toFixed(1)}" rx="1.8"/>`)
+  .join("")}</svg>`;
+const dalga = `url("data:image/svg+xml,${encodeURIComponent(dalgaSvg)}")`;
 ---
 
-<figure class="not-prose my-6 rounded-xl border border-line bg-surface-raised p-4" data-podcast data-ses-kok={sesKoku ? "" : undefined}>
-  <figcaption class="mb-3">
-    <p class="flex flex-wrap items-baseline justify-between gap-2 text-xs uppercase tracking-wide text-ink-muted">
-      <span>Sesli özet</span>
+<figure
+  class="ses-kart not-prose my-6"
+  data-podcast
+  data-ses-kok={sesKoku ? "" : undefined}
+  data-ses-durum="durdu"
+  data-ses-sure={sureSn && sureSn > 0 ? sureSn : undefined}
+  data-ses-baslik={gorunenBaslik}
+>
+  <div class="ses-kart-ic">
+  <figcaption class="mb-4">
+    <p class="flex flex-wrap items-center justify-between gap-2 text-xs uppercase tracking-wide text-ink-muted">
+      <span class="ses-rozet">
+        <span class="ses-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span>Sesli özet</span>
+      </span>
       {sure && <span class="normal-case tracking-normal">Süre: <time datetime={`PT${sureSn}S`}>{sure}</time></span>}
     </p>
-    <p class="mt-1 font-display text-lg font-semibold leading-snug text-ink">{gorunenBaslik}</p>
+    <p class="mt-2.5 font-display text-xl font-semibold leading-snug text-ink sm:text-2xl">{gorunenBaslik}</p>
   </figcaption>
-  <audio controls preload="none" src={url} class="w-full">
+  <div class="ses-calar" data-ses-calar>
+    <button type="button" class="ses-oynat" data-ses-oynat aria-label="Oynat">
+      <span class="ses-halka" aria-hidden="true"></span>
+      <span class="ses-halka ses-halka--2" aria-hidden="true"></span>
+      <span class="ses-donen" aria-hidden="true"></span>
+      <svg class="ses-ikon ses-ikon--oynat" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M8.5 5.6v12.8a1 1 0 0 0 1.52.85l10.4-6.4a1 1 0 0 0 0-1.7l-10.4-6.4A1 1 0 0 0 8.5 5.6z" />
+      </svg>
+      <svg class="ses-ikon ses-ikon--dur" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <rect x="6.5" y="5" width="4" height="14" rx="1.4" />
+        <rect x="13.5" y="5" width="4" height="14" rx="1.4" />
+      </svg>
+    </button>
+    <div class="ses-orta">
+      <div class="ses-dalga-kap">
+        <div class="ses-dalga" style={`--dalga:${dalga}`} aria-hidden="true"></div>
+        <input
+          type="range"
+          class="ses-konum"
+          data-ses-konum
+          min="0"
+          max={sureSn && sureSn > 0 ? Math.floor(sureSn) : 100}
+          step="5"
+          value="0"
+          aria-label="Sesli özette konum"
+        />
+      </div>
+      <div class="ses-zaman">
+        <span class="tabular-nums" data-ses-gecen>0:00</span>
+        <span class="tabular-nums" data-ses-toplam>{sure ?? ""}</span>
+      </div>
+    </div>
+  </div>
+  <div class="ses-ek">
+    <button type="button" class="ses-kucuk" data-ses-atla="-15" aria-label="15 saniye geri">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 5v5h5" />
+        <path d="M4.6 10A8 8 0 1 1 4 14" />
+      </svg>
+      <span aria-hidden="true">15 sn</span>
+    </button>
+    <button type="button" class="ses-kucuk ses-hiz" data-ses-hiz aria-label="Oynatma hızı: 1 kat">1×</button>
+    <button type="button" class="ses-kucuk" data-ses-atla="15" aria-label="15 saniye ileri">
+      <span aria-hidden="true">15 sn</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M20 5v5h-5" />
+        <path d="M19.4 10A8 8 0 1 0 20 14" />
+      </svg>
+    </button>
+  </div>
+  <audio controls preload="none" src={url} class="ses-yerli w-full">
     <a href={url}>Ses dosyasını aç</a>
   </audio>
   {
     sirali.length > 0 && (
-      <div class="mt-3">
+      <div class="mt-5">
         <p id={listeKimligi} class="text-xs font-medium uppercase tracking-wide text-ink-muted">Bölümler</p>
         <ol class="mt-1 divide-y divide-line" aria-labelledby={listeKimligi} data-bolumler>
           {sirali.map((b) => (
@@ -51,7 +133,7 @@ const listeKimligi = `bolumler-${Math.abs([...url].reduce((h, c) => (h * 31 + c.
                 type="button"
                 data-ses-git={b.sn}
                 data-bolum
-                class="bolum-dugmesi flex min-h-11 w-full items-baseline gap-3 rounded-md px-2 py-2 text-left text-sm text-ink hover:bg-accent-soft"
+                class="bolum-dugmesi relative flex min-h-11 w-full items-baseline gap-3 rounded-md px-2 py-2 text-left text-sm text-ink hover:bg-accent-soft"
               >
                 <time class="w-12 shrink-0 tabular-nums text-ink-muted" datetime={`PT${b.sn}S`}>
                   {sureMetni(b.sn)}
@@ -64,7 +146,7 @@ const listeKimligi = `bolumler-${Math.abs([...url].reduce((h, c) => (h * 31 + c.
       </div>
     )
   }
-  <div class="mt-3 flex flex-wrap items-center justify-between gap-x-4 gap-y-2 text-sm text-ink-muted">
+  <div class="mt-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-2 text-sm text-ink-muted">
     <p>NotebookLM ile üretilmiş bir özettir, kitabın yerine geçmez.</p>
     <div class="flex flex-wrap gap-2">
       {
@@ -96,19 +178,350 @@ const listeKimligi = `bolumler-${Math.abs([...url].reduce((h, c) => (h * 31 + c.
       }
     </div>
   </div>
+  </div>
 </figure>
 
 <style>
+  /* Renkler: sitenin çini vurgusu + cheat sheet'in mor ve macentası (aynı aile). */
+  .ses-kart {
+    --ses-a: var(--accent);
+    --ses-b: #7c5cff;
+    --ses-c: #d02cc0;
+    --ilerleme: 0;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    border-radius: 1rem;
+    padding: 1.5px;
+    box-shadow: 0 20px 44px -26px color-mix(in srgb, var(--ses-b) 70%, transparent);
+  }
+  /* Akan gradyan çerçeve: geniş şerit yatayda kayar (yalnız transform; boyama yok). Desen iki kez
+     yinelenir, bir tur tam bir desen boyudur: dikişsiz döner. */
+  .ses-kart::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0 auto 0 0;
+    width: 300%;
+    background: linear-gradient(
+      90deg,
+      var(--ses-a),
+      var(--ses-b),
+      var(--ses-c),
+      var(--ses-b),
+      var(--ses-a),
+      var(--ses-b),
+      var(--ses-c),
+      var(--ses-b),
+      var(--ses-a)
+    );
+    animation: ses-ak 14s linear infinite;
+  }
+  .ses-kart[data-ses-durum="caliyor"]::before {
+    animation-duration: 6s;
+  }
+  .ses-kart-ic {
+    position: relative;
+    border-radius: calc(1rem - 1.5px);
+    padding: 1.125rem;
+    background: linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--ses-b) 9%, var(--surface-raised)),
+      var(--surface-raised) 62%
+    );
+  }
+  @media (min-width: 640px) {
+    .ses-kart-ic {
+      padding: 1.5rem;
+    }
+  }
+
+  /* Rozet ve ekolayzer */
+  .ses-rozet {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border-radius: 999px;
+    padding: 0.3rem 0.7rem 0.3rem 0.55rem;
+    font-weight: 600;
+    color: var(--ink);
+    background: color-mix(in srgb, var(--ses-b) 16%, transparent);
+  }
+  .ses-eq {
+    display: inline-flex;
+    align-items: flex-end;
+    gap: 2px;
+    height: 0.75rem;
+  }
+  .ses-eq i {
+    width: 3px;
+    height: 100%;
+    border-radius: 2px;
+    background: linear-gradient(180deg, var(--ses-c), var(--ses-b));
+    transform-origin: bottom;
+    animation: ses-eq 1.05s ease-in-out infinite;
+    animation-play-state: paused;
+  }
+  .ses-eq i:nth-child(1) {
+    animation-delay: -0.2s;
+  }
+  .ses-eq i:nth-child(2) {
+    animation-delay: -0.55s;
+  }
+  .ses-eq i:nth-child(3) {
+    animation-delay: -0.85s;
+  }
+  .ses-eq i:nth-child(4) {
+    animation-delay: -0.4s;
+  }
+  .ses-kart[data-ses-durum="caliyor"] .ses-eq i {
+    animation-play-state: running;
+  }
+
+  /* Çalar */
+  .ses-calar {
+    display: flex;
+    align-items: center;
+    gap: 0.875rem;
+  }
+  .ses-yerli {
+    display: none;
+  }
+  .ses-oynat {
+    position: relative;
+    flex: none;
+    width: 3.75rem;
+    height: 3.75rem;
+    border-radius: 999px;
+    color: #fff;
+    background: linear-gradient(135deg, #6a45f5, #9a20dd 55%, #d02cc0);
+    box-shadow: 0 10px 22px -8px color-mix(in srgb, var(--ses-b) 85%, transparent);
+    transition: transform var(--dur-base) var(--ease-spring);
+  }
+  .ses-oynat:hover {
+    transform: scale(1.06);
+  }
+  .ses-oynat:active {
+    transform: scale(0.94);
+  }
+  .ses-oynat:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+  }
+  /* Dururken düğmeden iki halka yayılır: "buraya bas" */
+  .ses-halka {
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    border: 2px solid color-mix(in srgb, var(--ses-b) 80%, transparent);
+    opacity: 0;
+    pointer-events: none;
+    animation: ses-halka 2.8s var(--ease-out-expo) infinite;
+  }
+  .ses-halka--2 {
+    animation-delay: 1.4s;
+  }
+  .ses-kart:not([data-ses-durum="durdu"]) .ses-halka {
+    animation: none;
+  }
+  .ses-donen {
+    position: absolute;
+    inset: -5px;
+    border-radius: 999px;
+    border: 2px solid transparent;
+    border-top-color: var(--ses-c);
+    border-right-color: var(--ses-b);
+    opacity: 0;
+    pointer-events: none;
+  }
+  .ses-kart[data-ses-durum="yukleniyor"] .ses-donen {
+    opacity: 1;
+    animation: ses-cevir 0.8s linear infinite;
+  }
+  .ses-ikon {
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    width: 1.625rem;
+    height: 1.625rem;
+    transition:
+      opacity var(--dur-fast) ease,
+      transform var(--dur-base) var(--ease-spring);
+  }
+  .ses-ikon--dur {
+    opacity: 0;
+    transform: scale(0.4) rotate(-90deg);
+  }
+  .ses-kart:not([data-ses-durum="durdu"]) .ses-ikon--oynat {
+    opacity: 0;
+    transform: scale(0.4) rotate(90deg);
+  }
+  .ses-kart:not([data-ses-durum="durdu"]) .ses-ikon--dur {
+    opacity: 1;
+    transform: none;
+  }
+  .ses-orta {
+    min-width: 0;
+    flex: 1;
+  }
+  /* Dalga biçimli konum çubuğu: çubuklar maske, ilerleme zemin gradyanı */
+  .ses-dalga-kap {
+    position: relative;
+    height: 2.75rem;
+    border-radius: 0.5rem;
+  }
+  .ses-dalga {
+    position: absolute;
+    inset: 0.25rem 0;
+    -webkit-mask: var(--dalga) center / 100% 100% no-repeat;
+    mask: var(--dalga) center / 100% 100% no-repeat;
+    background: linear-gradient(
+      90deg,
+      var(--ses-b) 0,
+      var(--ses-c) calc(var(--ilerleme) * 100%),
+      color-mix(in srgb, var(--ink-muted) 42%, transparent) calc(var(--ilerleme) * 100%)
+    );
+  }
+  .ses-konum {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+  }
+  .ses-dalga-kap:has(.ses-konum:focus-visible) {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+  .ses-zaman {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-top: 0.125rem;
+    font-size: 0.75rem;
+    color: var(--ink-muted);
+  }
+  /* Sarma ve hız düğmeleri ayrı satırda: 320 px'te de sığar (zaman satırına sıkışınca toplam süre taşıyordu) */
+  .ses-ek {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+  }
+  .ses-kucuk {
+    display: inline-flex;
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    padding: 0 0.875rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    color: var(--ink);
+    transition:
+      background-color var(--dur-fast) ease,
+      transform var(--dur-fast) var(--ease-spring);
+  }
+  .ses-kucuk svg {
+    width: 1rem;
+    height: 1rem;
+  }
+  .ses-kucuk:hover {
+    background: color-mix(in srgb, var(--ses-b) 16%, transparent);
+  }
+  .ses-kucuk:active {
+    transform: scale(0.92);
+  }
+  .ses-kucuk:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  .ses-hiz {
+    min-width: 3.75rem;
+  }
+
   /* Çalan bölüm (features/posts/ses.ts aria-current yazar) */
+  .bolum-dugmesi::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 22%;
+    bottom: 22%;
+    width: 3px;
+    border-radius: 3px;
+    background: linear-gradient(180deg, var(--ses-b), var(--ses-c));
+    transform: scaleY(0);
+    transition: transform var(--dur-base) var(--ease-out-expo);
+  }
   .bolum-dugmesi[aria-current="true"] {
     background: var(--accent-soft);
     color: var(--accent);
     font-weight: 600;
   }
+  .bolum-dugmesi[aria-current="true"]::before {
+    transform: scaleY(1);
+  }
+
+  @keyframes ses-ak {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+  @keyframes ses-eq {
+    0%,
+    100% {
+      transform: scaleY(0.3);
+    }
+    50% {
+      transform: scaleY(1);
+    }
+  }
+  @keyframes ses-halka {
+    0% {
+      transform: scale(1);
+      opacity: 0.6;
+    }
+    75%,
+    100% {
+      transform: scale(1.6);
+      opacity: 0;
+    }
+  }
+  @keyframes ses-cevir {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  /* Betik kapalıysa özel denetimler çalışmaz: tarayıcının kendi çaları görünür */
+  @media (scripting: none) {
+    .ses-calar,
+    .ses-ek {
+      display: none;
+    }
+    .ses-yerli {
+      display: block;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .ses-kart::before,
+    .ses-halka,
+    .ses-eq i {
+      animation: none !important;
+    }
+  }
 </style>
 
 <script>
-  // Bölüme atlama: features/posts/ses.ts (dokunuşta konum + çalma, çalan bölümü işaretleme).
+  // Çalar denetimleri ve bölüme atlama: features/posts/ses.ts (belge düzeyinde bir kez bağlanır).
   import { sesDugmeleriniBagla } from "@/features/posts/ses.ts";
   sesDugmeleriniBagla();
 </script>

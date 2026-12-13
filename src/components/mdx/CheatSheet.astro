@@ -1,0 +1,208 @@
+---
+/**
+ * Kitabın tek sayfalık görsel özeti (cheat sheet). Kitap yazısında yerleşim (PostLayout) bunu
+ * `cheatsheet` alanından, sesli özet kartının hemen altında basar: yazının gövdesine konmaz.
+ *
+ * Sayfa NotebookLM'in ürettiği tek sayfalık HTML'dir; kitap-reels `araclar/cheatsheet.mjs` temizler
+ * (betik ve dış adres yok, kendi içerik güvenlik kuralı var) ve `public/cheatsheet/<slug>.html` olarak
+ * siteye koyar. Burada yalnız önizleme durur: sayfanın üst yarısı görünür, altı kararır; dokununca
+ * tam sayfa yeni sekmede açılır (telefonda yakınlaştırılabilir, yazısı seçilebilir).
+ * Üstüne gelince önizleme yavaşça aşağı kayar (sayfanın devamını gösterir).
+ * Sabit çapa `#cheatsheet`.
+ */
+interface Props {
+  /** Sitenin kendi sayfası: /cheatsheet/<slug>.html */
+  sayfa: string;
+  /** Önizleme görseli (sayfanın ekran görüntüsü, A4 dikey) */
+  gorsel: string;
+  baslik?: string;
+  kitapAdi?: string;
+  genislik?: number;
+  yukseklik?: number;
+}
+
+const { sayfa, gorsel, baslik, kitapAdi, genislik = 1588, yukseklik = 2246 } = Astro.props;
+const gorunenBaslik = baslik ?? (kitapAdi ? `Tek sayfada ${kitapAdi}` : "Kitap tek sayfada");
+const dosyaAdi = gorsel.split("/").pop()?.split("?")[0] ?? "cheatsheet.webp";
+---
+
+<figure id="cheatsheet" class="cs-kart not-prose my-6" data-cheatsheet>
+  <a href={sayfa} target="_blank" rel="noopener" class="cs-onizleme" data-cheatsheet-ac aria-label={`${gorunenBaslik}: tam sayfayı aç`}>
+    <img
+      src={gorsel}
+      alt={`${gorunenBaslik}: görsel özetin önizlemesi`}
+      width={genislik}
+      height={yukseklik}
+      loading="lazy"
+      decoding="async"
+      class="cs-gorsel"
+    />
+    <span class="cs-solma" aria-hidden="true"></span>
+    <span class="cs-ac" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3M16 21h3a2 2 0 0 0 2-2v-3" />
+      </svg>
+      Tam ekran aç
+    </span>
+  </a>
+  <figcaption class="cs-alt">
+    <div class="min-w-0">
+      <p class="cs-rozet">Cheat sheet</p>
+      <p class="cs-baslik font-display">{gorunenBaslik}</p>
+    </div>
+    <a href={gorsel} download={dosyaAdi} class="cs-indir" data-cheatsheet-indir>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14" />
+      </svg>
+      Görseli indir
+    </a>
+  </figcaption>
+</figure>
+
+<style>
+  /* Kart sayfanın kendi dünyasındadır: siyah zemin, mor ve macenta (açık temada da koyu kalır). */
+  .cs-kart {
+    --cs-a: #702ff5;
+    --cs-b: #9a20dd;
+    --cs-c: #d02cc0;
+    position: relative;
+    overflow: hidden;
+    border-radius: 1rem;
+    padding: 1.5px;
+    background: linear-gradient(160deg, var(--cs-a), var(--cs-b) 45%, var(--cs-c));
+    box-shadow: 0 20px 44px -28px color-mix(in srgb, var(--cs-b) 80%, transparent);
+    scroll-margin-top: calc(var(--header-h) + 0.5rem);
+  }
+  .cs-onizleme {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+    border-radius: calc(1rem - 1.5px) calc(1rem - 1.5px) 0 0;
+    background: #000;
+  }
+  @media (min-width: 640px) {
+    .cs-onizleme {
+      aspect-ratio: 16 / 10;
+    }
+  }
+  .cs-gorsel {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: none;
+    transform: translateY(0);
+    transition: transform 0.9s var(--ease-out-expo);
+  }
+  /* Üstüne gelince sayfa yavaşça aşağı kayar: devamı görünür. Kaydırma boyu görselin kutudan taşan kısmıdır
+     (A4 dikey 1:1,414; kutu 16:10 iken taşan pay yaklaşık yüzde 56, 4:3 iken yüzde 47). */
+  @media (hover: hover) {
+    .cs-onizleme:hover .cs-gorsel,
+    .cs-onizleme:focus-visible .cs-gorsel {
+      transform: translateY(-47%);
+      transition: transform 7s linear;
+    }
+    @media (min-width: 640px) {
+      .cs-onizleme:hover .cs-gorsel,
+      .cs-onizleme:focus-visible .cs-gorsel {
+        transform: translateY(-55.8%);
+      }
+    }
+  }
+  .cs-solma {
+    position: absolute;
+    inset: auto 0 0 0;
+    height: 46%;
+    background: linear-gradient(180deg, rgb(0 0 0 / 0), rgb(0 0 0 / 0.72) 62%, #000);
+    pointer-events: none;
+    transition: opacity var(--dur-base) ease;
+  }
+  .cs-ac {
+    position: absolute;
+    left: 50%;
+    bottom: 1rem;
+    display: inline-flex;
+    min-height: 2.75rem;
+    align-items: center;
+    gap: 0.5rem;
+    border-radius: 999px;
+    padding: 0 1.125rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    white-space: nowrap;
+    color: #fff;
+    background: linear-gradient(135deg, #6a45f5, var(--cs-b) 55%, var(--cs-c));
+    box-shadow: 0 10px 24px -8px rgb(154 32 221 / 0.9);
+    transform: translateX(-50%);
+    transition: transform var(--dur-base) var(--ease-spring);
+  }
+  .cs-ac svg {
+    width: 1rem;
+    height: 1rem;
+  }
+  .cs-onizleme:hover .cs-ac {
+    transform: translateX(-50%) scale(1.05);
+  }
+  .cs-onizleme:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: -4px;
+  }
+  .cs-alt {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 1rem;
+    border-radius: 0 0 calc(1rem - 1.5px) calc(1rem - 1.5px);
+    padding: 0.875rem 1.125rem 1rem;
+    background: #0b0b10;
+  }
+  .cs-rozet {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #e9a8ff;
+  }
+  .cs-baslik {
+    margin-top: 0.125rem;
+    font-size: 1.0625rem;
+    font-weight: 600;
+    line-height: 1.35;
+    color: #fff;
+  }
+  .cs-indir {
+    display: inline-flex;
+    min-height: 2.75rem;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 0.5rem;
+    border-radius: 999px;
+    border: 1px solid rgb(255 255 255 / 0.28);
+    padding: 0 1rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #fff;
+    transition:
+      border-color var(--dur-fast) ease,
+      background-color var(--dur-fast) ease;
+  }
+  .cs-indir svg {
+    width: 1rem;
+    height: 1rem;
+  }
+  .cs-indir:hover {
+    border-color: #fff;
+    background: rgb(255 255 255 / 0.08);
+  }
+  .cs-indir:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .cs-onizleme:hover .cs-gorsel,
+    .cs-onizleme:focus-visible .cs-gorsel {
+      transform: none !important;
+    }
+  }
+</style>

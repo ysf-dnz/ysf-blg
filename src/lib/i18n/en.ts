@@ -21,6 +21,7 @@ export const en: Record<UiKey, string> = {
     "A network of notebooks woven from what I read and think.",
   "home.tumYazilar": "All posts",
   "post.okumaSuresi": "min read",
+  "post.sesliOzet": "audio summary",
   "post.guncelleme": "Updated",
   "post.icindekiler": "Table of contents",
   "post.kaynaklar": "Sources of this post",

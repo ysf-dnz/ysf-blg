@@ -4,6 +4,7 @@ import { postPath, type Post } from "@/lib/posts.ts";
 import { readingTimeMinutes } from "@/lib/reading-time.ts";
 import { formatDate } from "@/lib/dates.ts";
 import { useTranslations } from "@/lib/i18n/index.ts";
+import KitapKapagi from "./KitapKapagi.astro";
 
 interface Props {
   post: Post;
@@ -13,6 +14,8 @@ const { post } = Astro.props;
 const { data } = post;
 const t = useTranslations(data.lang);
 const okumaSuresi = readingTimeMinutes(post.body ?? "");
+// Kitap yazısında kapak görseli yoksa kitabın gerçek kapağı kartın solunda durur
+const kapak = !data.cover ? data.kitap?.kapak : undefined;
 ---
 
 <article
@@ -30,18 +33,46 @@ const okumaSuresi = readingTimeMinutes(post.body ?? "");
     )
   }
   <div class="flex flex-1 flex-col p-5">
-    <span
-      class={`w-fit rounded-full px-2.5 py-0.5 text-xs font-medium uppercase tracking-wide text-white`}
-      style={`background-color: var(--color-kat-${data.category})`}
-    >
-      {t(`kategori.${data.category}`)}
-    </span>
-    <h3 class="font-display mt-3 text-lg font-semibold leading-snug text-ink group-hover:text-accent">
-      <a href={postPath(post)} class="after:absolute after:inset-0">
-        {data.title}
-      </a>
-    </h3>
-    <p class="mt-2 line-clamp-3 flex-1 text-sm leading-relaxed text-ink-muted">
+    {
+      kapak ? (
+        /* Kitap yazısı: solda kitabın gerçek kapağı (3B), sağda etiket, başlık ve yazar.
+           Yazar satırı line-clamp ile kısalır (truncate değil: nowrap kartın en küçük genişliğini büyütür, 320 px'te taşar). */
+        <div class="flex items-center gap-4">
+          <div class="kitap-sahne" style={`--sahne-renk: var(--color-kat-${data.category})`} aria-hidden="true">
+            <KitapKapagi src={kapak} boy={124} />
+          </div>
+          <div class="min-w-0 flex-1">
+            <span
+              class="inline-block w-fit rounded-full px-2.5 py-0.5 text-xs font-medium uppercase tracking-wide text-white"
+              style={`background-color: var(--color-kat-${data.category})`}
+            >
+              {t(`kategori.${data.category}`)}
+            </span>
+            <h3 class="font-display mt-2.5 text-[1.0625rem] font-semibold leading-snug text-ink [overflow-wrap:anywhere] group-hover:text-accent">
+              <a href={postPath(post)} class="after:absolute after:inset-0">
+                {data.title}
+              </a>
+            </h3>
+            <p class="mt-1.5 line-clamp-1 text-xs text-ink-muted [overflow-wrap:anywhere]">{data.kitap?.yazar}</p>
+          </div>
+        </div>
+      ) : (
+        <>
+          <span
+            class="w-fit rounded-full px-2.5 py-0.5 text-xs font-medium uppercase tracking-wide text-white"
+            style={`background-color: var(--color-kat-${data.category})`}
+          >
+            {t(`kategori.${data.category}`)}
+          </span>
+          <h3 class="font-display mt-3 text-lg font-semibold leading-snug text-ink group-hover:text-accent">
+            <a href={postPath(post)} class="after:absolute after:inset-0">
+              {data.title}
+            </a>
+          </h3>
+        </>
+      )
+    }
+    <p class={`line-clamp-3 flex-1 text-sm leading-relaxed text-ink-muted ${kapak ? "mt-4" : "mt-2"}`}>
       {data.description}
     </p>
     <p class="mt-4 flex items-center gap-2 text-xs text-ink-muted">
@@ -50,6 +81,22 @@ const okumaSuresi = readingTimeMinutes(post.body ?? "");
       </time>
       <span aria-hidden="true">·</span>
       <span>{okumaSuresi} {t("post.okumaSuresi")}</span>
+      {
+        data.podcast && (
+          <>
+            <span aria-hidden="true">·</span>
+            <span class="inline-flex items-center gap-1 font-medium text-accent">
+              <svg viewBox="0 0 16 16" class="h-3 w-3" fill="currentColor" aria-hidden="true">
+                <rect x="1" y="6" width="2.2" height="4" rx="1.1" />
+                <rect x="4.6" y="3" width="2.2" height="10" rx="1.1" />
+                <rect x="8.2" y="5" width="2.2" height="6" rx="1.1" />
+                <rect x="11.8" y="2" width="2.2" height="12" rx="1.1" />
+              </svg>
+              {t("post.sesliOzet")}
+            </span>
+          </>
+        )
+      }
     </p>
   </div>
 </article>

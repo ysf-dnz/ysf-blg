@@ -19,6 +19,7 @@ export const tr = {
     "Okuduklarım ve düşündüklerimden örülen not defteri ağı.",
   "home.tumYazilar": "Tüm yazılar",
   "post.okumaSuresi": "dk okuma",
+  "post.sesliOzet": "sesli özet",
   "post.guncelleme": "Güncelleme",
   "post.icindekiler": "İçindekiler",
   "post.kaynaklar": "Bu yazının kaynakları",

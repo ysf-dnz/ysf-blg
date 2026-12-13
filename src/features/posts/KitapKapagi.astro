@@ -1,0 +1,57 @@
+---
+/**
+ * Üç boyutlu kitap kapağı: Reel kapağındaki gibi kitabın gerçek kapağı, hafif
+ * dönük bir kitap olarak (sol kenarda sayfa bloğu, altında gölge). Yazı
+ * kartında ve künyede kullanılır. Biçim: src/styles/motion.css > .kitap-3b.
+ *
+ * Blob'daki kapak derlemede küçültülür ve gerçek oranı okunur (kırpılmaz);
+ * site içi yol 3:4 kutuya oturtulur.
+ */
+import { Image } from "astro:assets";
+
+interface Props {
+  src: string;
+  /** Kitabın adı; alt metin buradan kurulur. Süs olarak kullanılıyorsa boş bırak. */
+  ad?: string;
+  /** Kapak yüksekliği (px). */
+  boy?: number;
+  /** İlk ekranda görünen kapak için "eager". */
+  loading?: "lazy" | "eager";
+  class?: string;
+}
+
+const { src, ad, boy = 120, loading = "lazy", class: sinif = "" } = Astro.props;
+const uzak = src.startsWith("https://");
+const alt = ad ? `${ad} kitabının kapağı` : "";
+---
+
+<span class={`kitap-3b ${sinif}`} style={`--kitap-boy:${boy}px`} data-kitap-3b>
+  <span class="kitap-3b-govde">
+    {
+      uzak ? (
+        <Image
+          src={src}
+          alt={alt}
+          inferSize
+          widths={[Math.round(boy * 0.8), Math.round(boy * 1.6), Math.round(boy * 2.4)]}
+          sizes={`${Math.round(boy * 0.8)}px`}
+          format="webp"
+          quality={80}
+          loading={loading}
+          decoding="async"
+          class="kitap-3b-kapak"
+        />
+      ) : (
+        <img
+          src={src}
+          alt={alt}
+          width={Math.round(boy * 0.75)}
+          height={boy}
+          loading={loading}
+          decoding="async"
+          class="kitap-3b-kapak kitap-3b-kapak--kutu"
+        />
+      )
+    }
+  </span>
+</span>
