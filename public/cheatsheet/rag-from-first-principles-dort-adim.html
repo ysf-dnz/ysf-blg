@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=794" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'" />
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" />
+  <style>html{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{size:A4 portrait;margin:0}</style>
+  
+  <title>RAG from First Principles: Görsel Öğrenme Sayfası</title>
+  
+  
+  
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: #000000;
+      color: #FFFFFF;
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+    }
+
+    .page {
+      width: 794px;
+      height: 1123px;
+      max-width: 794px;
+      max-height: 1123px;
+      overflow: hidden;
+      margin: 0 auto;
+      padding: 26px 40px 24px 40px;
+      position: relative;
+      background-color: #000000;
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+
+    /* Tek seferlik yumuşak parıltı: kapak kartının arkasında */
+    .bg-glow {
+      position: absolute;
+      top: -60px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 680px;
+      height: 290px;
+      background: radial-gradient(ellipse at center, #5A1025 0%, #4B175F 48%, rgba(0, 0, 0, 0) 75%);
+      opacity: 0.75;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .content-layer {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      height: 100%;
+    }
+
+    /* Bölüm etiketleri: beyaz hap rozet içinde mor-macenta gradyan yazı */
+    .pill-label {
+      display: inline-block;
+      background: #FFFFFF;
+      border-radius: 999px;
+      padding: 3px 11px;
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 9pt;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      width: fit-content;
+    }
+
+    .pill-label span {
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: #702FF5;
+    }
+
+    .src-tag {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.7);
+      margin-left: 4px;
+    }
+
+    /* 1. Kapak Kartı */
+    .cover-card {
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 52%, #D02CC0 100%);
+      border-radius: 26px;
+      padding: 18px 24px;
+      transform: rotate(-1.5deg);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      margin: 4px 6px 2px 6px;
+    }
+
+    .cover-text {
+      flex: 1;
+    }
+
+    .cover-meta {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 9pt;
+      font-weight: 700;
+      color: #FFFFFF;
+      opacity: 0.9;
+      margin-bottom: 4px;
+    }
+
+    .cover-title {
+      margin: 0 0 6px 0;
+      font-size: 20pt;
+      font-weight: 800;
+      line-height: 1.1;
+      color: #FFFFFF;
+    }
+
+    .cover-thesis {
+      margin: 0;
+      font-size: 11pt;
+      font-weight: 700;
+      line-height: 1.3;
+      color: #FFFFFF;
+    }
+
+    .cover-mascot {
+      width: 78px;
+      height: 78px;
+      flex-shrink: 0;
+    }
+
+    /* 2. Neden Önemli */
+    .card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 12px 18px;
+    }
+
+    .why-box {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .body-text {
+      margin: 0;
+      font-size: 9.5pt;
+      font-weight: 500;
+      line-height: 1.4;
+      color: #FFFFFF;
+    }
+
+    .secondary-text {
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    /* 3. Yolculuk */
+    .journey-section {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      position: relative;
+    }
+
+    .journey-track {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .winding-path {
+      position: absolute;
+      left: 19px;
+      top: 22px;
+      width: 24px;
+      height: calc(100% - 44px);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .stop-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .stop-num {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13pt;
+      font-weight: 800;
+      color: #FFFFFF;
+      flex-shrink: 0;
+    }
+
+    .stop-card {
+      flex: 1;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .stop-info {
+      flex: 1;
+    }
+
+    .stop-title {
+      margin: 0 0 2px 0;
+      font-size: 10pt;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+
+    .stop-idea {
+      margin: 0 0 3px 0;
+      font-size: 9pt;
+      font-weight: 700;
+      line-height: 1.3;
+      color: #FFFFFF;
+    }
+
+    .stop-analogy {
+      margin: 0;
+      font-size: 9pt;
+      font-weight: 500;
+      line-height: 1.3;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .stop-svg {
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+    }
+
+    .bridge-row {
+      padding-left: 58px;
+      margin: -2px 0;
+    }
+
+    .bridge-word {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    /* 4 & 5. Yarın Başla + Tuzaklar */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 12px;
+    }
+
+    .start-card {
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 52%, #D02CC0 100%);
+      border-radius: 24px;
+      padding: 13px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .start-list {
+      margin: 0;
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .start-list li {
+      font-size: 9.5pt;
+      font-weight: 800;
+      line-height: 1.3;
+      color: #FFFFFF;
+    }
+
+    .traps-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 13px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .traps-list {
+      margin: 0;
+      padding-left: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .traps-list li {
+      font-size: 9pt;
+      font-weight: 500;
+      line-height: 1.3;
+      color: #FFFFFF;
+    }
+
+    /* 6. Akılda Kalacak Cümle */
+    .quote-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 11px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .quote-text {
+      margin: 0;
+      font-size: 9.5pt;
+      font-weight: 700;
+      line-height: 1.35;
+      color: #FFFFFF;
+    }
+
+    /* İmza */
+    .footer-sign {
+      margin-top: auto;
+      display: flex;
+      justify-content: flex-end;
+      padding-top: 2px;
+    }
+
+    .signature-pill {
+      background: #FFFFFF;
+      border-radius: 999px;
+      padding: 4px 14px;
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      font-size: 9pt;
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .signature-pill span {
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: #702FF5;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="bg-glow"></div>
+    <div class="content-layer">
+
+      <!-- 1. KAPAK KARTI -->
+      <header class="cover-card">
+        <div class="cover-text">
+          <div class="cover-meta">JİA HUANG</div>
+          <h1 class="cover-title">RAG from First Principles</h1>
+          <p class="cover-thesis">Hazır araçları ezbere çağırmak yerine tüm veri hattını ilk prensiplerden kurarak güvenilir kurumsal yapay zekâ inşa et.</p>
+        </div>
+        <!-- Maskot: Kapak pozu (el sallayan yuvarlak karakter) -->
+        <svg class="cover-mascot" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="40" cy="42" r="26" fill="#FFFFFF" />
+          <circle cx="31" cy="39" r="3.5" fill="#000000" />
+          <circle cx="49" cy="39" r="3.5" fill="#000000" />
+          <path d="M33 49 Q40 54 47 49" stroke="#000000" stroke-width="3.5" stroke-linecap="round" />
+          <path d="M62 34 C68 24 72 28 67 39" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" />
+          <circle cx="40" cy="11" r="5" fill="#FFFFFF" />
+          <line x1="40" y1="16" x2="40" y2="19" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" />
+        </svg>
+      </header>
+
+      <!-- 2. NEDEN ÖNEMLİ -->
+      <section class="card why-box">
+        <div class="pill-label"><span>NEDEN ÖNEMLİ?</span></div>
+        <p class="body-text">
+          Aynı aracı kullanan iki RAG sistemi, veri kalitesi ve parçalama yüzünden bambaşka sonuçlar verir <span class="src-tag">(B1)</span>. Kütüphane çağırmak yetmez; her aşamayı yönetmek gerekir <span class="src-tag">(B6)</span>.
+        </p>
+      </section>
+
+      <!-- 3. YOLCULUK -->
+      <section class="journey-section">
+        <div class="pill-label"><span>YOLCULUK</span></div>
+        <div class="journey-track">
+          <svg class="winding-path" viewBox="0 0 24 440" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="pathGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#702FF5" />
+                <stop offset="50%" stop-color="#9A20DD" />
+                <stop offset="100%" stop-color="#D02CC0" />
+              </linearGradient>
+            </defs>
+            <path d="M12 0 C22 55, 2 110, 12 165 C22 220, 2 275, 12 330 C22 385, 2 415, 12 440" stroke="url(#pathGrad)" stroke-width="4" stroke-linecap="round" />
+          </svg>
+
+          <!-- Durak 1 -->
+          <div class="stop-row">
+            <div class="stop-num">1</div>
+            <div class="stop-card">
+              <div class="stop-info">
+                <h2 class="stop-title">Veri İçe Aktarma (Data Import) <span class="src-tag">(B1)</span></h2>
+                <p class="stop-idea">Ham dosyaları yapısını ve meta verisini koruyarak standart belgelere dönüştür.</p>
+                <p class="stop-analogy">Şöyle düşün: Dağınık tarif kağıtlarını aynı boy kartlara tarih ve kategori etiketiyle geçirmek.</p>
+              </div>
+              <svg class="stop-svg" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="20" cy="36" r="13" fill="#FFFFFF" />
+                <circle cx="16" cy="34" r="2" fill="#000000" />
+                <circle cx="24" cy="34" r="2" fill="#000000" />
+                <rect x="35" y="16" width="18" height="24" rx="5" stroke="#9A20DD" stroke-width="3.5" />
+                <line x1="39" y1="24" x2="49" y2="24" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+                <line x1="39" y1="31" x2="46" y2="31" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="bridge-row"><span class="bridge-word">sonra</span></div>
+
+          <!-- Durak 2 -->
+          <div class="stop-row">
+            <div class="stop-num">2</div>
+            <div class="stop-card">
+              <div class="stop-info">
+                <h2 class="stop-title">Metin Parçalama (Text Chunking) <span class="src-tag">(B2)</span></h2>
+                <p class="stop-idea">Konu seyrelmesini önlemek için metni küçük, anlamlı parçalara böl.</p>
+                <p class="stop-analogy">Şöyle düşün: Kalın bir kitabı tek lokmada yutmak yerine sayfa sayfa ayırmak.</p>
+              </div>
+              <svg class="stop-svg" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="19" cy="34" r="12" fill="#FFFFFF" />
+                <circle cx="15" cy="32" r="2" fill="#000000" />
+                <circle cx="23" cy="32" r="2" fill="#000000" />
+                <rect x="35" y="13" width="17" height="10" rx="4" stroke="#702FF5" stroke-width="3" />
+                <rect x="35" y="27" width="17" height="10" rx="4" stroke="#9A20DD" stroke-width="3" />
+                <rect x="35" y="41" width="17" height="10" rx="4" stroke="#D02CC0" stroke-width="3" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="bridge-row"><span class="bridge-word">ardından</span></div>
+
+          <!-- Durak 3 -->
+          <div class="stop-row">
+            <div class="stop-num">3</div>
+            <div class="stop-card">
+              <div class="stop-info">
+                <h2 class="stop-title">Bilgi Gömme (Information Embedding) <span class="src-tag">(B3)</span></h2>
+                <p class="stop-idea">Metin parçalarını anlamsal mesafesi ölçülebilen sayısal vektörlere kodla.</p>
+                <p class="stop-analogy">İnsan beyninin görme ve duymayı sinirsel koda çevirmesi gibi algıla <span class="src-tag">(B3)</span>.</p>
+              </div>
+              <svg class="stop-svg" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="24" cy="34" r="13" fill="#FFFFFF" />
+                <circle cx="20" cy="32" r="2" fill="#000000" />
+                <circle cx="28" cy="32" r="2" fill="#000000" />
+                <circle cx="44" cy="20" r="4" fill="#702FF5" />
+                <circle cx="49" cy="32" r="4" fill="#9A20DD" />
+                <circle cx="42" cy="44" r="4" fill="#D02CC0" />
+                <path d="M36 28 L44 20 M37 33 L49 32 M36 38 L42 44" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="bridge-row"><span class="bridge-word">böylece</span></div>
+
+          <!-- Durak 4 -->
+          <div class="stop-row">
+            <div class="stop-num">4</div>
+            <div class="stop-card">
+              <div class="stop-info">
+                <h2 class="stop-title">Vektör Depolama (Vector Storage) <span class="src-tag">(B4)</span></h2>
+                <p class="stop-idea">Vektörleri hızlı benzerlik araması için indeksleyip ölçeklenebilir depola.</p>
+                <p class="stop-analogy">Vektör veritabanı, anıları düzenleyip hızla geri çağıran hipokampus gibidir <span class="src-tag">(B4)</span>.</p>
+              </div>
+              <svg class="stop-svg" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="19" cy="36" r="12" fill="#FFFFFF" />
+                <circle cx="15" cy="34" r="2" fill="#000000" />
+                <circle cx="23" cy="34" r="2" fill="#000000" />
+                <ellipse cx="44" cy="20" rx="11" ry="5" stroke="#702FF5" stroke-width="3" />
+                <path d="M33 20 V42 C33 45 55 45 55 42 V20" stroke="#D02CC0" stroke-width="3" />
+                <path d="M33 31 C33 34 55 34 55 31" stroke="#9A20DD" stroke-width="3" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="bridge-row"><span class="bridge-word">ama</span></div>
+
+          <!-- Durak 5 -->
+          <div class="stop-row">
+            <div class="stop-num">5</div>
+            <div class="stop-card">
+              <div class="stop-info">
+                <h2 class="stop-title">Geri Getirme ve Ölçüm (Retrieval &amp; Evaluation) <span class="src-tag">(B6, B9)</span></h2>
+                <p class="stop-idea">Küçük parçayla ara, büyük bağlamla yanıtla ve RAG TRIAD ile ölç.</p>
+                <p class="stop-analogy">Şöyle düşün: Önce dizinden satırı bul, sonra tüm sayfayı oku ve doğruluğunu denetle.</p>
+              </div>
+              <svg class="stop-svg" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="20" cy="35" r="12" fill="#FFFFFF" />
+                <circle cx="16" cy="33" r="2" fill="#000000" />
+                <circle cx="24" cy="33" r="2" fill="#000000" />
+                <circle cx="42" cy="27" r="9" stroke="#9A20DD" stroke-width="3.5" />
+                <line x1="48" y1="34" x2="55" y2="42" stroke="#D02CC0" stroke-width="4" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4 & 5. YARIN BAŞLA + TUZAKLAR -->
+      <section class="two-col">
+        <div class="start-card">
+          <div class="pill-label"><span>YARIN BAŞLA</span></div>
+          <ol class="start-list">
+            <li>PDF ve tabloları meta veriyi koruyan yükleyicilerle oku <span class="src-tag">(B1)</span>.</li>
+            <li>Özyinelemeli parçalama ve küçükten büyüğe arama kur <span class="src-tag">(B2, B6)</span>.</li>
+            <li>Yaklaşık 200 soru-cevapla geri getirmeyi ayrı ölç <span class="src-tag">(B9)</span>.</li>
+          </ol>
+        </div>
+
+        <div class="traps-card">
+          <div class="pill-label"><span>TUZAKLAR</span></div>
+          <ul class="traps-list">
+            <li>Dev parçalar konu seyrelmesine yol açar <span class="src-tag">(B2)</span>.</li>
+            <li>Meta verisiz ham metin kaynağını kaybeder <span class="src-tag">(B1)</span>.</li>
+            <li>Geri getirmeyi ölçümden atlamak hatayı gizler <span class="src-tag">(B9)</span>.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 6. AKILDA KALACAK CÜMLE -->
+      <section class="quote-card">
+        <div class="pill-label"><span>AKILDA KALACAK CÜMLE</span></div>
+        <p class="quote-text">“According to Occam’s Razor, choosing simple and effective tools is the wiser choice.” <span class="src-tag">(B2)</span></p>
+      </section>
+
+      <!-- ZORUNLU İMZA -->
+      <footer class="footer-sign">
+        <div class="signature-pill"><span>yusufdeniz.com</span></div>
+      </footer>
+
+    </div>
+  </div>
+</body>
+</html>
