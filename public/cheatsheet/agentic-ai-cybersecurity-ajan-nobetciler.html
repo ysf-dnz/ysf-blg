@@ -29,6 +29,8 @@
     }
 
     html, body {
+      margin: 0;
+      padding: 0;
       background: #000000;
       color: #ffffff;
       font-family: "Plus Jakarta Sans", Arial, sans-serif;
@@ -39,24 +41,26 @@
 
     .page {
       position: relative;
-      width: 210mm;
-      height: 297mm;
-      padding: 12mm;
+      width: 794px;
+      height: 1123px;
+      max-width: 794px;
+      max-height: 1123px;
+      padding: 44px;
       background: #000000;
       overflow: hidden;
       display: flex;
       flex-direction: column;
-      gap: 9px;
+      gap: 8px;
     }
 
     /* Sayfada yalnızca bir kez, kapak kartının arkasında yumuşak dairesel parıltı */
     .bg-glow {
       position: absolute;
-      top: -18mm;
+      top: -64px;
       left: 50%;
       transform: translateX(-50%);
-      width: 190mm;
-      height: 85mm;
+      width: 718px;
+      height: 320px;
       background:
         radial-gradient(circle at 35% 45%, #5A1025 0%, transparent 62%),
         radial-gradient(circle at 68% 40%, #4B175F 0%, transparent 65%);
@@ -70,7 +74,7 @@
       z-index: 1;
       display: flex;
       flex-direction: column;
-      gap: 8.5px;
+      gap: 8px;
       height: 100%;
     }
 
@@ -152,12 +156,8 @@
     .body-text {
       font-size: 9pt;
       font-weight: 500;
-      line-height: 1.36;
+      line-height: 1.35;
       color: #ffffff;
-    }
-
-    .muted {
-      color: rgba(255, 255, 255, 0.70);
     }
 
     .src-tag {
@@ -179,7 +179,7 @@
 
     .journey-path-svg {
       position: absolute;
-      left: 16px;
+      left: 12px;
       top: 26px;
       width: 24px;
       height: calc(100% - 52px);
@@ -196,6 +196,8 @@
     }
 
     .stop-left {
+      position: relative;
+      z-index: 2;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -204,6 +206,8 @@
     }
 
     .bridge-tag {
+      position: relative;
+      z-index: 3;
       font-family: "JetBrains Mono", "Courier New", monospace;
       font-size: 7pt;
       font-weight: 700;
@@ -215,15 +219,20 @@
     }
 
     .stop-num {
-      font-size: 16pt;
+      position: relative;
+      z-index: 3;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 52%, #D02CC0 100%);
+      color: #ffffff;
+      font-size: 11.5pt;
       font-weight: 800;
       line-height: 1;
-      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-      background-color: #000000;
-      padding: 2px 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 0 3px #000000;
     }
 
     .stop-card {
