@@ -154,7 +154,7 @@ const toplamKatilimci = [...kat.values()].reduce((t, k) => t + k.katilimci, 0);
         </a>
       ) : (
         <p class="rounded-2xl border border-accent bg-accent-soft px-4 py-3 text-sm text-ink">
-          Her kursun ilk öğesi açık. Üye ol: ilerlemen kaydedilir, bitirince <strong class="text-accent">+{PUAN.courseCompleted}</strong>, ilk kitabın hediye 🎁
+          Her kursun ilk öğesi açık. Üye ol: ilerlemen kaydedilir, bitirince <strong class="text-accent-strong">+{PUAN.courseCompleted}</strong>, ilk kitabın hediye 🎁
         </p>
       )}
     </div>
@@ -171,10 +171,10 @@ const toplamKatilimci = [...kat.values()].reduce((t, k) => t + k.katilimci, 0);
     ))}
     <span class="mx-1 h-5 w-px bg-line" aria-hidden="true"></span>
     {(["baslangic", "orta", "ileri"] as const).map((s) => (
-      <a href={link({ seviye: seviye === s ? null : s })} class:list={["rounded-full px-3 py-1.5 text-xs transition-colors", seviye === s ? "bg-accent-soft font-semibold text-accent" : "border border-line text-ink-muted hover:text-accent"]}>{SEVIYE_AD[s]}</a>
+      <a href={link({ seviye: seviye === s ? null : s })} class:list={["rounded-full px-3 py-1.5 text-xs transition-colors", seviye === s ? "bg-accent-soft font-semibold text-accent-strong" : "border border-line text-ink-muted hover:text-accent"]}>{SEVIYE_AD[s]}</a>
     ))}
-    {kulup && <a href={link({ kulup: null })} class="rounded-full bg-accent-soft px-3 py-1.5 text-xs font-semibold text-accent">🏛️ {kulup.name} ✕</a>}
-    {kitapId && <a href={link({ kitap: null })} class="rounded-full bg-accent-soft px-3 py-1.5 text-xs font-semibold text-accent">📖 {books.get(kitapId)?.titleTr ?? books.get(kitapId)?.title ?? "kitap"} ✕</a>}
+    {kulup && <a href={link({ kulup: null })} class="rounded-full bg-accent-soft px-3 py-1.5 text-xs font-semibold text-accent-strong">🏛️ {kulup.name} ✕</a>}
+    {kitapId && <a href={link({ kitap: null })} class="rounded-full bg-accent-soft px-3 py-1.5 text-xs font-semibold text-accent-strong">📖 {books.get(kitapId)?.titleTr ?? books.get(kitapId)?.title ?? "kitap"} ✕</a>}
   </div>
 
   {sirali.length === 0 ? (

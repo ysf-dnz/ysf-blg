@@ -92,7 +92,7 @@ const aktifKitap = aktif ? bookOf(aktif.bookId) : undefined;
                     {c.clubId ? clubs.get(c.clubId)?.name : "Site geneli"} · 📖 {bookOf(c.bookId)?.titleTr ?? bookOf(c.bookId)?.title}
                   </span>
                 </span>
-                <span class:list={["rounded-full px-3 py-1 text-xs font-medium", c.status === "active" ? "bg-accent-soft text-accent" : "border border-line text-ink-muted"]}>
+                <span class:list={["rounded-full px-3 py-1 text-xs font-medium", c.status === "active" ? "bg-accent-soft text-accent-strong" : "border border-line text-ink-muted"]}>
                   {c.status === "active" ? "Aktif" : c.status === "done" ? "Bitti" : "Planlanıyor"}
                 </span>
               </a>

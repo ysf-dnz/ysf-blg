@@ -136,7 +136,7 @@ const TUR: Record<string, string> = {
     </p>
     <h1 class="font-display mt-1 text-3xl font-semibold text-ink">
       {campaign.title}
-      {kapali && <span class="ml-2 align-middle rounded-full bg-accent-soft px-3 py-1 text-sm font-medium text-accent">Tamamlandı 🏁</span>}
+      {kapali && <span class="ml-2 align-middle rounded-full bg-accent-soft px-3 py-1 text-sm font-medium text-accent-strong">Tamamlandı 🏁</span>}
     </h1>
     <p class="mt-1 text-ink-muted">📖 {book?.titleTr ?? book?.title ?? campaign.bookId} · kampanya üretimleri <strong class="text-accent">×1.5 puan</strong></p>
     {
@@ -186,7 +186,7 @@ const TUR: Record<string, string> = {
         <div class="flex items-center gap-2">
           <div class="flex rounded-lg border border-line" role="group" aria-label="Zorluk">
             {ZORLUK.map((z, i) => (
-              <button type="button" data-zorluk={z.puan} class:list={["cursor-pointer px-3 py-2 text-xs text-ink-muted transition-colors hover:bg-accent-soft hover:text-accent", i === 1 && "bg-accent-soft text-accent"]}>
+              <button type="button" data-zorluk={z.puan} class:list={["cursor-pointer px-3 py-2 text-xs text-ink-muted transition-colors hover:bg-accent-soft hover:text-accent-strong", i === 1 && "bg-accent-soft text-accent-strong"]}>
                 {z.ad}
               </button>
             ))}
@@ -224,7 +224,7 @@ const TUR: Record<string, string> = {
                           const rozet = t.status !== "done" ? dueBadge(t.dueAt) : null;
                           return rozet && <span class:list={[rozet.urgent ? "font-medium text-amber-600" : ""]}>{rozet.text}</span>;
                         })()}
-                        <span class="rounded bg-accent-soft px-1.5 py-0.5 text-[10px] font-medium text-accent">{t.rewardPoints <= 25 ? "Kolay" : t.rewardPoints <= 60 ? "Orta" : "Zor"}</span>
+                        <span class="rounded bg-accent-soft px-1.5 py-0.5 text-[10px] font-medium text-accent-strong">{t.rewardPoints <= 25 ? "Kolay" : t.rewardPoints <= 60 ? "Orta" : "Zor"}</span>
                         <span class="font-semibold text-accent">+{t.rewardPoints}p</span>
                       </span>
                     </p>
@@ -301,8 +301,8 @@ const TUR: Record<string, string> = {
       const input = document.getElementById("gorev-puan") as HTMLInputElement | null;
       if (input) input.value = btn.dataset.zorluk!;
       for (const b of btn.parentElement!.querySelectorAll("[data-zorluk]"))
-        b.classList.remove("bg-accent-soft", "text-accent");
-      btn.classList.add("bg-accent-soft", "text-accent");
+        b.classList.remove("bg-accent-soft", "text-accent-strong");
+      btn.classList.add("bg-accent-soft", "text-accent-strong");
     });
   </script>
 </Base>

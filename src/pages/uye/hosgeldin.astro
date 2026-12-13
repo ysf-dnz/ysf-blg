@@ -108,7 +108,7 @@ const vitrindekiler = [
               {b.cover ? (
                 <img src={b.cover} alt={b.title} width="320" height="427" loading={i < 6 ? "eager" : "lazy"} class="aspect-[3/4] w-full rounded-lg border-2 border-line object-cover shadow-sm transition-all peer-checked:border-accent peer-checked:shadow-lg" />
               ) : (
-                <span class="flex aspect-[3/4] w-full items-center justify-center rounded-lg border-2 border-line bg-accent-soft p-2 text-center font-display text-xs font-semibold text-accent transition-all peer-checked:border-accent">{b.title}</span>
+                <span class="flex aspect-[3/4] w-full items-center justify-center rounded-lg border-2 border-line bg-accent-soft p-2 text-center font-display text-xs font-semibold text-accent-strong transition-all peer-checked:border-accent">{b.title}</span>
               )}
               <span class="hazine-rozet absolute right-1.5 top-1.5 hidden size-6 items-center justify-center rounded-full bg-accent text-xs font-bold text-surface peer-checked:flex" />
               <span class="mt-1.5 block truncate text-xs font-medium text-ink group-hover/book:text-accent">
@@ -202,7 +202,7 @@ const vitrindekiler = [
         .map(
           (b) => `<li data-ad="${b.ad.toLocaleLowerCase("tr")}"><label class="hazine-kart book-3d relative block cursor-pointer">
             <input type="checkbox" name="bookIds" value="${b.id}" class="peer sr-only" />
-            ${b.kapak ? `<img src="${b.kapak}" alt="" width="320" height="427" loading="lazy" class="aspect-[3/4] w-full rounded-lg border-2 border-line object-cover peer-checked:border-accent" />` : `<span class="flex aspect-[3/4] w-full items-center justify-center rounded-lg border-2 border-line bg-accent-soft p-2 text-center font-display text-xs font-semibold text-accent peer-checked:border-accent">${b.ad}</span>`}
+            ${b.kapak ? `<img src="${b.kapak}" alt="" width="320" height="427" loading="lazy" class="aspect-[3/4] w-full rounded-lg border-2 border-line object-cover peer-checked:border-accent" />` : `<span class="flex aspect-[3/4] w-full items-center justify-center rounded-lg border-2 border-line bg-accent-soft p-2 text-center font-display text-xs font-semibold text-accent-strong peer-checked:border-accent">${b.ad}</span>`}
             <span class="hazine-rozet absolute right-1.5 top-1.5 hidden size-6 items-center justify-center rounded-full bg-accent text-xs font-bold text-surface peer-checked:flex"></span>
             <span class="mt-1.5 block truncate text-xs font-medium text-ink">${b.ad}</span>
           </label></li>`,

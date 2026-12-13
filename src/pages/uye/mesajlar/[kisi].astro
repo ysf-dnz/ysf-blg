@@ -108,7 +108,7 @@ const sayfa = R.uye.mesaj(kisi.handle);
     {/* Yoklama sessiz kalmasın: oturum düştüyse ya da bağlantı art arda kopuksa (betik doldurur) */}
     <p class="mb-3 hidden rounded-2xl border border-accent bg-accent-soft p-3 text-sm text-ink" role="status" data-yoklama-bandi>
       <span data-yoklama-metni></span>
-      <button type="button" class="ml-1 cursor-pointer font-medium text-accent underline" data-yoklama-yenile hidden>Sayfayı yenile</button>
+      <button type="button" class="ml-1 cursor-pointer font-medium text-accent-strong underline" data-yoklama-yenile hidden>Sayfayı yenile</button>
     </p>
 
     <p class:list={["rounded-2xl border border-red-300 bg-red-50 p-3 text-sm text-red-700", !hata && "hidden"]} role="alert" data-mesaj-hata>{hata}</p>

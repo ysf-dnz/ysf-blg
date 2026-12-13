@@ -61,10 +61,10 @@ const durumEtiket: Record<string, string> = {
   {
     gonderildi && (
       <div class="menu-pop mx-auto mb-6 max-w-[720px] rounded-2xl border border-accent bg-accent-soft p-4 text-center">
-        <p class="font-medium text-ink">Yazın onaya gitti 🎉 Onaylanınca <strong class="text-accent">+100 puan</strong>.</p>
+        <p class="font-medium text-ink">Yazın onaya gitti 🎉 Onaylanınca <strong class="text-accent-strong">+100 puan</strong>.</p>
         <p class="mt-1 text-sm text-ink-muted">
-          Beklerken: <a href="/gundem" class="text-accent hover:underline">gündeme bak</a> ·
-          <a href="/kurslar" class="text-accent hover:underline"> bir kursa başla</a>
+          Beklerken: <a href="/gundem" class="text-accent-strong hover:underline">gündeme bak</a> ·
+          <a href="/kurslar" class="text-accent-strong hover:underline"> bir kursa başla</a>
         </p>
       </div>
     )
@@ -116,7 +116,7 @@ const durumEtiket: Record<string, string> = {
                 {b!.cover ? (
                   <img src={b!.cover} alt={bookTitle(b)} width="128" height="171" loading="lazy" class="aspect-[3/4] w-full rounded border-2 border-accent/60 object-cover" />
                 ) : (
-                  <span class="flex aspect-[3/4] w-full items-center justify-center rounded border-2 border-accent/60 bg-accent-soft p-1 text-center text-[9px] font-semibold text-accent">{bookTitle(b)}</span>
+                  <span class="flex aspect-[3/4] w-full items-center justify-center rounded border-2 border-accent/60 bg-accent-soft p-1 text-center text-[9px] font-semibold text-accent-strong">{bookTitle(b)}</span>
                 )}
                 <span class="absolute -right-1 -top-1 rounded-full bg-accent px-1 text-[10px] text-surface">🎯</span>
               </a>
@@ -130,7 +130,7 @@ const durumEtiket: Record<string, string> = {
                 {b!.cover ? (
                   <img src={b!.cover} alt={bookTitle(b)} width="128" height="171" loading="lazy" class="aspect-[3/4] w-full rounded border border-line object-cover" />
                 ) : (
-                  <span class="flex aspect-[3/4] w-full items-center justify-center rounded border border-line bg-accent-soft p-1 text-center text-[9px] font-semibold text-accent">{bookTitle(b)}</span>
+                  <span class="flex aspect-[3/4] w-full items-center justify-center rounded border border-line bg-accent-soft p-1 text-center text-[9px] font-semibold text-accent-strong">{bookTitle(b)}</span>
                 )}
               </a>
             ))}
@@ -146,7 +146,7 @@ const durumEtiket: Record<string, string> = {
           )}
           <p class="text-sm text-ink">
             <strong>{bookTitle(hedefKitap)}</strong> için yazıyorsun — şablon hazır,
-            boşlukları kendi cümlelerinle doldur. <span class="text-ink-muted">Onaylanınca <strong class="text-accent">+100</strong>.</span>
+            boşlukları kendi cümlelerinle doldur. <span class="text-ink-muted">Onaylanınca <strong class="text-accent-strong">+100</strong>.</span>
           </p>
         </div>
       )
@@ -229,7 +229,7 @@ const durumEtiket: Record<string, string> = {
               <span
                 class:list={[
                   "ml-3 shrink-0 rounded-full px-2.5 py-0.5 text-xs font-medium",
-                  p.status === "published" && "bg-accent-soft text-accent",
+                  p.status === "published" && "bg-accent-soft text-accent-strong",
                   p.status === "pending" && "bg-amber-500/15 text-amber-600",
                   p.status === "draft" && "border border-line text-ink-muted",
                   p.status === "rejected" && "bg-red-500/10 text-red-500",

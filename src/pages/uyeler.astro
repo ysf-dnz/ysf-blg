@@ -62,7 +62,7 @@ const rows = await db
               {u.avatarUrl ? (
                 <img src={u.avatarUrl} alt="" width="48" height="48" class="size-12 rounded-full" />
               ) : (
-                <span class="flex size-12 items-center justify-center rounded-full bg-accent-soft font-display font-semibold text-accent">{u.name[0]}</span>
+                <span class="flex size-12 items-center justify-center rounded-full bg-accent-soft font-display font-semibold text-accent-strong">{u.name[0]}</span>
               )}
               <span class="absolute -bottom-1 -right-1 flex size-5 items-center justify-center rounded-full bg-accent text-[10px] font-bold text-surface">
                 {levelFor(Number(u.earned))}

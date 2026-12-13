@@ -287,7 +287,7 @@ const ld = {
         <p class="font-display text-lg font-semibold text-ink">{davet.davetEden.name} seni bu kursa davet ediyor 🎓</p>
         {davet.kod.note && <p class="mt-0.5 text-sm italic text-ink">“{davet.kod.note}”</p>}
         <p class="mt-1 text-sm text-ink-muted">
-          Katılınca <strong class="text-accent">sen +{PUAN.inviteWelcome}</strong>, {davet.davetEden.name} +{PUAN.inviteActivated}; ilk öğeyi bitirince kesinleşir.
+          Katılınca <strong class="text-accent-strong">sen +{PUAN.inviteWelcome}</strong>, {davet.davetEden.name} +{PUAN.inviteActivated}; ilk öğeyi bitirince kesinleşir.
           {!member && " Üyelik ücretsiz, ilk kitabın hediye."}
         </p>
       </div>
@@ -409,7 +409,7 @@ const ld = {
               class:list={[
                 "flex items-center gap-2 rounded-lg border px-3 py-2.5 text-sm transition-colors",
                 i === aktifIndex
-                  ? "border-accent bg-accent-soft font-medium text-accent"
+                  ? "border-accent bg-accent-soft font-medium text-accent-strong"
                   : "border-line bg-surface-raised text-ink-muted hover:border-accent/50 hover:text-ink",
               ]}
             >
@@ -556,7 +556,7 @@ const ld = {
                       {k && <Avatar name={k.name} avatarUrl={k.avatarUrl} level={seviyeler.get(k.id)} size="sm" />}
                       <span class="font-medium text-ink">{k?.name ?? "Üye"}</span>
                       {y.userId === course.createdBy && <span class="rounded-full bg-accent px-2 py-0.5 text-[10px] font-medium text-surface">üretici</span>}
-                      {y.acceptedAt && <span class="rounded-full border border-accent px-2 py-0.5 text-[10px] font-medium text-accent">🏅 en iyi cevap</span>}
+                      {y.acceptedAt && <span class="rounded-full border border-accent px-2 py-0.5 text-[10px] font-medium text-accent-strong">🏅 en iyi cevap</span>}
                     </span>
                     <time datetime={y.createdAt.toISOString()}>{formatDate(y.createdAt, "tr")}</time>
                   </div>
@@ -577,7 +577,7 @@ const ld = {
                         <input type="hidden" name="action" value="accept-answer" />
                         <input type="hidden" name="commentId" value={y.id} />
                         <input type="hidden" name="next" value={`${buSayfa}#soru-cevap`} />
-                        <button class="cursor-pointer rounded-full border border-accent px-2.5 py-1 text-accent hover:bg-accent hover:text-surface">🏅 En iyi cevap seç (+{PUAN.answerAccepted})</button>
+                        <button class="cursor-pointer rounded-full border border-accent px-2.5 py-1 text-accent-strong hover:bg-accent hover:text-surface">🏅 En iyi cevap seç (+{PUAN.answerAccepted})</button>
                       </form>
                     )}
                     {member && y.userId !== member.id && (

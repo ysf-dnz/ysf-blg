@@ -202,7 +202,7 @@ if (groups.length && tab === "uyeler") {
           class:list={[
             "pill-pop rounded-full border px-4 py-1.5 text-sm",
             tab === x.key
-              ? "border-accent bg-accent-soft font-semibold text-accent"
+              ? "border-accent bg-accent-soft font-semibold text-accent-strong"
               : "border-line text-ink-muted hover:border-accent hover:text-accent",
           ]}
         >
@@ -241,7 +241,7 @@ if (groups.length && tab === "uyeler") {
                 </span>
                 <span class:list={[
                   "rounded-full px-3 py-1 text-xs font-medium",
-                  c.status === "active" ? "bg-accent-soft text-accent" : "border border-line text-ink-muted",
+                  c.status === "active" ? "bg-accent-soft text-accent-strong" : "border border-line text-ink-muted",
                 ]}>
                   {durumEtiket[c.status]}
                 </span>
@@ -372,11 +372,11 @@ if (groups.length && tab === "uyeler") {
             <h2 class="font-display text-lg font-semibold text-ink">🏟️ {sezon.name} Sezonu</h2>
             <p class="mt-1 text-sm text-ink-muted">
               {ligSiram >= 0 ? (
-                <>Kulübün lig sırası: <strong class="font-display text-xl text-accent">{ligSiram + 1}</strong> / {ligDurum.length} · skor <strong class="text-accent">{ligDurum[ligSiram]?.normalized}</strong> (ham {ligDurum[ligSiram]?.raw}p)</>
+                <>Kulübün lig sırası: <strong class="font-display text-xl text-accent-strong">{ligSiram + 1}</strong> / {ligDurum.length} · skor <strong class="text-accent-strong">{ligDurum[ligSiram]?.normalized}</strong> (ham {ligDurum[ligSiram]?.raw}p)</>
               ) : (
                 "Kulüp onaylanınca ligde yarışır."
               )}
-              {" "}· <a href="/lider?t=lig" class="text-accent hover:underline">tüm lig →</a>
+              {" "}· <a href="/lider?t=lig" class="text-accent-strong hover:underline">tüm lig →</a>
             </p>
           </div>
 
@@ -428,7 +428,7 @@ if (groups.length && tab === "uyeler") {
                 <li class="rounded-xl border border-line bg-surface-raised p-4">
                   <p class="flex flex-wrap items-center justify-between gap-2 text-sm">
                     <strong class="text-ink">{lig.name}</strong>
-                    <span class:list={["rounded-full px-2.5 py-0.5 text-xs font-medium", lig.status === "active" ? "bg-accent-soft text-accent" : "border border-line text-ink-muted"]}>
+                    <span class:list={["rounded-full px-2.5 py-0.5 text-xs font-medium", lig.status === "active" ? "bg-accent-soft text-accent-strong" : "border border-line text-ink-muted"]}>
                       {lig.status === "active" ? "Sürüyor" : kazanan ? `Bitti · 🥇 @${kazanan.handle}` : "Bitti"}
                     </span>
                   </p>

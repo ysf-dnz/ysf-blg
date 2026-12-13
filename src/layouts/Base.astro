@@ -134,7 +134,7 @@ const isActive = (href: string) => path === href || path.startsWith(href + "/");
                   href={item.href}
                   aria-current={isActive(item.href) ? "page" : undefined}
                   class:list={[
-                    "nav-underline rounded-md px-3 py-2 text-sm transition-colors hover:bg-accent-soft hover:text-accent",
+                    "nav-underline rounded-md px-3 py-2 text-sm transition-colors hover:bg-accent-soft hover:text-accent-strong",
                     isActive(item.href) ? "font-semibold text-accent" : "text-ink-muted",
                   ]}
                 >
@@ -172,7 +172,7 @@ const isActive = (href: string) => path === href || path.startsWith(href + "/");
           </Show>
           <details class="relative lg:hidden" id="mobil-menu">
             <summary
-              class="flex min-h-11 min-w-11 cursor-pointer list-none items-center justify-center rounded-full text-ink-muted transition-colors hover:bg-accent-soft hover:text-accent [&::-webkit-details-marker]:hidden"
+              class="flex min-h-11 min-w-11 cursor-pointer list-none items-center justify-center rounded-full text-ink-muted transition-colors hover:bg-accent-soft hover:text-accent-strong [&::-webkit-details-marker]:hidden"
               aria-label={t("nav.menu")}
               title={t("nav.menu")}
             >
@@ -190,7 +190,7 @@ const isActive = (href: string) => path === href || path.startsWith(href + "/");
                     style={`--i:${i}`}
                     aria-current={isActive(item.href) ? "page" : undefined}
                     class:list={[
-                      "block rounded-md px-3 py-2.5 text-sm transition-colors hover:bg-accent-soft hover:text-accent",
+                      "block rounded-md px-3 py-2.5 text-sm transition-colors hover:bg-accent-soft hover:text-accent-strong",
                       isActive(item.href)
                         ? "font-semibold text-accent"
                         : "text-ink",
@@ -201,7 +201,7 @@ const isActive = (href: string) => path === href || path.startsWith(href + "/");
                 ))
               }
               <Show when="signed-in">
-                <a href="/uye" class="block rounded-md px-3 py-2.5 text-sm text-ink transition-colors hover:bg-accent-soft hover:text-accent">
+                <a href="/uye" class="block rounded-md px-3 py-2.5 text-sm text-ink transition-colors hover:bg-accent-soft hover:text-accent-strong">
                   {t("uye.panel")}
                 </a>
               </Show>

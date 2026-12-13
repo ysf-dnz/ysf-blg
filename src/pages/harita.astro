@@ -268,7 +268,7 @@ const veri = { pinler, bakan: member?.handle ?? null, filtreli };
           img.referrerPolicy = "no-referrer";
           satir.append(img);
         } else {
-          satir.append(el("span", "flex size-7 shrink-0 items-center justify-center rounded-full bg-accent-soft text-xs font-semibold text-accent", (u.ad[0] ?? "?").toLocaleUpperCase("tr")));
+          satir.append(el("span", "flex size-7 shrink-0 items-center justify-center rounded-full bg-accent-soft text-xs font-semibold text-accent-strong", (u.ad[0] ?? "?").toLocaleUpperCase("tr")));
         }
         satir.append(
           baglanti(`/u/${encodeURIComponent(u.h)}`, "min-w-0 flex-1 truncate font-medium text-ink hover:text-accent", u.ad),

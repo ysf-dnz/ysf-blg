@@ -44,7 +44,7 @@ const level = author ? levelFor(await earnedPoints(author.id)) : 1;
         {author?.avatarUrl && <img src={author.avatarUrl} alt="" width="40" height="40" class="size-10 rounded-full border border-line" />}
         <span>
           <span class="block font-medium text-ink">{author?.name}
-            <span class="ml-1 rounded bg-accent-soft px-1.5 text-xs font-medium text-accent">Sv {level}</span>
+            <span class="ml-1 rounded bg-accent-soft px-1.5 text-xs font-medium text-accent-strong">Sv {level}</span>
           </span>
           <span class="text-sm text-ink-muted">
             {post.publishedAt && formatDate(post.publishedAt, "tr")}

@@ -88,7 +88,7 @@ const biten = events.filter((e) => etkinlikBitis(e) < simdi).reverse();
                   {s.oncelikli > 0 && <span title="Öncelikli koltuk"> · ⭐{s.oncelikli}</span>}
                 </p>
                 {benim ? (
-                  <p class="mt-1 rounded-full bg-accent-soft px-4 py-1.5 font-medium text-accent">Kayıtlısın ✓{benim.priority && " ⭐"}</p>
+                  <p class="mt-1 rounded-full bg-accent-soft px-4 py-1.5 font-medium text-accent-strong">Kayıtlısın ✓{benim.priority && " ⭐"}</p>
                 ) : dolu ? (
                   <p class="mt-1 rounded-full border border-line px-4 py-1.5 text-ink-muted">Kontenjan doldu</p>
                 ) : (

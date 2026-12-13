@@ -259,7 +259,7 @@ const oncelikYok = q.get("oncelik") === "yok";
         <p class="font-display text-lg font-semibold text-ink">{davet.davetEden.name} seni bu etkinliğe davet ediyor 📅</p>
         {davet.kod.note && <p class="mt-0.5 text-sm italic text-ink">“{davet.kod.note}”</p>}
         <p class="mt-1 text-sm text-ink-muted">
-          Gelince <strong class="text-accent">sen +{PUAN.eventAttended + PUAN.eventInviteWelcome}</strong>{!davetEdenHost && <>, {davet.davetEden.name} +{PUAN.eventInviteAttended}</>}; kapıda girişin doğrulanınca kesinleşir.
+          Gelince <strong class="text-accent-strong">sen +{PUAN.eventAttended + PUAN.eventInviteWelcome}</strong>{!davetEdenHost && <>, {davet.davetEden.name} +{PUAN.eventInviteAttended}</>}; kapıda girişin doğrulanınca kesinleşir.
           {!member && " Üyelik ücretsiz, ilk kitabın hediye."}
         </p>
       </div>
@@ -341,7 +341,7 @@ const oncelikYok = q.get("oncelik") === "yok";
         <div class="mt-4">
           {kaydim ? (
             <>
-              <p class="rounded-full bg-accent-soft px-4 py-2 text-center text-sm font-medium text-accent">
+              <p class="rounded-full bg-accent-soft px-4 py-2 text-center text-sm font-medium text-accent-strong">
                 {kaydim.checkedInAt ? `Girişin doğrulandı ✓ (${trSaat(kaydim.checkedInAt)})` : "Kayıtlısın ✓"}{kaydim.priority && " ⭐"}
               </p>
               {!kaydim.checkedInAt && !bitti && (

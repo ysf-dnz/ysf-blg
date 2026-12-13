@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { experimental_AstroContainer as AstroContainer } from "astro/container";
 import { describe, expect, it } from "vitest";
 import PostCard from "@/features/posts/PostCard.astro";
@@ -100,5 +100,39 @@ describe("Bilgi kutusu: başlık rengi", () => {
 describe("Kitap çağrısı: vurgu yüzeyindeki çerçeveli düğme", () => {
   it('"Ücretsiz katıl" accent-soft kutunun içinde accent-strong ile yazılır', () => {
     expect(kaynak("features/posts/KitapCagri.astro")).toContain('"border border-accent text-accent-strong hover:bg-surface-raised"');
+  });
+});
+
+describe("Kaynak taraması: accent-soft zemin üstünde accent yazı kalmasın", () => {
+  // Aynı sınıf dizgisinde zemin accent-soft, yazı accent ise açık temada karşıtlık 4,17:1 kalır (AA 4,5).
+  // Doğrusu text-accent-strong. Üzerine gelme durumu (hover:) için de aynı kural geçerli.
+  const kok = new URL("../../src/", import.meta.url);
+  const dosyalar = (readdirSync(kok, { recursive: true }) as string[]).filter((d) => /\.(astro|ts|tsx|js|mjs|mdx)$/.test(d));
+  const dizgi = /"([^"\n]*)"|'([^'\n]*)'|`([^`\n]*)`/g;
+  const sabitZemin = /(?<![\w:/-])bg-accent-soft(\/\d+)?(?![\w-])/;
+  const sabitYazi = /(?<![\w:/-])text-accent(?![\w-])/;
+  const hoverYazi = /hover:text-accent(?![\w-])/;
+
+  it("taranan dosya sayısı anlamlı", () => {
+    expect(dosyalar.length).toBeGreaterThan(100);
+  });
+  it("hiçbir sınıf dizgisinde yasak çift yok (sabit ve hover)", () => {
+    const bulunan: string[] = [];
+    for (const d of dosyalar) {
+      const satirlar = readFileSync(new URL(d, kok), "utf8").split("\n");
+      satirlar.forEach((satir, i) => {
+        for (const m of satir.matchAll(dizgi)) {
+          const s = m[1] ?? m[2] ?? m[3] ?? "";
+          const sabit = sabitZemin.test(s) && sabitYazi.test(s);
+          const hover = s.includes("hover:bg-accent-soft") && hoverYazi.test(s);
+          if (sabit || hover) bulunan.push(`${d}:${i + 1}`);
+        }
+      });
+    }
+    expect(bulunan).toEqual([]);
+  });
+  it("sesli özet çalarında çalan bölümün yazısı da accent-strong", () => {
+    const podcast = kaynak("components/mdx/Podcast.astro");
+    expect(podcast).toMatch(/\.bolum-dugmesi\[aria-current="true"\] \{\s*background: var\(--accent-soft\);\s*color: var\(--accent-strong\);/);
   });
 });

@@ -95,7 +95,7 @@ const pill = (aktif: boolean) => [
         <a
           href={link({ il: il === ad ? null : ad })}
           aria-current={il === ad ? "page" : undefined}
-          class:list={["rounded-full px-3 py-1.5 text-xs transition-colors", il === ad ? "bg-accent-soft font-semibold text-accent" : "border border-line text-ink-muted hover:text-accent"]}
+          class:list={["rounded-full px-3 py-1.5 text-xs transition-colors", il === ad ? "bg-accent-soft font-semibold text-accent-strong" : "border border-line text-ink-muted hover:text-accent"]}
         >📍 {ad}{il === ad && " ✕"}</a>
       ))}
     </nav>

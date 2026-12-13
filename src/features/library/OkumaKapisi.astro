@@ -110,7 +110,7 @@ if (beslenen.length) {
   (quiz || kampanya) && (
     <div class="mt-4 flex flex-wrap gap-2">
       {kampanya && (
-        <a href={`/kampanya/${kampanya.id}`} class="pill-pop rounded-full border border-accent bg-accent-soft px-4 py-1.5 text-sm font-medium text-accent">
+        <a href={`/kampanya/${kampanya.id}`} class="pill-pop rounded-full border border-accent bg-accent-soft px-4 py-1.5 text-sm font-medium text-accent-strong">
           🔥 Gündemde: {kampanya.title} — üretim ×1.5
         </a>
       )}
@@ -263,7 +263,7 @@ if (beslenen.length) {
                   {yazar?.avatarUrl ? (
                     <img src={yazar.avatarUrl} alt="" width="32" height="32" class="size-8 rounded-full border border-line" />
                   ) : (
-                    <span class="flex size-8 items-center justify-center rounded-full bg-accent-soft text-xs font-bold text-accent">{yazar?.name?.[0]}</span>
+                    <span class="flex size-8 items-center justify-center rounded-full bg-accent-soft text-xs font-bold text-accent-strong">{yazar?.name?.[0]}</span>
                   )}
                 </a>
                 <a href={`/topluluk/${y.slug}`} class="min-w-0 flex-1">

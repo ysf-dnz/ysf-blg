@@ -16,7 +16,7 @@ const rozet = { sm: "size-4 text-[9px]", md: "size-5 text-[10px]", lg: "size-6 t
     avatarUrl ? (
       <img src={avatarUrl} alt="" class:list={[boyut, "rounded-full border border-line object-cover"]} loading="lazy" />
     ) : (
-      <span class:list={[boyut, "flex items-center justify-center rounded-full bg-accent-soft font-display font-semibold text-accent"]}>
+      <span class:list={[boyut, "flex items-center justify-center rounded-full bg-accent-soft font-display font-semibold text-accent-strong"]}>
         {name[0]?.toLocaleUpperCase("tr")}
       </span>
     )

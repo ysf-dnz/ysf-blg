@@ -159,7 +159,7 @@ const myBooks = member
           </form>
         ) : (
           <div class="rounded-2xl border border-accent/40 bg-accent-soft/60 p-4 text-center text-sm text-ink">
-            Akışa katılmak için <strong class="text-accent">üye ol</strong> — ilk kitabın hediye 🎁
+            Akışa katılmak için <strong class="text-accent-strong">üye ol</strong> — ilk kitabın hediye 🎁
           </div>
         )
       }
@@ -196,7 +196,7 @@ const myBooks = member
       {
         kampanya && (
           <a href={R.kampanya(kampanya.id)} class="hover-lift block rounded-2xl border border-accent/40 bg-accent-soft/50 p-4 hover:border-accent">
-            <p class="text-xs font-semibold uppercase tracking-wide text-accent">🔥 Aktif kampanya · ×1.5</p>
+            <p class="text-xs font-semibold uppercase tracking-wide text-accent-strong">🔥 Aktif kampanya · ×1.5</p>
             <p class="font-display mt-1 font-semibold text-ink">{kampanya.title}</p>
             <div class="mt-2 h-1.5 overflow-hidden rounded-full bg-surface">
               <div
@@ -267,7 +267,7 @@ const myBooks = member
           {
             posts.map((p) => (
               <li>
-                <a href={R.yazi(p.slug)} class="block rounded-lg px-1.5 py-1 leading-snug text-ink hover:bg-accent-soft hover:text-accent">
+                <a href={R.yazi(p.slug)} class="block rounded-lg px-1.5 py-1 leading-snug text-ink hover:bg-accent-soft hover:text-accent-strong">
                   {p.title}
                   <span class="block text-xs text-ink-muted">
                     @{authors.get(p.userId)?.handle} · Sv {levels.get(p.userId) ?? levelFor(0)}

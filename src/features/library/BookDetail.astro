@@ -297,7 +297,7 @@ const degerNotu = (
         />
       ) : (
         <div class="girih-texture flex aspect-[3/2] items-center justify-center bg-accent-soft p-8">
-          <span class="font-display text-center text-2xl font-semibold text-accent">
+          <span class="font-display text-center text-2xl font-semibold text-accent-strong">
             {book.title}
           </span>
         </div>
@@ -314,7 +314,7 @@ const degerNotu = (
       )}
       <p class="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-ink-muted">
         {book.author && <span>{book.author}</span>}
-        <span class="rounded bg-accent-soft px-2 py-0.5 text-xs font-medium uppercase text-accent">
+        <span class="rounded bg-accent-soft px-2 py-0.5 text-xs font-medium uppercase text-accent-strong">
           {book.format}
         </span>
         {kategori && (
@@ -334,7 +334,7 @@ const degerNotu = (
   {
     degerNotu?.metin && (
       <section class="shine mt-4 rounded-2xl border border-accent/40 bg-accent-soft/40 p-5" data-reveal>
-        <p class="text-xs font-semibold uppercase tracking-wide text-accent">
+        <p class="text-xs font-semibold uppercase tracking-wide text-accent-strong">
           💎 Bu kitap sana ne katacak?
         </p>
         {degerNotu.baslik && (
