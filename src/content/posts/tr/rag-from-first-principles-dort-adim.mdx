@@ -1,0 +1,183 @@
+---
+title: "RAG from First Principles: Yapay zekâ belgeni neden bulamaz?"
+description: "Jia Huang'a göre aynı araçla kurulan iki RAG sistemini birbirinden ayıran şey veri. Kitabın dört adımı, tek sayfalık cheatsheet'i ve podcast'i burada."
+pubDate: 2026-12-13
+category: "ai"
+tags: ["kitap", "yapay-zeka", "rag", "veri"]
+lang: "tr"
+liste: false
+kod: "KOLİ"
+kitap:
+  ad: "RAG from First Principles"
+  yazar: "Jia Huang"
+  yayinevi: "Packt"
+  yil: 2026
+  resmiSayfa: "https://www.packtpub.com/en-RU/product/rag-from-first-principles-9781835888667"
+  kapak: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-rag-from-first-principles-kitap.jpg"
+  sinif: 1
+teslimat:
+  baslik: "RAG from First Principles Cheatsheet"
+  gorsel: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-rag-from-first-principles-teslimat.png"
+podcast:
+  url: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-rag-from-first-principles-podcast.mp3"
+  sureSn: 1482
+  bolumler:
+    - sn: 0
+      baslik: "Kör bir deha ve dağınık Excel tablosu"
+    - sn: 80
+      baslik: "Veri içe aktarma: sistemin kalbi"
+    - sn: 144
+      baslik: "Belge nesnesi ve üst veri"
+    - sn: 302
+      baslik: "Gözleri bağlı gurme benzetmesi"
+    - sn: 391
+      baslik: "LangChain ile LlamaIndex arasındaki farklar"
+    - sn: 631
+      baslik: "Üst veriyi modelden gizlemek"
+    - sn: 768
+      baslik: "Tablolar, Unstructured ve JSON"
+    - sn: 1116
+      baslik: "Görseller, OCR ve Wukong hatası"
+slaytlar:
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-rag-from-first-principles-slayt-01.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-rag-from-first-principles-slayt-02.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-rag-from-first-principles-slayt-03.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-rag-from-first-principles-slayt-04.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-rag-from-first-principles-slayt-05.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-rag-from-first-principles-slayt-06.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-rag-from-first-principles-slayt-07.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-rag-from-first-principles-slayt-08.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-rag-from-first-principles-slayt-09.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-rag-from-first-principles-slayt-10.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-rag-from-first-principles-slayt-11.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-rag-from-first-principles-slayt-12.webp"
+sss:
+  - soru: "Bu kitap bana uygun mu, başlamadan ne bilmem gerekir?"
+    cevap: "Kitap büyük dil modeliyle uygulama geliştiren yapay zekâ mühendisleri, makine öğrenmesi uygulayıcıları ve yazılım geliştiriciler için yazılmış. En çok temel bir RAG hattı kurmuş, şimdi mimariyi ve iyileştirmeyi anlamak isteyenlere hitap ediyor; Python ve temel dil modeli kavramlarını bildiğin varsayılıyor."
+  - soru: "LangChain ya da LlamaIndex öğrenmekten farkı ne?"
+    cevap: "Kitap bir kütüphaneyi nasıl çağıracağını değil, geri getirmenin gerçekte nasıl çalıştığını ilk prensiplerden öğretiyor. Huang'a göre gerçek projelerde çerçeveye bağımlı kalmak yerine her aşamanın kontrolünü geliştiricinin alması gerekiyor."
+  - soru: "Anlamsal parçalama (semantic chunking) her zaman en iyisi mi?"
+    cevap: "Hayır. Anlamsal parçalama araçları karmaşık oldukları için aynı belgeleri daha uzun sürede işliyor. Kitaba göre çoğu RAG tasarımında özyinelemeli parçalama (recursive chunking) yetiyor; Occam'ın usturası gereği basit ve etkili aracı seçmek daha akıllıca."
+  - soru: "Yerel vektör aramasıyla idare ederken neden Milvus gibi bir vektör veritabanına ihtiyaç duyayım?"
+    cevap: "Üretimdeki bir RAG sistemi ölçeklenebilirlik, değişen veri, meta veri saklama ve filtreleme, yüksek erişilebilirlik ve hata toleransı istiyor. Milvus ya da Weaviate gibi veritabanları bunun yanında izleme, güvenlik, erişim denetimi ve çok kullanıcılı yapı gibi kurumsal ihtiyaçları da karşılıyor."
+  - soru: "CRAG ya da GraphRAG gibi gelişmiş yöntemlerin bir bedeli var mı?"
+    cevap: "Var. CRAG ve düzeltme teknikleri yanıt kalitesini artırıyor ama sistemi karmaşıklaştırıyor, daha çok hesaplama kaynağı yiyor ve yanıtı yavaşlatıyor. Geleneksel GraphRAG da pahalı; kitaba göre Microsoft'un sonraki yaklaşımı LazyGraphRAG indeksleme maliyetini bunun yüzde 0,1'ine düşürüyor."
+  - soru: "RAG sistemimin başarısını tek bir otomatik skorla ölçebilir miyim?"
+    cevap: "Hayır. Geri getiren (retriever) ve üreten (generator) parçaların ayrı ayrı ölçülmesi gerekiyor ve her duruma uyan tek bir standart henüz yok. Referanssız değerlendirme bile belirsizlik taşıdığı için iş ekibinin ve kullanıcının onayı sürecin parçası kalıyor."
+kaynaklar:
+  - baslik: "RAG from First Principles (Packt)"
+    url: "https://www.packtpub.com/en-RU/product/rag-from-first-principles-9781835888667"
+    tur: "kitap"
+  - baslik: "RAG from First Principles kapak görseli, ISBN 9781835888667 (Bookshop.org, Ingram)"
+    url: "https://images-us.bookshop.org/ingram/9781835888667.jpg"
+    tur: "kitap"
+---
+
+Reel'in altına **KOLİ** yazıp geldiysen, söz verdiğim RAG from First Principles Cheatsheet hemen aşağıda. Podcast sayfanın en üstündeki sesli özet kartında; altında kitabın dört yapı taşını, yarın sabahın planını ve zayıf noktasını bulacaksın.
+
+<Callout type="ipucu" baslik="Kısa cevap">
+Jia Huang'a göre aynı hazır çerçeveyle kurulan iki RAG sisteminden biri sıçrarken öbürü yerinde sayıyorsa, fark veridedir. Kitap RAG'ı bir kütüphaneyi çağırmaktan çıkarıp veriyi almaktan sonucu ölçmeye kadar her adımı ilk prensiplerden kurmayı öğretiyor. Temel bir RAG hattı kurmuş, şimdi neden iyi ya da kötü çalıştığını anlamak isteyen mühendisler için yazılmış.
+</Callout>
+
+<Teslimat {...frontmatter.teslimat} />
+
+Cheatsheet'te olanlar, metin olarak:
+
+- Veri (Data Import): PDF, CSV, Markdown, web ve görseli ayrıştır, meta veri ekle, standart Document nesnesine çevir.
+- Parça ve gömme (Text Chunking): anlamı bozmadan parçala, vektör uzayına kodla, vektör deposuna yaz.
+- Getirme öncesi (Pre-Retrieval): sorguyu yeniden yaz; Text-to-SQL, Text-to-Cypher; katmanlı dizin.
+- Getirme sonrası (Post-Processing): yeniden sırala, sıkıştır; CRAG ve Self-RAG; yapılandırılmış çıktı.
+- Değerlendirme (System Evaluation): Precision, Recall, MRR; RAG TRIAD; RAGAS, TruLens, DeepEval.
+- İleri kalıplar (Complex RAG Paradigms): GraphRAG ve LazyGraphRAG, Modular RAG, Agentic RAG.
+
+## RAG from First Principles ne anlatıyor?
+
+RAG, yani geri getirmeyle güçlendirilmiş üretim (retrieval-augmented generation), büyük dil modelini kendi belgelerinle besleyip cevabı o belgelere dayandırmanın yolu. Kitabın iddiası şu: bu sistemi hazır bir çerçeveyi çağırarak değil, veriyi içe aktarmaktan değerlendirmeye kadar her aşamayı ilk prensiplerden anlayıp yöneterek kurarsan doğru ve üretime hazır bir sistem elde edersin.
+
+Reel'deki benzetme şuydu: taşındığın gece çocuğun ateşlendi ve ilaç kırk etiketsiz kutudan birinde. Çünkü etiket yazmaya üşenmiştin. Her şey evde, ama hiçbiri elinde değil. Belgelerini yapay zekâya öylece yüklediğinde tam o evdesin. Bu benzetme benim, kitabın değil.
+
+Huang kamyonu değiştirmiyor; kutuyu düzeltiyor. Kamyon model ve çerçeve, kutu senin verin. Kitabın 1. bölümü de tam buradan açılıyor: aynı çerçeveyle kurulan iki RAG sisteminden biri belirgin iyileşme gösterirken öbürü küçük kazançta kalıyor ve aradaki fark veri kalitesi.
+
+## Jia Huang kim, neden dinlemeli?
+
+Huang Singapur'daki A*STAR'da (Agency for Science, Technology and Research) baş araştırma mühendisi; doğal dil işleme, büyük dil modelleri ve uygulamalı yapay zekâ mühendisliği üzerine çalışıyor. Kamu, finans, sağlık ve e-ticarette büyük ölçekli yapay zekâ ve veri projelerine yirmi yılı aşkın süre liderlik etmiş.
+
+Dinlenmesinin asıl nedeni öğrettiklerinin sahadan gelmesi. Hazırladığı çevrim içi RAG mühendisliği kursunu 10.000'den fazla kişi bitirmiş ve altı teknik kitabın yazarı. Kitaptaki kodlar yazar ve Packt'in editör ekibi tarafından test edilmiş.
+
+## Bu kitap neden şimdi önemli?
+
+Çünkü RAG, kurumsal veriye dayalı doğru cevap üretmenin en önemli yollarından biri hâline geldi ve tam da bu yüzden en çok yanlış kurulan sistemlerden biri oldu. Geliştiriciler parçalanmış araçlar, sürekli güncellemeler ve belirsiz en iyi uygulamalar arasında yolunu bulmaya çalışıyor. Sektörün en yaygın yanılgısı RAG geliştirmeyi bir çerçeveyi çağırmaktan ibaret sanmak.
+
+Büyük bağlam pencereleri de sorunu çözmüyor. Uzun metinde ortadaki bilginin kaybolması (lost in the middle), yüksek gecikme, maliyet ve uzman olmayan kullanıcıyı yanıltan halüsinasyonlar hâlâ duruyor. Kitap bu yüzden aramayı iyileştiren tekniklere geniş yer ayırıyor; örneğin Anthropic'in Contextual Retrieval deneylerinde anlamsal arama ile BM25'in birleştirilmesi ilk 20 parçadaki geri getirme hatasını yüzde 49, üstüne yeniden sıralama eklenmesi yüzde 67 azaltıyor.
+
+## Kimler okumalı, kimler okumamalı?
+
+Kime göre:
+
+- Temel bir RAG hattı kurmuş, şimdi geri getirmenin gerçekte nasıl çalıştığını anlamak isteyen yapay zekâ mühendisleri. İlk hattını henüz kurmadıysan önce [LangChain'in dört parçasını anlatan Learning LangChain yazısına](/yazilar/learning-langchain) bak.
+- Kendi şirketinin belgeleriyle cevap veren bir asistan kurmak isteyen yazılım geliştiriciler.
+- Üretimdeki yapay zekâ sistemlerinin mimarisini tasarlayan teknik liderler.
+
+Kime göre değil:
+
+- Python'u ve temel dil modeli kavramlarını bilmeyen tam başlangıç okuru.
+- GraphRAG ya da Agentic RAG'ı derinlemesine öğrenmek isteyenler: kitap bu ileri kalıpları yalnız özet düzeyinde ele alıyor.
+
+## İlk prensiplerden RAG: dört yapı taşı
+
+Reel'de dört adım saydım: ayıkla, böl ve etiketle, gerekeni öne al, eksiği say. Kitabın aşamaları bu dört başlıkta toplanıyor.
+
+| Yapı taşı | Ne demek | Kitaptaki örnek | Bugün atılacak adım |
+| --- | --- | --- | --- |
+| **Ayıkla** (Data Import) | PDF, CSV, web sayfası ve veritabanındaki veriyi ayrıştırıp meta veriyle birlikte standart belge nesnesine çevirmek. Ayrıştırma yanlışsa sonraki hiçbir adım işe yaramaz. | Bir CSV dosyasında LangChain'in CSVLoader'ı her satırı satır bilgisini koruyan ayrı bir belgeye çeviriyor ve yapıyı UnstructuredCSVLoader'dan çok daha iyi koruyor. | Projendeki dosya türlerini listele; her biri için yapıyı ve meta veriyi koruyan bir yükleyici seç. |
+| **Böl ve etiketle** (Chunking, Embedding, Vector Storage) | Uzun metni bağlam penceresine sığacak, konusu dağılmayacak parçalara bölmek, vektöre çevirmek ve meta veriyle birlikte vektör veritabanına yazmak. | Bir veri setinde hem yoğun hem seyrek vektörler üretilip Milvus'a yazılıyor ve sorgular hibrit aramayla cevaplanıyor. | Özyinelemeli parçalamayla başla; aynı metni yeniden hesaplamamak için gömme önbelleği ekle. |
+| **Gerekeni öne al** (Pre-Retrieval, Index, Post-Processing) | Sorguyu yeniden yazmak, küçükten büyüğe katmanlı dizin kullanmak, sonuçları yeniden sıralamak ya da düzeltmek (CRAG). | ParentDocumentRetriever 200 karakterlik küçük parçalarda arıyor, cevap için çevresindeki geniş belgeyi getiriyor. | Hattına sorgu yeniden yazma ya da iki katmanlı arama ekle. |
+| **Eksiği say** (Response Generation, System Evaluation) | Cevabı yapılandırılmış çıktı ve Self-RAG gibi tekniklerle denetlemek; geri getireni ve üreteni ayrı ayrı ölçmek. | Starbucks verisiyle kurulan bir hat, TruLens ile RAG TRIAD'ın üç ölçütünde (dayanak, cevap alakası, bağlam alakası) sınanıyor. | İş ekibinle en sık sorulan sorulardan küçük bir değerlendirme seti hazırla. |
+
+Kitabın tavrı tek cümlede: "In real projects, we usually no longer rely on frameworks, but instead take control of every aspect ourselves." Çerçeve iyi bir başlangıç, ama kutuları sen etiketliyorsun.
+
+## Yarın sabah ne yapmalı?
+
+Kitabın önerdiği sırayla:
+
+1. Veriyi yapısını koruyarak içe aktar: her formata uygun yükleyiciyi kullan, kaynak ve satır numarası gibi meta veriyi mutlaka sakla.
+2. Basit parçala ve önbelleğe al: karmaşık yöntem yerine özyinelemeli parçalama (kitaptaki örnekte `chunk_size=512`, `chunk_overlap=50`) ve gömme önbelleği.
+3. Vektör veritabanını kur: yerel bir Milvus'ta şemayı ve dizini tanımla, verini yükle.
+4. Aramayı iyileştir: sorguları yeniden yaz, sonuçları bir yeniden sıralayıcıyla ya da ebeveyn-çocuk aramasıyla süz.
+5. Ölçüm seti kur: yaklaşık 200 soru-cevap çiftinden bir değerlendirme seti derle, RAGAS, TruLens ya da DeepEval ile geri getirmeyi ve cevabı ayrı ayrı ölç.
+
+Kopyalayıp kendi sistemine uyarlayabileceğin değerlendirme şablonu:
+
+```text
+RAG DEĞERLENDİRME KAYDI
+
+Soru: (kullanıcının gerçekte sorduğu cümle)
+Beklenen cevap: (iş ekibinin onayladığı kısa cevap)
+Beklenen kaynak: (dosya adı, sayfa ya da satır)
+
+Geri getirme
+[ ] Doğru belge ilk 5 sonuç içinde mi?
+[ ] Getirilen parça soruyu cevaplamaya yetiyor mu?
+
+Üretim
+[ ] Cevap getirilen bağlama dayanıyor mu, yoksa uyduruyor mu?
+[ ] Cevap sorunun kendisine mi yanıt veriyor?
+
+Not: (eksik meta veri, yanlış parçalama, yanlış okunan tablo ...)
+```
+
+## Kitabın zayıf noktası ne?
+
+En zayıf yanı, en çok konuşulan konuları yüzeyde bırakması. 10. bölümde GraphRAG, Modular RAG, Agentic RAG ve çok modlu RAG gibi ileri kalıplar kitabın hacmi yüzünden yalnız özet düzeyinde anlatılıyor. Yazar bu alanların hâlâ hızla değiştiğini kabul ediyor ve ayrıntı için okuru güncel kaynaklara yönlendiriyor; yani ajanlı RAG kurmak için bu kitap tek başına yetmez.
+
+İkinci eksik ölçümde. 9. bölüm RAG'ı değerlendirmek için her duruma uyan tek bir standart olmadığını söylüyor; referanssız değerlendirme de belirsizlik taşıyor ve gerektiğinde kendi ölçütünü yazman ya da insan değerlendirmesine başvurman gerekiyor. Görsel, ses ve video gibi çok modlu verinin gömülmesi de kitaba göre hâlâ zor bir alan.
+
+## Slaytlar
+
+NotebookLM ile üretilmiş bir özettir, kitabın yerine geçmez.
+
+<Slaytlar gorseller={frontmatter.slaytlar} />
+
+## Sık sorulan sorular
+
+<SSS sorular={frontmatter.sss} />

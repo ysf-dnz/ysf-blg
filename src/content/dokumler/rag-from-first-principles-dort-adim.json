@@ -1,0 +1,265 @@
+{
+  "surum": 1,
+  "dil": "tr",
+  "sureSn": 1482,
+  "kaynak": "Yerel konuşma tanıma (ggml-large-v3-turbo)",
+  "olusturuldu": "2026-12-13",
+  "paragraflar": [
+    {
+      "sn": 0,
+      "metin": "Düşünsene, yani yapay zekadan bahsettiğimizde hep o devasa zekasına odaklanıyoruz değil mi? Kesinlikle, yani trilyonlarca parametre, uçuk kaçık yetenekler falan. Aynen, kuantum fiziğini saniyeler içinde özetleyen, işte kod yazabilen, seninle oturup felsefi tartışmalara girebilen, o soyut dijital beyin."
+    },
+    {
+      "sn": 20,
+      "metin": "Tüm dünya şu an bu beynin sınırlarının ne kadar genişleyebileceğiyle meşgul. Çünkü bütün o parlak lansmanlar, teknoloji haberleri falan sadece çıktıya odaklanıyor. Modelin bize ne kadar zekice cevaplar verdiğiyle ilgileniyoruz hep. Çok doğru. Ama o devasa beyni alıp gerçek dünyanın tam ortasına, mesela sıradan bir ofise koyduğunu hayal etsene."
+    },
+    {
+      "sn": 44,
+      "metin": "Kulağa pek iyi bir fikir gibi gelmiyor. Gelmiyor çünkü kuantum fiziğini yalayıp yutan bu deha, eline böyle biraz dağınık bir Excel tablosu veya eski taranmış bir fatura verdiğinde aniden felç oluyor. Tamamen donup kalıyor. Yani harflerin nerede başlayıp nerede bittiğini bile seçemiyor o noktada. Evet, tabloların mantığını falan kuramıyor."
+    },
+    {
+      "sn": 66,
+      "metin": "Yani aslında dünyayı algılayamayan kör bir deha var karşımızda. İşte bu derinlemesine incelemede masamızdaki kaynaklarla bu körlüğe dalacağız. Çok heyecan verici bir konu bence. Bence de. Odak noktamız, Jia Huang'ın İlk Prensiplerden RAG adlı kitabı. Özellikle de o kitabın yapay zekanın dünyayı nasıl okuduğunu anlatan veri içe aktarma bölümü."
+    },
+    {
+      "sn": 91,
+      "metin": "Çoğu insan RAG, yani geri alma artırılmış üretim sistemlerinin büyüsünü hep o vektör aramalarında arar. Veya o afili metin üretim kısımlarında değil mi? Aynen öyle. Oysa bugün o sistemin kalbi olan ilk adımı konuşacağız. O ham, dağınık verinin makine için nasıl sindirilebilir bir gerçeğe dönüştüğünü inceleyeceğiz."
+    },
+    {
+      "sn": 114,
+      "metin": "Ki zaten bu veri ayrıştırma adımı atlandığında veya küçümsendiğinde geri kalan hiçbir algoritmanın zerre kadar anlamı kalmıyor. Kalmaz tabii. Fiziksel dünyadaki o kaotik yığınları dil modellerinin anlayabileceği matematiksel bir düzene sokma sanatından bahsediyoruz burada. Hani çeviri aşamasında bilgi kaybolursa?"
+    },
+    {
+      "sn": 136,
+      "metin": "Bütün mantık zinciri çökmeye mahkumdur. Günün sonunda sistem dağılır. O zaman doğrudan temellere inelim diyorum. Hazır mısın? Kesinlikle. Başlayalım. Şimdi kitapta bilginin modele öğretilmesinden önce bir şekilde ona yedirilmesi gerektiği kavramı işleniyor. Evet, besleme aşaması. Diyelim ki masamızdaki örneği ele alalım. Elimizde Black Myth, Wukong oyununun dünyasını anlatan bir belge var."
+    },
+    {
+      "sn": 159,
+      "metin": "Çok da popüler bir örnek bu aralar. Aynen. İçinde işte Çin kültürü, Taoizm felsefesi, ne bileyim Chongqing'deki Datsuka'ya oymaları gibi bir sürü detay var. Şimdi biz ekrana baktığımızda bu hikayeyi saniyeler içinde anlıyoruz. Çünkü insan beyni o görsel ve anlamsal bütünlüğü anında kuruyor. Tam olarak bu. Peki ama bir makine sadece sıfırlar ve birlerden oluşan bu anlamsız karakter yığınını fiziksel olarak nasıl alıyor da yapay zekanın anlayacağı bir şeye dönüştürüyor."
+    },
+    {
+      "sn": 190,
+      "metin": "İşte tam burada LangChain gibi çerçevelerin devreye girdiğini görüyoruz. Özellikle text loader benzeri veri yükleyicileri var. Hı hı. Ne yapıyor tam olarak bu yükleyiciler? Şöyle düşün, bir dosyadaki o ham byte akışını alıp onu RAG sistemlerinin temel yapı taşı olan bir document yani belge nesnesine dönüştürüyorlar."
+    },
+    {
+      "sn": 211,
+      "metin": "Yani dümdüz metni kopyalayıp yapıştırmak gibi bir şey mi bu? Hayır, işte işin sırrı orada. Sadece kopyala yapıştır değil, bu document nesnesi iki ayrılmaz parçadan oluşuyor. Nedir onlar? İlki page content, yani senin bahsettiğin o oyun hikayesinin ham metni. Oraya kadar her şey normal."
+    },
+    {
+      "sn": 231,
+      "metin": "İkincisi ve RAG sistemlerinin asıl omurgasını oluşturan kısım ise metadata, yani üst veri. Haa, işte burası da kritik. Bu üst veri kavramını biraz daha deşelim bence. Tabii, açalım orayı. Şimdi, Danzukaya oymaları metnini aldık, sisteme koyduk. Tamam. Ama bu kelimelerin sisteme tek başına verilmesi neden yetmiyor?"
+    },
+    {
+      "sn": 253,
+      "metin": "Yani metin, metindir sonuçta. Çünkü bağlam olmadan o metin, yani o veri sadece devasa bir gürültüden ibarettir. Nasıl yani? Biraz daha açar mısın? Şöyle, kurumsal bir vektör veri tabanı kurduğunu düşün. Metnin tam ortasında sadece proje iptal edildiği yazıyor. Tamam. Eğer sen o metnin 22 yılındaki eski bir taslaktan mı geldiğini, yoksa bu sabahki yönetim kurulu toplantısının güncel notlarından mı geldiğini bilmezsen…"
+    },
+    {
+      "sn": 279,
+      "metin": "Yapay zeka tamamen yanlış bir eylem planı çıkarır ortaya. Eyvah eyvah. Aynen öyle. Tüm şirketi paniğe sürükleyebilir. İşte üst veri dediğimiz şey belgenin yazarını, oluşturulma tarihini, dosya yolunu, kategorisini falan barındırır. Yani bilgiyi o dijital uzay boşluğundan çekip gerçekliğe çapalıyor bir nevi."
+    },
+    {
+      "sn": 300,
+      "metin": "Kesinlikle çok doğru bir tabir. Şey diyebilir miyiz o zaman, hani bunu gözleri bağlı birine yemek yedirmeye benzetsek? Hı hı. Çok iyi bir analoji. Devam et. Yani karşında her şeyin tadını bilen inanılmaz bir gurme var ama adamın gözleri kör. Evet. Eğer ona kaşıkla verdiğin şeyin dumanı tüten sıcak bir çorba mı, yoksa sert bir et parçası mı olduğunu baştan söylemezsen, yani üst verisini vermezsen onu nasıl sindireceğini bilemez ki."
+    },
+    {
+      "sn": 329,
+      "metin": "Çiğnemeye mi çalışacak, doğrudan yutacak mı? Hiçbir fikri olmaz. Aynen. Yapay zeka da işte elindeki verinin bir satış raporu mu, yoksa fantastik bir roman mı olduğunu tamamen o etiketler sayesinde anlıyor demek ki. O analojiye bir tık daha ileri taşıyayım o zaman. Eğer o gurmeye ne yediğini söylemezsen, midesine inen her şey birbirine karışmış, dev bir bulamaca dönüşür değil mi?"
+    },
+    {
+      "sn": 352,
+      "metin": "İğrenç bir bulamaca, evet. İşte vektör veri tabanları tam olarak böyle çalışıyor arka planda. Milyonlarca cümleyi parçalıyorlar, hepsini aynı uzaya atıyorlar. O koca bir çorbanın içine. Aynen. Eğer o üst veri etiketleri olmazsa, sistem birbiriyle tamamen çelişen iki farklı bilgiyi aynı anda doğruymuş gibi senin önüne getirebilir."
+    },
+    {
+      "sn": 374,
+      "metin": "Anladım. Yani üst veriler aslında yapay zekanın, bana sadece 2024 mali yılına ait onaylanmış PDF'lerdeki cevapları getir diyebilmesini sağlayan filtreler. Tam isabet. Filtreleme olmadan o deha dediğimiz sistem sadece kaostan ibaret olur. Tamam, buraya kadar süper. Tek bir temiz metin dosyasıyla işin mantığını anladık. Ama işin rengi, ölçek büyüdüğünde değişiyor değil mi?"
+    },
+    {
+      "sn": 398,
+      "metin": "Hem de nasıl değişiyor. Çünkü gerçek dünyada, yani dinleyenlerimiz kendi sistemini kuruyorsa, ellerinde öyle tek bir hikaye dosyası falan olmuyor. Yüzlerce farklı formatta, karmakarışık klasör ağaçlarıyla boğuşuyorlar. Kesinlikle. Ve kitaptan da bu noktada o büyük teknolojik ikileme odaklanıyor. LangChain ve LlamaIndex arasındaki savaşa geliyoruz değil mi?"
+    },
+    {
+      "sn": 421,
+      "metin": "Evet, bu iki devin mimari farklarına. Mesela kaynaklara göre LangChain'e baktığımızda devasa, neredeyse böyle parça pinçik bir ekosistem görüyoruz. Kitapta çok ilginç bir detay vardı. Sadece PDF dosyalarını okumak için bile ondan fazla farklı yükleyici aracı sunuyorlarmış. Evet, ondan fazla."
+    },
+    {
+      "sn": 442,
+      "metin": "Yahu neden bir sistem aynı iş için 10 farklı araca ihtiyaç duyar ki? Çünkü aslında PDF dediğimiz şey tek bir standart değil. O tam bir illüzyon. Ne demek illüzyon? Yani dijital olarak oluşturulmuş, içindeki metnin böyle pürüzsüzce çekilebildiği temiz bir PDF düşün. Bir de eski bir tarayıcıdan geçirilmiş, aslında tamamen resimlerden oluşan bir PDF düşün."
+    },
+    {
+      "sn": 465,
+      "metin": "İkisi tamamen farklı canavarlar tabii. Aynen. Veya iki sütunlu yazılmış, akademik bir makaleyi ele alalım. Basit bir okuyucu makaleyi soldan sağa düz bir çizgi gibi okursa ne olur? Birinci sütunun yarısındaki cümleyle ikinci sütunun yarısındakini birleştirir. Ve ortaya anlamsız, absürt bir Frankenstein metni çıkar."
+    },
+    {
+      "sn": 487,
+      "metin": "Çok mantıklı. Demek ki LangChain'in sunduğu o 10 farklı araç bu farklı senaryolar için geliştirilmiş, özelleşmiş ayrıştırıcılar. Evet, Pi PDF basit metinler için çok hızlıdır mesela. Ama PDF Miner sayfa koordinatlarını falan çok daha iyi anlar. Yani geliştiriciye al sana kocaman bir alet çantası, neyle karşı karşıya olduğuna sen karar ver diyor."
+    },
+    {
+      "sn": 510,
+      "metin": "Aynen öyle. Tam bir mühendis yaklaşımı. Peki bu klasör tarama işi nasıl oluyor? Directory Loader diye bir araçları varmış, tüm klasörü tarıyormuş ama orada çok kritik bir parametre dikkatimi çekti. Hangisi? Silent Errors eşittir True parametresi bu. Neden bu kadar önemli? Oh, kurumsal veri boru hatlarında tam anlamıyla hayat kurtaran bir mekanizmadır."
+    },
+    {
+      "sn": 532,
+      "metin": "Düşünsene, on binlerce dosyayı içe aktarıyorsun, arada mutlaka bozuk, şifreli veya formatı bozulmuş birkaç dosya olacaktır değil mi? Kaçınılmaz, kesin olur. İşte eğer sen o parametreyi aktif etmezsen, sistem o tek bir hatalı dosyaya çarptığı an tüm işlem durur. Program anında çöker. İnanılmaz sinir bozucu. Yani bu özellik hatayı izole edip yutmasını ve sağlam verilerle yoluna devam etmesini mi sağlıyor?"
+    },
+    {
+      "sn": 560,
+      "metin": "Kesinlikle. Kusursuz çalışmasını sağlıyor. Peki ya LlamaIndex? Oradaki felsefe LangChain'den oldukça farklı anlatılıyor kitapta. Evet, bayağı farklı bir yoldan gidiyorlar. Onların SimpleDirectoryReader aracı sanki her şeyi kendi kendine sihir gibi çözmeye çalışıyor. LlamaIndex biraz daha o tak çalıştır felsefesiyle tasarlanmış diyebiliriz."
+    },
+    {
+      "sn": 582,
+      "metin": "Yani sen ona sadece bir klasör verirsin, o arka planda dosya boyutu, son değiştirilme tarihi gibi çok zengin bir üst veri setini otomatik olarak kazar ve belgelere ekler. Uğraştırmıyor yani. Aynen. Hatta Lama Hub üzerinden Database Reader kullanarak doğrudan bir MySQL veri tabanına bağlanıp tabloları otomatik bile içe aktarabiliyorsun."
+    },
+    {
+      "sn": 606,
+      "metin": "Bayağı agresif bir otomatikleştirme süreci var orada. Çok agresif. Ve en belirgin farklarından biri de içe aktarma sırasındaki parçalama. Yani o chunking stratejisi. Nasıl yapıyorlar onu? Mesela bir CSV dosyasını okurken onu devasa bir metin bloğu olarak alıp yutmaz. Satır satır böler. Her bir satırı bağımsız ama birbiriyle ilişkili düğümler yani nodlar haline getirir."
+    },
+    {
+      "sn": 631,
+      "metin": "Anladım. Ama bir dakika bekle. Demin dedik ki üst veriler çok kritik. Her şeyi etiketlememiz sisteme maksimum bağlam vermemiz lazım dedik. Evet öyle dedik. Ama LlamaIndex'in derinliklerine indiğimizde Excluded Embed Metadata Keys diye çok garip bir özellikle karşılaşıyoruz. Sisteme zar zor öğrettiğimiz o dosya boyutu veya erişim tarihi gibi üst verileri modelden neden tekrar gizlemek isteyelim ki?"
+    },
+    {
+      "sn": 659,
+      "metin": "Bu bir çelişki değil mi? Bak işte bu RAG mimarisindeki en kafa karıştırıcı ama en zekice kısımlardan biri. Oradaki asıl mesele şu. Vektör veri tabanının ihtiyaç duyduğu bilgiyle dil modelinin yani LLM'in ihtiyaç duyduğu bilgi aslında aynı şey değildir. Nasıl yani? İkisi aynı sistemi beslemiyor mu?"
+    },
+    {
+      "sn": 680,
+      "metin": "Besliyor ama farklı aşamalarda. Vektör veri tabanı arama yaparken dosyaları filtrelemek için o bu dosyanın boyutu 1418 byte bilgisine ihtiyaç duyabilir. Tamam. Filtreleme için lazım dedik zaten. Ama sen geri alınan o metni yapay zekaya cevap üretmesi için gönderdiğinde o bağlam penceresinin içine bu gereksiz teknik detayları da yığarsan iki büyük problem patlak verir."
+    },
+    {
+      "sn": 706,
+      "metin": "Nedir onlar? Birincisi yapay zeka bu rakamlarla metnin ana fikri arasında sahte mantıksal bağlar kurmaya çalışabilir. Yani halüsinasyon görmeye başlar. Aaa doğru. Dosya boyutuyla içerik arasında alakasız bir bağ kurabilir. Aynen öyle. İkincisi de maliyet meselesi. Her bir üst veri karakteri sonuçta bir token tüketir. Bu da senin faturanı artırır ve işlem hızını inanılmaz düşürür."
+    },
+    {
+      "sn": 735,
+      "metin": "Yani LlamaIndex burada bir nevi akıllı filtreleme yapıyor. Vektör veri tabanında tüm o detaylı etiketler duruyor ama LLM'e sadece ihtiyacı olan saf temiz metin gidiyor. Harika özetledin. Bu özellik arama aşamasında üst veriyi sonuna kadar kullanıp metni modele enjekte etmeden önce o etiketleri fiziksel olarak soyup atmanı sağlıyor."
+    },
+    {
+      "sn": 758,
+      "metin": "Hem akıllı bir arama altyapısı kuruyorsun hem de dil modelini gereksiz gürültüden koruyorsun. Gerçekten çok zarif bir mühendislik çözümüymüş. Kesinlikle. Peki temiz metinleri, standart pdf'leri falan bu özel araçlarla hallettik diyelim. Orası tamam. Ama ya dökümanın mantığı kelimelerde değil de görsel dizilimde gizliyse ne olacak?"
+    },
+    {
+      "sn": 780,
+      "metin": "İşte en çetrefilli yere geldik. Düşünsene. Sözleşmelerdeki iç içe geçmiş uzun listeler, karmaşık şirket logoları, finansal tablolar falan. Yapay zeka tamam. Bir hikayeyi düz okuyup anlayabilir ama bir satırın hangi sütun başlığına ait olduğunu sadece metni düz okuyarak nasıl çözecek ki?"
+    },
+    {
+      "sn": 801,
+      "metin": "Çözemez. Düz metin ayrıştırıcılarının o kalın duvarlara çarptığı yer tam olarak burasıdır zaten. Çünkü bir faturayı gözünün önüne getir, oradaki toplam tutar yazısıyla hemen karşısındaki 5000 TL rakamı arasında fiziksel devasa bir boşluk vardır sayfada. Evet, aralarında herhangi bir bağlayıcı cümle yoktur."
+    },
+    {
+      "sn": 821,
+      "metin": "Aynen. Eğer sen o dosyayı basitçe düz metne çevirirsen o 5000 rakamı tamamen farklı bir satırın alakasız bir kelimesinin sonuna eklenebilir. Sistemin o belgenin uzamsal mantığını yani hiyerarşisini mutlaka koruması gerekir. Kitapta bunun çözümü olarak Unstructured adlı açık kaynaklı bir araçtan bahsediliyordu."
+    },
+    {
+      "sn": 844,
+      "metin": "Bu araç metinleri sadece document olarak değil, element adını verdiği çok daha farklı yapılara bölüyormuş. Evet, eleman dediğimiz yapılar. Çünkü Unstructured arka planda sadece böyle basit bir metin analizi yapmaz. O, belgelerin DOM yapısını yani fiziksel düzenini anlamak için bilgisayarla görü ve makine öğrenimi modelleri kullanıyor."
+    },
+    {
+      "sn": 866,
+      "metin": "Vay canına, bayağı ağır bir teknoloji çalışıyor arkada o zaman. Kesinlikle. Bir cümleye baktığında bunun sadece bir metin olmadığını anlıyor. Font büyüklüğüne bakıyor, kalınlığına bakıyor, sayfadaki konumunu inceliyor ve ha bu bir başlık bir veya bu bir tablo hücresi diyor. Yani belgeyi öyle düz, aptal bir yazıya değil, hiyerarşik, akıllı bir ağaca dönüştürüyor."
+    },
+    {
+      "sn": 889,
+      "metin": "Tam olarak bir ağaç yapısı. Aslında aynı mantığı JSON dosyaları için de düşünebiliriz sanki. Sonuçta iş dünyasının modern web uygulamalarının falan ortak dili artık JSON, değil mi? Evet, günümüzün veri standartı o. Ama JSON öyle dümdüz kitap gibi okunacak bir şey değil ki. Kitaptaki o Journey to the West örneğindeki karakter veri tabanını düşünüyorum."
+    },
+    {
+      "sn": 911,
+      "metin": "Çok güzel bir örnektir o. Değil mi? Sun Wukong karakterinin güçleri var, arka plan hikayesi var, sistem kayıtları var. Hepsi böyle iç içe geçmiş, karmakarışık, süslü parantezler içinde duruyor. Düz bir okuyucuyla bunu RAG sistemine atarsan herhalde felaket olur. Tam bir felaket olur. Çünkü JSON verisi zaten doğası gereği hiyerarşik ve düğümlerden oluşan bir yapıdır."
+    },
+    {
+      "sn": 934,
+      "metin": "Eğer RAG sistemin bunu alıp basitçe düz metne çevirirsen, rastgele parçalara ayırırsan, sistem gider Sun Wukong'un o uçuk kaçık yeteneklerini bir önceki karakter olan Red Boy'un verileriyle birbirine karıştırır, çorba olur. Yani sistemin o süslü parantezlerin anlamsal bağlarını bir şekilde koruması şart."
+    },
+    {
+      "sn": 957,
+      "metin": "Şart, başka çaresi yok. Ve anladığım kadarıyla LangChain tam da burada JSONLoader aracıyla birlikte JQ Shema adı verilen bir tür büyü kullanıyor. Büyü demek çok doğru aslında. Bunu biraz açalım bence. Çünkü kitapta anlatılan bu mekanizma gerçekten çok güçlü görünüyordu. Nedir bu JQ? JQ aslında JSON formatı için özel olarak geliştirilmiş bir tür sorgu dilidir."
+    },
+    {
+      "sn": 979,
+      "metin": "Şöyle düşün, hani SQL geleneksel veri tabanları için ne yapıyorsa JQ de JSON için aynısını yapar. Sorguluyor ve çekiyor yani. Aynen. Sen veriyi sisteme yüklerken JQ Shema'ya bir JQ Shema veriyorsun. Bu şema elindeki bir nevi cerrahi neşterdir. Cerrahi neşter."
+    },
+    {
+      "sn": 999,
+      "metin": "Nasıl işliyor peki? Sisteme diyorsun ki bak en üstteki o gereksiz sistem loglarını, versiyon numaralarını falan tamamen yok say, sadece karakterler düğümünün içine gir, oradaki isim ve yetenekler anahtarlarını çek, kopar. İnanılmaz temiz bir işlem. Öyle. Sistem o devasa ve karmaşık JSON ağacını tek tek dolaşır, sadece senin işaret ettiğin o spesifik düğümleri alır ve onları yapay zekanın pürüzsüzce sindirebileceği tertemiz belgelere dönüştürür."
+    },
+    {
+      "sn": 1034,
+      "metin": "O zaman sana şu zor soruyu sormak durumundayım. Dinliyorum. Eğer elimizde unstructured gibi hiyerarşiyi anlayan, her formatı tanıyan böyle mucizevi bir İsviçre çakısı varsa, neden LangChain'in o demin konuştuğumuz 10 farklı özel PDF aracına, o ufak tefek bıçaklara hala ihtiyaç duyuyoruz ki? Her yerde unstructured kullanalım gitsin, esneklik her zaman daha iyi değil midir?"
+    },
+    {
+      "sn": 1057,
+      "metin": "İşte bu, mimariyi kuran merkezin düştüğü o büyük yanılgı. Esneklik her zaman performans veya maliyet verimliliği anlamına gelmez. Hmm, maliyet işin içine giriyor. Tabii ki, unstructured gibi araçlar öyle basit kodlar değil, arka planda bildiğin ağır makine öğrenimi modelleri çalıştırıyorlar."
+    },
+    {
+      "sn": 1078,
+      "metin": "Eğer elinde sadece saf, düz metinden oluşan binlerce sayfalık sunucu log dosyaları varsa, bu dosyaları analiz etmek için kalkıp görsel bir derin öğrenme modeli çalıştırmak, hani duvara bir çiviyi çakmak için balyoz kullanmaya benzer. Bayağı büyük bir israf yani. İnanılmaz bir israf. Sistem inanılmaz derecede yavaşlar ve o bulut işlem gücü maliyetlerinin faturası geldiğinde tavan yaptığını görürsün."
+    },
+    {
+      "sn": 1104,
+      "metin": "Hangi veriye hangi ağırlıktaki ayrıştırıcı ile yaklaşılacağını doğru seçmek, RAG mimarisini kuran kişinin asıl sınavıdır zaten. Çiviyi balyozla çakmak. Gerçekten kafamda çok net oturdu şu an. O zaman gel istersen o balyoza gerçekten en çok ihtiyaç duyduğumuz yere geçelim. Görsellere değil mi? Aynen öyle. Verinin en zorlu ve sınır tanımayan haline pikseller ve görseller."
+    },
+    {
+      "sn": 1130,
+      "metin": "Yapay zeka kelimelerle, tablolarla veya o mantıksal JSON ağaçlarıyla bir şekilde başa çıkıyor anladık. Ama ya karşısına böyle eski taranmış bir sözleşme, pikselli bir fatura veya bir ekran görüntüsü falan koyarsan? İşte orada sistemin gözleri tamamen körleşiyor. Dil modelleri için pikseller aşılmaz, devasa bir duvardır."
+    },
+    {
+      "sn": 1151,
+      "metin": "Çünkü görme yetileri fiziksel olarak yoktur. O zaman araya zorunlu bir çevirmen sokmamız gerekiyor. Evet, OCR yani optik karakter tanıma modelleri devreye girmek zorunda kalıyor. Mesela unstructured image loader veya YOLO gibi gelişmiş sistemler bu ağır işi üstleniyor. Bak, tam burada kitaptaki o örneğe değinmek istiyorum."
+    },
+    {
+      "sn": 1173,
+      "metin": "Okuyunca gerçekten kahkaha attım. Wukong örneği mi? Evet, sisteme üzerinde devasa puntolarla ve oldukça havalı bir fontla Black Myth Wukong yazan bir görsel yüklüyorlar. En gelişmiş o derin öğrenme modeli, o pikselleri günlerce analiz ediyor, zekasını kullanıyor ve dışarıya şunu veriyor."
+    },
+    {
+      "sn": 1196,
+      "metin": "Ensense Wukongi. Evet, Ensense Wukongi. İnanılmaz bir çöküş. Koskoca Wukong yazısı, anlamsız, absürt bir harf çorbasına dönüşüyor saniyeler içinde. Yani çok komik bir hata evet, ama düşündüğünde ürpertici de değil mi? Çünkü yapay zeka bu okuduğu saçmalığı mutlak bir gerçek olarak kabul ediyor arkasından."
+    },
+    {
+      "sn": 1216,
+      "metin": "İşte işin en tehlikeli, en karanlık boyutu da bu. YOLO gibi sistemler nasıl çalışır biliyor musun? Önce görseldeki metnin nerede olduğunu bulmak için böyle sanal sınırlayıcı kutular yani bounding boxes çizer. Ardından o kutunun içindeki pikselleri alır, tek tek harflere dönüştürmeye çalışır. Ama font biraz karmaşıksa falan."
+    },
+    {
+      "sn": 1236,
+      "metin": "Veya arka plan biraz karanlıksa, gürültülüyse sistem çok kolay yanılır. Ve bu ens ens hatası bir kez senin o kusursuz vektör veri tabanına yazıldığında yok. Geri dönüşü yok mu? Yok. Çünkü kullanıcı sisteme bana Wukong hakkında bilgi ver dediğinde o geri alma algoritması arayacak, tarayacak ama o dosyayı hiçbir zaman bulamayacak."
+    },
+    {
+      "sn": 1261,
+      "metin": "Neden? Çünkü sistemin gözünde o dosyanın adı artık Wukong değil, ens. İnanılmaz. Yapay zekanın mükemmel bir beyni zekası var diyoruz ama asıl sorun gözlerinde o zaman. Veri tabanına yanlış bilgi girdiği an model o yanlış bilgi üzerine böyle sarsılmaz bir özgüvenle halüsinasyon üretiyor. Bilgisayar bilimlerinin o efsanevi değişmez kanunu RAG sistemlerinde 10 kat daha geçerlidir."
+    },
+    {
+      "sn": 1290,
+      "metin": "Çöp girerse çöp çıkar. Kesinlikle. Bak bu oyun örneğini alırım, uluslararası dev bir gümrük firmasının lojistik RAG sistemine koyalım. Eyvah ne olacak? OCR sistemi o taranmış faturadaki 8 rakamını biraz silik diye 0 olarak okursa ne olur? 80 bin dolarlık sevkiyat bir anda 0.00 dolar olarak kaydedilir sisteme."
+    },
+    {
+      "sn": 1316,
+      "metin": "Ve yapay zeka buna inanır. Tabii ki. LLM o faturayı analiz eder, o mükemmel mantığını kurar ve ödemenin yapılmadığına kanaat getirir. Sonuç ne peki? Sınırlarda durdurulan tırlar milyon dolarlık ticari bir kriz. Sırf bir piksel hatası yüzünden. Aynen öyle. İşte tam da bu yüzden RAG mimarları o görsel okuma katmanına asla ama asla körü körüne güvenemez."
+    },
+    {
+      "sn": 1343,
+      "metin": "Araya her zaman insan kontrolü veya doğruluk eşikleri koymak zorundadırlar. Bütün bu konuştuklarımızdan sonra ben şunu anlıyorum. RAG mimarisini kurmak demek aslında devasa bir beyne eğitmeye çalışmaktan ziyade o beyne düzgün işleyen bir sinir sistemi ve sağlıklı duyular inşa etmek demek."
+    },
+    {
+      "sn": 1363,
+      "metin": "Çok çok doğru bir özet oldu bu. LangChain'in o 10 farklı ince ayarlı ayrıştırıcısı, LlamaIndex'in üst veri optimizasyonları, o hani maliyeti düşüren filtreleri falan. Jeskima ile o devasa JSON ormanlarında yön bulma çabalarımız. Aynen. Ve tabii OCR'ın o tehlikeli miyop hataları."
+    },
+    {
+      "sn": 1384,
+      "metin": "Aslında bugün anladık ki veri içe aktarma dediğimiz bu sıkıcı gibi görünen süreç yapay zeka sisteminin sadece en kırılgan değil, aynı zamanda tüm kaderini belirleyen en kritik parçasıymış. Kesinlikle öyle. Veriyi doğru ayrıştırmak bu işin tam kalbidir, mutfağıdır. Ve sen o mutfakta gerekli düzeni, hijyeni kuramazsan, dışarıda sunulan o yemeğin Mişlen yıldızlı bir şeften çıkmış gibi görünmesinin zerre kadar anlamı kalmaz."
+    },
+    {
+      "sn": 1412,
+      "metin": "Çünkü içi zehirlidir. Kesinlikle zehirlidir. O halde bu harika sohbeti noktalarken dinleyenlerimizi kendi sistemlerine dönüp bakmalarını sağlayacak bir düşünceyle baş başa bırakmak istiyorum. Lütfen, çok iyi olur. Şunu bir düşünün, şu an dev teknoloji şirketleri milyarlarca dolar harcayarak, trilyonlarca parametreli, her gün daha büyük, daha zeki dil modelleri inşa ediyorlar."
+    },
+    {
+      "sn": 1436,
+      "metin": "Zekayı şişirip duruyorlar. Ama eğer bu devasa zekanın gerçek dünyayı algılamasını sağlayan ayrıştırıcılar, o piksellere bakan dijital gözler, Wukong kelimesini bile doğru okuyamayacak kadar kusurluysa, sence dünyadaki zeki beyin sayısını arttırmak için milyarlar yakmak yerine, enerjimizi önce o beynin gözlerini iyileştirmeye harcamamız gerekmez mi?"
+    },
+    {
+      "sn": 1457,
+      "metin": "Bu gerçekten üzerine uzun uzun düşünülmesi gereken bir soru. Değil mi? Sonuçta gözleri kapalı o gurmeye ne yediğini doğru dürüst söylemedikçe, onun dünyanın en iyi gurmesi olması neyi değiştirir ki? O yüzden kendi sistemlerini kurarken verini nasıl filtrelediğini, yapay zekana neyi nasıl yedirdiğini tekrar düşün. Bugünlük bu derinlemesine incelemenin sonuna geldik."
+    },
+    {
+      "sn": 1479,
+      "metin": "Bir sonraki sohbette görüşmek üzere."
+    }
+  ]
+}
