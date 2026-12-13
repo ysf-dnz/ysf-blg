@@ -1,0 +1,165 @@
+{
+  "surum": 1,
+  "dil": "tr",
+  "sureSn": 902,
+  "kaynak": "Yerel konuşma tanıma (ggml-large-v3-turbo)",
+  "olusturuldu": "2026-12-13",
+  "paragraflar": [
+    {
+      "sn": 0,
+      "metin": "Yazılım geliştirmenin kurallarının yeniden yazıldığı bir döneme hoş geldin. Elimizdeki kaynak Addy Osmani'nin Beyond Vibe Coding adlı kitabı. Yani bu yapay zekanın sadece bir kod yazma asistanı olmaktan çıkıp adeta masanın karşısına oturan bir iş ortağına dönüşümünü anlatan bir çalışma."
+    },
+    {
+      "sn": 20,
+      "metin": "Bugün bu kaynaklardan yola çıkarak Vibe Coding denen bu yeni yaklaşımın ne olduğunu, getirdiği fırsatları ve aynı zamanda tecrübeli bir mühendisin sezgisine neden her zamankinden daha fazla ihtiyaç duyduğumuzu derinlemesine inceleyeceğiz. Kesinlikle. Amacımız sadece yüzeyi kazımak değil. Yani yapay zekanın kodlama sürecinin o ilk, belki de en zahmetli %70'ini nasıl tereyağından kıl çeker gibi hallettiğini ve geriye kalan o kritik %30'luk insan katkısının neden bu kadar değerli hale geldiğini gerçekten anlamak istiyoruz."
+    },
+    {
+      "sn": 54,
+      "metin": "Bu analiz kariyerinin hangi aşamasında olursan ol, bu yeni döneme nasıl adapte olabileceğine dair somut bir yol haritası sunacak. Harika. Hadi başlayalım o zaman. Kitap son zamanlarda sıkça duyduğumuz bir kavramla açılıyor. Andrej Karpathy'nin popülerleştirdiği Vibe Coding. Bu tam olarak ne anlama geliyor? Sanki böyle sihirli bir değnek gibi mi? Aklından geçeni koda mı döküyor?"
+    },
+    {
+      "sn": 77,
+      "metin": "Sihirli değnek harika bir benzetme aslında. Temel fikir şu, yapay zekayla sohbet ederek yani doğal dilde isteklerini belirterek yazılım geliştirmek. Klasik programlamadaki gibi her adımı, her virgülü, her fonksiyonu sen yazmıyorsun, onun yerine ne istediğini anlatıyorsun. Bana kullanıcıların resim yükleyebileceği bir profil sayfası yap gibi."
+    },
+    {
+      "sn": 101,
+      "metin": "Hani kodun varlığını bir anlığına unutup sadece niyete odaklanıyorsun. Anladım. Bu niyet odaklı programlama dediğimiz daha büyük bir değişimin bir parçası o halde. Tam olarak öyle. Şöyle düşün, eskiden bir yere gitmek için birine yol tarif ederken, şu kavşaktan sağa dön, 200 metre git, sonra soldaki üçüncü sokağa gir gibi adım adım talimatlar verirdin."
+    },
+    {
+      "sn": 125,
+      "metin": "Bu geleneksel kodlama. Şimdi ise telefonuna sadece adresi yazıyorsun ve navigasyon senin için en iyi rotayı, trafik durumunu, her şeyi hesaba katarak buluyor. İşte bu niyet odaklı programlama. Yapay zeka da artık nasıl yapılacağından çok ne istediğine odaklanmanı sağlıyor. Rolün değişiyor yani."
+    },
+    {
+      "sn": 146,
+      "metin": "Ve bu yaklaşımın vaatleri gerçekten baş döndürücü. Kitapta efsanevi 10x mühendis kavramının artık 100x mühendis gerçeğine dönüşebileceğinden bahsediliyor. Hatta çok somut örnekler de var. Mesela bir geliştirici Replit AI kullanarak sadece 10 dakikada bizim şu anki konuşmamız gibi bir podcast metninin kelime sayısını hesaplayan bir web uygulaması yapmış."
+    },
+    {
+      "sn": 172,
+      "metin": "Bu normalde saatler sürerdi. Daha da çarpıcı bir örnek var. Hiç kodlama bilmeyen, işten yeni çıkarılmış bir pazarlamacı bu araçları kullanarak 100 tane basit ama işlevsel web aracı oluşturmuş ve bunları Product Hunt gibi platformlarda zirveye taşımayı başarmış. Bu, yazılım geliştirmenin önündeki bariyerin ne kadar düştüğünü gösteren inanılmaz bir kanıt."
+    },
+    {
+      "sn": 196,
+      "metin": "Artık sadece tecrübeli geliştiricilerin üretkenliği artmıyor, kimin yazılımcı olabileceği tanımı da temelden değişiyor. Peki bu kadar kolay ve hızlıysa her şey harika gibi görünüyor ama kitabın uyardığı gibi madalyonun bir de diğer yüzü var. Bu yeni dünyayı bir spektrum olarak ele alıyor değil mi?"
+    },
+    {
+      "sn": 216,
+      "metin": "Bir uçta bu serbest ve keşif odaklı vibe coding varken diğer uçta ne var? Diğer uçta disiplinli, planlı ve sağlam temellere oturan yapay zeka destekli mühendislik var. Aradaki farkı şöyle düşünebilirsin. Vibe coding doğaçlama çalan bir caz müzisyenine benziyor. O anın enerjisiyle harika ve beklenmedik melodiler yaratabilir."
+    },
+    {
+      "sn": 239,
+      "metin": "Yapay zeka destekli mühendislik ise notaları, armoniyi ve yapıyı önceden planlayan, her enstrümanın ne zaman devreye gireceğini bilen bir orkestra şefi gibi. Biri keşfe, diğeri ise yapıya ve sürdürülebilirliğe odaklanıyor. Anladım ve sanırım o caz müzisyeninin her zaman harika bir parça çıkarmama riski var."
+    },
+    {
+      "sn": 259,
+      "metin": "Kitabın bu vibe coding ile ilgili en büyük uyarısı neydi? En büyük risk, kitabın harika tabiriyle iskambil kağıdından evler inşa etme potansiyeli. İskambil kağıdından evler? Aynen. Yani dışarıdan bakıldığında çalışan, hatta belki güzel görünen ama en ufak bir rüzgarda yıkılacak yapılar kurmak."
+    },
+    {
+      "sn": 279,
+      "metin": "Yapay zekanın ürettiği kod, ilk testte çalışıyor gibi görünebilir ama güvenlik, ölçeklenebilirlik, hata yönetimi gibi bir yazılımı profesyonel yapan, kritik konularda devasa boşluklar bırakabilir. Mesela, YZ'den bir kullanıcı giriş sistemi istediğinde sana saniyeler içinde bir çözüm sunabilir."
+    },
+    {
+      "sn": 301,
+      "metin": "Ama bunu yaparken belki de yıllar önce keşfedilmiş, bilinen bir güvenlik açığı olan eski bir kütüphaneyi kullanır. Bunu fark etmezsen bittin. Bu önce planla yaklaşımı, vibe coding'in o hızlı keşifçi ruhunu öldürmüyor mu biraz? Bir fikrin tutup tutmayacağını anlamak için haftalarca plan yapmak yerine bir günde bir prototip çıkarmak bazen daha değerli olamaz mı?"
+    },
+    {
+      "sn": 326,
+      "metin": "Bu çok yerinde bir soru ve aslında spektrumun güzelliği de burada ortaya çıkıyor. Mesele birini seçip diğerini tamamen reddetmek değil. YZ destekli mühendislik her zaman haftalarca süren planlama demek değil. Tecrübeli bir React geliştiricisi yeni bir bileşen oluşturacaksa bu planlamayı 5 dakikada kafasında yapabilir. Bu bileşenin tek bir sorumluluğu olmalı."
+    },
+    {
+      "sn": 349,
+      "metin": "Şu veriyi alacak, şu durumlarda şöyle davranacak, bu mini şartnameyi oluşturduktan sonra yapay zekaya dönüp bana bu plana uygun bir iskelet oluştur der. Yani YZ'yi bir sihirbaz gibi değil, çok yetenekli bir stajyer gibi kullanır. Direktifleri o verir. Yani zihniyet farkı burada kilit nokta."
+    },
+    {
+      "sn": 369,
+      "metin": "Biri akşama kadar bu fikir çalışıyor mu görelim derken, diğeri bu özelliği hızlı ama yıllarca kod tabanımızda sorunsuz yaşayacak kadar sağlam inşa edelim diyor. Bu sağlam inşa etme fikri çok önemli. Çünkü yapay zeka sana harika bir başlangıç verse de işin sonunu getirmek o kadar kolay olmuyor."
+    },
+    {
+      "sn": 392,
+      "metin": "Kitapta buna dair çok çarpıcı bir tespit var değil mi? Şu meşhur %70 problemi. Evet, bu kitabın belki de en önemli kavramlarından biri. Yapay zeka, seni yolun %70'ine kadar inanılmaz bir hızla, adeta bir Ferrari ile getiriyor. İlk prototipi, temel fonksiyonları saniyeler içinde önüne koyuyor."
+    },
+    {
+      "sn": 412,
+      "metin": "Ama geriye kalan o %30'luk kısım, işte orası çamurlu ve zorlu bir patika. İstisnai durumlar, mimari incelikler, güvenlik katmanları, bu kısım tamamen insan uzmanlığı gerektiriyor ve gerçekten sinir bozucu olabiliyor. Neden sinir bozucu? Hızlandıktan sonra yavaşlamak mı insanı hayal kırıklığına uğratan? Kesinlikle."
+    },
+    {
+      "sn": 432,
+      "metin": "Çünkü bu, bir maratonun %70'ini bir Ferrari ile gidip, son %30'u çamurda sürünerek geçmeye benziyor. Yazılım efsanesi Fred Brooks'un yıllar önce yaptığı özsel karmaşıklık ve tesadüfi karmaşıklık ayrımına birebir denk geliyor bu durum. Yapay zeka, yazılımın tekrara dayalı, mekanik ve sıkıcı olan tesadüfi karmaşıklığını, yani o ilk %70'lik angarya işleri ortadan kaldırmada harika."
+    },
+    {
+      "sn": 461,
+      "metin": "Ama problemin doğasından gelen, projenin ruhunu barındıran özsel karmaşıklık, yani o son %30 hala masada duruyor. Ve genellikle bir projenin kaderini belirleyen yer de tam olarak bu son kısımdır. Ve bu durum, kitabın bilgi paradoksu olarak adlandırdığı çok ilginç bir dinamiği ortaya çıkarıyor."
+    },
+    {
+      "sn": 481,
+      "metin": "Sezgisel olarak yapay zekanın en çok acemilere, işi bilmeyenlere yardım etmesini beklerdin. Ama kitap tam tersini söylüyor. Yapay zeka, deneyimli geliştiricilere acemilerden çok daha fazla yardım ediyor. Bu nasıl olabilir? Bu gerçekten de paradoksal ama üzerinde düşününce çok mantıklı. Çünkü kıdemli bir geliştirici zaten bir işi nasıl yapacağını biliyor."
+    },
+    {
+      "sn": 505,
+      "metin": "O, yapay zekayı bildiği yolu daha hızlı gitmek için bir güçlendirici, bir jetpack gibi kullanıyor. Acemi bir geliştirici ise ne yapacağını bilmediği için yolu bulmak amacıyla yapay zekayı kullanmaya çalışıyor. Ve bu iki kullanım senaryosunun sonuçları dramatik şekilde farklılaşıyor. Bu bilgi paradoksu beni düşündürüyor."
+    },
+    {
+      "sn": 526,
+      "metin": "Eğer yapay zeka en çok kıdemli mühendislere yarıyorsa, kariyerinin başındaki birinin bu döngüyü kırıp tecrübe kazanması nasıl mümkün olacak? Sanki tecrübe kazanmak için zaten tecrübeye ihtiyacın var gibi bir durum oluşmuyor mu? Bu şu an sektördeki en büyük endişelerden biri. Ve kitapta bu durumun yarattığı bir antidesen çok net anlatılıyor."
+    },
+    {
+      "sn": 549,
+      "metin": "İki adım geri tuzağı, döngü şöyle işliyor, deneyimsiz bir geliştirici YZ'den bir hatayı düzeltmesini istiyor. YZ'nin önerdiği çözüm ilk bakışta mantıklı görünüyor ve hatayı düzeltiyor. Ama aslında altta yatan nedeni anlamadığı için bu düzeltme sistemin başka bir yerinde yeni bir hata yaratıyor. Geliştirici bu yeni sorunu çözmesini istiyor."
+    },
+    {
+      "sn": 571,
+      "metin": "Bu sefer iki yeni problem daha ortaya çıkıyor. Tam bir köstebek vurmaca oyununa dönüşüyor. Hepimiz o oyunu oynamışızdır herhalde. Bir hatayı düzeltirsin, iki yenisi belirir. Yapay zeka bu süreci sadece inanılmaz bir hıza mı çıkarıyor yani? Aynen öyle. Süreci süper hızlandırılmış bir kaosa çevirebiliyor. Çünkü altta yatan sistemi anlamadan sadece semptomları tedavi etmeye çalışıyorsun."
+    },
+    {
+      "sn": 594,
+      "metin": "Kıdemli bir geliştirici ise kök nedeni anladığı için yapay zekanın önerisini doğru şekilde yönlendirebilir. Hayır, bu çözüm burada işe yaramaz çünkü şu başka servisi etkiler, onun yerine bana şöyle bir alternatif sun diyebilir. İşte bu yönlendirme yeteneği tecrübenin ta kendisidir. Peki, madem durum bu kadar katmanlı, bu yeni denklemde bir insan olarak, bir mühendis olarak değerimizi nasıl koruyacağız?"
+    },
+    {
+      "sn": 621,
+      "metin": "Kitap bu konuda kariyer seviyelerine göre bir yol haritası çiziyor sanırım. Kıdemlilerden başlayalım, onların rolü nasıl değişiyor? Kıdemli mühendisler için öneri çok net. Mimar ve şef editör ol. Artık senin işin tuğlaları tek tek saatlerce dizmek değil. Senin işin binanın planını çizmek, hangi malzemelerin kullanılacağına karar vermek, yani çözümü tasarlamak."
+    },
+    {
+      "sn": 643,
+      "metin": "Bırak ilk taslağı, o kaba inşaatı yapay zeka yapsın. Senin görevin, ortaya çıkan bu ham ürünü bir usta gibi incelemek, zayıf noktalarını güçlendirmek ve son haline getirmek. Değerin kod yazma hızından çok, problem çözme vizyonuna kayıyor. Orta seviye mühendisler için durum nasıl? Onlar neye odaklanmalı?"
+    },
+    {
+      "sn": 663,
+      "metin": "Orta seviye mühendisler için değer, sistemleri bir bütün olarak görmekte yatıyor. Yapay zekanın ürettiği tekil bir kod parçasının büyük resme, yani sistemin geneline etkilerini anlamak kritik hale geliyor. Sistem entegrasyonu, performans optimizasyonu, DevOps gibi alanlar altın değerinde olacak. Yapay zeka sana mükemmel bir ağaç verebilir ama ormanı görmek ve yönetmek senin işin."
+    },
+    {
+      "sn": 685,
+      "metin": "Yani onların değeri de kod yazma yeteneğinden çok, sistemleri bir bütün olarak anlama ve koddaki görünmez bağlantıları görme yeteneğine mi kayıyor? Kesinlikle. Bağlantıları kurma ve sistemik düşünme yeteneği orta seviye bir mühendisi vazgeçilmez kılacak olan şey. Gelelim en kritik gruba, kariyerinin başındaki geliştiricilere."
+    },
+    {
+      "sn": 708,
+      "metin": "Az önce bahsettiğimiz o tecrübe tuzağına düşmemeleri için ne yapmalılar? Kitabın tavsiyesi nedir? Kariyerinin başındakiler için en önemli tavsiye belki de en basiti ama en hayati olanı. Temelleri atlama. Yapay zekayı bir cevap makinesi değil, sabırlı bir öğretmen gibi kullan. Sana bir kod parçası verdiğinde hemen kopyalayıp yapıştırma."
+    },
+    {
+      "sn": 731,
+      "metin": "Dur ve düşün. Ona sorular sor. Neden bu yaklaşımı seçtin? Bu kodun alternatifi ne olabilirdi? Bu çözümün zayıf yönleri nelerdir diye sorgula. Kitapta bu konuda çok ilginç bir öneri daha vardı. Yapay zeka detoksu. Bu çok radikal bir fikir gibi geldi bana. Evet ama arkasındaki mantık çok sağlam. Fikir şu."
+    },
+    {
+      "sn": 752,
+      "metin": "Periyodik olarak belki haftada bir gün yapay zeka asistanlarını tamamen kapatıp kod yazmak. Bu bir piyanistin her gün gam çalışması gibi. O güvenlik ağı olmadan problem çözerek temel algoritma kaslarını güçlü tutmak gerekiyor. Çünkü fırtınalı havada otopilota güvenemezsin. Kontrolü senin alman gerekir."
+    },
+    {
+      "sn": 772,
+      "metin": "Ve sanırım herkes için geçerli olan, her seviyeden mühendisin kulağına küpe olması gereken bir altın kural var. Kesinlikle var. Belki de bu konuşmadan akılda kalması gereken en önemli tek cümle bu. Anlamadığın kodu asla ana projeye birleştirme. Yani merge etme. İster yapay zeka tarafından üretilmiş olsun, ister internetten bulduğun bir kod parçası olsun."
+    },
+    {
+      "sn": 795,
+      "metin": "O kod satırı projeye girdiği andan itibaren tüm sorumluluğu sana aittir. Mühendislik en temelde sorumluluk almaktır. Yapay zeka bu sorumluluğu asla üstlenmez. Üstlenemez. Harika bir özet oldu. Toparlayacak olursak, Addy Osmani'nin kitabı bize yapay zekanın yazılım geliştirmeyi kökten değiştirdiğini ama iyi mühendisliğin değerini azaltmak yerine daha da arttırdığını gösteriyor."
+    },
+    {
+      "sn": 823,
+      "metin": "Vibe coding, bir fikrin işe yarayıp yaramadığını saatler içinde görmek, hızlı prototipler yapmak için adeta bir süper güç. Kesinlikle ama sürdürülebilir, güvenilir ve yıllarca ayakta kalacak ürünler inşa etmek için YZ destekli mühendislik disiplini ve o kritik %30'luk insan sezgisi vazgeçilmez."
+    },
+    {
+      "sn": 844,
+      "metin": "Bu yeni araçlar, yetenekli bir pilotun elindeki gelişmiş bir otopilot gibi. Yolculuğun büyük bir kısmını inanılmaz derecede hızlandırabilir, ancak türbülans başladığında, beklenmedik bir fırtına çıktığında, kontrolü ele alacak, doğru kararları verecek ve uçağı güvenli bir şekilde indirecek olan yine pilotun kendisidir."
+    },
+    {
+      "sn": 864,
+      "metin": "Sana son bir düşünce bırakalım o zaman. Kitap, gelecekte kodlama ajanlarının daha da otonom hale geleceğinden bahsediyor. Yani onlara sadece bir hedef verip gerisini tamamen onlara bırakacağız. Yapay zeka, bir asistan olmaktan çıkıp görevleri baştan sona kendi başına planlayan bir varlığa dönüştüğünde, senin bir yaratıcı olarak rolün nasıl evrilmeli, belki de asıl yetenek artık enstrümanı çok iyi çalmak değil, her biri virtüöz olan bir yapay zeka orkestrasını yöneten daha iyi bir şef olmakta yatıyordur."
+    }
+  ]
+}
