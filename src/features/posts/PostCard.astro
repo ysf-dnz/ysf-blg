@@ -8,9 +8,11 @@ import KitapKapagi from "./KitapKapagi.astro";
 
 interface Props {
   post: Post;
+  /** Başlık seviyesi: kart bir h2 bölümünün altındaysa h3 (varsayılan), doğrudan h1'in altındaysa h2 */
+  baslik?: "h2" | "h3";
 }
 
-const { post } = Astro.props;
+const { post, baslik: Baslik = "h3" } = Astro.props;
 const { data } = post;
 const t = useTranslations(data.lang);
 const okumaSuresi = readingTimeMinutes(post.body ?? "");
@@ -48,11 +50,11 @@ const kapak = !data.cover ? data.kitap?.kapak : undefined;
             >
               {t(`kategori.${data.category}`)}
             </span>
-            <h3 class="font-display mt-2.5 text-[1.0625rem] font-semibold leading-snug text-ink [overflow-wrap:anywhere] group-hover:text-accent">
+            <Baslik class="font-display mt-2.5 text-[1.0625rem] font-semibold leading-snug text-ink [overflow-wrap:anywhere] group-hover:text-accent">
               <a href={postPath(post)} class="after:absolute after:inset-0">
                 {data.title}
               </a>
-            </h3>
+            </Baslik>
             <p class="mt-1.5 line-clamp-1 text-xs text-ink-muted [overflow-wrap:anywhere]">{data.kitap?.yazar}</p>
           </div>
         </div>
@@ -64,11 +66,11 @@ const kapak = !data.cover ? data.kitap?.kapak : undefined;
           >
             {t(`kategori.${data.category}`)}
           </span>
-          <h3 class="font-display mt-3 text-lg font-semibold leading-snug text-ink group-hover:text-accent">
+          <Baslik class="font-display mt-3 text-lg font-semibold leading-snug text-ink group-hover:text-accent">
             <a href={postPath(post)} class="after:absolute after:inset-0">
               {data.title}
             </a>
-          </h3>
+          </Baslik>
         </>
       )
     }

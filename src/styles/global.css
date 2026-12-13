@@ -40,6 +40,8 @@
   --line: #e4e2dc;
   --accent: var(--color-cini-600);
   --accent-soft: var(--color-cini-100);
+  /* accent-soft zemin üstündeki metin: accent (cini-600) orada 4,17:1 kalır, AA için 4,5 gerekir */
+  --accent-strong: var(--color-cini-700);
   /* Yapışkan başlığın yüksekliği: motion/init.ts ölçüp yazar (girişli / dar ekranda büyür);
      betik koşana dek misafir başlığı (her genişlikte 76 px) */
   --header-h: 76px;
@@ -54,6 +56,7 @@
   /* dark'ta vurgu hafif açılır */
   --accent: var(--color-cini-400);
   --accent-soft: var(--color-cini-950);
+  --accent-strong: var(--color-cini-400);
 }
 
 @theme inline {
@@ -64,6 +67,7 @@
   --color-line: var(--line);
   --color-accent: var(--accent);
   --color-accent-soft: var(--accent-soft);
+  --color-accent-strong: var(--accent-strong);
 }
 
 @layer base {
