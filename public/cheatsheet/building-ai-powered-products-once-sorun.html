@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=794" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'" />
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" />
+  <style>html{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{size:A4 portrait;margin:0}</style>
+  
+  <title>Building AI-Powered Products: Görsel Öğrenme Sayfası</title>
+  
+  
+  
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    html, body {
+      background-color: #000000;
+      color: #FFFFFF;
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .page {
+      position: relative;
+      width: 210mm;
+      height: 297mm;
+      padding: 12mm;
+      background-color: #000000;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    /* Kapak kartı arkasındaki tek dairesel parıltı */
+    .glow-bg {
+      position: absolute;
+      top: -18mm;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 175mm;
+      height: 82mm;
+      background: radial-gradient(circle at 35% 45%, #5A1025 0%, #4B175F 48%, rgba(0, 0, 0, 0) 76%);
+      filter: blur(22px);
+      opacity: 0.9;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .content-layer {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      gap: 9px;
+    }
+
+    /* Beyaz hap rozet + gradyan yazı */
+    .pill {
+      display: inline-block;
+      background: #FFFFFF;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 7.5pt;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      line-height: 1.2;
+    }
+
+    .pill-text {
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: #702FF5;
+    }
+
+    /* 1. Kapak Kartı (2° eğik, gradyanlı) */
+    .cover-card {
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 52%, #D02CC0 100%);
+      border-radius: 24px;
+      padding: 14px 18px;
+      transform: rotate(-2deg);
+      margin: 2px 4px 4px 4px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .cover-text {
+      flex: 1;
+    }
+
+    .cover-author {
+      font-size: 9.5pt;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 3px;
+    }
+
+    .cover-title {
+      font-size: 18pt;
+      font-weight: 800;
+      line-height: 1.12;
+      color: #FFFFFF;
+      margin-bottom: 6px;
+    }
+
+    .cover-thesis {
+      font-size: 10pt;
+      font-weight: 700;
+      line-height: 1.3;
+      color: #FFFFFF;
+    }
+
+    .cover-mascot {
+      width: 66px;
+      height: 66px;
+      flex-shrink: 0;
+    }
+
+    .src-tag {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 7.5pt;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.7);
+      margin-left: 4px;
+      white-space: nowrap;
+    }
+
+    .cover-card .src-tag {
+      color: #FFFFFF;
+      font-weight: 700;
+    }
+
+    /* 2. Neden Önemli */
+    .card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 10px 14px;
+    }
+
+    .why-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .why-text {
+      font-size: 9.2pt;
+      line-height: 1.35;
+      color: #FFFFFF;
+      font-weight: 500;
+    }
+
+    /* 3. Yolculuk (5 Durak + Kıvrılan Yol) */
+    .journey-wrap {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      padding: 2px 0;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .journey-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 1px;
+    }
+
+    .journey-sub {
+      font-size: 9pt;
+      color: rgba(255, 255, 255, 0.7);
+      font-weight: 600;
+    }
+
+    .winding-path {
+      position: absolute;
+      left: 16px;
+      top: 34px;
+      bottom: 18px;
+      width: 24px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .stop-item {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .stop-num-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 44px;
+      flex-shrink: 0;
+    }
+
+    .bridge-tag {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 6.8pt;
+      font-weight: 700;
+      color: #FFFFFF;
+      background: #000000;
+      padding: 1px 4px;
+      border-radius: 6px;
+      margin-bottom: 2px;
+      letter-spacing: 0.03em;
+    }
+
+    .stop-badge {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 52%, #D02CC0 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13pt;
+      font-weight: 800;
+      color: #FFFFFF;
+      border: 2px solid #000000;
+    }
+
+    .stop-card {
+      flex: 1;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 8px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .stop-body {
+      flex: 1;
+    }
+
+    .stop-idea {
+      font-size: 9.4pt;
+      font-weight: 700;
+      line-height: 1.28;
+      color: #FFFFFF;
+      margin-bottom: 3px;
+    }
+
+    .stop-analogy {
+      font-size: 9pt;
+      font-weight: 500;
+      line-height: 1.28;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .stop-analogy strong {
+      color: #FFFFFF;
+      font-weight: 700;
+    }
+
+    .stop-svg {
+      width: 48px;
+      height: 48px;
+      flex-shrink: 0;
+    }
+
+    /* Alt 2 Sütun: Yarın Başla + Tuzaklar */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 9px;
+    }
+
+    .action-card {
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 52%, #D02CC0 100%);
+      border-radius: 24px;
+      padding: 11px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .action-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .action-list li {
+      font-size: 9.2pt;
+      font-weight: 700;
+      line-height: 1.28;
+      color: #FFFFFF;
+    }
+
+    .action-card .src-tag {
+      color: #FFFFFF;
+      font-weight: 700;
+    }
+
+    .traps-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 11px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .traps-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .traps-list li {
+      font-size: 9pt;
+      font-weight: 500;
+      line-height: 1.28;
+      color: #FFFFFF;
+    }
+
+    .traps-list li strong {
+      font-weight: 700;
+    }
+
+    /* 6. Akılda Kalacak Cümle + İmza Satırı */
+    .footer-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 2px;
+    }
+
+    .quote-box {
+      flex: 1;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 8px 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .quote-text {
+      font-size: 9.5pt;
+      font-weight: 700;
+      color: #FFFFFF;
+      line-height: 1.25;
+    }
+
+    .signature-pill {
+      background: #FFFFFF;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      font-size: 9pt;
+      font-weight: 800;
+      line-height: 1;
+      flex-shrink: 0;
+      margin-left: 4px;
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="glow-bg"></div>
+
+    <div class="content-layer">
+      <!-- 1. KAPAK KARTI -->
+      <header class="cover-card">
+        <div class="cover-text">
+          <div class="cover-author">Dr. Marily Nika</div>
+          <h1 class="cover-title">Building AI-Powered Products</h1>
+          <p class="cover-thesis">
+            Yapay zekâ tek başına ürün değildir; değer, onu gerçek bir kullanıcı sorununu çözen deneyime dönüştürdüğünde doğar.
+            <span class="src-tag">(Önsöz)</span>
+          </p>
+        </div>
+        <!-- Özgün Maskot: Kapak Pozu (El sallayan yuvarlak şef-kaşif) -->
+        <svg class="cover-mascot" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M24 28C24 18 31 12 40 12C49 12 56 18 56 28H24Z" fill="#FFFFFF"/>
+          <circle cx="40" cy="44" r="20" fill="#000000" stroke="#FFFFFF" stroke-width="4"/>
+          <circle cx="33" cy="42" r="2.8" fill="#FFFFFF"/>
+          <circle cx="47" cy="42" r="2.8" fill="#FFFFFF"/>
+          <path d="M35 50C37.5 53 42.5 53 45 50" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+          <path d="M60 38C66 34 69 27 65 22" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+      </header>
+
+      <!-- 2. NEDEN ÖNEMLİ -->
+      <section class="card why-row">
+        <span class="pill"><span class="pill-text">NEDEN ÖNEMLİ</span></span>
+        <p class="why-text">
+          Birçok ekip, sırf moda olduğu için ürünlerine yapay zekâ ekliyor. Oysa yapay zekâ klasik yazılımdan farklıdır; kesin kurallarla değil, olasılıklarla ve veriyle çalışır.
+          <span class="src-tag">(B1, B5)</span>
+        </p>
+      </section>
+
+      <!-- 3. YOLCULUK (5 DURAK) -->
+      <section class="journey-wrap">
+        <div class="journey-header">
+          <span class="pill"><span class="pill-text">YOLCULUK</span></span>
+          <span class="journey-sub">Mutfaktan tabağa 5 adımda yapay zekâ ürünü</span>
+        </div>
+
+        <!-- Kıvrılan yol çizgisi (gradyan) -->
+        <svg class="winding-path" viewBox="0 0 24 400" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="pathGrad" x1="0" y1="0" x2="0" y2="400" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#702FF5"/>
+              <stop offset="50%" stop-color="#9A20DD"/>
+              <stop offset="100%" stop-color="#D02CC0"/>
+            </linearGradient>
+          </defs>
+          <path d="M12 0 C22 45, 2 90, 12 135 C22 180, 2 225, 12 270 C22 315, 2 360, 12 400" stroke="url(#pathGrad)" stroke-width="3.5" stroke-linecap="round"/>
+        </svg>
+
+        <!-- Durak 1 -->
+        <div class="stop-item">
+          <div class="stop-num-col">
+            <div class="stop-badge">1</div>
+          </div>
+          <div class="stop-card">
+            <div class="stop-body">
+              <p class="stop-idea">Yapay zekâ %100 kesinlik vermez; veriye bağımlıdır ve zamanla kararları sapabilir. <span class="src-tag">(B1)</span></p>
+              <p class="stop-analogy"><strong>Şöyle düşün:</strong> Her seferinde aynı çıkan fırın değil, malzemenin tazeliğine göre tadı değişen bir aşçıdır.</p>
+            </div>
+            <!-- Maskot Poz 1: Değişken tencere başında düşünen maskot -->
+            <svg class="stop-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="24" cy="24" r="12" fill="#000000" stroke="#FFFFFF" stroke-width="3"/>
+              <circle cx="20" cy="23" r="1.8" fill="#FFFFFF"/>
+              <circle cx="28" cy="23" r="1.8" fill="#FFFFFF"/>
+              <path d="M21 29H27" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+              <rect x="34" y="34" width="22" height="16" rx="6" fill="#702FF5" stroke="#FFFFFF" stroke-width="2.5"/>
+              <path d="M39 27C39 24 42 24 42 21M47 27C47 24 50 24 50 21" stroke="#D02CC0" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Durak 2 -->
+        <div class="stop-item">
+          <div class="stop-num-col">
+            <span class="bridge-tag">BU YÜZDEN</span>
+            <div class="stop-badge">2</div>
+          </div>
+          <div class="stop-card">
+            <div class="stop-body">
+              <p class="stop-idea">Yapay zekâ ürünleri "yap-unut" değil, AIPDL döngüsünde MVQ eşiğine kadar tekrarlanır. <span class="src-tag">(B2, B3)</span></p>
+              <p class="stop-analogy"><strong>Şöyle düşün:</strong> Yemeği tek seferde servis etmezsin; kıvamı tutana kadar her kaşıkta tadına bakıp düzeltirsin.</p>
+            </div>
+            <!-- Maskot Poz 2: Kaşıkla tadına bakan maskot -->
+            <svg class="stop-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="28" cy="28" r="13" fill="#000000" stroke="#FFFFFF" stroke-width="3"/>
+              <circle cx="24" cy="26" r="1.8" fill="#FFFFFF"/>
+              <circle cx="32" cy="26" r="1.8" fill="#FFFFFF"/>
+              <circle cx="28" cy="33" r="2.2" fill="#FFFFFF"/>
+              <path d="M38 35L53 22" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+              <ellipse cx="53" cy="21" rx="5" ry="3.5" transform="rotate(-35 53 21)" fill="#9A20DD" stroke="#FFFFFF" stroke-width="2"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Durak 3 -->
+        <div class="stop-item">
+          <div class="stop-num-col">
+            <span class="bridge-tag">AMA</span>
+            <div class="stop-badge">3</div>
+          </div>
+          <div class="stop-card">
+            <div class="stop-body">
+              <p class="stop-idea">Doğruluk, hız, gizlilik ve inşa et/satın al kararları tek alanda dengelenir. <span class="src-tag">(B3, B5)</span></p>
+              <p class="stop-analogy"><strong>Şöyle düşün:</strong> Ateşi açarsan yemek çabuk pişer ama yanabilir; lezzet için ısıyı ve süreyi ayarlarsın.</p>
+            </div>
+            <!-- Maskot Poz 3: Ocak düğmesini (slider) ayarlayan maskot -->
+            <svg class="stop-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="24" cy="24" r="12" fill="#000000" stroke="#FFFFFF" stroke-width="3"/>
+              <circle cx="20" cy="23" r="1.8" fill="#FFFFFF"/>
+              <circle cx="28" cy="23" r="1.8" fill="#FFFFFF"/>
+              <path d="M20 28C22 30 26 30 28 28" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+              <line x1="14" y1="48" x2="54" y2="48" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="38" cy="48" r="6" fill="#D02CC0" stroke="#FFFFFF" stroke-width="2.5"/>
+              <path d="M44 20C48 25 48 31 44 35C40 31 40 25 44 20Z" fill="#702FF5" stroke="#FFFFFF" stroke-width="2"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Durak 4 -->
+        <div class="stop-item">
+          <div class="stop-num-col">
+            <span class="bridge-tag">ÇÜNKÜ</span>
+            <div class="stop-badge">4</div>
+          </div>
+          <div class="stop-card">
+            <div class="stop-body">
+              <p class="stop-idea">Model ancak verisi kadar iyidir; süreçte insan denetimi (human-in-the-loop) hep kalmalıdır. <span class="src-tag">(B3, B5)</span></p>
+              <p class="stop-analogy"><strong>Şöyle düşün:</strong> Bayat malzemeden iyi yemek çıkmaz; şefin tadım kaşığı mutfaktan hiç eksik olmamalıdır.</p>
+            </div>
+            <!-- Maskot Poz 4: Büyüteçle malzemeyi kontrol eden maskot -->
+            <svg class="stop-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="22" cy="26" r="12" fill="#000000" stroke="#FFFFFF" stroke-width="3"/>
+              <circle cx="18" cy="25" r="1.8" fill="#FFFFFF"/>
+              <circle cx="26" cy="25" r="1.8" fill="#FFFFFF"/>
+              <path d="M19 30H25" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="44" cy="30" r="9" fill="#000000" stroke="#9A20DD" stroke-width="3.5"/>
+              <line x1="50" y1="37" x2="57" y2="46" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+              <circle cx="44" cy="30" r="3" fill="#FFFFFF"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Durak 5 -->
+        <div class="stop-item">
+          <div class="stop-num-col">
+            <span class="bridge-tag">BÖYLECE</span>
+            <div class="stop-badge">5</div>
+          </div>
+          <div class="stop-card">
+            <div class="stop-body">
+              <p class="stop-idea">Başarı tek sayıyla değil; ürün, sistem ve model metriklerinin karışımıyla ölçülür. <span class="src-tag">(B6)</span></p>
+              <p class="stop-analogy"><strong>Şöyle düşün:</strong> İyi bir içecek tek buzla değil, üç farklı tadın dengeli karışımıyla ortaya çıkar.</p>
+            </div>
+            <!-- Maskot Poz 5: Üç küplü bardağı tutan maskot -->
+            <svg class="stop-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="20" cy="26" r="11" fill="#000000" stroke="#FFFFFF" stroke-width="3"/>
+              <circle cx="17" cy="25" r="1.6" fill="#FFFFFF"/>
+              <circle cx="23" cy="25" r="1.6" fill="#FFFFFF"/>
+              <path d="M17 30C19 32 21 32 23 30" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+              <path d="M35 20H55L51 50H39L35 20Z" fill="#000000" stroke="#FFFFFF" stroke-width="2.8" stroke-linejoin="round"/>
+              <rect x="40" y="29" width="6" height="6" rx="1.5" fill="#702FF5"/>
+              <rect x="46" y="36" width="6" height="6" rx="1.5" fill="#9A20DD"/>
+              <rect x="39" y="40" width="6" height="6" rx="1.5" fill="#D02CC0"/>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4 & 5. YARIN BAŞLA VE TUZAKLAR -->
+      <section class="bottom-grid">
+        <div class="action-card">
+          <div><span class="pill"><span class="pill-text">YARIN BAŞLA</span></span></div>
+          <ul class="action-list">
+            <li>1. Önce "Yapay zekâsız çözülür mü?" diye sor; gerekmiyorsa ekleme. <span class="src-tag">(B5)</span></li>
+            <li>2. Üç aday fikri RICE (Erişim × Etki × Güven / Efor) ile puanla. <span class="src-tag">(B2)</span></li>
+            <li>3. Ürün, sistem ve model için birer metrik seçip Kuzey Yıldızı'na bağla. <span class="src-tag">(B6)</span></li>
+          </ul>
+        </div>
+
+        <div class="traps-card">
+          <div><span class="pill"><span class="pill-text">TUZAKLAR</span></span></div>
+          <ul class="traps-list">
+            <li><strong>"Parlak YZ nesnesi" tuzağı:</strong> Sırf havalı diye sorunsuz yere yapay zekâ koymak. <span class="src-tag">(B2)</span></li>
+            <li><strong>GenAI'yı tüm yapay zekâ sanmak:</strong> Geleneksel yapay zekânın yerini aldığını düşünmek. <span class="src-tag">(B1)</span></li>
+            <li><strong>Tek metriğe bakmak:</strong> Model doğruluğunu kullanıcı ve sistem sağlığından ayrı ölçmek. <span class="src-tag">(B6)</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 6. AKILDA KALACAK CÜMLE + İMZA -->
+      <footer class="footer-row">
+        <div class="quote-box">
+          <span class="pill"><span class="pill-text">ALINTI</span></span>
+          <p class="quote-text">"AI is not the product; the experience is the product." <span class="src-tag">(Önsöz)</span></p>
+        </div>
+        <div class="signature-pill"><span class="pill-text">yusufdeniz.com</span></div>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>

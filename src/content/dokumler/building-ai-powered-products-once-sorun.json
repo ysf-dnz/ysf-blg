@@ -1,0 +1,205 @@
+{
+  "surum": 1,
+  "dil": "tr",
+  "sureSn": 1101,
+  "kaynak": "Yerel konuşma tanıma (ggml-large-v3-turbo)",
+  "olusturuldu": "2026-12-13",
+  "paragraflar": [
+    {
+      "sn": 0,
+      "metin": "Teknoloji dünyasında son zamanlarda hani fısıltıyla başlayıp artık bas bas bağrılan bir kehanet var. Gelecekte tüm ürün yöneticileri birer yapay zeka ürün yöneticisi olacak. Evet bunu çok sık duyuyoruz. İlk duyduğunda kulağa biraz iddialı geliyor değil mi? Evet. Ama bir durup düşününce bu cümle aslında senin kariyerinin geleceği hakkında ne söylüyor?"
+    },
+    {
+      "sn": 25,
+      "metin": "Bugün tam da bu konuyu masaya yatırıyoruz. Yani yapay zeka destekli bir ürün fikri nasıl doğar, nasıl büyür, nasıl hayata geçer? Ve bu yolculuğun tabiri caizse kaptan köşkünde oturan yapay zeka ürün yöneticisi kimdir? Bizden yani geleneksel ürün yöneticilerinden neyi farklı yapar?"
+    },
+    {
+      "sn": 45,
+      "metin": "Bu derinlemesine analiz içinde Dr. Marily Nika'nın yapay zeka destekli ürünler geliştirmek adlı adeta bir yol haritası niteliğindeki kitabını kaynak alıyoruz. Amacımız basit. Sana bir yapay zeka ürün yöneticisinin zihnine girme ve bir fikrin nasıl ete kemiğe büründüğünü tüm çıplaklığıyla anlama fırsatı sunmak."
+    },
+    {
+      "sn": 68,
+      "metin": "Zamanlama daha iyi olamazdı gerçekten. Yani 2023'te OpenAI'nin ChatGPT'yi hayatımıza sokmasıyla birlikte dijital ürün dünyasında adeta bir deprem yaşandı. Kesinlikle bir kırılma anıydı. O güne kadar olsa iyi olur denen yapay zeka bir gecede olmazsa olmaz haline geldi."
+    },
+    {
+      "sn": 89,
+      "metin": "Şu an Silikon Vadisi'ndeki hangi şirketin kapısını çalsanız içeride birileri mutlaka ürünlerine nasıl yapay zeka entegre edebileceklerini tartışıyordur. Dolayısıyla bu ölü bu süreci anlamak artık sadece bir merak meselesi değil bir zorunluluk haline geldi. O zaman en temelden başlayalım. Ben yıllardır ürün yönetiyorum."
+    },
+    {
+      "sn": 110,
+      "metin": "Hep üçlü bir denge üzerinde yürüyorum. İş hedefleri, teknoloji kapasitesi ve kullanıcı deneyimi. Dr. Nika'nın kitabındaki Venn şeması da tam olarak bunu söylüyor zaten. Peki yapay zeka ürün yöneticisi bu denkleme ne katıyor da her şey değişiyor? O denkleme dördüncü, devasa ve biraz da kaotik bir halka ekliyor."
+    },
+    {
+      "sn": 130,
+      "metin": "Dördüncü bir halka. Aynen. Yapay zeka ve makine öğrenmesi araştırması ve mühendisliği. İşte bu dördüncü halka oyunun kurallarını temelden değiştiriyor. Çünkü yapay zeka bizim bildiğimiz geleneksel yazılımlar gibi çalışmıyor. Nasıl yani? En temel fark yapay zekanın olasılıksal doğasıdır."
+    },
+    {
+      "sn": 152,
+      "metin": "Geleneksel yazılım deterministiktir. Yani eğer kullanıcı bu butona basarsa bu ekranı göster gibi net kurallarla çalışır. Evet, birebir eşittir. Kodda ne yazıyorsa o olur, sürpriz yok. Aynen öyle. Ama yapay zeka sistemleri olasılıklarla konuşur. Bir butona basıldığında ne olacağını yüzde yüz kesinlikle söylemez."
+    },
+    {
+      "sn": 173,
+      "metin": "Bir resme bakar ve der ki bu resimde yüzde seksen ihtimalle bir köpek var. Ya da bir metni analiz eder. Bu müşteri yorumu yüzde doksan beş ihtimalle olumsuz bir duygu içeriyor der. Asla yüzde yüz yoktur. İşte bu belirsizlik, bu gri alan, yapay zeka ürün yöneticisinin her gün yönetmek zorunda olduğu en temel gerçeklik."
+    },
+    {
+      "sn": 195,
+      "metin": "Yüzde yüz kesinlik yoksa o zaman bu sistemi neye göre eğitiyoruz? Performansı nasıl ölçüyoruz? Her şey dönüp dolaşıp eldeki verinin kalitesine mi geliyor? Tam olarak doğru noktaya geldin. Bu bizi ikinci temel farka getiriyor. Yapay zeka sistemleri veriye açtır. Onları adeta veriyle beslersin."
+    },
+    {
+      "sn": 216,
+      "metin": "Elindeki algoritma dünyanın en iyisi olabilir. Ama onu beslediğin veri kalitesizse, eksikse, yanlıysa sonuç felaket olur. Çöp girer, çöp çıkar. Tam olarak bu. Bu da ürün yöneticisini sürekli bir ikilemde bırakır. Daha iyi bir ürün için daha fazla veri mi toplamalıyım yoksa kullanıcı gizliliğini mi önceliklendirmeliyim?"
+    },
+    {
+      "sn": 237,
+      "metin": "Bu üzerinde günlerce düşünülecek etik ve stratejik bir denge. Bu inanılmaz bir şey. Geleneksel yazılımda böyle bir sorunumuz pek yok. Bir de kitapta model sapması diye bir kavramdan bahsediliyor. Bu da kulağa biraz korkutucu geldi. Yani ürünü piyasaya sürdükten sonra ürün kendi kendine bozulabilir mi?"
+    },
+    {
+      "sn": 258,
+      "metin": "Ya da performansı düşebilir mi? Kesinlikle. Ve bu üçüncü büyük fark. Yapay zeka modelleri statik değildir. Canlı organizmalar gibidir. Piyasaya sürdüğün an zamanla eskimeye başlarlar. Neden? Çünkü dünya değişir. Kullanıcı davranışları değişir. Yeni veriler ortaya çıkar. Modelin öğrendiği dünyayla gerçek dünya arasındaki makas açılır."
+    },
+    {
+      "sn": 280,
+      "metin": "Buna model drift yani model sapması diyoruz. Anladım. Bu da bize yapay zeka ürünlerinin tek seferlik bir sürüm olmadığını gösteriyor. Onlar daha çok bahçıvanlık gibi. En iyi tohumu eksen bile sürekli sulaman, gübrelemen, yabani otları temizlemen gerekir. Yoksa ürün solar gider. Aynen. Bu da sürekli bakım, izleme ve yeniden eğitim gerektiriyor."
+    },
+    {
+      "sn": 302,
+      "metin": "Yani destek ve bakım ekipleri için tam bir kabus olmalı bu durum. Peki ya şu meşhur kara kutu meselesi, özellikle derin öğrenme gibi karmaşık modellerin bir kararı nasıl verdiklerini biz insanların bile tam olarak anlayamadığı söyleniyor. Bir ürün yöneticisi olarak içini göremediğim bir kutuya nasıl güvenebilirim?"
+    },
+    {
+      "sn": 323,
+      "metin": "Bu belki de en kritik ve en felsefi sorun. Yorumlanabilirlik ihtiyacı. Düşünsene, bir yapay zeka bir kişinin kredi başvurusunu reddediyor. Kişi bankaya gidip neden diye sorduğunda bankanın cevabı bilmiyoruz, algoritma öyle karar verdi. Olabilir mi? Olamaz, tabii ki. Veya bir doktorun kullandığı yapay zeka bir teşhis önerdiğinde doktor o önerinin arkasındaki mantığı anlamak ister."
+    },
+    {
+      "sn": 351,
+      "metin": "İşte bu yüzden özellikle finans, sağlık gibi yüksek riskli alanlarda şeffaflık, hayati. Yapay zeka ürün yöneticisi sadece doğru çalışan değil, aynı zamanda kararlarını insanlara açıklayabilen sistemler tasarlamak zorunda. Bu da işin en zorlu yanlarından biri."
+    },
+    {
+      "sn": 373,
+      "metin": "Anlıyorum. Yani belirsizlik, veri bağımlılığı, sürekli bakım ve açıklanamazlık gibi tamamen yeni bir dizi problemle uğraşıyoruz. Peki yapay zeka dediğimiz bu geniş kavramı biraz daha netleştirebilir miyiz? Kitapta Dr. Nika bunu dört evreye ayırmış. Sanki bir roketin katmanları gibi."
+    },
+    {
+      "sn": 393,
+      "metin": "Çok güzel bir benzetme. Evet, dört evreden bahsedebiliriz. Birincisi, hepimizin aşina olduğu geleneksel yapay zeka. Aslında 1950'lerden beri hayatımızda. Siri'ye bir şey sormak, Google Translate ile bir metni çevirmek, telefonun yüz tanımayla açılması… Evet, hepsi tek bir işi çok iyi yapan sistemler."
+    },
+    {
+      "sn": 415,
+      "metin": "Aynen. Bunların hepsi belirli ve dar bir görevi çok iyi yapan yapay zekalar. İkinci evre ise son birkaç yıldır hepimizi şaşkına çeviren üretken yapay zeka yani GenAI. DALL-E'ye hayalindeki bir resmi çizdirmek veya ChatGPT'ye bir e-posta yazdırmak gibi sıfırdan yeni ve orijinal içerikler üreten dalga bu."
+    },
+    {
+      "sn": 439,
+      "metin": "Aynen. Buradan sonrası ise biraz daha geleceğe hatta bilim kurguya göz kırpan adımlar. Üçüncü evre, belki 2030'larda görebileceğimiz varsayımsal yapay genel zeka, AGI. Bu tek bir görevi değil, insanın yapabildiği hemen her türlü bilişsel görevi öğrenebilen ve uygulayabilen bir zeka türü."
+    },
+    {
+      "sn": 459,
+      "metin": "Çok iddialı. Öyle. Dördüncü ve son evre ise yapay süper zeka, ASI. Bu da insan zekasını her alanda fersah fersah aşan, belki de iklim değişikliği gibi en büyük sorunlarımıza çözümler bulabilecek teorik bir teknoloji. Bu evrimsel bakış açısı ufuk açıcı. Ama ben bir ürün yöneticisi olarak masamda otururken acaba bir yapay süper zeka mı yapsam diye düşünmüyorum tabii."
+    },
+    {
+      "sn": 484,
+      "metin": "Daha pratik bir şeye ihtiyacım var. Elbette. İşte bu noktada Dr. Nika, yapay zekanın bir ürüne kattığı değeri süper güçler olarak tanımlıyor. Bu, neden yapay zeka kullanmalıyım sorusunun en net cevabı. Mesela, ilk süper güç, devasa veriden ve içerikten öğrenme."
+    },
+    {
+      "sn": 505,
+      "metin": "Spotify'ı düşün, eskiden kaset alırdık, CD alırdık. Şimdi Spotify, benim o anki ruh halime göre, daha önce hiç duymadığım ama bayılacağım bir şarkıyı nasıl oluyor da bulup önüme koyabiliyor? Çünkü milyarlarca dinleme verisinden öğreniyor. Bir diğeri de ölçeklenebilir kişiselleştirme."
+    },
+    {
+      "sn": 525,
+      "metin": "Bu da inanılmaz bir şey. Netflix'in milyonlarca kullanıcısı var ve her birimizin ana sayfası farklı. Hatta daha da ileri gidiyorlar, aynı dizinin kapak fotoğrafını bile sana ve bana farklı gösteriyorlar. Evet, evet. Senin tıklama ihtimali olan görselle benimki farklı olabiliyor. Milyonlarca kişiye bu kadar özel bir deneyim sunmak, geleneksel yazılımla imkansız."
+    },
+    {
+      "sn": 550,
+      "metin": "Kesinlikle. Bu, her kullanıcıya özel bir terzi dikimi gibi. Üçüncü süper güç ise en heyecanlısı. Yeni içerik ve deneyimler üretme. Yani üretken yapay zekanın alanı. Adobe Firefly ile bir görselin arka planını saniyeler içinde değiştirebilmek veya ChatGPT ile bir pazarlama metni oluşturabilmek."
+    },
+    {
+      "sn": 570,
+      "metin": "Bu, otomasyonun ötesinde yaratıcılığın kendisini otomatize etme potansiyeli taşıyor. Aynen. Son olarak da tahmin ve öngörü süper gücü var. Geçmiş satış verilerine bakarak bir sonraki çeyrekte ne kadar ürün satılacağını tahmin etmek veya müşteri davranışlarından yola çıkarak kimin aboneliğini iptal etme riski taşıdığını öngörmek."
+    },
+    {
+      "sn": 592,
+      "metin": "Bu şirketlere muazzam bir stratejik avantaj sağlıyor. Peki, bu süper güçler kulağa harika geliyor ama aynı zamanda çok soyut. Ben bir ürün yöneticisiyim ve masamda 10 tane fikir var diyelim. Bunlardan hangisinin gerçekten hayata geçirilebilir bir yapay zeka ürününe dönüşeceğini nasıl anlarım? Nereden başlamam gerekiyor? Bir yol haritası var mı?"
+    },
+    {
+      "sn": 614,
+      "metin": "Harika bir soru. Evet var. Dr. Nika buna yapay zeka ürün geliştirme yaşam döngüsü diyor. Bu beş aşamalı döngüsel bir süreç. Her şey fikir geliştirme yani ideation ile başlıyor. Amaç parlak bir teknoloji bulup ona bir sorun uydurmak değil, tam tersi. Önce sorun. Evet. Gerçek kullanıcıların canını sıkan, çözülmemiş bir acı noktası bulmak ve sormak."
+    },
+    {
+      "sn": 638,
+      "metin": "Acaba yapay zekanın süper güçleri bu sorunu benzersiz bir şekilde çözebilir mi? Fikirler ortaya atıldıktan sonra da o önceliklendirme kabusu başlar. Kitapta RICE çerçevesinden bahsediliyor. Bu bir kısaltma. Reach, Impact, Confidence ve Effort. Yani erişim, etki, güven ve çaba."
+    },
+    {
+      "sn": 658,
+      "metin": "Aynen. Bir fikrin kaç kişiye ulaşacağı, ne kadar etki yaratacağı, bu tahminlerimize ne kadar güvendiğimiz ve bunu yapmanın ne kadar çaba gerektireceği. Ama bu RICE çerçevesi kağıt üzerinde mantıklı olsa da etki veya güven gibi metrikler çok subjektif değil mi? Bir ekibin bu konuda saatlerce tartışıp hiçbir yere varamadığını hayal edebiliyorum."
+    },
+    {
+      "sn": 682,
+      "metin": "Pratikte bu iş nasıl yürüyor? İşte bu yüzden güven metriği çok kritik. Fikrin etkisine dair tahmin bir veri analizine mi dayanıyor yoksa sadece birinin bence harika olur demesine mi? Bu subjektifliği bir nebze olsun nesnelleştirmeye çalışır. Ama evet günün sonunda bu bir sanattır, bilim değil ve o tartışmalar kaçınılmaz."
+    },
+    {
+      "sn": 704,
+      "metin": "Bu aşamayı geçtik diyelim. İkinci adım fırsat değerlendirme. Burada fikrin meşhur ürün-pazar uyumu potansiyeline bakılır. Kitaptaki Venn şemasına göre bu uyum üç temel direğe dayanır. Birincisi işletme geçerliliği. Bu ürün para kazandırır mı? Pazar yeterince büyük mü? İkincisi teknik uygulanabilirlik."
+    },
+    {
+      "sn": 725,
+      "metin": "Bunu yapacak veriye, teknolojiye ve mühendislik gücüne sahip miyiz? Ve üçüncüsü, belki de en önemlisi kullanıcı arzulanılırlığı. Yani insanlar bunu gerçekten istiyor mu? Gerçek bir sorunu çözüyor mu? Çünkü dünyanın en iyi teknolojisini de yapsan, kimsenin umurunda olmayan bir sorunu çözüyorsan o ürün başarısız olmaya mahkumdur."
+    },
+    {
+      "sn": 749,
+      "metin": "Bu üçüne de evet diyebilmek lazım. Kesinlikle. Eğer bu üçlü süzgeçten geçersek, üçüncü aşama olan kavram ve prototip geliştirmeye geliyoruz. Yani bir minimum uygulanabilir ürün, MVP oluşturma zamanı. Fakat bir yapay zeka MVP'si geleneksel olandan biraz farklıdır. Sadece temel özellikleri sunmak yetmez. Potansiyeli göstermesi lazım."
+    },
+    {
+      "sn": 770,
+      "metin": "Aynen. Kullanıcıya o ürünün gelecekte sunacağı yapay zeka sihrinin küçük bir parçasını, bir tadımlık da olsa göstermesi gerekir. O potansiyeli hissettirmeli. Prototip hazır. Şimdi dördüncü aşama. Test ve analiz. Ürünü gerçek kullanıcıların önüne koyup, onların tepkilerini, geri bildirimlerini topladığımız ve performansı ölçtüğümüz yer."
+    },
+    {
+      "sn": 796,
+      "metin": "Ve bu aşamanın sonunda o kritik an gelir. Devam mı, tamam mı kararı. Yani go no go decision. Bütün emekler boşa gidebilir veya tam gaz ileriye gidebilirsiniz. Evet. Eğer devam kararı çıkarsa, son aşama piyasaya sürme yani roll out başlar."
+    },
+    {
+      "sn": 816,
+      "metin": "Ama daha önce de konuştuğumuz gibi bu bir son değil, yeni bir başlangıç. Bahçıvanlık başlıyor. Aynen. Ürün pazara çıktığı andan itibaren o bahçıvanlık görevi başlar. Sürekli izleme, bakım, modelin güncellenmesi ve iyileştirme döngüsü. Yapay zeka ürünleri asla tamamlandı sayılmaz."
+    },
+    {
+      "sn": 837,
+      "metin": "Bu süreç kulağa çok yapılandırılmış geliyor. Ama eminim ki gerçek dünya bu kadar temiz ve sıralı değildir. Bu adımları atarken bir ürün yöneticisinin uykularını kaçıran zorlu kararlar vardır. Sanırım işin asıl zorluğu bu ödünleşimleri yönetmekte. Kesinlikle. Yapay zeka ürün yöneticisinin işinin yüzde sekseni belki de bu ödünleşimleri yani trade-off'ları yönetmektir."
+    },
+    {
+      "sn": 863,
+      "metin": "Sürekli olarak birbiriyle çelişen hedefler arasında bir denge kurmak zorundasın. En klasik örneklerden biri doğruluk ve hız arasındaki gerilimdir. Otonom bir araba düşün. Önümdeki nesnenin bir insan mı? Yoksa bir çöp poşeti mi olduğunu yüzde yüz doğrulukla anlamaya çalışması mı daha önemli? Yoksa milisaniyeler içinde hızlı bir karar verip frene basması mı?"
+    },
+    {
+      "sn": 887,
+      "metin": "Mutlak doğruluk peşinde koşmak bazen ölümcül bir gecikme anlamına gelebilir. Tam olarak Ve bu kararı vermek zorunda olan kişi de ürün yöneticisi. Bu muazzam bir sorumluluk. Kullanıcı güvenliğini, ürün performansını ve şirket hedeflerini aynı anda dengelemek zorundasın. Bir diğer çelişki de sanırım karmaşıklık ve basitlik arasında o kara kutu meselesine geri dönüyoruz."
+    },
+    {
+      "sn": 913,
+      "metin": "Tam olarak çok karmaşık, milyarlarca parametreli bir derin öğrenme modeli belki daha doğru sonuçlar veriyor. Ama neden o sonucu verdiğini kimse açıklayamıyor. Öte yandan daha basit, daha yorumlanabilir bir model belki yüzde iki daha az doğru sonuç verse de… Şeffaflığı sayesinde daha fazla güven yaratabilir."
+    },
+    {
+      "sn": 935,
+      "metin": "Kesinlikle. Kullanıcılarda ve yasal düzenleyicilerde hangisini seçersin? Bu sorunun kolay bir cevabı yok. Bu, hepimizin her gün yaşadığı bir ikilemi aklıma getiriyor. Kullanıcı gizliliği ve kişiselleştirme. Spotify'ın benim ruh halimi benden iyi bilmesini seviyorum ama aynı zamanda bu kadar çok şeyi hakkımda bilmesi beni biraz ürkütüyor."
+    },
+    {
+      "sn": 959,
+      "metin": "Bu dengeyi nerede kurmak gerekiyor? Bu da tamamen ürün yöneticisinin vermesi gereken etik ve stratejik bir karar. Kesinlikle. Son olarak da çok pratik ama bir o kadar da önemli bir ödünleşim var. Kendin yap ya da satın al. Build or buy. Şirketin ihtiyaç duyduğu bir yüz tanıma teknolojisini sıfırdan kendi mi geliştirmeli yoksa piyasadaki hazır bir API'yi mi kullanmalı?"
+    },
+    {
+      "sn": 983,
+      "metin": "Bu da zor bir karar. Eğer geliştireceğin teknoloji şirketinin temel rekabet avantajını oluşturacaksa onu içeride sıfırdan yapmak mantıklı olabilir. Ama standart bir teknoloji ise hazır bir çözüme entegre etmek genellikle daha hızlı ve daha ucuz bir yoldur. Ve sanırım burada da stratejik bir risk var. Eğer temel teknolojini dışarıdan alırsan, o şirketin rakibinin tarafından satın alınma veya hizmetini durdurma riski her zaman mevcut."
+    },
+    {
+      "sn": 1011,
+      "metin": "Bu kararların hiçbiri siyah beyaz değil. Hiçbiri. İyi bir yapay zeka ürün yöneticisi, bu gri alanlarda yolunu bulabilen, teknik, iş ve insan faktörlerini bir arada harmanlayarak en doğru denge noktasını arayan kişidir. O halde toparlayalım. Bugün Dr. Nika'nın kitabından yola çıkarak gördük ki bir yapay zeka ürün yöneticisi olmak sadece yeni bir teknoloji öğrenmek değil."
+    },
+    {
+      "sn": 1035,
+      "metin": "Bu belirsizliği kucaklayan, veriye dayalı kararlar alan, sürekli öğrenen ve en önemlisi teknoloji ile insan ihtiyaçları arasında köprü kuran çok özel bir rol. Bir fikrin doğuşundan ürünün piyasaya çıkıp yaşamaya devam etmesine kadar uzanan yapılandırılmış bir döngü var. Ama başarının asıl anahtarı o doğruluk ve hız, gizlilik ve kişiselleştirme gibi bitmek bilmeyen ödünleşimler arasında doğru dengeyi kurabilme sanatında yatıyor."
+    },
+    {
+      "sn": 1066,
+      "metin": "Böylece en başta söylediğimiz o iddialı söze geri dönüyoruz. Gelecekte tüm ürün yöneticileri birer yapay zeka ürün yöneticisi olacak. Bu artık yapay zekanın ürün geliştirmenin bir yan dalı değil, ana damarlarından biri haline geldiğinin en net göstergesi. O zaman, bu derinlemesine analizi sana son bir düşünceyle bitirelim."
+    },
+    {
+      "sn": 1088,
+      "metin": "Kendi çalıştığın alanda, sektöründe, yapay zekanın henüz çözmediği hangi kullanıcı acı noktası var? Kitapta konuştuğumuz o süper güçlerden hangisini kullanmak bu sorunu çözmek için bir devrim yaratabilirdi?"
+    }
+  ]
+}
