@@ -1,0 +1,189 @@
+{
+  "surum": 1,
+  "dil": "tr",
+  "sureSn": 1017,
+  "kaynak": "Yerel konuşma tanıma (ggml-large-v3-turbo)",
+  "olusturuldu": "2026-12-13",
+  "paragraflar": [
+    {
+      "sn": 0,
+      "metin": "Merhaba ve hoş geldiniz. Bugün yapay zeka'nın belki de geleceğini en çok şekillendirecek alanlardan birine dalıyoruz. Nedensel yapay zeka. Şimdi konuyu açmak için hepimizin bildiği o klasik örnek var ya. Dondurma ve boğulma vakaları. Aynen o. Yaz aylarında dondurma satışları artınca boğulma vakaları da artıyor."
+    },
+    {
+      "sn": 23,
+      "metin": "Standart bir yapay zeka buna baktığında ne görür? Arada çok güçlü bir bağlantı yani bir korelasyon görür. Ve hatta dondurma satışlarını yasaklarsak boğulmaları önleriz gibi hani absürt bir sonuca bile varabilir. Ama biz biliyoruz ki işin aslı o değil. Asıl neden bambaşka bir yerde sıcak hava. İşte tam olarak bu."
+    },
+    {
+      "sn": 44,
+      "metin": "Güneşli ve sıcak hava hem insanları dondurmaya itiyor hem de yüzmeye. İşte bugünkü konumuz yapay zekaya tam olarak bu asıl nedeni anlama yeteneğini nasıl kazandırabileceğimiz üzerine. Bu derinlemesine analiz içinde elimizde gerçekten harika bir kaynak var."
+    },
+    {
+      "sn": 65,
+      "metin": "Robert Osazuwa Ness'in Causal AI başlıklı kitabı. Bugün o kitaptaki en can alıcı fikirlerin, en çarpıcı örneklerin üzerinden geçeceğiz. Amacımız aslında bu yeni teknolojinin hani perdesini biraz aralamak, nedensel yapay zekanın ne olduğunu, Netflix'in size niye o diziyi önerdiğinden tutun da bankaların kullandığı algoritmaların daha adil olup olamayacağına kadar hayatımızı nasıl etkileyeceğini anlamak."
+    },
+    {
+      "sn": 92,
+      "metin": "Yani sadece bir teknoloji olarak ne olduğunu değil, bir zihniyet değişimi olarak neden bu kadar önemli olduğunu birlikte keşfedeceğiz. O zaman en temelden başlayalım. Yani bugünkü yapay zekanın belki de en büyük handikapından, korelasyon ve nedensellik arasında o devasa fark. Mevcut modeller örüntü bulmada, yani korelasyon tespit etmede inanılmazlar."
+    },
+    {
+      "sn": 118,
+      "metin": "E-postanızdaki spam filtresi mesela. En basit örnek, evet. Hangi kelimelerin spam mesajlarda sık geçtiğini öğreniyor ve filtreliyor. Ama burada bir tuzak var. Spam gönderenler bir gün taktik değiştirse ne olur? Yani Nijeryalı prens yerine butanlı prenses demeye başlarlarsa? Modelin kafası karışır."
+    },
+    {
+      "sn": 139,
+      "metin": "Hatta büyük ihtimalle çuvallar. Neden? Çünkü model altta yatan dolandırıcılık niyeti gibi bir nedeni anlamadı ki. Sadece belirli kelimelerle spam etiketi arasındaki istatistiksel ilişkiyi, yani korelasyonu ezberledi. İşte bu, nedensel yapay zekanın çözmeye çalıştığı temel problem."
+    },
+    {
+      "sn": 159,
+      "metin": "Ve bu problemi iş dünyasından bir örnekle, kitaptaki Netflix vakasıyla çok daha net görebiliriz. Netflix'in en büyük dertlerinden biri üye kaybı, yani churn. Aboneliğini iptal eden kullanıcılar. Aynen. Bu oranı düşürmek için bir makine öğrenmesi modeli kurduklarını hayal edelim. Model de milyonlarca kullanıcının verisini tarıyor ve çok net bir korelasyon buluyor."
+    },
+    {
+      "sn": 185,
+      "metin": "The Office dizisini düzenli olarak izleyen bir grup kullanıcı, dizi platformdan kaldırıldıktan hemen sonra aboneliklerini iptal etmiş. İlk bakışta bu çok değerli bir bilgi gibi duruyor. Evet, yönetimin önüne gidip, bakın, The Office gidince aboneler de gidiyor, diyebilirsiniz. Ama bu bilgi aslında eksik, hatta tehlikeli bile olabilir."
+    },
+    {
+      "sn": 206,
+      "metin": "Kesinlikle, çünkü bu bilgiyi sana sadece bir fotoğraf sunuyor, filmin tamamını anlatmıyor. Neden sorusuna cevap vermiyor? Belki de o kullanıcılar zaten iptal edecekti ve dizinin kaldırılması son damla oldu. Ya da belki de o kitle sadece komedi dizisi seviyordu ve platformda başka bir alternatif bulamadı. İşte korelasyon bu olasılıklar arasında bir ayrım yapamaz."
+    },
+    {
+      "sn": 229,
+      "metin": "Netflix'in asıl sorması gereken sorular çok daha derin ve bunlar eğer şöyle yapsaydık ne olurdu gibi nedensel sorular. Bu dediğin çok kritik bir nokta, çünkü The Office izleyenler gitti bilgisiyle yapabileceğin tek şey paniklemek. Ama eğer The Office'in yıldızıyla Space Force gibi benzer bir komedi dizisi yapsaydık, üye kaybını ne kadar önlerdik sorusu."
+    },
+    {
+      "sn": 253,
+      "metin": "İşte bu bir hipotez. Aynen, şirkete aksiyon alabileceği, test edebileceği bir hipotez sunuyor. Bu, bir müdahalenin olası etkisini tahmin etmeye çalışmak demek. Kesinlikle. Ya da daha kişisel bir seviyeye inelim. Kitap buna karşı olgusal akıl yürütme diyor. Aboneliğini iptal etmiş belirli bir kullanıcıya ele alalım ve soralım."
+    },
+    {
+      "sn": 276,
+      "metin": "Eğer Netflix'in öneri algoritması bu kullanıcıya Parks and Recreation dizisini daha agresif bir şekilde önerseydi, bu kişi yine de gider miydi? Bu aslında gerçekleşmemiş bir geçmişi, bir paralel evreni hayal etmek gibi. Tam olarak bu. İşte nedensel yapay zekanın vaadi de bu. Sadece geçmişte olanı raporlamak değil, farklı kararlar alınsaydı geleceğin nasıl şekillenebileceğini simüle edebilmek."
+    },
+    {
+      "sn": 303,
+      "metin": "Bu, işin rengini tamamen değiştiriyor. Peki, bu sihirli gibi görünen şeyi tam olarak nasıl yapıyor? Nedensel yapay zekayı standart makine öğrenmesinden ayıran temel yapı taşı ne? En basit tanımıyla nedensel yapay zeka, nedensel çıkarım yapma sürecini otomatikleştiren algoritmalar demek."
+    },
+    {
+      "sn": 324,
+      "metin": "Buradaki anahtar kelime ise şu, varsayımlar. Standart makine öğrenmesi genellikle sadece ham veriyi alır ve içindeki örüntüleri bulmaya çalışır. Nedensel yapay zeka ise veriyi dünyanın nasıl işlediğine dair nedensel varsayımlarla birleştirir. Yani biz modele bir nevi ipucu veriyoruz."
+    },
+    {
+      "sn": 345,
+      "metin": "Aynen. Bak, bu değişken şu değişkeni etkiler ama tersi doğru değildir gibi ön bilgilerle onu besliyoruz. Bir dakika, bu çok ilginç. Yani bu varsayımları biz mi modele veriyoruz? Bu sürece insanın kendi önyargılarını veya hatalı bilgilerini dahil etme riski taşımaz mı? Bu durum hani yapay zekanın her şeyi veriden kendi kendine öğrenmesi felsefesine biraz aykırı değil mi?"
+    },
+    {
+      "sn": 371,
+      "metin": "Harika bir soru ve bu alanın en temel tartışma konularından biri. Evet, bu varsayımları genellikle alan uzmanları yani bizler tanımlıyoruz. Ve evet, bu bir risk taşıyor. Eğer varsayımlarımız yanlışsa modelimizin sonuçları da yanıltıcı olabilir. Ama buradaki felsefe şu, zaten her modelin altında örtük varsayımlar yatar."
+    },
+    {
+      "sn": 392,
+      "metin": "Hımm. Nedensel yaklaşım ise bu varsayımları örtük ve gizli olmaktan çıkarıp açık ve tartışılabilir hale getiriyor. Bizim dünyaya bakışımız bu. Bu varsayımlarla yola çıkıyoruz dememizi sağlıyor. Anladım. Yani varsayımları görünür kılarak onları daha kontrol edilebilir hale getiriyoruz. Kesinlikle. Bu sayede varsayımlarımızı test edebilir, güncelleyebilir ve modelin neden o şekilde davrandığını çok daha iyi anlayabiliriz."
+    },
+    {
+      "sn": 417,
+      "metin": "Aslında bu, makineye bir nevi alan uzmanlığı kazandırmak gibi. Bu fikri somutlaştırmak için kitaptaki MNIST veri seti örneği sanırım çok uygun. MNIST, makine öğrenmesiyle uğraşan herkesin bildiği, elle yazılmış rakam görsellerinden oluşan bir veri seti. Evet. Makine öğrenmesinin merhaba dünyası gibidir."
+    },
+    {
+      "sn": 439,
+      "metin": "Aynen. Amaç, bir modelin bu resimlere bakıp hangi rakam olduğunu doğru tahmin etmesi. Çok standart bir problem gibi duruyor ama kitabın anlattığına göre bu basit görünen veri setinin arkasında gizli bir nedensel hikaye var. Evet, hikaye şu. Veriler aslında iki çok farklı gruptan toplanmış."
+    },
+    {
+      "sn": 460,
+      "metin": "Bir grup lise öğrencisi, diğer grup ise ABD nüfus sayımı dairesi memurları. Ve araştırmacılar çok ilginç bir şey fark ediyorlar. Sadece lise öğrencilerinin el yazılarıyla eğitilmiş bir model, nüfus sayımı memurlarının el yazılarıyla test edildiğinde performansı ciddi şekilde düşüyor. Ve tersi de geçerli."
+    },
+    {
+      "sn": 481,
+      "metin": "Vay canına, bu inanılmaz. Yani biz ekranda sadece bir 7 rakamı görüyoruz ama model o piksellerin arkasında adeta bir olay yeri incelemesi yapıyor. Gibi, evet. Bu 7'yi bir öğrenci mi yazmış, bir memur mu? Hangi kalemle, ne kadar bastırarak yazılmış gibi soruları sorması gerekiyor."
+    },
+    {
+      "sn": 502,
+      "metin": "Bu olaya bakışı tamamen değiştiriyor. Normalde makine öğrenmesinde daha çok veri her zaman daha iyidir diye düşünürüz. Ama burada anlıyoruz ki verinin nasıl oluştuğunu, yani üretim sürecini anlamak bazen verinin miktarından bile daha önemli olabiliyor. Tam olarak bu. Çünkü burada görünmez bir nedensel yapı işliyor. Şöyle bir zincir düşünebiliriz."
+    },
+    {
+      "sn": 526,
+      "metin": "Yazarın yaşı ve mesleği, yani yazar türü, onun yazma stilini etkiliyor. Anladım. Kalemin kalınlığı ve yazma stili de kağıt üzerindeki nihai görüntüyü, yani pikselleri oluşturuyor. İşte bu noktada iki yaklaşım ayrışıyor. Standart makine öğrenmesi yaklaşımı der ki, boş ver bu detayları."
+    },
+    {
+      "sn": 546,
+      "metin": "Bütün veriyi karıştır, modele ver. O piksellerle rakam etiketleri arasındaki istatistiksel bağlantıyı nasılsa öğrenir. Ki bu yaklaşım işe yarar ama gördüğümüz gibi kırılgandır. Nedensel yapay zeka yaklaşımı ise şöyle der. Dur bir dakika. Biz sadece piksellerle etiketi eşleştiren bir model değil, bu rakamı üreten süreci anlayan bir model inşa edelim."
+    },
+    {
+      "sn": 568,
+      "metin": "Bu model bilir ki, yazar türü, kalem kalınlığına neden olur, o da görüntüye neden olur. Altta yatan bu mekanizmayı anladığı için çok daha sağlam, yani robust bir model ortaya çıkar. Peki bu varsayımları nasıl görselleştiriyoruz? İşte bunun için de nedensel yönlendirilmiş döngüsüz grafikler, yani causal DAGs dediğimiz araçları kullanırız."
+    },
+    {
+      "sn": 588,
+      "metin": "Yani bu DAG'lar bahsettiğimiz o varsayımları bir nevi akış şemasına dökmemizi sağlıyor. A, B'ye neden olur, B'de C'ye gibi oklarla birbirine bağlanan bir harita çiziyoruz. Böylece neyi varsaydığımızı net bir şekilde görüp üzerinde tartışabiliyoruz. Doğru mu anlıyorum? Mükemmel bir özet."
+    },
+    {
+      "sn": 609,
+      "metin": "Bu harita hem bizim düşüncelerimizi netleştiriyor, hem de algoritmalara üzerinde çalışacakları bir yapı sunuyor. Model, bir korelasyon avcısı olmaktan çıkıp süreç simülatörüne dönüşüyor. Bu sağlamlık ve genelleme yeteneği meselesi gerçekten etkileyici. Modelin veriyi üreten fabrika ayarlarını anlaması onu çok daha dayanıklı kılıyor."
+    },
+    {
+      "sn": 631,
+      "metin": "Aklıma şu geliyor, bu nedenleri anlamak bize sadece sağlamlık mı kazandırır? Kitapta bu süper gücün başka alanlarda, mesela adalet gibi konularda nasıl kullanıldığına dair örnekler var mı? Kesinlikle var. Sağlamlık, buzdağının sadece görünen kısmı. Diğer süper güçlerden biri açıklanabilirlik ve ayrıştırılabilirlik."
+    },
+    {
+      "sn": 654,
+      "metin": "Yine kitaptaki çevrim içi reklam örneğini düşünelim. Standart bir derin öğrenme modeli genellikle bir kara kutu gibi çalışır. Reklamın özelliklerini girdi olarak verirsin, sana bir satın alma olasılığı çıktısı verir. Ama neden o sonuca ulaştığını anlamak çok zordur. Ki bu durum, o reklam kampanyasına milyonlarca dolar harcayan bir pazarlama direktörü için oldukça sinir bozucu olmalı."
+    },
+    {
+      "sn": 678,
+      "metin": "Model çalışıyor ama neden çalıştığını bilmiyoruz. Demek pek sürdürülebilir bir strateji değil. Hiç değil. Nedensel bir modelse bu süreci anlamlı ve test edilebilir parçalara ayırır, yani ayrıştırır. Şöyle bir yapı kurar. Reklam özellikleri, kullanıcı etkileşimi, satın alma. Tıklama, sitede geçirilen süre gibi şeyler."
+    },
+    {
+      "sn": 699,
+      "metin": "Aynen. Artık bu bir kara kutu değil, açıklanabilir bir süreç. Reklamın satın almaya, nasıl, hangi ara adımlar üzerinden yol açtığını net bir şekilde görebiliriz. Bu sayede sürecin her halkasını ayrı ayrı optimize edebiliriz. Belki reklamımız çok tıklanıyor ama etkileşim yaratmıyor. O zaman sorun reklamda değil, indiği sayfadadır."
+    },
+    {
+      "sn": 721,
+      "metin": "İşte bu tür analizleri yapmamızı sağlar. Bu sistemin içini görmemizi sağlayan bir nevi röntgen cihazı gibi. Ama bence en sarsıcı uygulama adalet, fairness konusunda ortaya çıkıyor. Kitaptaki kredi başvurusu örneği gerçekten ufuk açıcı. Bir bankanın kredi başvurularını değerlendirmek için de yapay zeka kullandığını varsayalım."
+    },
+    {
+      "sn": 743,
+      "metin": "Sonra birileri veriyi analiz ediyor ve bir istatistik fark ediyor. Erkeklerin başvuruları kadınlara kıyasla daha sık reddediliyor. Şimdi o milyon dolarlık soru, bu durum adil mi, değil mi? İşte tam bu noktada nedensellik olmadan cevap vermenin imkansız olduğu bir alana giriyoruz. Çünkü bu gördüğümüz istatistiksel yanlılık, yani bias, birbirinden tamamen farklı en az iki nedensel hikayeden kaynaklanabilir."
+    },
+    {
+      "sn": 772,
+      "metin": "Birinci senaryo, açıkça adil olmayan bir neden. Geçmişte kredi kararlarını veren insanlar, erkeklere karşı bilinçli veya bilinçsiz bir önyargıya sahipti. Modelimiz de bu insan önyargısını tarihi verilerden olduğu gibi öğrendi. Ve şimdi otomatik olarak tekrarlıyor. Evet, yani modelin geçmişteki ayrımcılığı geleceğe taşıması."
+    },
+    {
+      "sn": 794,
+      "metin": "Bu hepimizin korktuğu senaryo. Peki, ikinci senaryo ne? İkinci senaryo daha karmaşık bir neden. Banka bir süre önce bir çevrim içi reklam kampanyası yürüttü. Bu kampanya, tesadüfen finansal durumu daha zayıf olan erkek başvuru sahiplerini daha fazla çekti. Nasıl yani? Belki reklamın gösterildiği platformlar demografik olarak bu profildeki erkekler tarafından daha çok kullanılıyordu."
+    },
+    {
+      "sn": 819,
+      "metin": "Sonuçta bankaya daha fazla sayıda ama daha az nitelikli erkek başvuru sahibi geldi ve doğal olarak reddedilme oranları arttı. Anladım. Yani ilk senaryoda sorun sistemin içindeki bir önyargı, ikincisinde ise sisteme giren verinin kendisindeki bir dengesizlik. Sonuç aynı. Erkekler daha çok reddediliyor. Ama kök nedenler tamamen farklı."
+    },
+    {
+      "sn": 843,
+      "metin": "Tam olarak. Ve standart bir makine öğrenmesi modeli bu iki senaryo arasındaki farkı asla anlayamaz. O sadece verideki korelasyonu görür. Erkek olmak reddedilme olasılığını arttırır. Ve bu yanlılığı nedeni ne olursa olsun kopyalayıp güçlendirir. Sadece veri setinden cinsiyet sütununu silmek de bir çözüm değil değil mi?"
+    },
+    {
+      "sn": 864,
+      "metin": "Hiç değil. Çünkü model bu bilgiyi kişinin isminden, hobilerinden dolaylı olarak yine öğrenebilir. Nedensel çıkarım ise bize bu iki farklı nedensel yolu, yani önyargı yolunu ve reklam kampanyası yolunu birbirinden ayırma imkanı sunar. Bize adil olmayan kabul ettiğimiz nedensel yolu, yani önyargıdan kaynaklanan etkiyi, modelin karar verme sürecinden matematiksel olarak çıkarmamızı sağlayacak araçları verir."
+    },
+    {
+      "sn": 889,
+      "metin": "Böylece modelimiz hala işle ilgili meşru faktörleri kullanmaya devam ederken, cinsiyetle ilişkili bu haksız etkiyi ortadan kaldırabilir. Bu, adaleti algoritmalara dahil etme yolunda çok daha sofistike ve güçlü bir yaklaşım. Bu gerçekten çok derin bir konu. Yani toparlarsak, bugünkü analizimizden benim aklımda kalan en büyük fikir şu."
+    },
+    {
+      "sn": 910,
+      "metin": "Nedensel yapay zeka, sadece makine öğrenmesi araç kutumuza eklediğimiz yeni bir çekiç değil. Bir zihniyet değişimi. Zihniyet değişimi. Yüzeysel örüntüleri ezberlemekten bir sistemin nasıl çalıştığını, altta yatan mekanizmaları anlamaya doğru bir geçiş ve bunun sonucunda da daha sağlam, daha şeffaf ve potansiyel olarak daha adil sistemler ortaya çıkıyor."
+    },
+    {
+      "sn": 935,
+      "metin": "Kesinlikle. Ve bu anlattıklarımız sadece başlangıç. Kitap, bu nedensel düşünceyi, pekiştirmeli öğrenmeye, büyük dil modellerine nasıl uygulayabileceğimiz gibi çok daha ileri konulara da değiniyor. Bu da bize bunun gelmekte olan bir sonraki büyük dalga olduğunu gösteriyor. Nihai amaç, yapay zekayı, şimdiye kadar insana özgü sandığımız çok temel bir yetenekle donatmak, eğer şöyle olsaydı ne olurdu diye akıl yürütme becerisi."
+    },
+    {
+      "sn": 965,
+      "metin": "O zaman seni ve bizi dinleyen herkese son bir kışkırtıcı düşünceyle baş başa bırakalım. Kitap, bu nedensel modelleri bir nevi paralel dünyaları keşfetmek için kullanmaktan bahsediyor. Yani eğer geçmişte farklı bir karar verseydik bugün nerede olurduk gibi soruları titizlikle analiz etmek için."
+    },
+    {
+      "sn": 985,
+      "metin": "Bir an için düşünün, eğer bir yapay zeka sadece ne olduğunu değil, aynı zamanda neyin olabileceğini de bu kadar derinlemesine analiz edebilirse, bu bir şirketin strateji toplantılarından, bir doktorun tedavi seçimine, hatta hükümetlerin politika kararlarına kadar otomatik karar verme süreçlerinin doğasını nasıl temelden değiştirir?"
+    },
+    {
+      "sn": 1007,
+      "metin": "Artık sadece en olası geleceğe tahmin etmekle kalmayıp, istediğimiz geleceği inşa etmek için hangi kararları almamız gerektiğini simüle edebilir miyiz?"
+    }
+  ]
+}

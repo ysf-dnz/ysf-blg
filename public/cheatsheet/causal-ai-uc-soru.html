@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=794" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'" />
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" />
+  <style>html{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{size:A4 portrait;margin:0}</style>
+  
+  <title>Causal AI: Robert Osazuwa Ness | Görsel Öğrenme Sayfası</title>
+  
+  
+  
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      background-color: #000000;
+      color: #FFFFFF;
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      padding: 0;
+      margin: 0;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+    }
+
+    .page {
+      position: relative;
+      width: 794px;
+      height: 1123px;
+      max-width: 794px;
+      max-height: 1123px;
+      background-color: #000000;
+      padding: 45px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Tek seferlik yumuşak dairesel zemin parıltısı */
+    .bg-glow {
+      position: absolute;
+      top: -50px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 640px;
+      height: 260px;
+      background: radial-gradient(circle at 35% 45%, #5A1025 0%, #4B175F 48%, rgba(0, 0, 0, 0) 75%);
+      filter: blur(22px);
+      opacity: 0.9;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .content {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+    }
+
+    /* Bölüm hap rozetleri */
+    .pill-label {
+      display: inline-block;
+      background: #FFFFFF;
+      border-radius: 999px;
+      padding: 2px 10px;
+      font-size: 9.5px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .pill-label span {
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: #702FF5;
+    }
+
+    .source-tag {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 10px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.7);
+      margin-left: 2px;
+    }
+
+    /* 1. Kapak Kartı */
+    .cover-card {
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      border-radius: 26px;
+      padding: 16px 24px;
+      transform: rotate(-1.3deg);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .cover-text {
+      flex: 1;
+    }
+
+    .cover-author {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 10.5px;
+      font-weight: 700;
+      color: #FFFFFF;
+      opacity: 0.92;
+      margin-bottom: 4px;
+      letter-spacing: 0.04em;
+    }
+
+    .cover-title {
+      font-size: 28px;
+      font-weight: 800;
+      line-height: 1.05;
+      color: #FFFFFF;
+      margin-bottom: 6px;
+    }
+
+    .cover-thesis {
+      font-size: 13.5px;
+      font-weight: 700;
+      line-height: 1.32;
+      color: #FFFFFF;
+    }
+
+    .cover-mascot {
+      width: 78px;
+      height: 78px;
+      flex-shrink: 0;
+    }
+
+    /* 2. Neden Önemli */
+    .why-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 12px 18px;
+    }
+
+    .why-text {
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 1.38;
+      color: #FFFFFF;
+    }
+
+    /* 3. Yolculuk */
+    .journey-section {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .journey-header {
+      margin-bottom: 6px;
+    }
+
+    .journey-track {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .stop-row {
+      display: flex;
+      align-items: center;
+    }
+
+    .stop-row.reverse .stop-card {
+      flex-direction: row-reverse;
+    }
+
+    .stop-card {
+      width: 100%;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .stop-num {
+      width: 34px;
+      height: 34px;
+      border-radius: 12px;
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      font-weight: 800;
+      color: #FFFFFF;
+      flex-shrink: 0;
+    }
+
+    .stop-body {
+      flex: 1;
+    }
+
+    .stop-idea {
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1.28;
+      color: #FFFFFF;
+      margin-bottom: 3px;
+    }
+
+    .stop-analogy {
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 1.28;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .stop-analogy strong {
+      color: #FFFFFF;
+      font-weight: 700;
+    }
+
+    .stop-svg {
+      width: 48px;
+      height: 48px;
+      flex-shrink: 0;
+    }
+
+    /* Yol çizgisi yalnızca kartların arasındaki boşlukta */
+    .gap-connector {
+      position: relative;
+      height: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .gap-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 24px;
+      pointer-events: none;
+    }
+
+    .bridge-badge {
+      position: relative;
+      z-index: 1;
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 10px;
+      font-weight: 700;
+      color: #FFFFFF;
+      background: #000000;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 999px;
+      padding: 1px 10px;
+    }
+
+    /* 4. Yarın Başla & 5. Tuzaklar */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1.04fr 0.96fr;
+      gap: 14px;
+    }
+
+    .start-card {
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      border-radius: 26px;
+      padding: 14px 18px;
+    }
+
+    .start-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-bottom: 6px;
+    }
+
+    .start-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .start-list li {
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1.28;
+      color: #FFFFFF;
+    }
+
+    .traps-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 26px;
+      padding: 14px 18px;
+    }
+
+    .traps-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .traps-list li {
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 1.28;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .traps-list li strong {
+      color: #FFFFFF;
+      font-weight: 700;
+    }
+
+    /* 6. Akılda Kalacak Cümle + İmza */
+    .footer-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .quote-box {
+      flex: 1;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .quote-text {
+      font-size: 12px;
+      font-weight: 700;
+      font-style: italic;
+      color: #FFFFFF;
+      line-height: 1.28;
+    }
+
+    .signature-pill {
+      display: inline-block;
+      background: #FFFFFF;
+      border-radius: 999px;
+      padding: 6px 14px;
+      flex-shrink: 0;
+    }
+
+    .signature-pill span {
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 800;
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: #702FF5;
+      letter-spacing: -0.01em;
+    }
+
+    @media print {
+      html, body {
+        padding: 0;
+        margin: 0;
+        background: #000000;
+      }
+      .page {
+        margin: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="bg-glow" aria-hidden="true"></div>
+
+    <div class="content">
+      <!-- 1. KAPAK KARTI -->
+      <section class="cover-card">
+        <div class="cover-text">
+          <div class="cover-author">ROBERT OSAZUWA NESS</div>
+          <h1 class="cover-title">Causal AI</h1>
+          <p class="cover-thesis">Korelasyonun ötesine geçip nedensel modellerle müdahaleleri ve &ldquo;ya şöyle olsaydı&rdquo; sorularını kodla simüle eden yapay zekâ.</p>
+        </div>
+        <svg class="cover-mascot" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M50 10 V22" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="50" cy="10" r="5" fill="#FFFFFF"/>
+          <rect x="20" y="24" width="60" height="54" rx="27" fill="#FFFFFF"/>
+          <circle cx="39" cy="48" r="4.5" fill="#702FF5"/>
+          <circle cx="61" cy="48" r="4.5" fill="#702FF5"/>
+          <path d="M41 59 Q50 66 59 59" stroke="#702FF5" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+          <path d="M20 50 Q10 44 14 34" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" fill="none"/>
+          <path d="M80 50 Q90 44 86 34" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" fill="none"/>
+          <path d="M38 78 V88 M62 78 V88" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+        </svg>
+      </section>
+
+      <!-- 2. NEDEN ÖNEMLİ -->
+      <section class="why-card">
+        <div class="pill-label"><span>Neden Önemli</span></div>
+        <p class="why-text">
+          Geleneksel makine öğrenmesi yalnızca korelasyon yakalar; ortam değiştiğinde (data drift) çöker ve &ldquo;neden?&rdquo; sorusunu yanıtlayamaz <span class="source-tag">(B1)</span>.
+          Kitap, derin öğrenme ile nedenselliğin zıt olduğu yanılgısını yıkarak ikisini kod-öncelikli birleştirir <span class="source-tag">(B1, B5)</span>.
+        </p>
+      </section>
+
+      <!-- 3. YOLCULUK -->
+      <section class="journey-section">
+        <div class="journey-header">
+          <div class="pill-label" style="margin-bottom:0;"><span>Yolculuk</span></div>
+        </div>
+
+        <div class="journey-track">
+          <!-- Durak 1 -->
+          <div class="stop-row">
+            <div class="stop-card">
+              <div class="stop-num">1</div>
+              <div class="stop-body">
+                <p class="stop-idea">İyi tahmin yapan modeller bile yanlış nedensel çıkarımlar üretebilir <span class="source-tag">(B2)</span>.</p>
+                <p class="stop-analogy"><strong>Şöyle düşün:</strong> Şemsiye açılmasından yağmuru tahmin edersin; ama şemsiyeyi kapatarak yağmuru durduramazsın.</p>
+              </div>
+              <svg class="stop-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M12 24 C16 10, 40 10, 44 24 Z" fill="#9A20DD"/>
+                <path d="M28 24 V40" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+                <rect x="24" y="30" width="28" height="26" rx="13" fill="#FFFFFF"/>
+                <circle cx="33" cy="42" r="2.2" fill="#000000"/>
+                <circle cx="43" cy="42" r="2.2" fill="#000000"/>
+                <path d="M35 48 H41" stroke="#000000" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="gap-connector">
+            <svg class="gap-svg" viewBox="0 0 704 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M260 0 C 260 12, 444 12, 444 24" stroke="#702FF5" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+            </svg>
+            <span class="bridge-badge">bu yüzden</span>
+          </div>
+
+          <!-- Durak 2 -->
+          <div class="stop-row reverse">
+            <div class="stop-card">
+              <div class="stop-num">2</div>
+              <div class="stop-body">
+                <p class="stop-idea">Önce veriyi değil, veri üretme sürecini (DGP) Nedensel DAG ile haritala <span class="source-tag">(B3)</span>.</p>
+                <p class="stop-analogy">Coğrafi ayrıntı yerine yalnızca duraklar arası bağlantıları gösteren metro haritası gibidir <span class="source-tag">(B3)</span>.</p>
+              </div>
+              <svg class="stop-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="14" cy="18" r="5" fill="#702FF5"/>
+                <circle cx="30" cy="12" r="5" fill="#D02CC0"/>
+                <path d="M19 16 L25 13" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+                <rect x="24" y="28" width="28" height="26" rx="13" fill="#FFFFFF"/>
+                <circle cx="33" cy="39" r="2.2" fill="#000000"/>
+                <circle cx="43" cy="39" r="2.2" fill="#000000"/>
+                <path d="M35 45 Q38 48 41 45" stroke="#000000" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="gap-connector">
+            <svg class="gap-svg" viewBox="0 0 704 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M444 0 C 444 12, 260 12, 260 24" stroke="#9A20DD" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+            </svg>
+            <span class="bridge-badge">ama</span>
+          </div>
+
+          <!-- Durak 3 -->
+          <div class="stop-row">
+            <div class="stop-card">
+              <div class="stop-num">3</div>
+              <div class="stop-body">
+                <p class="stop-idea">DAG neyin etki ettiğini, Yapısal Nedensel Model (SCM) nasıl etki ettiğini kodlar <span class="source-tag">(B6)</span>.</p>
+                <p class="stop-analogy"><strong>Şöyle düşün:</strong> DAG evin krokisi, SCM ise vanaların suyu nasıl açtığını gösteren plandır.</p>
+              </div>
+              <svg class="stop-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="10" y="30" width="28" height="26" rx="13" fill="#FFFFFF"/>
+                <circle cx="19" cy="41" r="2.2" fill="#000000"/>
+                <circle cx="29" cy="41" r="2.2" fill="#000000"/>
+                <path d="M21 47 Q24 50 27 47" stroke="#000000" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+                <circle cx="48" cy="28" r="9" stroke="#D02CC0" stroke-width="3.5"/>
+                <path d="M48 19 V37 M39 28 H57" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="gap-connector">
+            <svg class="gap-svg" viewBox="0 0 704 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M260 0 C 260 12, 444 12, 444 24" stroke="#9A20DD" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+            </svg>
+            <span class="bridge-badge">böylece</span>
+          </div>
+
+          <!-- Durak 4 -->
+          <div class="stop-row reverse">
+            <div class="stop-card">
+              <div class="stop-num">4</div>
+              <div class="stop-body">
+                <p class="stop-idea">Müdahale (graph surgery), hedef düğüme giren tüm neden oklarını keser <span class="source-tag">(B7)</span>.</p>
+                <p class="stop-analogy"><strong>Şöyle düşün:</strong> Bir vanayı elle sabitleyince akış artık üst boruya değil, eline bağlıdır.</p>
+              </div>
+              <svg class="stop-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M12 16 L28 24" stroke="#9A20DD" stroke-width="3" stroke-dasharray="3 3" stroke-linecap="round"/>
+                <circle cx="16" cy="26" r="4" stroke="#FFFFFF" stroke-width="2.5"/>
+                <path d="M20 24 L30 16" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+                <rect x="28" y="30" width="28" height="26" rx="13" fill="#FFFFFF"/>
+                <circle cx="37" cy="41" r="2.2" fill="#000000"/>
+                <circle cx="47" cy="41" r="2.2" fill="#000000"/>
+                <path d="M39 47 Q42 50 45 47" stroke="#000000" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="gap-connector">
+            <svg class="gap-svg" viewBox="0 0 704 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M444 0 C 444 12, 260 12, 260 24" stroke="#D02CC0" stroke-width="3" stroke-dasharray="5 5" stroke-linecap="round"/>
+            </svg>
+            <span class="bridge-badge">sonra</span>
+          </div>
+
+          <!-- Durak 5 -->
+          <div class="stop-row">
+            <div class="stop-card">
+              <div class="stop-num">5</div>
+              <div class="stop-body">
+                <p class="stop-idea">Hesaplamadan önce tanımlama (identification) ile sorunun yanıtlanabilirliğini denetle <span class="source-tag">(B10)</span>.</p>
+                <p class="stop-analogy"><strong>Şöyle düşün:</strong> Yemeğe başlamadan kilerde o malzemelerin bulunup bulunmadığını kontrol etmektir.</p>
+              </div>
+              <svg class="stop-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="10" y="30" width="28" height="26" rx="13" fill="#FFFFFF"/>
+                <circle cx="19" cy="41" r="2.2" fill="#000000"/>
+                <circle cx="29" cy="41" r="2.2" fill="#000000"/>
+                <path d="M21 47 Q24 50 27 47" stroke="#000000" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+                <circle cx="47" cy="24" r="8" stroke="#702FF5" stroke-width="3.5" fill="none"/>
+                <path d="M41 30 L35 36" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. YARIN BAŞLA & 5. TUZAKLAR -->
+      <section class="bottom-grid">
+        <div class="start-card">
+          <div class="pill-label"><span>Yarın Başla</span></div>
+          <h2 class="start-title">3 Somut Eylem</h2>
+          <ol class="start-list">
+            <li>1. Tahmin sorusunu net bir müdahale sorgusuna çevir <span class="source-tag" style="color:#FFFFFF;opacity:0.85;">(B11)</span>.</li>
+            <li>2. Tabloyu değil, veri üretme sürecini DAG ile çiz <span class="source-tag" style="color:#FFFFFF;opacity:0.85;">(B3)</span>.</li>
+            <li>3. Tahmine geçmeden DoWhy veya y0 ile tanımlamayı denetle <span class="source-tag" style="color:#FFFFFF;opacity:0.85;">(B10)</span>.</li>
+          </ol>
+        </div>
+
+        <div class="traps-card">
+          <div class="pill-label"><span>Tuzaklar</span></div>
+          <ul class="traps-list">
+            <li><strong>Keşif yanılsaması:</strong> Algoritmaların her veriden doğru DAG çıkaracağını sanmak <span class="source-tag">(B4)</span>.</li>
+            <li><strong>Veri yığmak:</strong> Tanımlanmamış soruyu daha fazla veriyle çözmeye çalışmak <span class="source-tag">(B10)</span>.</li>
+            <li><strong>LLM halüsinasyonu:</strong> Üretilen nedensel kodu varsayımları denetlemeden kullanmak <span class="source-tag">(B13)</span>.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 6. AKILDA KALACAK CÜMLE + İMZA -->
+      <footer class="footer-row">
+        <div class="quote-box">
+          <div class="pill-label" style="margin-bottom:0;flex-shrink:0;"><span>Alıntı</span></div>
+          <p class="quote-text">&ldquo;You cannot answer a level k question without level k assumptions.&rdquo; <span class="source-tag">(B10)</span></p>
+        </div>
+        <div class="signature-pill"><span>yusufdeniz.com</span></div>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>

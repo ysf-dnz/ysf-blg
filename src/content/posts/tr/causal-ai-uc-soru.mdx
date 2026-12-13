@@ -1,0 +1,201 @@
+---
+title: "Causal AI: Rakamlar doğru, sonuç neden yanlış çıkar?"
+description: "Robert Osazuwa Ness'e göre iyi tahmin eden model bile yanlış nedene varabilir. Kitabın üç sorusu, tek sayfalık cheatsheet'i ve podcast'i burada."
+pubDate: 2026-12-13
+category: "ai"
+tags: ["kitap", "yapay-zeka", "nedensellik", "makine-ogrenmesi"]
+lang: "tr"
+liste: false
+kod: "İTFAİYE"
+kutuphaneNode: "c8807927-970a-4a3d-b6fd-c450ddf85324"
+kitap:
+  ad: "Causal AI"
+  yazar: "Robert Osazuwa Ness"
+  yayinevi: "Manning"
+  yil: 2025
+  resmiSayfa: "https://www.manning.com/books/causal-ai"
+  kapak: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-causal-ai-kitap.jpg"
+  sinif: 1
+teslimat:
+  baslik: "Causal AI Cheatsheet"
+  gorsel: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-causal-ai-teslimat.png"
+cheatsheet:
+  sayfa: "/cheatsheet/causal-ai-uc-soru.html"
+  gorsel: "/cheatsheet/causal-ai-uc-soru.webp"
+podcast:
+  url: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-causal-ai-podcast.mp3"
+  sureSn: 1017
+  bolumler:
+    - sn: 0
+      baslik: "Dondurma, boğulma ve korelasyon tuzağı"
+    - sn: 159
+      baslik: "Netflix vakası: The Office ve üye kaybı"
+    - sn: 264
+      baslik: "Karşı olgusal akıl yürütme: paralel evreni hayal etmek"
+    - sn: 306
+      baslik: "Varsayımlar: modele verilen ipucu"
+    - sn: 421
+      baslik: "MNIST, lise öğrencisi ve nüfus sayımı memurları"
+    - sn: 579
+      baslik: "Varsayımları görselleştirmek: nedensel DAG'lar"
+    - sn: 644
+      baslik: "Açıklanabilirlik ve çevrim içi reklam"
+    - sn: 729
+      baslik: "Adalet ve kredi başvurusu örneği"
+slaytlar:
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-causal-ai-slayt-01.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-causal-ai-slayt-02.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-causal-ai-slayt-03.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-causal-ai-slayt-04.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-causal-ai-slayt-05.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-causal-ai-slayt-06.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-causal-ai-slayt-07.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-causal-ai-slayt-08.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-causal-ai-slayt-09.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-causal-ai-slayt-10.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-causal-ai-slayt-11.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-causal-ai-slayt-12.webp"
+sss:
+  - soru: "Bu kitabı okumak için ne kadar matematik ve Python bilmem gerekir?"
+    cevap: "Temel olasılık kavramlarını (dağılımlar, koşullu olasılık, Bayes kuralı, beklenti, bağımsızlık) bilmen ve Python ile veri bilimi betikleri yazabilmen yeterli. Kitap ağır ispatlara girmiyor; çıkarımın yükünü PyTorch, Pyro, pgmpy ve DoWhy gibi kütüphanelere bırakan kod öncelikli bir yol izliyor."
+  - soru: "Modelim çapraz doğrulamada çok başarılı; yine de nedensel modele ihtiyacım var mı?"
+    cevap: "Evet. Ness'e göre çok iyi tahmin eden bir model tamamen yanlış nedensel sonuçlar üretebilir. Gerçek neden yerine onunla birlikte hareket eden bir değişkene yaslanan model, ortam değişince (data drift) çöker; nedensel model ise değişmeyen mekanizmayı yakaladığı için daha dayanıklı kalır."
+  - soru: "Veriden grafiği kendiliğinden çıkaran algoritmalara güvenebilir miyim?"
+    cevap: "Hayır. Yazar, nedensel keşif (causal discovery) algoritmalarının her veri setini doğru grafiğe çevirdiği vaadini tehlikeli bir yanılsama sayıyor. Gizli değişkenler ve aynı bağımsızlıkları üreten eşdeğer grafikler yüzünden bu algoritmalar hata yapar; onları model kurmanın yerine değil, keşifsel analizin yardımcısı olarak kullan."
+  - soru: "Ölçemediğim gizli karıştırıcılar varsa nedensel çıkarım imkânsız mı?"
+    cevap: "Her zaman değil. Geçerli bir arka kapı (backdoor) ayarlama kümesi, bir araç değişken ya da ön kapı (front-door) yolu varsa etki yine tanımlanabilir. DoWhy ya da y0 tanımlama aşamasında geçerli bir hesap bulamıyorsa daha fazla veri eklemek sorunu çözmez; ya yeni değişken ölçersin ya da kısmi tanımlamayla yetinirsin."
+  - soru: "ChatGPT gibi büyük dil modelleri kendiliğinden nedensel akıl yürütebilir mi?"
+    cevap: "Kitaba göre bu modellere 'causal language model' denmesi yalnız bir sonraki sözcüğü öncekilere bakarak tahmin etmelerinden geliyor; veriyi üreten sürecin nedensel modeli oldukları anlamına gelmiyor. Taslak bir nedensel grafik çıkarmakta ya da DoWhy kodu yazmakta yardımcı olabilirler, ama var olmayan bir modül uydurmak gibi hatalar da yapabiliyorlar."
+  - soru: "A/B testi yapamadığım durumlarda bu yöntemler işe yarar mı?"
+    cevap: "Evet, kitabın çıkış noktalarından biri bu. Deney yapmanın pahalı, imkânsız ya da etik dışı olduğu durumlarda doğru nedensel varsayımları kodlayan bir model, gözlemsel veriden müdahalenin sonucunu simüle edebilir. Aynı model hangi gerçek deneyin önce yapılacağını seçmene de yardım eder."
+kaynaklar:
+  - baslik: "Causal AI (Manning)"
+    url: "https://www.manning.com/books/causal-ai"
+    tur: "kitap"
+  - baslik: "Causal AI kapak görseli, ISBN 9781633439917 (Bookshop.org, Ingram)"
+    url: "https://images-us.bookshop.org/ingram/9781633439917.jpg"
+    tur: "kitap"
+  - baslik: "Causal AI, yazar hakkında (O'Reilly)"
+    url: "https://www.oreilly.com/library/view/causal-ai/9781633439917/Text/about-the-author.html"
+    tur: "makale"
+---
+
+Reel'in altına **İTFAİYE** yazıp geldiysen, söz verdiğim Causal AI Cheatsheet hemen aşağıda. Podcast sayfanın en üstündeki sesli özet kartında; altında kitabın beş yapı taşını, yarın sabahın planını ve zayıf noktasını bulacaksın.
+
+<Callout type="ipucu" baslik="Kısa cevap">
+Robert Osazuwa Ness'e göre iyi tahmin eden bir model bile tamamen yanlış bir nedene varabilir. Kitap yapay zekâya "ne oluyor" sorusunun yanında "dokunursam ne değişir" ve "farklı olsaydı ne olurdu" sorularını kodla sordurmayı öğretiyor. Python bilen ve veriyle model kuran veri bilimcileri ile makine öğrenmesi mühendisleri için yazılmış.
+</Callout>
+
+<Teslimat {...frontmatter.teslimat} />
+
+Cheatsheet'te olanlar, metin olarak:
+
+- Grafik (Causal DAGs): neyin neye neden olduğunu çiz; okların yönü senin varsayımındır.
+- Mekanizma (Structural Causal Models): nasıl etkilediğini yaz; dışsal ve içsel değişkenler, atama fonksiyonları.
+- Müdahale (Interventions, do-operator): gözlemek ile yapmak ayrıdır; etkiyi müdahaleyle ölç.
+- Karşı-olgu (Parallel-World Counterfactuals): farklı olsaydı ne olurdu; abduction, action, prediction.
+- Hiyerarşi (The Causal Hierarchy): ilişkilendirme, müdahale, karşı-olgusal.
+- Tanımlama (Causal Identification): bu veri bu soruyu yanıtlar mı; do-calculus, y0 ve DoWhy.
+
+## Causal AI ne anlatıyor?
+
+Kitabın iddiası şu: korelasyona dayanan makine öğrenmesini nedensel grafiklerle ve olasılıksal programlamayla birleştirirsen, istatistik teorisinde boğulmadan, müdahaleyi simüle eden ve "ya şöyle olsaydı" diye akıl yürüten sistemler kurabilirsin. Ness'in tanımıyla nedensel yapay zekâ, nedensel çıkarımın otomatikleştirilmesidir.
+
+Reel'deki benzetme şuydu: evin yanıyor, komşun "itfaiyeyi çağırma" diyor. Çünkü elindeki tabloya göre itfaiyeci arttıkça hasar da artıyor. Rakamlar doğru, ama onu dinlersen evin kül olur. Yapay zekânın tahminiyle karar verdiğinde tam o komşuyu dinliyorsun. Bu benzetme benim, kitabın değil.
+
+Ness komşuyu susturmuyor; ona üç soru öğretiyor: ne neye yol açıyor, dokunursam ne değişir, olmasaydı ne olurdu. Bu üç soru kitabın nedensellik merdiveninin üç basamağı: ilişkilendirme, müdahale ve karşı-olgusal. Cevabı da merdivenin tepesinde: itfaiyeci çok diye hasar büyümüyor; yangın büyük diye itfaiyeci çok.
+
+Kitabın kendi örneği bir çevrim içi oyundan. Lonca üyelerinin yüzde 80'i yan görevlere yoğun katılıyor, üye olmayanların yalnız yüzde 20'si. Veriye bakınca yan görevler harcamayı artırıyor gibi görünüyor. Ama Pyro ile müdahale simüle edilince tablo tersine dönüyor: yüksek katılım grubunun ortalama harcaması 89,90, düşük katılım grubununki 130,67 çıkıyor (kitaptaki gerçek deneyde 92,99 ve 131,38). Oyuncuları yan görevlere zorlamak satın almayı düşürüyor; asıl neden lonca üyeliği.
+
+## Robert Osazuwa Ness kim, neden dinlemeli?
+
+Ness Microsoft Research'te üretken yapay zekâ üzerine araştırma yapıyor ve Northeastern University'nin Khoury School'unda ek öğretim üyesi. Johns Hopkins ve Purdue'da okumuş, istatistik doktorası var. İleri düzey modelleme üzerine atölyeler düzenleyen Altdeep.ai adlı eğitim şirketini yönetiyor.
+
+Dinlenmesinin asıl nedeni kitabın nereden çıktığı. Kitap Altdeep'teki Causal AI atölyesinden evrilmiş; o atölyelerde Google, Amazon, Meta, Nike, Deloitte ve AstraZeneca gibi şirketlerden veri bilimcilerle, ürün yöneticileriyle ve ekonomistlerle çalışmış. Her bölümün Google Colab'da çalışan bir defteri ve açık bir kod deposu var; yani anlattığı her yöntemi kendi elinle çalıştırabiliyorsun.
+
+## Bu kitap neden şimdi önemli?
+
+Çünkü yapay zekâ hiç bu kadar iyi tahmin etmemişti ve tam da bu yüzden tahmini nedenle karıştırmak hiç bu kadar kolay olmamıştı. Ness iki uçlu bir yanılgı görüyor: bir yanda derin öğrenmenin dünyanın nedensel yapısını kendiliğinden öğreneceğini vaat eden abartı, öbür yanda bu modelleri yalnız örüntü tekrarlayan "stokastik papağanlar" sayan küçümseme.
+
+Kitap ikisini de reddediyor. Derin üretken modeller ile nedensel grafikler aynı kökten geliyor ve birlikte kullanılabiliyor. Üstelik PyTorch, Pyro, pgmpy ve DoWhy gibi kütüphaneler zor istatistiği artık senin yerine yapıyor; Ness buna çıkarımın metalaşması (commodification of inference) diyor. Geriye kalan iş doğru soruyu sormak.
+
+Somut bir uyarı da var: GPT-4'ten nedensel bir DoWhy kodu istendiğinde var olmayan `dowhy.do_why` modülünü uydurduğu örnek. Dil modeli yardımcı olabilir, ama nedeni senin yerine bilmez.
+
+## Kimler okumalı, kimler okumamalı?
+
+Kime göre:
+
+- Modelinin ortam değişince neden çöktüğünü anlamak isteyen makine öğrenmesi mühendisleri. Modelin sınavı ezberleyip ezberlemediğini ölçmek senin için yeniyse önce [test verisini anlatan Hands-On Machine Learning yazısına](/yazilar/hands-on-machine-learning-test-verisi) bak.
+- Nedensel çıkarımı kendi araç kutusuna eklemek isteyen veri bilimciler.
+- İstatistik teorisinin ayrıntısına dalmadan bütünü görmek isteyen araştırmacılar.
+- Abone kaybı, reklam atfı gibi iş sorularına "neden" diye bakmak isteyen ürün uzmanları.
+
+Kime göre değil:
+
+- Temel olasılık, istatistik ve Python bilgisi olmayan başlangıç okuru.
+- Tahmin edicilerin ispatlarını ve ince matematiğini arayan saf teorisyenler.
+- Örneklerini ekonometri, halk sağlığı ya da sosyal bilimlerde arayanlar; kitap teknoloji ve iş dünyasına odaklanıyor.
+
+## Üretken nedensel modelleme: beş yapı taşı
+
+Reel'de komşuya üç soru öğrettim. Kitap o üç soruyu beş yapı taşıyla cevaplıyor.
+
+| Yapı taşı | Ne demek | Kitaptaki örnek | Bugün atılacak adım |
+| --- | --- | --- | --- |
+| **Grafik** (Causal DAGs) | Veriyi üreten süreçteki değişkenler düğüm, doğrudan neden-sonuç ilişkileri ok olur. Varsayımlarını görünür kılar, ekiple tartışılabilir hâle getirir. | Ulaşım seçimi vakasında yaş, cinsiyet, eğitim, meslek, ikamet ve ulaşım aracı altı düğümlü bir grafikle modelleniyor; bu grafik 3.781.503 olası grafik arasından bir seçim. | Veri setini modele sokmadan önce temel değişkenleri ve ortak nedenleri kâğıda ya da pgmpy ile ilk grafik olarak çiz. |
+| **Mekanizma** (Structural Causal Models) | Grafiğin ötesine geçip her değişkenin nedenlerinden nasıl türediğini fonksiyonlarla yazar. | Monty Hall problemi, kapı seçimlerinin ve kazanmanın kurallarla belirlendiği bir yapısal model olarak kodlanıyor. | Grafikteki her değişken için, ebeveynlerinden ve gürültüden nasıl türediğini gösteren küçük bir Python fonksiyonu yaz. |
+| **Müdahale** (do-operator) | Bir değişkeni elle sabitleyip ona giren okları keser (graph surgery); deney yapmadan deneyin sonucunu simüle eder. | Oyundaki yan görev paradoksu: `pyro.do` ile yapılan müdahale, zorla katılımın harcamayı düşürdüğünü gösteriyor. | Koşullu olasılıkla yetinme; aynı soruyu müdahale dağılımıyla da hesapla ve farkı karşılaştır. |
+| **Karşı-olgu** (Counterfactuals) | Olmuş bir olayı sabitleyip "farklı olsaydı ne olurdu" sorusunu paralel dünya grafiğiyle cevaplar. | Promosyon gelince tam tersine aboneliği bırakan "uyuyan köpekler" (sleeping dogs) müşterilerini ayırmak. | Tek bir vakayı seç; ortalama etki yerine o vakanın alternatif senaryosunu sor. |
+| **Hiyerarşi ve tanımlama** (Causal Hierarchy, Identification) | Soruları üç düzeye ayırır ve eldeki verinin hedef soruyu yanıtlayıp yanıtlayamayacağını tahminden önce denetler. | Lonca üyeliği ölçülmediğinde y0 kütüphanesi sorunun tanımlanamadığını gösteriyor; daha fazla veri bile bu yanlılığı gidermiyor. | Herhangi bir tahmin edici çalıştırmadan önce DoWhy ile sorunun yanıtlanabilir olup olmadığına bak. |
+
+Hiyerarşinin özü kitaptaki tek cümlede: "You cannot answer a level k question without level k assumptions." Müdahale sorusu, müdahale varsayımı ister.
+
+## Yarın sabah ne yapmalı?
+
+Kitabın 10. ve 11. bölümlerindeki beş adımlı nedensel çıkarım akışı yarın sabahın planı olabilir:
+
+1. Soruyu netleştir: "kim ayrılacak" tahmin sorusunu, merdivenin hangi basamağında olduğunu belirleyerek açık bir nedensel soruya çevir.
+2. Modeli kur: tablodaki sütunlarla sınırlı kalma; alan bilginle veriyi üreten süreci grafik olarak çiz, gerekirse gizli değişkenleri de ekle.
+3. Tanımlamayı denetle: DoWhy ya da y0 ile elindeki verinin bu soruyu yanıtlayıp yanıtlayamayacağına bak. Yanıtlayamıyorsa dur.
+4. Önce sentetik veriyle dene: varsayımlarını bildiğin bir veri üret, tahmin edicinin gerçek etkiyi bulduğunu gör, sonra gerçek veriye geç.
+5. Çürütmeye çalış: modeli doğrulamak yerine DoWhy'ın çürütme testleriyle ve küçük bir gerçek deneyle varsayımlarını zorla.
+
+Kopyalayıp kendi projene uyarlayabileceğin kontrol listesi:
+
+```text
+NEDENSEL SORU KONTROL LİSTESİ
+
+1. Sorum hangi basamakta?
+   [ ] Gözlem: "X olunca Y ne?"
+   [ ] Müdahale: "X'i değiştirirsem Y ne olur?"
+   [ ] Karşı-olgu: "Bu vakada X farklı olsaydı Y ne olurdu?"
+
+2. Grafiğim hazır mı?
+   [ ] Temel değişkenler düğüm olarak çizildi
+   [ ] Ortak nedenler (confounders) eklendi
+   [ ] Ölçemediğim değişkenler işaretlendi
+
+3. Bu veri bu soruyu yanıtlıyor mu?
+   [ ] Tanımlama denetlendi (DoWhy identify_effect ya da y0)
+   [ ] Yanıtlamıyorsa: hangi değişkeni ölçmem gerekiyor?
+
+4. Sınadım mı?
+   [ ] Sentetik veride gerçek etkiyi buldu
+   [ ] En az bir çürütme testi geçti
+```
+
+## Kitabın zayıf noktası ne?
+
+En zayıf yanı, bütün yapının gözlemsel veriyle tam olarak doğrulanamayan varsayımlara dayanması; yazar buna kendisi "DAG kaygısı" (DAG anxiety) diyor. Gözlemsel veri, aynı bağımsızlıkları üreten eşdeğer grafikler arasında seçim yapamıyor. Yanlış çizilmiş bir ok bütün çıkarımı bozabiliyor ve sonucu da koşula katan bazı karşı-olgusal sorularda grafikle tanımlama yöntemleri tamamen yetersiz kalıyor.
+
+İkinci sınır, kitabın bilerek yaptığı bir tercih. Tahmin edicilerin teorisini ve hesaplanması zor olasılıksal çıkarım problemlerini kütüphanelere bırakıyor. Bu, kodla hızlı ilerlemeni sağlıyor ama işin altındaki matematiği merak edersen başka kaynağa gitmen gerekiyor. Ness, Pyro gibi esnek araçlarla klasik grafiklerin ötesine geçildiğinde teorik zeminin henüz yeterince gelişmediğini de kabul ediyor.
+
+## Slaytlar
+
+NotebookLM ile üretilmiş bir özettir, kitabın yerine geçmez.
+
+<Slaytlar gorseller={frontmatter.slaytlar} />
+
+## Sık sorulan sorular
+
+<SSS sorular={frontmatter.sss} />
