@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=794" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'" />
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" />
+  <style>html{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{size:A4 portrait;margin:0}</style>
+  
+  <title>Hooked: Alışkanlık Yaratan Ürünler: Görsel Öğrenme Sayfası</title>
+  
+  
+  
+  <style>
+    :root {
+      --bg: #000000;
+      --white: #FFFFFF;
+      --white-70: rgba(255, 255, 255, 0.72);
+      --card-bg: rgba(255, 255, 255, 0.06);
+      --card-border: rgba(255, 255, 255, 0.12);
+      --grad: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      --grad-text: linear-gradient(90deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+    }
+
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      background: #111111;
+      color: var(--white);
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page {
+      position: relative;
+      width: 210mm;
+      height: 297mm;
+      margin: 0 auto;
+      padding: 12mm;
+      background: var(--bg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 4mm;
+    }
+
+    /* Kapak arkası tek seferlik dairesel parıltı */
+    .ambient-glow {
+      position: absolute;
+      top: -18mm;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 170mm;
+      height: 85mm;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(90, 16, 37, 0.85) 0%, rgba(75, 23, 95, 0.65) 45%, rgba(0, 0, 0, 0) 75%);
+      filter: blur(18px);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .content-layer {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 4.2mm;
+      flex: 1;
+    }
+
+    /* Bölüm hap rozetleri */
+    .pill {
+      display: inline-block;
+      background: var(--white);
+      border-radius: 999px;
+      padding: 2.5px 10px;
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 7.5pt;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      width: fit-content;
+    }
+
+    .pill span {
+      background: var(--grad-text);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    /* 1. Kapak Kartı */
+    .cover-card {
+      background: var(--grad);
+      border-radius: 26px;
+      padding: 5mm 6mm;
+      transform: rotate(-1.4deg);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 5mm;
+      box-shadow: 0 10px 30px rgba(112, 47, 245, 0.25);
+    }
+
+    .cover-text {
+      flex: 1;
+    }
+
+    .cover-meta {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: var(--white);
+      opacity: 0.92;
+      margin-bottom: 1.5mm;
+    }
+
+    .cover-title {
+      font-size: 19pt;
+      font-weight: 800;
+      line-height: 1.12;
+      color: var(--white);
+      margin-bottom: 2mm;
+    }
+
+    .cover-thesis {
+      font-size: 10.5pt;
+      font-weight: 700;
+      line-height: 1.32;
+      color: var(--white);
+    }
+
+    .cover-mascot {
+      width: 24mm;
+      height: 24mm;
+      flex-shrink: 0;
+    }
+
+    /* 2. Neden Önemli */
+    .why-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 3.5mm 5mm;
+      display: flex;
+      flex-direction: column;
+      gap: 1.8mm;
+    }
+
+    .body-text {
+      font-size: 9.2pt;
+      line-height: 1.38;
+      color: var(--white);
+      font-weight: 500;
+    }
+
+    .muted {
+      color: var(--white-70);
+    }
+
+    .src-tag {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 7.5pt;
+      font-weight: 700;
+      color: var(--white-70);
+      margin-left: 3px;
+    }
+
+    /* 3. Yolculuk */
+    .journey-wrap {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 2.8mm;
+    }
+
+    .journey-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .journey-list {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 2.6mm;
+    }
+
+    /* Çizgi yalnızca 17mm'lik sol sütunun içinde ve yazısız alanda kıvrılır */
+    .winding-path {
+      position: absolute;
+      left: 0;
+      top: 5mm;
+      bottom: 5mm;
+      width: 17mm;
+      height: calc(100% - 10mm);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .stop-row {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: stretch;
+      gap: 3.5mm;
+    }
+
+    .stop-num-col {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 17mm;
+      flex-shrink: 0;
+      padding-top: 2.5mm;
+    }
+
+    .stop-num {
+      position: relative;
+      z-index: 2;
+      width: 9.5mm;
+      height: 9.5mm;
+      border-radius: 50%;
+      background: var(--grad);
+      color: var(--white);
+      font-size: 11.5pt;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 0 3px var(--bg);
+    }
+
+    .bridge-word {
+      position: relative;
+      z-index: 2;
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 6.8pt;
+      font-weight: 700;
+      color: var(--white-70);
+      background: var(--bg);
+      padding: 2px 6px;
+      border-radius: 6px;
+      margin-top: 2mm;
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    .stop-card {
+      position: relative;
+      z-index: 2;
+      flex: 1;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 2.8mm 4mm;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 3mm;
+    }
+
+    .stop-text {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 1mm;
+    }
+
+    .stop-title {
+      font-size: 10.5pt;
+      font-weight: 800;
+      background: var(--grad-text);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      line-height: 1.2;
+    }
+
+    .stop-idea {
+      font-size: 9pt;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.28;
+    }
+
+    .stop-analogy {
+      font-size: 9pt;
+      font-weight: 500;
+      color: var(--white-70);
+      line-height: 1.28;
+    }
+
+    .stop-svg {
+      width: 15mm;
+      height: 15mm;
+      flex-shrink: 0;
+    }
+
+    /* 4 & 5 Alt Izgara: Yarın Başla + Tuzaklar */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 3.5mm;
+    }
+
+    .start-card {
+      background: var(--grad);
+      border-radius: 24px;
+      padding: 2.5px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .start-header {
+      padding: 2.2mm 4mm 1.8mm 4mm;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .start-title {
+      font-size: 12pt;
+      font-weight: 800;
+      color: var(--white);
+    }
+
+    .start-inner {
+      background: var(--bg);
+      border-radius: 21px;
+      padding: 2.8mm 4mm;
+      display: flex;
+      flex-direction: column;
+      gap: 1.6mm;
+      flex: 1;
+    }
+
+    .traps-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 3mm 4mm;
+      display: flex;
+      flex-direction: column;
+      gap: 1.8mm;
+    }
+
+    .list-item {
+      font-size: 9pt;
+      line-height: 1.3;
+      color: var(--white);
+    }
+
+    .list-item strong {
+      font-weight: 700;
+    }
+
+    /* 6. Akılda Kalacak Cümle + İmza */
+    .footer-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 4mm;
+      margin-top: auto;
+    }
+
+    .quote-box {
+      flex: 1;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 2.8mm 4.5mm;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 3mm;
+    }
+
+    .quote-text {
+      font-size: 9.5pt;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.3;
+    }
+
+    .signature-pill {
+      background: var(--white);
+      border-radius: 999px;
+      padding: 4px 12px;
+      flex-shrink: 0;
+      margin-bottom: 1mm;
+    }
+
+    .signature-pill span {
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      font-size: 9pt;
+      font-weight: 800;
+      background: var(--grad-text);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      display: block;
+      line-height: 1.2;
+    }
+
+    @media print {
+      html, body {
+        background: #000000;
+      }
+      .page {
+        margin: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="ambient-glow" aria-hidden="true"></div>
+
+    <div class="content-layer">
+      <!-- 1. KAPAK KARTI -->
+      <header class="cover-card">
+        <div class="cover-text">
+          <div class="cover-meta">NIR EYAL (RYAN HOOVER İLE)</div>
+          <h1 class="cover-title">Hooked: Alışkanlık Yaratan Ürünler</h1>
+          <p class="cover-thesis">Kullanıcının zihnindeki kaşıntıyı ürünün çözümüyle sıkça buluştur; reklama ihtiyaç duymadan kendiliğinden tekrar eden alışkanlıklar kur.</p>
+        </div>
+        <!-- Maskot: Kapak pozu (elinde küçük kanca tutan sade karakter) -->
+        <svg class="cover-mascot" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+          <circle cx="50" cy="54" r="30" fill="#000000" stroke="#FFFFFF" stroke-width="5"/>
+          <path d="M38 26 C34 15, 45 12, 46 24" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+          <path d="M62 26 C66 15, 55 12, 54 24" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="40" cy="50" r="4" fill="#FFFFFF"/>
+          <circle cx="60" cy="50" r="4" fill="#FFFFFF"/>
+          <path d="M43 62 Q50 68 57 62" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+          <path d="M78 44 C88 44, 90 58, 80 62 C75 64, 73 59, 76 56" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+        </svg>
+      </header>
+
+      <!-- 2. NEDEN ÖNEMLİ -->
+      <section class="why-card">
+        <div class="pill"><span>NEDEN ÖNEMLİ</span></div>
+        <p class="body-text">
+          Milyonlarca indirme artık yetmiyor; mobil uygulamaların %26'sı bir kez açılıp terk ediliyor <span class="src-tag">(B5)</span>.
+          Birçok ekip "ürünü biraz iyileştirirsek kullanıcı geçer" sanıyor; oysa eski alışkanlığı kırmak için yeni ürünün dokuz kat daha iyi olması gerekir <span class="src-tag">(B1)</span>.
+          Kanca Modeli (Hook Model) pahalı reklamlar yerine kullanıcıyı içsel duygulara bağlar <span class="src-tag">(Giriş)</span>.
+        </p>
+      </section>
+
+      <!-- 3. YOLCULUK -->
+      <section class="journey-wrap">
+        <div class="journey-header">
+          <div class="pill"><span>YOLCULUK: KANCA MODELİ</span></div>
+        </div>
+
+        <div class="journey-list">
+          <!-- Kıvrılan SVG yol çizgisi: yalnızca sol sütunun merkezinde kıvrılır -->
+          <svg class="winding-path" viewBox="0 0 40 400" preserveAspectRatio="none" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="pathGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#702FF5"/>
+                <stop offset="50%" stop-color="#9A20DD"/>
+                <stop offset="100%" stop-color="#D02CC0"/>
+              </linearGradient>
+            </defs>
+            <path d="M20 0 C27 45, 13 90, 20 135 C27 180, 13 225, 20 270 C27 315, 13 360, 20 400" stroke="url(#pathGrad)" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="6 6"/>
+          </svg>
+
+          <!-- Durak 1 -->
+          <article class="stop-row">
+            <div class="stop-num-col">
+              <div class="stop-num">1</div>
+              <div class="bridge-word">bu yüzden</div>
+            </div>
+            <div class="stop-card">
+              <div class="stop-text">
+                <h2 class="stop-title">Alışkanlık Bölgesi (The Habit Zone)</h2>
+                <p class="stop-idea">Yeterli sıklık ve algılanan fayda buluşunca davranış otomatik alışkanlığa dönüşür <span class="src-tag">(B1)</span>.</p>
+                <p class="stop-analogy">Şöyle düşün: Aynı patikadan her gün geçersen otlar ezilir; ayakların düşünmeden o yolu izler.</p>
+              </div>
+              <svg class="stop-svg" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                <path d="M12 68 Q40 46 68 64" stroke="#9A20DD" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="40" cy="34" r="16" fill="#000000" stroke="#FFFFFF" stroke-width="4"/>
+                <circle cx="35" cy="32" r="2.5" fill="#FFFFFF"/>
+                <circle cx="45" cy="32" r="2.5" fill="#FFFFFF"/>
+                <path d="M35 50 L31 60 M45 50 L50 59" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Durak 2 -->
+          <article class="stop-row">
+            <div class="stop-num-col">
+              <div class="stop-num">2</div>
+              <div class="bridge-word">ardından</div>
+            </div>
+            <div class="stop-card">
+              <div class="stop-text">
+                <h2 class="stop-title">Tetikleyici (Trigger)</h2>
+                <p class="stop-idea">Dış uyarıcılarla başlayan kıvılcım, tekrarla zihindeki içsel duygulara bağlanır <span class="src-tag">(B2)</span>.</p>
+                <p class="stop-analogy">İstiridyeye kaçan kum tanesi gibi; katman katman kaplanıp zamanla inciye dönüşür <span class="src-tag">(B2)</span>.</p>
+              </div>
+              <svg class="stop-svg" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                <path d="M16 58 Q40 72 64 58" stroke="#D02CC0" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="40" cy="34" r="16" fill="#000000" stroke="#FFFFFF" stroke-width="4"/>
+                <circle cx="35" cy="32" r="2.5" fill="#FFFFFF"/>
+                <circle cx="45" cy="32" r="2.5" fill="#FFFFFF"/>
+                <circle cx="58" cy="48" r="6" fill="#702FF5" stroke="#FFFFFF" stroke-width="3"/>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Durak 3 -->
+          <article class="stop-row">
+            <div class="stop-num-col">
+              <div class="stop-num">3</div>
+              <div class="bridge-word">böylece</div>
+            </div>
+            <div class="stop-card">
+              <div class="stop-text">
+                <h2 class="stop-title">Eylem (Action)</h2>
+                <p class="stop-idea">Motivasyon, kolaylık (ability) ve tetikleyici buluşunca kullanıcı düşünmeden eyleme geçer <span class="src-tag">(B3)</span>.</p>
+                <p class="stop-analogy">Şöyle düşün: Kapı kolu ne kadar yumuşaksa, içeri girmek için düşünmeye gerek kalmaz.</p>
+              </div>
+              <svg class="stop-svg" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                <rect x="48" y="16" width="20" height="48" rx="4" stroke="#702FF5" stroke-width="4"/>
+                <line x1="44" y1="42" x2="56" y2="42" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="28" cy="38" r="15" fill="#000000" stroke="#FFFFFF" stroke-width="4"/>
+                <circle cx="24" cy="36" r="2.3" fill="#FFFFFF"/>
+                <circle cx="33" cy="36" r="2.3" fill="#FFFFFF"/>
+                <path d="M38 44 L46 42" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Durak 4 -->
+          <article class="stop-row">
+            <div class="stop-num-col">
+              <div class="stop-num">4</div>
+              <div class="bridge-word">sonra</div>
+            </div>
+            <div class="stop-card">
+              <div class="stop-text">
+                <h2 class="stop-title">Değişken Ödül (Variable Reward)</h2>
+                <p class="stop-idea">Kabile, Av veya Benlik ödüllerindeki öngörülemezlik, merakı ve arzuyu diri tutar <span class="src-tag">(B4)</span>.</p>
+                <p class="stop-analogy">Buzdolabını her açtığında farklı bir sürpriz ikram çıkması seni tekrar açmaya iter <span class="src-tag">(Giriş)</span>.</p>
+              </div>
+              <svg class="stop-svg" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                <rect x="44" y="18" width="22" height="44" rx="5" stroke="#D02CC0" stroke-width="4"/>
+                <circle cx="55" cy="34" r="4" fill="#FFFFFF"/>
+                <circle cx="26" cy="40" r="15" fill="#000000" stroke="#FFFFFF" stroke-width="4"/>
+                <circle cx="22" cy="38" r="2.3" fill="#FFFFFF"/>
+                <circle cx="31" cy="38" r="2.3" fill="#FFFFFF"/>
+                <circle cx="26.5" cy="45" r="2.5" fill="#FFFFFF"/>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Durak 5 -->
+          <article class="stop-row">
+            <div class="stop-num-col">
+              <div class="stop-num">5</div>
+            </div>
+            <div class="stop-card">
+              <div class="stop-text">
+                <h2 class="stop-title">Yatırım (Investment)</h2>
+                <p class="stop-idea">Ödülden sonra küçük emek iste; değer biriksin, sonraki tetikleyici kurulsun <span class="src-tag">(B5)</span>.</p>
+                <p class="stop-analogy">Şöyle düşün: Kendi kurduğun mobilyaya daha çok bağlanır, emek verdiğin ürünü bırakamazsın.</p>
+              </div>
+              <svg class="stop-svg" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+                <rect x="48" y="42" width="18" height="18" rx="4" stroke="#9A20DD" stroke-width="4"/>
+                <circle cx="28" cy="36" r="15" fill="#000000" stroke="#FFFFFF" stroke-width="4"/>
+                <circle cx="24" cy="34" r="2.3" fill="#FFFFFF"/>
+                <circle cx="33" cy="34" r="2.3" fill="#FFFFFF"/>
+                <path d="M39 42 L48 48" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. YARIN BAŞLA & 5. TUZAKLAR -->
+      <section class="bottom-grid">
+        <div class="start-card">
+          <div class="start-header">
+            <h2 class="start-title">Yarın Başla</h2>
+            <div class="pill"><span>3 ADIM</span></div>
+          </div>
+          <div class="start-inner">
+            <p class="list-item"><strong>1. İçsel acıyı bul:</strong> 5 Neden Yöntemi (5 Whys) ile duygusal kaşıntıyı saptayıp dış tetikleyiciyi yakınına koy <span class="src-tag">(B2)</span>.</p>
+            <p class="list-item"><strong>2. Adımları eksilt:</strong> Ödüle giden yoldaki zaman, zihinsel yük ve fiziksel çaba engellerini temizle <span class="src-tag">(B3)</span>.</p>
+            <p class="list-item"><strong>3. Alışkanlık Testi yap:</strong> Sadık kullanıcıların (%5 eşiği) Alışkanlık Yolu'nu (Habit Path) kodla <span class="src-tag">(B8)</span>.</p>
+          </div>
+        </div>
+
+        <div class="traps-card">
+          <div class="pill"><span>TUZAKLAR</span></div>
+          <p class="list-item"><strong>Puan ve rozet serpmek:</strong> Gerçek bir kaşıntıyı gidermiyorsa oyunlaştırma (gamification) işe yaramaz <span class="src-tag">(B4)</span>.</p>
+          <p class="list-item"><strong>Özerkliği bozmak:</strong> Zorla yeni davranış dayatmak tepkisellik (reactance) doğurup ürünü terk ettirir <span class="src-tag">(B4)</span>.</p>
+          <p class="list-item"><strong>Sonlu değişkenlik:</strong> Deneyim öngörülebilirleşirse ilgi söner <span class="src-tag">(B4)</span>.</p>
+        </div>
+      </section>
+
+      <!-- 6. AKILDA KALACAK CÜMLE + İMZA -->
+      <footer class="footer-row">
+        <div class="quote-box">
+          <div class="pill"><span>ALINTI</span></div>
+          <p class="quote-text">"To initiate action, doing must be easier than thinking." <span class="src-tag">(B3)</span></p>
+        </div>
+        <div class="signature-pill">
+          <span>yusufdeniz.com</span>
+        </div>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
