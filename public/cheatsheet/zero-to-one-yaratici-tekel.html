@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=794" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'" />
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" />
+  <style>html{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{size:A4 portrait;margin:0}</style>
+  
+  <title>Sıfırdan Bire: Peter Thiel | Görsel Öğrenme Sayfası</title>
+  
+  
+  
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      background-color: #000000;
+      color: #FFFFFF;
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      padding: 0;
+    }
+
+    .page {
+      position: relative;
+      width: 210mm;
+      min-height: 297mm;
+      height: 297mm;
+      background-color: #000000;
+      padding: 12mm;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 7px;
+    }
+
+    /* Kapak arkasındaki tek dairesel parıltı */
+    .hero-glow {
+      position: absolute;
+      top: -18mm;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 170mm;
+      height: 75mm;
+      border-radius: 50%;
+      background: radial-gradient(circle at 38% 50%, #5A1025 0%, #4B175F 48%, rgba(0, 0, 0, 0) 76%);
+      filter: blur(22px);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .content-layer {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      height: 100%;
+    }
+
+    /* Bölüm hap rozeti */
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      background-color: #FFFFFF;
+      border-radius: 999px;
+      padding: 2.5px 10px;
+      width: fit-content;
+    }
+
+    .pill-text {
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      font-weight: 800;
+      font-size: 7.5pt;
+      letter-spacing: 0.04em;
+      color: #702FF5;
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .src-tag {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 7.5pt;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.70);
+      white-space: nowrap;
+    }
+
+    /* 1. Kapak Kartı */
+    .cover-card {
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 52%, #D02CC0 100%);
+      border-radius: 26px;
+      padding: 13px 18px;
+      transform: rotate(-2deg);
+      margin: 2px 4px 4px 4px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .cover-text {
+      flex: 1;
+    }
+
+    .cover-meta {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 3px;
+    }
+
+    .cover-title {
+      font-size: 20pt;
+      font-weight: 800;
+      line-height: 1.08;
+      color: #FFFFFF;
+      margin-bottom: 5px;
+    }
+
+    .cover-thesis {
+      font-size: 10pt;
+      font-weight: 700;
+      line-height: 1.28;
+      color: #FFFFFF;
+    }
+
+    .cover-mascot {
+      flex-shrink: 0;
+      width: 68px;
+      height: 68px;
+    }
+
+    /* 2. Neden Önemli */
+    .card {
+      background-color: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 9px 14px;
+    }
+
+    .why-row {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .why-text {
+      font-size: 9pt;
+      font-weight: 500;
+      line-height: 1.35;
+      color: #FFFFFF;
+    }
+
+    /* 3. Yolculuk */
+    .journey-section {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .journey-track {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .winding-path {
+      position: absolute;
+      left: 14px;
+      top: 14px;
+      bottom: 14px;
+      width: 24px;
+      height: calc(100% - 28px);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .stop-row {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .stop-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 52%, #D02CC0 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11pt;
+      font-weight: 800;
+      color: #FFFFFF;
+      flex-shrink: 0;
+    }
+
+    .stop-card {
+      flex: 1;
+      background-color: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 22px;
+      padding: 7px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .stop-body {
+      flex: 1;
+    }
+
+    .stop-title {
+      font-size: 9.5pt;
+      font-weight: 800;
+      color: #FFFFFF;
+      margin-bottom: 2px;
+    }
+
+    .stop-title span {
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.70);
+      font-size: 8.5pt;
+    }
+
+    .stop-idea {
+      font-size: 9pt;
+      font-weight: 700;
+      line-height: 1.25;
+      color: #FFFFFF;
+      margin-bottom: 2px;
+    }
+
+    .stop-analogy {
+      font-size: 9pt;
+      font-weight: 500;
+      line-height: 1.25;
+      color: rgba(255, 255, 255, 0.70);
+    }
+
+    .stop-svg {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+    }
+
+    .bridge-wrap {
+      display: flex;
+      align-items: center;
+      padding-left: 40px;
+      margin: -2px 0;
+      z-index: 1;
+    }
+
+    .bridge {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 7.5pt;
+      font-weight: 700;
+      color: #FFFFFF;
+      background-color: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 999px;
+      padding: 1px 8px;
+    }
+
+    /* Alt 2 Sütun: Yarın Başla + Tuzaklar */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 8px;
+    }
+
+    .action-card {
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 52%, #D02CC0 100%);
+      border-radius: 24px;
+      padding: 10px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .action-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .action-list li {
+      font-size: 9pt;
+      font-weight: 700;
+      line-height: 1.25;
+      color: #FFFFFF;
+    }
+
+    .trap-card {
+      background-color: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 10px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .trap-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .trap-list li {
+      font-size: 9pt;
+      font-weight: 500;
+      line-height: 1.25;
+      color: #FFFFFF;
+    }
+
+    .trap-list li strong {
+      font-weight: 700;
+    }
+
+    /* 6. Akılda Kalacak Cümle + İmza */
+    .footer-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .quote-card {
+      flex: 1;
+      background-color: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 8px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .quote-text {
+      font-size: 9.5pt;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+
+    .signature-badge {
+      background-color: #FFFFFF;
+      border-radius: 999px;
+      padding: 4px 12px;
+      flex-shrink: 0;
+      margin-left: 4px;
+    }
+
+    .signature-text {
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      font-size: 9pt;
+      font-weight: 800;
+      color: #702FF5;
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 52%, #D02CC0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="hero-glow"></div>
+
+    <div class="content-layer">
+      <!-- 1. KAPAK KARTI -->
+      <header class="cover-card">
+        <div class="cover-text">
+          <div class="cover-meta">PETER THIEL (BLAKE MASTERS İLE)</div>
+          <h1 class="cover-title">SIFIRDAN BİRE (ZERO TO ONE)</h1>
+          <p class="cover-thesis">Kopyalamayı bırak; sıfırdan yeni teknoloji üret, rekabetten kaçan yaratıcı tekel kur ve geleceği bilinçli tasarla.</p>
+        </div>
+        <!-- Maskot: Başlangıç pozu (el sallayan kaşif) -->
+        <svg class="cover-mascot" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="40" cy="44" r="24" fill="#FFFFFF" stroke="#000000" stroke-width="3.5" />
+          <path d="M22 36 C12 28, 12 20, 18 18" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" />
+          <path d="M58 36 C68 28, 68 20, 62 18" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" />
+          <circle cx="32" cy="41" r="3" fill="#000000" />
+          <circle cx="48" cy="41" r="3" fill="#000000" />
+          <path d="M35 49 Q40 53 45 49" stroke="#000000" stroke-width="3" stroke-linecap="round" fill="none" />
+          <path d="M40 20 L40 10 M35 14 L40 9 L45 14" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </header>
+
+      <!-- 2. NEDEN ÖNEMLİ -->
+      <section class="card why-row">
+        <div class="pill"><span class="pill-text">NEDEN ÖNEMLİ</span></div>
+        <p class="why-text">
+          Girişimciler, mevcut işleri kopyalamanın (1'den n'e) ve rekabet etmenin ilerleme olduğunu sanır; oysa rekabet tüm kârları yok eder. Kalıcı değer, kimsenin yapamadığını üretmekle (0'dan 1'e) başlar. <span class="src-tag">(B1, B3)</span>
+        </p>
+      </section>
+
+      <!-- 3. YOLCULUK -->
+      <section class="journey-section">
+        <div class="pill"><span class="pill-text">YOLCULUK</span></div>
+
+        <div class="journey-track">
+          <!-- Kıvrılan yol çizgisi -->
+          <svg class="winding-path" viewBox="0 0 24 400" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="pathGrad" x1="12" y1="0" x2="12" y2="400" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#702FF5" />
+                <stop offset="50%" stop-color="#9A20DD" />
+                <stop offset="100%" stop-color="#D02CC0" />
+              </linearGradient>
+            </defs>
+            <path d="M12 0 C22 50, 2 100, 12 150 C22 200, 2 250, 12 300 C22 350, 2 375, 12 400" stroke="url(#pathGrad)" stroke-width="3.5" stroke-linecap="round" />
+          </svg>
+
+          <!-- DURAK 1 -->
+          <div class="stop-row">
+            <div class="stop-num">1</div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <div class="stop-title">Dikey İlerleme <span>(Zero to One)</span></div>
+                <p class="stop-idea">Mevcut modelleri çoğaltmak yerine daha önce olmayan yeni teknoloji üret. <span class="src-tag">(B1)</span></p>
+                <p class="stop-analogy">Yüzüncü daktiloyu yapmak yerine ilk kelime işlemciyi icat etmek gibidir. <span class="src-tag">(B1)</span></p>
+              </div>
+              <!-- Maskot 1: Yeni bir ışık/icat kaldırıyor -->
+              <svg class="stop-svg" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="26" cy="34" r="15" fill="#FFFFFF" />
+                <circle cx="21" cy="32" r="2.2" fill="#000000" />
+                <circle cx="31" cy="32" r="2.2" fill="#000000" />
+                <path d="M23 38 Q26 40 29 38" stroke="#000000" stroke-width="2" stroke-linecap="round" />
+                <circle cx="42" cy="14" r="6" fill="#D02CC0" stroke="#FFFFFF" stroke-width="2.5" />
+                <path d="M36 27 L41 20" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="bridge-wrap"><span class="bridge">çünkü</span></div>
+
+          <!-- DURAK 2 -->
+          <div class="stop-row">
+            <div class="stop-num">2</div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <div class="stop-title">Yaratıcı Tekel <span>(Creative Monopoly)</span></div>
+                <p class="stop-idea">Rekabet kârı sıfırlar; kimsenin ikamesini sunamadığı 10 kat iyi tekel kur. <span class="src-tag">(B3, B5)</span></p>
+                <p class="stop-analogy">Şöyle düşün: Aynı sokakta on simitçi açmak yerine, kimsenin yapamadığı tek tarifi sunmaktır.</p>
+              </div>
+              <!-- Maskot 2: Tek başına taç/kale üstünde -->
+              <svg class="stop-svg" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="28" cy="34" r="15" fill="#FFFFFF" />
+                <circle cx="23" cy="33" r="2.2" fill="#000000" />
+                <circle cx="33" cy="33" r="2.2" fill="#000000" />
+                <path d="M25 39 Q28 41 31 39" stroke="#000000" stroke-width="2" stroke-linecap="round" />
+                <path d="M18 19 L22 10 L28 16 L34 10 L38 19 Z" fill="#702FF5" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="bridge-wrap"><span class="bridge">önce</span></div>
+
+          <!-- DURAK 3 -->
+          <div class="stop-row">
+            <div class="stop-num">3</div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <div class="stop-title">Küçükten Başla <span>(Start Small)</span></div>
+                <p class="stop-idea">Dev pazarın %1'ini değil, küçük bir nişin %100'ünü önce ele geçir. <span class="src-tag">(B5)</span></p>
+                <p class="stop-analogy">Şöyle düşün: Okyanusa açılmadan önce küçük bir gölde tek başına hâkimiyet kurmaktır.</p>
+              </div>
+              <!-- Maskot 3: Küçük daireyi tamamen kaplıyor -->
+              <svg class="stop-svg" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="28" cy="28" r="22" stroke="#9A20DD" stroke-width="3" stroke-dasharray="4 4" />
+                <circle cx="28" cy="28" r="15" fill="#FFFFFF" />
+                <circle cx="23" cy="27" r="2.2" fill="#000000" />
+                <circle cx="33" cy="27" r="2.2" fill="#000000" />
+                <path d="M25 33 Q28 35 31 33" stroke="#000000" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="bridge-wrap"><span class="bridge">ama</span></div>
+
+          <!-- DURAK 4 -->
+          <div class="stop-row">
+            <div class="stop-num">4</div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <div class="stop-title">Belirli Tasarım ve Sır <span>(Definite Plan &amp; Secrets)</span></div>
+                <p class="stop-idea">Şansa ve plansız denemelere bırakma; keşfedilmemiş bir sır etrafında plan kur. <span class="src-tag">(B6, B8)</span></p>
+                <p class="stop-analogy">Şöyle düşün: Piyango bileti beklemek yerine kendi pusulanla gizli geçidi haritalamaktır.</p>
+              </div>
+              <!-- Maskot 4: Pusula/büyüteç tutuyor -->
+              <svg class="stop-svg" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="24" cy="33" r="14" fill="#FFFFFF" />
+                <circle cx="19" cy="31" r="2" fill="#000000" />
+                <circle cx="29" cy="31" r="2" fill="#000000" />
+                <path d="M21 37 Q24 39 27 37" stroke="#000000" stroke-width="2" stroke-linecap="round" />
+                <circle cx="42" cy="20" r="8" fill="#000000" stroke="#D02CC0" stroke-width="3" />
+                <path d="M42 15 L44 20 L42 25 L40 20 Z" fill="#FFFFFF" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="bridge-wrap"><span class="bridge">sonra</span></div>
+
+          <!-- DURAK 5 -->
+          <div class="stop-row">
+            <div class="stop-num">5</div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <div class="stop-title">Sağlam Temel ve Dağıtım <span>(Foundations &amp; Distribution)</span></div>
+                <p class="stop-idea">Kuruluşta ekibi ve hisseyi doğru kur; tek baskın satış kanalında ustalaş. <span class="src-tag">(B9, B11)</span></p>
+                <p class="stop-analogy">Şöyle düşün: Tekneyi sağlam inşa edip limana giden en güçlü rüzgârı seçmektir.</p>
+              </div>
+              <!-- Maskot 5: Yelkenli/rota çiziyor -->
+              <svg class="stop-svg" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="28" cy="29" r="13" fill="#FFFFFF" />
+                <circle cx="24" cy="27" r="2" fill="#000000" />
+                <circle cx="32" cy="27" r="2" fill="#000000" />
+                <path d="M25 33 Q28 35 31 33" stroke="#000000" stroke-width="2" stroke-linecap="round" />
+                <path d="M12 43 Q28 49 44 43" stroke="#702FF5" stroke-width="3.5" stroke-linecap="round" />
+                <path d="M39 14 L46 21 L39 21 Z" fill="#D02CC0" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4 & 5. YARIN BAŞLA + TUZAKLAR -->
+      <section class="bottom-grid">
+        <div class="action-card">
+          <div class="pill"><span class="pill-text">YARIN BAŞLA</span></div>
+          <ol class="action-list">
+            <li>1. Aykırı soruyu yaz: "Çok az kişinin seninle aynı fikirde olduğu önemli gerçek nedir?" sorusunu yanıtla. (B1)</li>
+            <li>2. Nişini küçült: Rakiplerin olmadığı ve %100 hâkim olabileceğin en dar kullanıcı grubunu seç. (B5)</li>
+            <li>3. Tek kanal seç: Müşteri edinme maliyetinin (CAC) yaşam boyu değerden (CLV) düşük kaldığı tek dağıtım kanalına odaklan. (B11)</li>
+          </ol>
+        </div>
+
+        <div class="trap-card">
+          <div class="pill"><span class="pill-text">TUZAKLAR</span></div>
+          <ul class="trap-list">
+            <li>• <strong>Dev pazarın %1'ini hedeflemek:</strong> Büyük pazarlarda acımasız rekabet kârı sıfırlar. <span class="src-tag">(B5)</span></li>
+            <li>• <strong>"İyi ürün kendini satar" sanmak:</strong> Başarısızlığın en yaygın nedeni zayıf satıştır. <span class="src-tag">(B11)</span></li>
+            <li>• <strong>Plansız "yalın" (lean) kalmak:</strong> Küçük iterasyonlar 0'dan 1'e taşımaz. <span class="src-tag">(B2, B6)</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 6. AKILDA KALACAK CÜMLE + İMZA -->
+      <footer class="footer-row">
+        <div class="quote-card">
+          <div class="pill"><span class="pill-text">AKILDA KALACAK CÜMLE</span></div>
+          <p class="quote-text">"Monopoly is the condition of every successful business." <span class="src-tag">(B3)</span></p>
+        </div>
+        <div class="signature-badge"><span class="signature-text">yusufdeniz.com</span></div>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>

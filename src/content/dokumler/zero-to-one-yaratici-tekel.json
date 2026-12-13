@@ -1,0 +1,193 @@
+{
+  "surum": 1,
+  "dil": "tr",
+  "sureSn": 1017,
+  "kaynak": "Yerel konuşma tanıma (ggml-large-v3-turbo)",
+  "olusturuldu": "2026-12-13",
+  "paragraflar": [
+    {
+      "sn": 0,
+      "metin": "Evet, bugün masamızda Peter Thiel ve Blake Masters'ın o meşhur kitabı Sıfırdan Bire var. Elimizdeki notlar, makaleler, bayağı bir malzeme birikmiş. Buradan yola çıkarak hani geleceği inşa etmek isteyenler için en temel ilkeler ne? Onu bir anlamaya çalışalım diyorum. Harika bir başlangıç olur. Ama başlamadan önce sana direkt o meşhur soruyu sormak istiyorum."
+    },
+    {
+      "sn": 22,
+      "metin": "Thiel'in işe alımlarda hep sorduğu o soru. Çok az insanın sana katıldığı hangi önemli gerçek var? Bir an durup düşünmek lazım. Bu şey gibi değil, bir bilgi yarışması sorusu değil. Değil, kesinlikle değil. Özgün düşünce için bir turnusol kağıdı adeta. Çünkü bu kaynaklar bize şunu gösteriyor. Yeni bir şey inşa etmek daha iyi olmaktan değil, farklı olmaktan geçiyor."
+    },
+    {
+      "sn": 47,
+      "metin": "Kimsenin görmediği bir gerçeği görüp onun üzerine gitmekten. Kesinlikle öyle. Ve bu soru bizi doğrudan konunun kalbine götürüyor. Yani Thiel'in o temel ayrımına. Sıfırdan bire gitmek ve birden ene gitmek. Evet, bütün felsefesi bunun üzerine kurulu zaten. Aynen. Birden ene gitmek dediğimiz şey, yani yatay ilerleme, mevcut bir şeyi alıp kopyalamak demek."
+    },
+    {
+      "sn": 71,
+      "metin": "Çok basit bir örnek. Bir daktilon var, bundan yüz tane daha yapıyorsun. Anladım. Küreselleşmek gibi. Tam olarak bu. Küreselleşme bunun makro hali. Batıda işe yarayan bir modeli al, dünyanın başka bir yerine taşı. Çin'in son 30 yılda yaptığı gibi. Peki, sıfırdan bire gitmek? İşte o dikey ilerleme. Tamamen yeni bir şey yaratmak."
+    },
+    {
+      "sn": 92,
+      "metin": "Daktilon varken bir kelime işlemci icat etmek. Teknoloji bu demek. Ve bu ayrım hayati. Çünkü gerçek ilerleme, kalıcı değer kopyalamaktan gelmiyor. O dikey sıçramadan geliyor. O dikey sıçramadan. Yeni bir teknoloji yaratmaktan. Teoride kulağa harika geliyor. Ama bir o kadar da nadir bir şey gibi. Yani pratikte bu sıçramayı başaran, sıfırdan bire giden bir şirket neye benziyor?"
+    },
+    {
+      "sn": 117,
+      "metin": "Herhalde bildiğimiz tüm iş kurallarına aykırı hareket ediyordur. Tam olarak öyle. Hatta Thiel, durumu açıklamak için Tolstoy'un o ünlü sözünü alıyor. Anna Karenina'daki. Aynen Anna Karenina. Ve onu tamamen tersine çeviriyor. Tolstoy ne der? Bütün mutlu aileler birbirine benzer. Her mutsuz ailenin ise kendine özgü bir mutsuzluğu vardır."
+    },
+    {
+      "sn": 139,
+      "metin": "Evet. Thiel diyor ki, iş dünyasında durum tam tersi. Bütün mutlu şirketler farklıdır. Her biri benzersiz bir problemi çözerek bir tekel kurar. Bir dakika. Bütün başarısız şirketler ise aynıdır. Rekabetten kaçamadılar. Yani mutluluğun formülü tekel olmak mı? Bu bize öğretilen her şeye aykırı."
+    },
+    {
+      "sn": 159,
+      "metin": "Hani rekabet tüketici için iyiydi, fiyatları düşürürdü, kaliteyi artırırdı. İşte bu kaynaklar diyor ki, rekabet aslında bir tuzak. Nasıl yani? Rekabet kârı yok eden şey. Rakamlar inanılmaz. 2012 yılına bakalım mesela. ABD'deki bütün havayolu şirketleri birleşiyor, yüz milyarlarca dolarlık değer yaratıyor."
+    },
+    {
+      "sn": 181,
+      "metin": "Milyonlarca insanı uçuruyorlar. Aynen. A noktasından B noktasına ama bu devasa operasyonun sonunda taşıdıkları yolcu başına ceplerine ne kadar kâr kalıyor biliyor musun? Ne kadar? Sadece 37 cent. Şaka gibi. Hiçbir şey. Hiçbir şey. Şimdi aynı yıl Google'a bak, Google, havayollarından toplamda daha az değer yaratmasına rağmen elde ettiği gelirin yüzde 21'ini kâr olarak tutuyor."
+    },
+    {
+      "sn": 206,
+      "metin": "21. Bu havayolu sektörünün kâr marjının 100 katından fazla demek. Sonuç, Google tek başına ABD'deki tüm havayolu şirketlerinin toplamından 3 kat daha değerli. Neden? Çünkü Google bir tekel, havayolları ise birbirini yok eden bir rekabetin içinde. Bu değer farkı akıl almaz. Ama burada klasik bir karşı argüman yok mu?"
+    },
+    {
+      "sn": 228,
+      "metin": "Hani tekeller kötüdür, fiyatları şişirir, yeniliği boğar. Thiel bu duruma tamamen zıt bir pencereden bakıyor anlaşılan. Evet ve bu onun en kışkırtıcı fikirlerinden biri. Thiel'e göre acımasız rekabetin olduğu bir pazarda, diyelim bir restoranta, kâr marjların o kadar düşüktür ki iyi olmaya gücün yetmez."
+    },
+    {
+      "sn": 250,
+      "metin": "Hayatta kalmaya çalışıyorsun sadece. Aynen. Çalışanlarına asgari ücret ödemek, her kuruşun hesabını yapmak zorundasın. Ama Google gibi bir tekelin kârları o kadar yüksek ki çalışanlarına daha iyi bakma, topluma faydalı projeler geliştirme. Yani... Olmama lüksüne sahip. Kötü olmama lüksüne sahip ama işin en ilginç yanı ne biliyor musun?"
+    },
+    {
+      "sn": 273,
+      "metin": "Şirketlerin bu gerçeği nasıl sakladığı? Nasıl saklıyorlar? Tekeller ve rekabetçi firmalar piyasadaki konumları hakkında zıt yönlerde yalan söylüyorlar. Nasıl yani? Bir şirket neden tekel olduğunu gizlemek istesin ki? Ya da tam tersi. Çok basit. Tekeller hükümetlerin, düzenleyici kurumların dikkatini çekmemek için rekabetçiymiş gibi davranır."
+    },
+    {
+      "sn": 295,
+      "metin": "Google mesela. Arama motoru pazarında bariz bir tekel. Tabii ki. Ama kendini tanımlarken ne diyor? Biz küresel reklamcılık pazarının sadece küçük bir parçasıyız veya teknoloji pazarında herkesle rekabet halindeyiz der. Piyasayı olabildiğince geniş tanımlıyor. Küçük bir balık gibi görünmeye çalışıyor."
+    },
+    {
+      "sn": 317,
+      "metin": "Aynen. Rekabetçi firmalarsa tam tersini yapar. Yatırımcıları çekmek için kendi ligimizde tekiz derler. Diyelim Palo Alto'da bir İngiliz restoranı açtın. Palo Alto'daki tek otantik İngiliz restoranıyız dersin. Kulağa harika geliyor. Değil mi? Ama gerçek pazar bu değil ki. Gerçek pazar Palo Alto ve çevresindeki tüm restoranlar."
+    },
+    {
+      "sn": 341,
+      "metin": "Ve o pazarda rekabet ölümcül. Yani bu tamamen bir algı oyunu. Devler denetimden kaçmak için kendini küçük gösteriyor. Küçükler de hayatta kalmak için eşsiz. Peki bu rekabet takıntısı kontrolden çıkınca ne oluyor? Sanırım Microsoft ve Google savaşı buna iyi bir örnek. Hem de ne örnek?"
+    },
+    {
+      "sn": 361,
+      "metin": "Neredeyse bir Shakespeare trajedisi. 2000'lerin ortalarında bu iki dev birbirlerine o kadar kilitlenmişti ki Bing Google Search'e karşı Office Google Docs'a karşı Surface Nexus'a karşı Sürekli birbirlerinin hamlelerine cevap verdiler. Ve bu kör dövüşünün ortasında neyi kaçırdılar biliyor musun?"
+    },
+    {
+      "sn": 383,
+      "metin": "Neyi? Apple'ın mobil dünyayı ele geçirmesini Onlar masa üstünde savaşırken Apple yepyeni bir oyun alanı yarattı Ve 2013'e gelindiğinde Piyasa değeri Microsoft ve Google'ın toplamından daha fazlaydı. Savaşmak onlara çok pahalıya patladı. Bu 90'ların sonundaki dotcom balonundan alınması gereken bir dersti aslında."
+    },
+    {
+      "sn": 405,
+      "metin": "Kesinlikle. O döneme gidelim mi biraz? O 1999 gibi partileme dönemine Bu inanılmaz bir vaka çalışması. Ah evet. O zamanki coşkunun arkasında aslında küresel bir karamsarlık yatıyordu. Asya mali krizi, Rusya'nın borçlarını ödeyememesi, geleneksel ekonomi çatırıyordu resmen. Doğru. İnsanların geleceğe dair tutunabildiği tek umut, internetin vaat ettiği bu yeni ekonomiydi."
+    },
+    {
+      "sn": 428,
+      "metin": "Biz de o dönem PayPal'da bu rüzgarın tam ortasındaydık. Misyonumuz neydi biliyor musun? Neydi? ABD dolarının yerini alacak yeni bir internet para birimi yaratmak. Vay canına. Çok iddialı. O günlerin büyük düşünme ruhunu yansıtan neredeyse çılgınca bir hedefti. Tabi Mart 2000'de Nasdaq çökünce o büyük parti aniden bitti."
+    },
+    {
+      "sn": 449,
+      "metin": "Ve o çöküşün ardından Silikon Vadisi bir travma sonrası stres bozukluğu yaşadı ve tamamen yanlış dersler çıkardı. Bu sözde dersler bir nesil girişimciyi zehirledi resmen. Neydi o dersler? Birincisi, artımlı ilerlemeler yap. Yani büyük, cüretkar vizyonlardan kaçın. İkincisi, yalın ve esnek kal."
+    },
+    {
+      "sn": 469,
+      "metin": "Bu kulağa hoş gelse de pratikte plansızlığın bir erdem olarak görülmesine yol açtı. Anladım. Sadece akışına bırak. Üçüncüsü, mevcut pazarları geliştir. Yani yeni bir okyanus yaratmak yerine köpek balıklarıyla dolu mevcut okyanusta daha iyi bir yüzücü olmaya çalış. Ve en tehlikelisi dördüncüsü."
+    },
+    {
+      "sn": 490,
+      "metin": "Satışa değil, ürüne odaklan. Aynen. İyi ürün kendini satar gibi romantik ama ölümcül bir yanılgı. Thiel'e göre gerçek bu dört dersin tam tersiydi. Başarı, cesur adımlar atmaktan, büyük bir plana sahip olmaktan, rekabetten kaçıp yeni pazarlar yaratmaktan ve dağıtımı yani satışı en az ürün kadar ciddiye almaktan geçer."
+    },
+    {
+      "sn": 514,
+      "metin": "Peki, tamam. Bu dersleri doğru anlayan ve gerçekten kalıcı bir tekel inşa eden bir şirket nasıl olur? Rekabetten kaçındık diyelim. Sonraki adım ne? Bu şirketin DNA'sında ne olmalı? Harika bir soru. Çünkü bir şirketin bugünkü değeri, gelecekte yaratacağı tüm nakit akışlarının bugünkü değeridir. 2013'te Twitter halka açıldığında para kaybediyordu."
+    },
+    {
+      "sn": 536,
+      "metin": "Evet, hatırlıyorum. Times'tan 12 kat daha değerliydi. Neden? Çünkü yatırımcılar, gazetelerin tekel günlerinin bittiğine ama Twitter'ın gelecekte bir tekel olup, on yıllarca devasa kârlar elde etme potansiyelinin sahip olduğuna inanıyordu. Yani amaç ilk olmak değil. Amaç, pazara ilk girmek değil, son hamle avantajını yakalamak."
+    },
+    {
+      "sn": 560,
+      "metin": "Yani, pazarınızdaki son büyük gelişmeyi yapıp, on yıllarca o tekel kârının tadını çıkarmak. Bunun için de dört temel özelliğe sahip olmanız gerekir. Nedir bu dört özellik? Birincisi, tescilli teknoloji. Ürününüzün en yakın rakibinden öyle biraz değil, en az on kat daha iyi olması gerekir."
+    },
+    {
+      "sn": 581,
+      "metin": "Bu 10x kuralı kritik. On kat? Evet. Amazon ilk kurulduğunda herhangi bir kitapçıdan 10 kat daha fazla kitap seçeneği sunuyordu. PayPal, kağıt çeklerle yapılan ödemelerden 10 kat daha hızlıydı. Bu ezici üstünlük sizi kıyaslanamaz kılar. Anladım. İkincisi neydi? İkincisi, ağ etkileri."
+    },
+    {
+      "sn": 602,
+      "metin": "Ürününüz, daha fazla insan onu kullandıkça herkes için daha değerli hale gelmeli. Facebook bunun en bariz örneği. Bütün arkadaşların oradaysa başka bir sosyal ağa geçmen anlamsızdır. Doğru. Üçüncüsü, ölçek ekonomileri. Bir iş büyüdükçe her ek birimi üretmenin maliyeti düşmelidir."
+    },
+    {
+      "sn": 625,
+      "metin": "Yazılım şirketleri bu konuda mükemmeldir. Bir yazılımı bir kez geliştirdikten sonra bir milyonuncu kopyasını satmanın maliyeti neredeyse sıfırdır. Peki dördüncüsü? Sanırım markalaşma. Apple gibi. Aynen dördüncüsü markalaşma. Apple bu konuda bir zirve. Ama burada çok önemli bir uyarı var."
+    },
+    {
+      "sn": 646,
+      "metin": "Marka tek başına yeterli değildir. Gücünü alttaki sağlamlıktan alır. Yani teknolojiden, iş modelinden. Kesinlikle. Apple'ın markasının arkasında o 10x daha iyi olan tescilli teknolojisi, uygulama mağazasının yarattığı ağ etkileri ve ölçek ekonomileri var."
+    },
+    {
+      "sn": 666,
+      "metin": "Marissa Mayer, Yahoo'nun başına geçtiğinde ne yaptı? Sadece markayı havalı yapmaya odaklandı. Partiler, yeni logo. Aynen. Ama alttaki teknoloji ve iş modeli çürümüştü. Sonuç ne oldu? Hüsran. Marka pastanın üzerindeki krema gibidir. Pastanın kendisi değil. Bu özellikleri inşa eden insanlar da genelde sıradan tipler olmuyor anladığım kadarıyla."
+    },
+    {
+      "sn": 690,
+      "metin": "Burada kurucunun paradoksu dediğin bir kavram devreye giriyor. Bu şirketleri kuran insanlar biraz tuhaf oluyor galiba. Tuhaf kelimesi hafif kalır. Başarılı kurucular genellikle normal dağılım çan eğrisinin en uçlarında yer alır. Aşırı zıt özelliklere sahip olabilirler. Hem bir grubun parçası, hem de dışlanmış, hem çok zengin, hem de tutumlu, hem kahraman, hem de kötü adam."
+    },
+    {
+      "sn": 715,
+      "metin": "Sizin PayPal ekibi gibi. Bizim PayPal'daki kurucu ekibimiz tam bir ucubeler sirkiydi. Lisede bomba yapanlar, ölümsüzlük umuduyla kriyoniye kaydolanlar, komünist ülkelerden kaçanlar, bir şirketten çok bir bilim kurgu filminin karakter kadrosu gibiydi. Ama bu farklılık bir güç haline geliyor."
+    },
+    {
+      "sn": 735,
+      "metin": "En büyük gücümüzdü. Wichert Branson'ın çılgınlıkları, Sean Parker'ın hacker geçmişi, hatta Lady Gaga'nın kendi yarattığı mit. Bu figürler, normalin dışında oldukları için yeni şeyler yaratabiliyorlar. Ama bu aynı zamanda tehlikeli bir denge. Bu kurucu zihniyetinin sadece kişilikle değil, geleceğe bakış açısıyla da ilgili olduğunu söylüyorsun."
+    },
+    {
+      "sn": 760,
+      "metin": "Bu da bizi dört farklı gelecek algısına getiriyor. Kesinlikle. Thiel, dünyayı geleceğe bakışlarına göre dört gruba ayırır. Birincisi, belirsiz kötümserlik. Geleceğin kasvetli olacağını düşünen ama ne yapacağını bilmeyen günümüz Avrupası gibi. Anladım. İkincisi, belirli kötümserlik."
+    },
+    {
+      "sn": 781,
+      "metin": "Geleceğin zor olacağını bilen ve buna göre hazırlık yapan Çin gibi. Üçüncüsü, belirli iyimserlik. 1950'ler ve 60'lar Amerikası. Geleceğin daha iyi olacağına inanıyorlardı ve bunu inşa etmek için Apollo programı gibi büyük, somut planlar yapıyorlardı."
+    },
+    {
+      "sn": 801,
+      "metin": "Ve dördüncüsü, bizim içinde yaşadığımız durum. Evet. En tehlikelisi olan belirsiz iyimserlik. Günümüz batı dünyası. Geleceğin bir şekilde, sihirli bir değnek değmiş gibi daha iyi olacağına inanıyoruz ama nasıl olacağına dair en ufak bir planımız yok. Bu belirsiz iyimserlik tanımı çok tanıdık geldi."
+    },
+    {
+      "sn": 824,
+      "metin": "Bugün en zeki gençlere verilen öğüt de bu değil mi? Seçeneklerini açık tut. Finans, hukuk, danışmanlık gibi alanlara yöneliyorlar. Bu alanlar yeni bir şey yaratmak yerine mevcut olanı yeniden düzenlemek, optimize etmek üzerine kurulu. Sanki somut bir şey inşa etme riskinden kaçınılıyor gibi."
+    },
+    {
+      "sn": 845,
+      "metin": "İşte bir startup'ın tanımı tam da bu noktada anlam kazanıyor. Thiel'e göre bir startup, belirli bir gelecek inşa etme planına inandırdığınız en büyük insan grubudur. Belirsizliğe karşı somut bir vizyon sunmaktır. O plan olmadan sadece rüzgarda savrulan bir yaprak olursun."
+    },
+    {
+      "sn": 865,
+      "metin": "Peki, tüm bu konuştuklarımızı bir araya getirecek olursak, sıfırdan bire bize ne söylüyor? Yeni bir şey yarat, rekabetten kaçın, bir tekel inşa et ve geleceğe dair cesur, belirli bir plana sahip ol. Özet bu. Hatta Thiel bir iş kurmadan önce kendine sorman gereken 7 soru olduğunu belirtiyor."
+    },
+    {
+      "sn": 888,
+      "metin": "Mühendislik, zamanlama, tekel, insanlar, dağıtım, dayanıklılık ve gizem. Bu 7 soruya da olumlu cevap verebilen bir şirket düşündüğümüzde, akla hemen Tesla geliyor. Mükemmel bir örnek. Tesla'nın çığır açan teknolojisi var. Mühendislik. Doğru. Hükümet teşvikleri ve batarya teknolojisindeki gelişmelerle zamanlaması harikaydı."
+    },
+    {
+      "sn": 913,
+      "metin": "Zamanlama. Evet. Başlangıçta sadece yüksek gelirli elektrikli spor araba pazarına odaklanarak kendi tekelini yarattı. Tekel. Elon Musk etrafında inanılmaz bir ekip topladı. İnsanlar. Kendi satış ağını kurdu. Aynen. Kendi satış mağazalarını kurarak geleneksel bayileri aradan çıkardı."
+    },
+    {
+      "sn": 934,
+      "metin": "Dağıtım. Gelecekte tüm dünyanın elektriğe yöneleceği vizyonuyla hareket ediyor. Dayanıklılık. Ve son olarak gizem. Onların sırrı neydi? Ve bir sırları vardı. Temiz teknolojinin sadece çevresel bir zorunluluk değil, aynı zamanda arzu edilen seksi bir ürün olabileceğini anladılar."
+    },
+    {
+      "sn": 956,
+      "metin": "Gizem. Yedi sorunun yedisine de cevapları vardı. Bu da bizi başladığımız yere, o ilk soruya geri getiriyor. Sırlar. Evet. Ve bu dinleyicilerimiz için üzerinde düşünmeleri gereken son bir kışkırtıcı fikir. Thiel'e göre dünya hala keşfedilecek sırlara sahip. Bunlar imkansız gizemler değil, sadece çözülmesi zor, kimsenin üzerine gitmediği problemler."
+    },
+    {
+      "sn": 982,
+      "metin": "Gözden kaçan alanlar yani. Aynen, herkesin baktığı standartlaşmış yerlerde değil. Mesela beslenme bilimi. Bugün fiziğin en temel yasaları hakkında bildiklerimiz, insan vücudunun besinleri nasıl işlediği hakkındaki bilgilerimizden çok daha kesin. İlginç bir nokta. Orada hala açığa çıkarılmayı bekleyen devasa sırlar olabilir."
+    },
+    {
+      "sn": 1005,
+      "metin": "O halde soru şu. Senin için bu sır ne olabilir? Hangi önemli gerçeği çok az insan görüyor ve sen bu gerçeğe dayanarak sıfırdan bire ne inşa edebilirsin?"
+    }
+  ]
+}
