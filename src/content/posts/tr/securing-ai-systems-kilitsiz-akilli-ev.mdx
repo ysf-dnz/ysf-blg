@@ -1,0 +1,152 @@
+---
+title: "Securing AI Systems: Yapay zekâ ajanına kilit nasıl takılır?"
+description: "Dan Borges ve David Campbell'ın Securing AI Systems kitabı yapay zekâ ajanlarını eski ve sağlam güvenlik ilkeleriyle koruyor. Beş yapı taşı ve yarının planı."
+pubDate: 2026-12-25
+category: "ai"
+tags: ["kitap", "yapay-zeka", "yapay-zeka-guvenligi", "ai-ajanlari"]
+lang: "tr"
+liste: false
+kod: "KİLİT"
+kitap:
+  ad: "Securing AI Systems"
+  yazar: "Dan Borges, David Campbell"
+  yayinevi: "O'Reilly"
+  yil: 2026
+  resmiSayfa: "https://www.oreilly.com/library/view/securing-ai-systems/0642572359133/"
+  kapak: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-24-ai-security-engineering-kitap.jpg"
+  sinif: 1
+teslimat:
+  baslik: "Securing AI Systems Cheatsheet"
+  gorsel: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-24-ai-security-engineering-teslimat.png"
+cheatsheet:
+  sayfa: "/cheatsheet/securing-ai-systems-kilitsiz-akilli-ev.html"
+  gorsel: "/cheatsheet/securing-ai-systems-kilitsiz-akilli-ev.webp"
+  baslik: "NotebookLM'in tek sayfalık özeti (kitabın ilk adıyla)"
+sss:
+  - soru: "Yapay zekâ güvenliği için yepyeni bir güvenlik teorisi öğrenmem gerekiyor mu?"
+    cevap: "Hayır. Yazarlara göre güvenlikte tamamen yeni problemler nadiren çözülür. Yapay zekâ olasılıksal yapısıyla yeni riskler getiriyor, ama asıl iş en az yetki, girdi doğrulama ve katmanlı savunma gibi köklü ilkeleri bu sistemlere disiplinle uygulamak."
+  - soru: "Güçlü bir sistem promptu yazarak ajanımı koruyabilir miyim?"
+    cevap: "Hayır. Kitaba göre prompt programın akışını yönlendirir; bir güvenlik sınırı ya da erişim denetleyicisi değildir. Gerçek kontroller dosya sistemi izinleri, ağ kontrolleri ve kapsamı daraltılmış API erişimi gibi promptun dışındaki katmanlarda kurulur."
+  - soru: "Ajanımın ciddi bir risk taşıdığını hızlıca nasıl anlarım?"
+    cevap: "Kitap, Simon Willison'ın ölümcül üçlü (lethal trifecta) modelini kısa yol olarak sunuyor. Ajan aynı anda özel veriye erişebiliyor, güvenilmeyen girdi alıyor ve dışarıyla iletişim kurabiliyorsa ciddi bir veri sızıntısının bütün ön koşulları oluşmuştur."
+  - soru: "AI generated code ile AI assisted code arasındaki fark ne?"
+    cevap: "Yazarlar insan incelemesinden geçmemiş ham yapay zekâ koduna AI generated code diyor ve bunun doğrudan pull request'e itilmesini kötü bir alışkanlık sayıyor. AI assisted code ise bir geliştiricinin inceleyip düzenlediği, bağımsız testlerle doğrulanmış koddur; hedeflenecek standart budur."
+  - soru: "Ajana bütün proje geçmişini vermek onu daha güvenli yapar mı?"
+    cevap: "Hayır. Kitabın bu konudaki dersi, yapının her zaman boyuttan üstün olduğu. Daha çok bağlam vermek yerine plan dosyası ve düzenli özetlerle çalışmak hem token harcamasını azaltır hem de ajanın bağlamı kaybedip döngüye girmesini önler."
+  - soru: "Bu kitap güvenliğin temellerini sıfırdan öğretiyor mu?"
+    cevap: "Hayır. Kitap gizlilik, bütünlük, erişilebilirlik üçlüsü ya da hata toleransı gibi temel konuları kapsam dışı tuttuğunu açıkça söylüyor. Ayrıca bugün erişilebilen metin düzenlenmemiş bir erken erişim baskısı; bu yazı yalnız 1. bölüme dayanıyor."
+kaynaklar:
+  - baslik: "Securing AI Systems (O'Reilly)"
+    url: "https://www.oreilly.com/library/view/securing-ai-systems/0642572359133/"
+    tur: "kitap"
+  - baslik: "Securing AI Systems kapak görseli (O'Reilly)"
+    url: "https://www.oreilly.com/covers/urn:orm:book:0642572359133/1000w/"
+    tur: "kitap"
+---
+
+Reel'in altına **KİLİT** yazıp geldiysen, söz verdiğim tek sayfalık Securing AI Systems Cheatsheet hemen aşağıda. Sayfanın en üstündeki kartta NotebookLM'in aynı kitabı tek sayfada anlatan özeti de var; onun başlığında kitabın erken erişimdeki ilk adı yazıyor (AI Security Engineering). Ardından kitabın iddiasını, beş yapı taşını, yarın sabahın planını ve zayıf noktasını bulacaksın.
+
+<Callout type="ipucu" baslik="Kısa cevap">
+Dan Borges ve David Campbell'a göre yapay zekâ ajanlarını korumanın zor yanı yeni saldırı türleri icat etmek değil; en az yetki, girdi doğrulama ve katmanlı savunma gibi köklü ilkeleri bu yeni sistemlerin etrafına disiplinle kurmak. Kontrol modelin içine yazılmaz, etrafına kurulur. Kitap, üretime ajan çıkaran geliştiriciler ve güvenlik mühendisleri için yazılmış.
+</Callout>
+
+<Teslimat {...frontmatter.teslimat} />
+
+Cheatsheet'te olanlar, metin olarak:
+
+- Ana fikir: yeni sisteme eski ilkeler. Kontrol modelin içine yazılmaz, etrafına kurulur.
+- Girdi (Untrusted Input): dışarıdan gelen girdiyi doğrula; girdi talimata dönüşebilir.
+- En az yetki (Least Privilege): güven sınırlarını haritala, ajana işine yetecek yetkiyi ver.
+- Gözlem (Observation): kontroller aşınır, sürekli sına; göremediğini koruyamazsın.
+- Plan (Planning Is a Security Control): işten önce yazılı plan dosyası; yapı bağlamı korur.
+- Doğrulama (Verify Before Trust): yapay zekâ kodunu insan incelesin; riske göre kademeli özerklik.
+- Ölümcül üçlü (Lethal Trifecta): özel veri, güvenilmeyen girdi ve dışarıyla iletişim bir aradaysa tehlike var.
+
+## Securing AI Systems ne anlatıyor?
+
+Kitabın iddiası şu: yapay zekâ ajanları her seferinde farklı davranabilen, olasılıksal sistemler; ama onları korumak için yeni bir güvenlik bilimi gerekmiyor. Gereken, yıllardır bilinen ilkeleri modelin dışına, onu çevreleyen sisteme kurmak.
+
+Reel'deki benzetme şuydu: kapısında kilit olmayan bir akıllı eve taşındın. Kargon kayboldu, ardından bisikletin; bu sabah salonda yabancı ayak izi var. Ev akıllı, ama herkese açık. Yapay zekâ ajanına "her şeye erişebilirsin" dediğinde tam o evdesin. Çözüm evi aptallaştırmak değil, yeni eve eski usul dört şey koymak: kilit, zil, proje ve lamba.
+
+Akıllı ev benim benzetmem. Kitabın kendi benzetmesi karanlık odalar: yazarlar bir sistemi izlemeyi, içinde bilgi kutuları duran karanlık odalara benzetiyor. Birinin içeri sızdığını anlamak için ışığa, yani gözleme ihtiyacın var. Kitaptaki cümleyle: "You cannot secure behaviors you cannot observe." Yani gözleyemediğin davranışı güvenceye alamazsın. Reel'deki lamba buradan geliyor.
+
+## Dan Borges ve David Campbell kim, neden dinlemeli?
+
+İkisi de yapay zekâ güvenliğini üretim ölçeğinde, hem saldırı hem savunma tarafında yönetmiş isimler. Dan Borges, Scale AI'ın eski Güvenlik Mühendisliği Başkanı. Daha önce Mandiant ve CrowdStrike'ta olay müdahalesi ve tehdit istihbaratı alanında çalışmış, Uber'de güvenlik mühendisliğine katkı vermiş; Adversarial Tradecraft in Cybersecurity kitabının da yazarı.
+
+David Campbell, Scale AI'da Yapay Zekâ Güvenliği Başkanı ve Silikon Vadisi'nde 20 yıllık deneyimi var. Hükümetlerde ve Fortune 100 şirketlerinde kullanılan yapay zekâ kırmızı takım platformu Discovery'ye öncülük etmiş; Uber, DoorDash ve Nest Labs'te platform güvenliği kurmuş. ABD Kongresi'ne, Beyaz Saray'a, Birleşik Krallık Parlamentosu'na ve NATO'ya yapay zekâ riski üzerine brifing vermiş.
+
+## Bu kitap neden şimdi önemli?
+
+Çünkü ajanlar metin üretmekten eyleme geçti, ama güvenlik alışkanlıkları geride kaldı. Yayıncının tanıtımına göre bu sistemler üretimde iç veriyi sorguluyor, API çağırıyor ve çoğu insandan geniş erişimle çalışıyor.
+
+Yazarların sahada en sık gördüğü yanılgı şu: etkileyici bir demonun heyecanıyla ajana sınırsız erişim vermek ve yapay zekâ yeni diye temel güvenlik disiplinini atlamak. Kitabın buna cevabı bir veri: bozuk erişim kontrolü (broken access control) 20 yılı aşkın süredir OWASP'ın güvenlik açıkları listesinin zirvesinde ya da zirvesine yakın. Reel'deki "eski kurallar geçmez sanıyorsun, değil" cümlesi buradan geliyor: sorun eski, yalnız bu kez yetkiyi alan bir ajan. İncelenmeden üretime itilen yapay zekâ kodu da aynı yanılgının parçası; onu [okumadan onaylanan kodu anlatan Beyond Vibe Coding yazısında](/yazilar/beyond-vibe-coding-yuzde-yetmis-problemi) bulursun.
+
+Kitap ikinci bir baskıyı da not ediyor: 2026 yazında yapay zekâ destekli araçlarla istismar geliştirme hızı sıçradı ve güvenlik kontrolleri daha çabuk eskimeye başladı. Yazarlar buna kontrol aşınması (control decay) diyor.
+
+## Kimler okumalı, kimler okumamalı?
+
+Üretime ajan çıkaran herkes okumalı; güvenliğe sıfırdan başlamak isteyen için doğru ilk kitap değil.
+
+Kime göre:
+
+- Ajan tabanlı sistem kuran geliştiriciler: yetkiyi, araçları ve bağlamı nasıl sınırlayacağını arayanlar.
+- Bu sistemleri değerlendiren ya da koruyan güvenlik mühendisleri.
+- Güvenlikçi olmayan ama ajanla çalışan uygulayıcılar: kitap temel kavramları parantez içinde kısaca açıklıyor.
+
+Kime göre değil:
+
+- Bilgi güvenliğinin temellerini öğrenmek isteyenler: kitap gizlilik, bütünlük, erişilebilirlik üçlüsü ve hata toleransı gibi konuları kapsam dışı tuttuğunu söylüyor.
+- Bugün kopyalanıp çalıştırılacak hazır kod arayanlar: erken erişim baskısında yalnız 1. bölüm var.
+
+## Yeni sisteme eski ilkeler: beş yapı taşı
+
+Kitap çözümü tek bir araca değil, beş alışkanlığa bağlıyor. Reel'deki dört nesne bunların ilk dördü: kilit erişim, zil girdi, proje plan, lamba gözlem. Beşincisi doğrulama.
+
+| Yapı taşı | Ne demek | Kitaptaki örnek | Bugün atılacak adım |
+| --- | --- | --- | --- |
+| **Erişim ve en az yetki** (Access Controls & Principle of Least Privilege) | Güven sınırı, kimlik ve izin varsayımının değiştiği yerdir. Her sınırda kimlik doğrulanır, yetki açıkça verilir; ajan yalnız işine yetecek kadarını alır. | Geliştiriciler demo etkileyici diye ajana sınırsız dosya sistemi erişimi veriyor; yazarlar buna krallığın anahtarlarını teslim etmek diyor. | Uygulamanın hassas veriye dokunduğu her sınırı haritala; yetki denetimini tek bir ortak ara katmandan geçir. |
+| **Güvenilmeyen girdi** (Untrusted Input) | Kullanıcıdan ve dışarıdan gelen her girdi doğrulanır. Gerçek kontrol promptun içinde değil, modelin çıktısını işleyen çevre sistemde durur. | Yazarlara göre yalnız prompt talimatına güvenmek sahte bir kontrol hissi verir; metinle kurulan güvenlik baskı altında çöker. | Promptları kaynak kodu gibi sürüm kontrolüne al; erişim denetimlerini prompt metninden çıkarıp programatik kontrollere taşı. |
+| **Plan bir güvenlik kontrolü** (Planning Is a Security Control) | NIST SP 800-53'te planlama ayrı bir kontrol ailesidir. İşe başlamadan yazılan plan, açığı kod yazılmadan önler ve ajanın bağlamını korur. | Manus platformunun erken döneminde uzayan projelerde sohbet penceresi önce yapılanı unutuyor, ajan sürüleri döngüye girip kaynak tüketiyordu. | Yeni projede insan onaylı bir `plan.md` yaz; her aşamada neyin denendiğini ve neyin çalıştığını kısa bir günlükte tut. |
+| **Gözlem ve katmanlı savunma** (Defense in Depth & Observation) | Kontroller sınanmadıkça aşınır. Biri düştüğünde sistemi ayakta tutacak bağımsız katmanlar ve normali anormalden ayıracak kadar kayıt gerekir. | Karanlık odalar benzetmesi: içeri sızanı ya da yanan binayı görmek için uzaktan gözlem şart. | Ajanın güven sınırını geçtiği her çağrıyı merkezi olarak kaydet; hata döngüsünde ek yetki açmadan güvenli biçimde dursun (fail closed). |
+| **Güvenmeden önce doğrula** (Verify Before Trust) | Yapay zekânın ürettiği her kod ve her ajan eylemi, insan incelemesinden ya da bağımsız testten geçene kadar güvenilmez sayılır. Özerklik riske göre kademelenir (tiered autonomy). | Otomatik yürütme modundaki ajanların yerel dosya sisteminin büyük bölümünü sildiği, saatlerce döngüde kalıp bütçe tükettiği aktarılıyor. | Veritabanı değişikliği, dağıtım ve dış iletişim için insan onayı eşiği koy; testleri modelin erişemediği ayrı bir hatta çalıştır. |
+
+Beşini bağlayan fikir bağlam için de geçerli. Kitabın cümlesiyle: "Structure beats size every time." Yani yapı her seferinde boyutu yener; ajana daha çok şey vermek değil, verdiğini düzenlemek korur. Aynı fikrin beceri dosyalarındaki karşılığı için [ajana her şeyi baştan yüklememeyi anlatan Agent Skills yazısına](/yazilar/agent-skills-ajan-becerileri) bakabilirsin.
+
+## Yarın sabah ne yapmalı?
+
+İşe ajanının neye eriştiğini yazarak başla. Kitaptan çıkan sıra şöyle:
+
+1. Sınırları ve ölümcül üçlüyü haritala: ajan aynı anda özel veriye erişiyor, güvenilmeyen girdi alıyor ve dışarıyla iletişim kurabiliyor mu?
+2. Erişimi daralt: geniş dosya sistemi ve API yetkilerini kaldır, her aracı tek işe odakla, varsayılanı reddetmek yap (default deny).
+3. Planı yaz, promptu sürümle: çok adımlı işten önce insan onaylı bir `plan.md` hazırla; promptları kaynak kodu gibi sakla.
+4. Doğrulamayı ayır: yapay zekânın yazdığı kodu insan incelesin, testler modelin erişemediği bir hatta koşsun, kritik işlemde insan onayı şart olsun.
+5. Kaydet ve güvenli dur: sınır geçişlerini kaydet; ajan hata verince yetki genişletmeden dursun.
+
+Kopyalayıp kendi ajanına uyarlayabileceğin kontrol listesi:
+
+```text
+Ajanın adı ve işi:
+Eriştiği veri ve araçlar:
+
+1. Kilit (erişim): Bu ajan işini yapmak için bunların hepsine muhtaç mı?
+   Hangi yetkiyi bugün kaldırabilirim?
+2. Zil (girdi): Ajana dışarıdan hangi içerik geliyor (e-posta, web sayfası, dosya)?
+   Bu içerik talimat gibi davranırsa ne olur?
+3. Ölümcül üçlü: Özel veri + güvenilmeyen girdi + dışarıyla iletişim
+   aynı ajanda bir arada mı? Hangisini ayırabilirim?
+4. Proje (plan): İşe başlamadan önce insan onaylı bir plan.md var mı?
+5. Lamba (gözlem): Ajanın sınır geçtiği çağrıları nerede görüyorum?
+   Hata döngüsüne girerse kendiliğinden duruyor mu?
+6. Doğrulama: Hangi eylem insan onayı olmadan asla çalışmamalı?
+```
+
+## Kitabın zayıf noktası ne?
+
+En zayıf yanı bugünkü hâli: elde düzenlenmemiş bir erken erişim baskısı var ve yalnız 1. bölümü içeriyor. Kitaba eşlik edecek GitHub deposu henüz açılmamış. Somut uygulamaların çoğu sonraki bölümlere bırakılmış. Basılı kitabın planlanan tarihi Ekim 2027; yani ilkeleri bugün alıyorsun, tarifi henüz değil.
+
+İkinci nokta bir gerilim. Kitap bir yandan yapay zekânın yeni saldırı sınıfları gerektirmediğini savunuyor; öte yandan gelişmiş ajanların uzun süre yüksek erişimle bırakıldığında bağlamı kaybedip saçma işler yaptığını, otomatik yürütme modunda tehlikeli hataların sızabildiğini kabul ediyor. Ajanın hızı ile sıkı insan denetimi arasındaki dengenin büyük ölçekte nasıl kurulacağı bu bölümde açık kalıyor.
+
+## Sık sorulan sorular
+
+<SSS sorular={frontmatter.sss} />
