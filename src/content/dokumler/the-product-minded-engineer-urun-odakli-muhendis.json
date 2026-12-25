@@ -1,0 +1,185 @@
+{
+  "surum": 1,
+  "dil": "tr",
+  "sureSn": 1026,
+  "kaynak": "Yerel konuşma tanıma (ggml-large-v3-turbo)",
+  "olusturuldu": "2026-12-25",
+  "paragraflar": [
+    {
+      "sn": 0,
+      "metin": "Tamam gelin bunu biraz açalım. Bugün masamızda gerçekten yazılım dünyasında epey yankı uyandıran çok taze bir kaynak var. 2026 çıkışlı Drew Hoskins'in kaleme aldığı The Product-Minded Engineer yani ürün odaklı mühendis kitabı. Evet alt başlığı da kullanıcılarınız için etki yaratan yazılımlar geliştirmek. Gerçekten sektörde çok konuşulmaya başlandı."
+    },
+    {
+      "sn": 23,
+      "metin": "Kesinlikle. İster şu an kod yazıyor ol, ister bir sonraki ürün stratejisi toplantısına hazırlanıyor ol, istersen de sadece kullandığımız dijital sistemlerin insan psikolojisiyle nasıl kesiştiğini merak eden biri ol. Bu derinlemesine inceleme sana insanların ürünlerle nasıl etkileşime girdiğine dair o harika aydınlanma anlarını yaşatacak."
+    },
+    {
+      "sn": 46,
+      "metin": "Bu incelemenin misyonu aslında tam da içinde bulunduğumuz bu yeni teknolojik çağın bir gerekliliği. Biliyorsun yapay zeka asistanlarının o bildiğimiz kodlamanın hamallığını, o can sıkıcı sintaks hatalarını büyük ölçüde üstlendiği yepyeni bir dönemdeyiz artık. İşin o amelelik kısmı bitti diyebiliriz. Aynen öyle. Artık iyi bir mühendisi, harika bir mühendisten ayıran şey sistem mimarisinin ne kadar kusursuz kurguladığı değil."
+    },
+    {
+      "sn": 72,
+      "metin": "Asıl farkı yaratan şey ki Hoskins buna çok vurgu yapıyor, kullanıcı empatisi ve ürün odaklı düşünme yeteneği. Çünkü kodunuz ne kadar optimize olursa olsun insanın o gerçekteki kaotik dünyasına hitap etmiyorsa günün sonunda tamamen işlevsiz kalıyor. Kitapta bu durumu görselleştiren harika bir analoji var. Benim çok hoşuma gitti."
+    },
+    {
+      "sn": 92,
+      "metin": "Hoskins, mühendisleri deniz samurlarına benzetiyor. Aa evet o benzetme çok çarpıcıydı. Yani deniz samurları, arafta, iki farklı dünyanın tam sınırında yaşayan canlılar, hayatta kalmak için yiyeceklerini okyanusun derinliklerinden, o karanlık ve soğuk sulardan çıkarmak zorundalar."
+    },
+    {
+      "sn": 112,
+      "metin": "Ki bu derinlikleri yazılımın arka planı, işte veritabanları, protokoller, kodlar olarak düşünebilirsin. Fakat samurların o yemeği yemek ve nefes almak için yüzeye, yani açık havaya çıkma zorunluluğu var. Çok yerinde bir benzetme bu. O yüzey, kullanıcıların ve onların dünyasının bulunduğu yer aslında."
+    },
+    {
+      "sn": 134,
+      "metin": "Eğer bir mühendis sadece o kodun derinliklerinde kalırsa, kullanıcının dünyasına yüzeye çıkıp şöyle bir nefes almazsa, ürettiği şeyin kimin hayatına nasıl dokunduğunu tamamen kaçırıyor. Sadece karanlıkta inşa edilmiş oluyor yani. Kesinlikle. Sadece derinliklerde inşa edilen bir sistem, kullanıcının o gün ışığındaki gerçek ihtiyaçlarıyla hiçbir zaman örtüşmez."
+    },
+    {
+      "sn": 158,
+      "metin": "O halde büyük resme bir bakalım bu ürün odaklı düşünme pratiği. Gerçek hayatta, gerçek dünyada nasıl çalışıyor? Mühendislerin eğitimine falan baktığımızda orada bir kopukluk görüyoruz sanki. Orada çok ciddi bir kopukluk var. Eğer büyük resme bakarsak, mühendislik eğitiminin temelinde her zaman sistem düşüncesi yatar."
+    },
+    {
+      "sn": 182,
+      "metin": "Nedir bu? Algoritmalar, veri yapıları, dağıtık sistemler. Bu işin matematiği. Evet, hepimizin okulda saatlerce kafa patlattığı şeyler. Tabii. Ama ürün düşüncesi bambaşka bir şey. Kullanıcıların sosyolojik arka planını, o anki psikolojilerini, bir arayüzle karşılaşma anındaki beklentilerini içeriyor. Yani sistem düşüncesi, bu kod ne kadar hızlı çalışır diye sorarken, ürün düşüncesi, kullanıcı bu butona neden tıklamak istesin ki diye soruyor."
+    },
+    {
+      "sn": 211,
+      "metin": "Ve maalesef ikinci kısım hiçbir müfredatta pek yer bulmuyor. Hiç yok. Kitap tam da bu kopukluğu, kurgusal bir örnek olay üzerinden çok net bir şekilde inceliyor aslında. Tea++ adında bir kafe zinciri düşünelim. Şirket finansal olarak zor bir dönemden geçiyor. Uygulamadaki mobil siparişleri acilen artırmaları lazım."
+    },
+    {
+      "sn": 233,
+      "metin": "Klasik bir kriz senaryosu. Aynen. Uygulama mühendisi Bob, hemen kullanıcı geri bildirimlerini inceliyor. Bakıyor ki müşteriler her sabah aynı kahveyi baştan seçip özelleştirmekten bıkmış. Bir favoriler seçeneği istiyorlar. En mantıklı talep. Evet, Bob da hemen kolları sıvıyor, SQL tablolarını güncelliyor."
+    },
+    {
+      "sn": 255,
+      "metin": "Alt menüye tertemiz bir favoriler sekmesi ekliyor. Sistem tıkır tıkır çalışıyor, çok da ucuza mal oluyor. Ama sonuç ne dersen, siparişlerde sadece %0.3'lü komik bir artış. Çünkü Bob'un düştüğü tuzak o kadar klasik ki, ürün geliştirme döngüsünün ilk ve en kritik adımı olan keşif aşamasını tamamen atladı orada."
+    },
+    {
+      "sn": 278,
+      "metin": "Direkt koda daldı. Aynen öyle. Bir mühendis refleksiyle doğrudan veri tabanına atladı, özelliği sisteme entegre etti, tamam. Ama o özelliğin kullanıcının sabah rutinindeki gerçek bağlamına nasıl oturacağını hiç düşünmedi. Kullanıcının talebini harfiyen yerine getirmek her zaman doğru ürünü ortaya çıkarmaz. Zaten birkaç ay sonra Bob projeden alınıyor, yerine kıdemli mühendis Alice devreye giriyor."
+    },
+    {
+      "sn": 303,
+      "metin": "Alice'in yaklaşımı tamamen farklı. Öyle hemen kod yazmaya falan başlamıyor. Tabii, o işin bambaşka bir boyutuna odaklanıyor. Gidiyor Starbucks tarzı, kalp butonları ekliyor, favori mağaza konseptini getiriyor. Hatta en önemlisi, ana sayfadaki o devasa reklamları kaldırıp yerlerine kullanıcıyı doğrudan sepete götüren hemen sipariş ver butonları yerleştiriyor."
+    },
+    {
+      "sn": 327,
+      "metin": "Sonuç muazzam. Dönüşümlerde %3.8'lik adeta şirketi ipten alacak bir artış. Peki Alice bu içgörüyü nereden buldu? Sadece hisleriyle mi hareket etti? Hayır, Alice'in kullandığı çok sistematik bir araç vardı senaryolar. Doğrudan o veri tabanına atlamak yerine sistemi kullanacak insanları modelledi."
+    },
+    {
+      "sn": 348,
+      "metin": "Kitapta Alice'in Eliana adında bir persona yarattığını görüyoruz. Eliana karakteri gerçekten çok kritik orada. Çok kritik çünkü Eliana sadece bir müşteri değil. O sabahları işe arabayla giden meşgul bir profesyonel. Sabah sabah direksiyon başındayken sipariş vermek zorunda. İşte işin asıl ilginçleştiği yer de tam burası."
+    },
+    {
+      "sn": 369,
+      "metin": "İyi bir senaryo yazmak deyince insanların aklına hep çok yüzeysel şeyler geliyor. Altı boş motivasyonlar yani. Aynen kitap bunlara korkuluk diyor. İçi saman dolu, gerçekliği olmayan motivasyonlar. Yani kullanıcı bizim harika tasarlanmış yeni favoriler sayfamızda vakit geçirmek istiyor demek kendi kendini kandırmaktır."
+    },
+    {
+      "sn": 391,
+      "metin": "Kesinlikle Eliana senin o özenle tasarladığın ara yüzünde vakit geçirmek istemiyor ki. Eliana sadece kahvesini en az tıklamayla kaza yapmadan almak istiyor. Alice sorunun kök nedenine inerek kullanıcının o hız ve pürüzsüzlük motivasyonunu ortaya çıkardı. Peki bir sistemi inşa eden kişi, o satır satır kodu yazan kişi nasıl Eliana'nın o acemi ve telaşlı gözleriyle bakabilir ekrana?"
+    },
+    {
+      "sn": 418,
+      "metin": "Bu gerçekten çok zor bir zihinsel değişim. Hoskins bunun için kullanıcının ayakkabılarını giymek tabirini kullanıyor ve burada çok önemli bir kavram devreye giriyor, seçici amnezi. O yasaklı bilgiler meselesi. Ta kendisi. Sistemi inşa eden kişi olarak sizin sahip olduğunuz yasaklı bilgiler var. Hangi menünün altında neyin saklı olduğunu, hangi düğmenin hangi sunucuyu tetiklediğini biliyorsunuz."
+    },
+    {
+      "sn": 442,
+      "metin": "Ama Eliana bunları bilmiyor. Sisteme ilk kez bakıyor sonuçta. Aynen öyle. Bir ürün düşünürü olmanın en zor yanı, o an için kendi uzmanlığınızı unutmayı, o yasaklı bilgiyi zihninizden silmeyi başarabilmek. O seçici amnezi haline girip, sisteme ilk kez bakan birinin yaşadığı oryantasyon bozukluğunu hissetmeniz gerekiyor."
+    },
+    {
+      "sn": 463,
+      "metin": "Ve bu yolculuk aslında üç temel aşamadan oluşuyor. Keşif, anlama ve kullanım. Eğer o keşif aşamasında kullanıcının amnezi haline uygun bir tasarım yoksa, sistemin ne kadar harika olduğunun hiçbir önemi kalmıyor. Kesinlikle öyle. Keşif aşamasındaki kaosun teknoloji tarihindeki en bilindik, en acı örneği herhalde 2003 yılındaki Microsoft Word felaketidir."
+    },
+    {
+      "sn": 486,
+      "metin": "Ah, o gerçekten bir kabustu. Programın yetenekleri devasaydı, evet. Ama ara yüzde tam 31 farklı araç çubuğu ve 19 görev bölmesi vardı. Her şey kullanıcının üzerine fırlatılmış gibiydi. İnsanlar basit bir şey yapmak için bile ekranın köşelerinde buton arıyordu. Aynen öyle. Microsoft bu durumu ürün keşif haritalaması dediğimiz çok akıllıca bir yöntemle çözdü."
+    },
+    {
+      "sn": 511,
+      "metin": "2007 versiyonuyla birlikte o karmaşık yapıyı şerit yani ribbon menüye dönüştürdüler. Bağlamsal menüler de orada devreye girdi sanırım. Tam da orada. Burada asıl deha oydu zaten. Karmaşıklığın zarif bir şekilde ortaya çıkarılması. Örneğin sadece bir şekle veya fotoğrafa tıkladığınızda o resim düzenleme menüsü beliriyordu."
+    },
+    {
+      "sn": 533,
+      "metin": "Geri kalan zamanda ekranda kalabalık yapmıyor. Yapmıyor. Çünkü kullanıcının bilişsel yükünü hafifletmeniz lazım. İhtiyacı olmayan detayı ona göstermemeniz gerekiyor. Bu da bizi aslında yazılımda veya herhangi bir projede adlandırma sanatına getiriyor. Şunu çok net görüyoruz. İşin mutfağındaki kişi kendi bildiği jargonun karşı tarafça da net anlaşılacağını varsayıyor."
+    },
+    {
+      "sn": 556,
+      "metin": "Bilgi laneti diyoruz biz buna. Tasarımcının veya mühendisin bildiği şeyi kullanıcının da bileceğini varsayması. Gerçekten bir lanet. Mesela Word'ün o eski düzen sekmesindeki hizalı butonu. Hizalı ama neyi hizala? Tutarlılık olsun diye tek kelime yazmışlar ama belirginlik sıfır."
+    },
+    {
+      "sn": 577,
+      "metin": "Paragrafı mı hizalayacak sayfayı mı yoksa seçili bir görseli mi? Tutarlılık ile belirginlik arasında bir denge kurmak zorundasınız. Kullanıcı bir butona basmadan önce ne olacağını net bir şekilde öngörebilmelidir. Ve bu sadece son kullanıcıya dönük arayüzlerde değil, mühendislerin kendi aralarında yazdıkları kodlarda bile geçerli."
+    },
+    {
+      "sn": 597,
+      "metin": "O teknik API örneği çok çarpıcıydı kitapta. Evet. Bir kod yazıyorsunuz diyelim, asenkron bir istek için gidip fonksiyona enqueue and wait for request gibi, yani kuyruğa al ve istek için bekle gibi bütün o mimari detayı barındıran uzun bir isim veriyorsunuz. Arka plandaki bütün tesisatı isimde anlatıyor. Aynen öyle. Halbuki basitçe start request, yani isteği başlat demek, o kodu okuyacak diğer mühendisin yükünü o kadar hafifletiyor ki."
+    },
+    {
+      "sn": 625,
+      "metin": "O gereksiz detayları atmanız lazım. Kesinlikle. Peki her şeyi harika isimlendirdik, tasarımı mükemmel yaptık diyelim. Ama ya işler ters giderse, kullanıcı bir hatayla baş başa kaldığında ne oluyor? Bence bu incelemenin en can alıcı kısmı burası. Hatalar ve uyarılar aslında sistemin en önemli arayüzüdür."
+    },
+    {
+      "sn": 645,
+      "metin": "Gerçekten öyle. O eski efsanevi yazıcı hatasını düşün, PC load letter veya akademik dünyada o makale yazarken kullanılan Latex programının meşhur Under Full Hebox Badness 10.000 uyarısı. Tam bir mühendislik şakası gibi ama gerçek. İnsanlar o ekranda beliren Badness 10.000 mesajının aslında sadece burada fazladan boşluk bırakmışsın demek olduğunu anlamak için forumlarda on binlerce saat kaybettiler."
+    },
+    {
+      "sn": 672,
+      "metin": "Bu sistemin kullanıcının okyanusun dibine kendi yanına gelmesini beklemesidir. Halbuki iyi bir hata mesajı zıt yönde çalışır. Google'ın arama çubuğundaki o meşhur bunu mu demek istediniz özelliği mesela? Evet, kompütür kelimesini yanlış yazarsın sana hemen doğrusunu sunar. Bu harika bir örnek. Çünkü sadece neyin yanlış olduğunu söyleyip seni ortada bırakmıyor. Anında eyleme dönüştürülebilir bir çözüm sunuyor."
+    },
+    {
+      "sn": 700,
+      "metin": "Ve Hoskins bu hata senaryolarını beş kategoriye ayırıyor. Sistem hataları, ön koşullar, kullanıcının geçersiz argümanı, geliştiricinin geçersiz argümanı ve sistemin kendi içindeki doğrulamalar. Yani assertions. Burada büyüleyici olan şey şu aslında, hatanın kime ait olduğunu bilmek vereceğiniz mesajın dilini tamamen şekillendirir."
+    },
+    {
+      "sn": 723,
+      "metin": "Sorumluluğu kimin alacağı meselesi. Tam olarak o. Eğer sunucu çöktüyse, kullanıcıya sen bir şeyleri yanlış yaptığın hissi veremezsiniz. Veya kullanıcı üye olmadan işlem yapmaya çalışıyorsa, sistem çökmüş gibi kırmızı alarm verip onu korkutamazsınız. Onu nazikçe giriş ekranına yönlendirirsiniz. Hata kime aitse çözümü de ona uygun bir dille sunmalısınız."
+    },
+    {
+      "sn": 745,
+      "metin": "Tabii. En güzeli bu problemlerin hiç büyümeden en erken aşamada çözülmesi. Buna da sola kaydırma veya shift-left stratejisi diyoruz. Çok kritik bir strateji o. Yani problemi zaman çizelgesinde en sola geliştirme aşamasına kaydırmak. Örnek olarak Stripe'ın test modu verilmişti."
+    },
+    {
+      "sn": 765,
+      "metin": "Ödeme altyapısı kuran geliştiricilerin hataları görmek için kendi gerçek kredi kartlarıyla işlem yapıp durmasına gerek yok. Stripe onlara sihirli test kartı numaraları veriyor. Evet. Mesela sonu 9.995 ile biten bir numara giriyorsunuz. Sistem anında reddedilen kart senaryosunu simüle ediyor."
+    },
+    {
+      "sn": 785,
+      "metin": "Geliştirici hiçbir finansal risk almadan gerçek para harcamadan hatanın nasıl göründüğünü deneyimleyebiliyor. Sola kaydırmanın bir diğer yüzü de kullanıcıyı durduran onay mesajları. Diyelim ki bir ayarı yanlış yaptın ve 600 saniyede 601 deneme yapacak bir döngü kurdun. Sistem anında çökebilir ama araya giren o küçük onay ekranı emin misiniz diyerek bütün felaketi önlüyor."
+    },
+    {
+      "sn": 809,
+      "metin": "Bu tarz sigortalar çok önemli. Ne der? Sistemi tasarlayan kişi aynı zamanda onun ilk büyük ölçekli kullanıcısı olmalıdır der. Sure dogfooding yani kendi köpek mamanı yemek felsefesi."
+    },
+    {
+      "sn": 833,
+      "metin": "Evet tabir biraz garip olsa da sektörde çok kullanılır. Kullanıcıdan bir doğrulama beklemeden o ürünü inşa eden ekibin kendi ürününü denemesidir. Ve o kadar ucuz o kadar risksiz bir yöntemdir ki kendi yaptığınız uygulamanın o sinir bozucu yanlarını bizzat deneyimlersiniz. Sadece manuel test etmek yetmiyor."
+    },
+    {
+      "sn": 853,
+      "metin": "Kitapta Netflix üzerinden anlatılan çok iyi bir test stratejisi var. Senaryo testleri. Bob'un yaptığı gibi sadece arka plandaki kodların çalıştığını doğrulamak yetmiyor. Yetmez çünkü kullanıcının gerçekten neyi umursadığını test etmeniz lazım. Kesinlikle. Sizin o arka plandaki unit test dediğimiz iç kod detaylarınızı test etmeniz fonksiyonun kusursuz çalıştığını gösterebilir."
+    },
+    {
+      "sn": 877,
+      "metin": "Ama Netflix'te bir kullanıcının ana sayfaya girmesi, o küçük filme tam neyle tıklaması ve videonun oynamaya başlaması uçtan uca birbirine bağlı koca bir eylemler zinciridir. Kullanıcı ortadaki veri akışıyla ilgilenmez, video açıldı mı açılmadı mı ona bakar. Aynen öyle. Senaryo testleri bu bağlı eylemlerin tamamını test eder."
+    },
+    {
+      "sn": 898,
+      "metin": "Fonksiyonlarınız tek başına mükemmel çalışabilir ama aralarındaki entegrasyon kopuksa ürün başarısızdır. İç kod detaylarını test etmekten ziyade bu tarz senaryo testleri yapmak asıl büyük ürün riskini ortadan kaldırır. Vay canına. Gerçekten bir çırpıda çok fazla şeyden bahsettik. Peki tüm bunlar ne anlama geliyor? Bütün bu konuştuklarımızı dinleyicimiz için toparlayacak olursak."
+    },
+    {
+      "sn": 921,
+      "metin": "İster bir kod yazıyor olun, ister bir iş e-postası tasarlıyor olun, isterseniz de yepyeni bir girişim kuruyor olun. Kesinlikle. İşin sırrı daima kullanıcının ayakkabılarını giyebilmekte. O sistemin içinde yolunu kaybeden kahramana, yani kullanıcıya doğru tabelaları yerleştirebilmekte gizli. Ve bu noktada aslında bugüne kadar pek tartışılmamış kitabın ana temasından yola çıkarak biraz da kışkırtıcı bir final düşüncesiyle kapatmak istiyorum."
+    },
+    {
+      "sn": 950,
+      "metin": "Nedir o? Şimdi, yapay zeka kodun yazımını, o sistem hatalarını, tüm teknik mimariyi ileride kusursuz bir şekilde üstlenirse, ki oraya doğru hızla gidiyoruz. Çok hızlı gidiyoruz hem de. O zaman geleceğin yazılım mühendisi aslında tek satır bile kod yazmayan, sadece insan psikolojisini anlayan, derin empatik senaryolar kuran bir tür yönetmen veya bir davranış bilimciye mi dönüşecek?"
+    },
+    {
+      "sn": 978,
+      "metin": "Çok çarpıcı bir soru. Yani kodu yazan makineye sadece doğru insan hikayesini anlatmak yeterli olacak. Bence bu kesinlikle kaçınılmaz bir son. Makineler sistemi kurduğunda bizim o sisteme katabileceğimiz tek şey, o karmaşık ve kusurlu insan deneyimini makineye tercüme etmek olacak. Sanırım o arafta yaşayan deniz samurunun yüzeye çıktığı anlar artık çok daha kıymetli olacak."
+    },
+    {
+      "sn": 1004,
+      "metin": "Bu derinlemesine incelemenin sonuna geldik, seni bu düşünceyle baş başa bırakıyoruz. Umarız bu bölüm kendi projelerine biraz daha o yüzeyden, kullanıcının gözünden bakman için sana ilham vermiştir. Kesinlikle. Herkese iyi tasarımlar ve hatasız senaryolar diliyoruz. Aynen öyle bir sonraki incelemede görüşmek üzere hoşçakal."
+    }
+  ]
+}
