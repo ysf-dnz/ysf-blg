@@ -1,0 +1,245 @@
+{
+  "surum": 1,
+  "dil": "tr",
+  "sureSn": 1375,
+  "kaynak": "Yerel konuşma tanıma (ggml-large-v3-turbo)",
+  "olusturuldu": "2026-12-25",
+  "paragraflar": [
+    {
+      "sn": 0,
+      "metin": "Tamam hadi bunu biraz açalım. Çoğumuzun günlük rutini artık belli aslında. Sabah kalkıp ilk iş o bilgisayarı açıyoruz. Aynen öyle. Ekranın ortasında yanıp sönen o beyaz boş metin kutusuna bakıyoruz ve bir şeyler yazıyoruz. Beklentimiz de çok yüksek tabii. Sonuçta karşımızda devasa verilerle eğitilmiş koca bir sistem var."
+    },
+    {
+      "sn": 24,
+      "metin": "Ama dürüst olmak gerekirse çoğu zaman aldığımız cevaplar o kadar yavan, o kadar ruhsuz oluyor ki hani bunun neresi süper zeka diye sormadan edemiyoruz. Bazen ona bir soru soruyorsun ve şey gibi davranıyor. Tıpkı kelimeleri çok ciddiye alan, kuralları yeni öğrenen acemi bir lamba cini gibi dileklerini tamamen yanlış anlıyor."
+    },
+    {
+      "sn": 46,
+      "metin": "Veya dünyamıza yeni inmiş, her şeyi kelimesi kelimesine çeviren şaşkın bir uzaylı gibi de diyebiliriz. Kesinlikle öyle. İşte bugünkü derinlemesine incelememizde masamızda bu iletişim kopukluğunu çözmeyi vadeden harika bir kaynak var. Michael Miller'ın Yapay Zeka İstem Mühendisliği Mutlak Başlangıç Kılavuzu adlı kitabı."
+    },
+    {
+      "sn": 67,
+      "metin": "Oldukça iddialı ve bir o kadar da pratik bir kaynak. Evet ve bugünkü misyonumuz çok net. Seni yani şu an kulaklıklarıyla bizi dinleyen seni, o yanıp sönen imlece bakıp ne yazacağını bilemeyen bir kullanıcıdan algoritmaların dilini bir şair gibi konuşabilen bir istem fısıldayıcısına dönüştürmek."
+    },
+    {
+      "sn": 88,
+      "metin": "İstem fısıldayıcısı harika bir tabir. Burada büyüleyici olan şey şu aslında yapay zekanın zihin okuyamadığı gerçeğiyle yüzleşmemiz gerekiyor. Biz genelde okuduğunu varsayıyoruz ama. Aynen öyle. Arka plandaki bağlamımızı veya niyetimizi sihirli bir şekilde bileceklerini sanıyoruz. Ancak Miller'ın kitabında çok net bir şekilde vurguladığı bir denklem var. Kalitesiz girdi, eşittir, kalitesiz çıktı."
+    },
+    {
+      "sn": 111,
+      "metin": "Yani kötü istekler, kötü sonuçlar doğurur. Tam olarak bu. İstediğin o parlak sonucu alamıyorsan bu genelde sistemin yetersizliğinden değil, senin komutunun yeterince yapılandırılmamış olmasından kaynaklanıyor. Bu iş adı üzerinde bir mühendislik kadar hassas. Ama aynı zamanda o vizyonu aktarabilmek için bir hikaye anlatıcılığı kadar da yaratıcı olmalı."
+    },
+    {
+      "sn": 134,
+      "metin": "Doğru. Çünkü komutlarımız çok belirsiz olduğunda ortaya çıkan o absürt komedi hepimiz yaşamışızdır. Geçen gün ben bizzat yaşadım bunu. Sadece bana atıştırmalıkların listesini yap diye bir komut verdim. Karşına ne çıktı peki? İnanamazsın. Sistem bana bir anda Japonya'daki en nadir deniz yosunlarını falan listeledi veya 18. yüzyıl Fransız Sarayı'nda tüketilen egzotik tatlılar da vardı sanırım."
+    },
+    {
+      "sn": 161,
+      "metin": "Çok geniş ve tamamen rastgele bir tahmin yürütmüş. Sıfır bağlam olunca böyle oluyor. Michael Miller da diyor ki bunun yerine tipik bir markette bulunabilen uygun fiyatlı düşük karbonhidratlı atıştırmalıkların listesini yap dersen işler tamamen değişir. O zaman sınırlar çizilmiş oluyor çünkü. Peki ama biz her seferinde bu dengeyi nasıl tutturacağız?"
+    },
+    {
+      "sn": 182,
+      "metin": "Kitapta bunun için altı parçalı bir formülden bahsediliyor ama ben bunu böyle ders kitabı gibi ezberlemek istemiyorum. Ezberlemene gerek yok zaten. Bunu günlük hayatta dinleyicilerimiz de bir sahne kurmak gibi düşünebilir. Senin örneğinden gidelim. İlk önce ne yapılacağını yani görevi ve bunun neye benzeyeceğini formatı belirlersin. Bu bir e-posta mı olacak yoksa madde imli bir liste mi gibi?"
+    },
+    {
+      "sn": 203,
+      "metin": "Evet. Sonra konuyu ve hedef kitleye uygun bağlamı eklersin. Sadece atıştırmalık demezsin. Markette bulunabilen sporcu birine uygun atıştırmalık dersin. İşin içine bir de ton ve stil giriyor sanırım. Kesinlikle. Esprili mi, akademik mi bir dil istiyorsun bunu belirtmen lazım. Ve en önemlisi genelde hepimizin unuttuğu o altıncı parça. Kısıtlamalar."
+    },
+    {
+      "sn": 226,
+      "metin": "Nelerin kesinlikle metinde olmaması gerektiği. Aynen öyle. Tüm bu değişkenleri bir araya getirdiğinde o rastgele tahminler yürüten cin sana özel çalışan mükemmel bir asistana dönüşüyor. O zaman hadi bu formülü kitaptaki o en sevdiğim o inanılmaz tatlı uyku vakti hikayesi örneği üzerinden canlı canlı inşa edelim."
+    },
+    {
+      "sn": 246,
+      "metin": "Hadi yapalım o örnek gerçekten çok başarılı. Diyelim ki 6 yaşında bir çocuğun var, uyku saati gelmiş ve sen ona bir masal anlatmak istiyorsun. Eskiden olsa sadece bana bir masal yaz derdik. Ve muhtemelen son derece sıkıcı jenerik bir prenses veya ejderha hikayesi alırdık. Tam da öyle. Ama şimdi sahneyi senin dediğin gibi kuruyoruz."
+    },
+    {
+      "sn": 268,
+      "metin": "Önce görev ve format. Bana 5 dakikadan kısa sürecek bir uyku vakti hikayesi yaz. Süreyi belirleyerek formatı çizdin. Evet sonra konu ve bağlam. Hikaye mahallemizdeki gündelik eşyaların süper kahramanlara dönüşmesi hakkında olsun ve 6 yaşındaki bir erkek çocuk için yazılsın. Çok iyi. Şu ana kadar yapay zekanın o devasa veri tabanında gideceği yönü belirledin ama henüz hikayenin karakterini tam oturtmadın."
+    },
+    {
+      "sn": 295,
+      "metin": "İşte burada ton ve kısıtlamalar devreye giriyor. Diyorum ki tonumuz son derece hafif ve rahatlatıcı olsun ve kısıtlamamız şu. Hikayede kesinlikle korkutucu bir kötü karakter olmasın, aksiyon sahneleri bulunmasın ve tamamen çocuğu uyutmaya, sakinleştirmeye yönelik olsun. Ve sonuç? Çıkan sonuç inanılmaz. O metni okuduğumda gerçekten yüzümde kocaman bir gülümseme oluştu."
+    },
+    {
+      "sn": 320,
+      "metin": "Hikayede kaptan yastık diye bir karakter beliriyor düşünebiliyor musun? Kaptan yastık. Evet sokak lambasının yumuşak ışığında süzülen esneyerek uyku vakti devriyesi zamanı diyen uykulu bir kaptan yastık. Sonra çizgili terlikleriyle pijama kız geçiyor ve fısıldayarak mahalleye iyi geceler diliyor."
+    },
+    {
+      "sn": 342,
+      "metin": "Battaniye çocuk sokaktaki kedileri, köpekleri sıcacık sarıp sarmalıyor. Gerçekten büyüleyici bir imgelem. O soğuk devasa matematiksel modelin içinden bu kadar sıcacık, bu kadar nokta atışı, bir çocuksu coşku çıkması inanılmaz değil mi? Etkileyici görünüyor ama işin mimarisine, o dil modellerinin arka planındaki mekanizmaya indiğimizde bunun bir sihir olmadığını görüyoruz."
+    },
+    {
+      "sn": 368,
+      "metin": "Sen korkutucu olmasın, uyutmaya yardımcı olsun dediğin an aslında algoritmanın uzayında çok spesifik bir sınır çizmiş oluyorsun. Yani o kocaman veri yığınında sadece belli bir yere bakmasını sağlıyorum. Tam olarak öyle, yapay zeka, çocuk psikolojisine, uyku öncesi rutinlerine ve ninnilerin o ritmik yumuşak dil yapılarına dair milyarlarca parametreyi filtreliyor, cümleleri matematiksel olarak kısaltıyor, kelime dağarcığını yumuşak sesli harflerden seçecek şekilde optimize ediyor."
+    },
+    {
+      "sn": 401,
+      "metin": "Verdiğim detaylar trilyonlarca alakasız olasılığı eleyip, doğrudan çocuğun odasındaki o sakin atmosfere odaklanmasını sağlayan bir huni görevi görüyor aslında. Harika bir özet. Huninin ağzını ne kadar daraltacağımız tamamen bizim elimizde. Yalnız burada aklıma takılan bir şey var. Ben her seferinde bu kadar uzun uzun bağlam vermek veya kuralları tek tek yazmak zorunda mıyım?"
+    },
+    {
+      "sn": 427,
+      "metin": "Kitapta zero shot, one shot ve few shot gibi terimler geçiyor. Biz bunlara sıfır örneklem veya örneksiz komutlar diyebiliriz. Evet, bunlar çok temel kavramlar. Dinleyicimiz bunu kendi hayatında nasıl kullanacak? Mesela benim her zaman bu kadar detaylı bir sahne kurmaya vaktim olmuyor. Çok haklı bir itiraz. Zaten her görev aynı derinlikte bir yapılandırma gerektirmez."
+    },
+    {
+      "sn": 453,
+      "metin": "Zero shot yani sıfır örneklem komutlar sisteme hiçbir örnek vermeden sadece ne istediğini doğrudan tarif ettiğin durumlardır. Hızlıdır ve pratiktir. Ben bunu günlük hayattan bir analojiyle düşünmeyi seviyorum. Zero shot dediğimiz şey aslında bir restorana gidip garsona bana bir vegan tabak hazırlar mısınız demek gibi."
+    },
+    {
+      "sn": 475,
+      "metin": "Şefe sadece bir hedef veriyorsun ve mutfaktan ne çıkacağı tamamen şefin o anki yorumuna kalıyor. Kesinlikle öyle. Ancak one shot yani tek örneklem stratejisi özellikle çıktının diline veya formatına dair kafanda net bir şablon olduğunda hayat kurtarır. O da kuafere gidip telefonundan bir fotoğrafı göstererek saçımı tam olarak bu fotoğraftaki modele göre kes demeye benziyor o zaman."
+    },
+    {
+      "sn": 500,
+      "metin": "Sadece kısa kes demiyorsun, ulaşmak istediğin vizyonun görsel bir kanıtını sunuyorsun. Harika bir benzetme. Few shot yani birkaç örneklem ise o örüntüyü öğretmek için devreye giriyor. Özellikle dil modeline belli bir ritim veya şablon öğretmen gerektiğinde. Tam da o noktada itiraz etmek istiyorum işte. Zaten karşımızdaki sistem milyarlarca parametreyle eğitilmiş devasa bir zeka."
+    },
+    {
+      "sn": 526,
+      "metin": "Neden benim ona birkaç tane örnek verip şablon öğretmeme ihtiyaç duysun ki? Tüm şablonları bilmiyor mu zaten internetteki? Biliyor evet ama mesele onun bilip bilmemesi değil, senin trilyonlarca olasılık arasından hangisini seçtiğini anlaması. Makine telepatik değil sonuçta. Haa yani niyetimi okuyamaz."
+    },
+    {
+      "sn": 547,
+      "metin": "Aynen öyle. Büyük dil modelleri birer örüntü eşleştirme makinasıdır. Sen ona üç tane örnek verdiğinde sistemin algılayıcıları o üç örneğin ortak paydasını hesaplar. Ne gibi mesela? Diyelim ki ondan senin tarzında e-postalar yazmasını istiyorsun. Ona eski gönderdiğin üç farklı maili few shot olarak verirsen, sistem senin cümle uzunluklarını, ne kadar resmi veya gayri resmi konuştuğunu, selamlaşma biçimini matematiksel olarak analiz eder."
+    },
+    {
+      "sn": 577,
+      "metin": "Sonraki çıktıyı da ona göre üretiyor yani. Evet o istatistiksel ağırlıklara göre üretir. Ona ne bildiğini değil senin şu an hangi veriye ihtiyacın olduğunu göstermiş olursun. Anladım. Yani ona kütüphanedeki tüm kitapları okutmak yerine hangi raftaki kitabı aradığımı parmağımla gösteriyorum. Tam olarak bu. İşte işlerin gerçekten ilginçleştiği yerde burası bence. Bu sisteme sadece örnek vermekle kalmıyoruz, ona yepyeni bir kimlik de verebiliyoruz. İngilizce tabiriyle role-based prompting yani rol tabanlı istemler."
+    },
+    {
+      "sn": 610,
+      "metin": "Bu komut mühendisliğinin en güçlü kaldıraçlarından biri. Benim favori oyun alanım burası. Karşımızdaki arayüz sadece kibar bir asistan olmak zorunda değil, ona adeta bir tiyatro oyuncusu gibi kılık değiştirmesini söyleyebiliyoruz. Şu andan itibaren sen bir avukatsın veya sen bir öğretmensin diyerek başlamak sistemin kelime dağarcığını, argüman yapısını ve tonunu anında değiştiriyor."
+    },
+    {
+      "sn": 636,
+      "metin": "Bir konuyu sıradan bir şekilde açıklamakla, 20 yıllık deneyimli bir avukat olarak açıkla demek arasında devasa bir fark var gerçekten. Kitaptaki örnekler bu konuda çok aydınlatıcı. O örneklere bayıldım doğrusu. Yazar yapay zekaya bir oto tamircisi rolü veriyor ve ondan motor yağ değişimini anlatmasını istiyor."
+    },
+    {
+      "sn": 657,
+      "metin": "Ve çıkan cevap son derece organik. Bak dostum bunu basit tutacağım ki motoru eline alma diye başlıyor, trafik durumuna göre sentetik veya geleneksel yağ kullanmanın farklarını falan anlatıyor. Ya da şef Jack karakterini düşün. Ah o muazzamdı. Kendisi bir Cajun şefi ve bize kalides etufey tarifi veriyor."
+    },
+    {
+      "sn": 678,
+      "metin": "Beni duyuyor musun dostum sana doğrudan bataklıktan gelen parmaklarını yiyeceğin bir tarif veriyorum diye coşkuyla bağırıyor adeta. Ama içlerinde bir örnek var ki bence asıl zirve noktası o. Biliyorum karanlık klasik bir kara film dedektifi olan Philip Marlowe'un sinek balıkçılığını anlattığı metin. O örnek mimarinin gücünü göstermek açısından kusursuz bir seçim. Metin nasıl başlıyordu hatırlıyor musun?"
+    },
+    {
+      "sn": 703,
+      "metin": "Güneş nehrin üzerinde sarhoş birinin üzerindeki ucuz bir takım elbise gibi kırışık ve batmaya hazır bir şekilde iniyordu. İnanılmaz bir tasvir. Algoritma sinek balıkçılığını bir şüphelinin yüzündeki yalanları okumaya, balık oltasını ise bir silaha benzetiyor orada. O kadar şiirsel ki. Peki ama sistem bunu tam olarak nasıl yapıyor? Raymond Chander'ın tüm kitaplarını satır satır ezberleyip kopyala yapıştır mı yapıyor?"
+    },
+    {
+      "sn": 731,
+      "metin": "Hayır, kopyala yapıştır yapmıyor. Büyük dil modellerinin veri setlerinde semantik uzaylar dediğimiz anlamsal alanlar vardır. Semantik uzaylar. Evet. Sen ona 1940'ların kara film dedektifi gibi konuş dediğinde, o kibar ve yardımsever asistan modundaki nöral ağırlıklar devreden çıkar, yerine suç edebiyatı, dedektiflik romanları ve o dönemin argosunu barındıran veri kümesi aktif hale gelir."
+    },
+    {
+      "sn": 758,
+      "metin": "Artık akademik makalelere değil de kara film jargonuna bakıyor yani. Kesinlikle. Ona bir rol verdiğinde onu o devasa veri tabanının çok dar ve çok özel bir odasına kilitlemiş oluyorsun. Ve diyorsun ki sadece bu odadaki kelimeleri kullan. Sanki usta bir yönetmenmişiz de karşımızda dünyadaki tüm senaryoları ezbere bilen mükemmel bir aktör varmış gibi."
+    },
+    {
+      "sn": 781,
+      "metin": "Çok yerinde bir benzetme. Peki işin bu yaratıcılık kısmı bir yana, görevimiz tamamen mantıksal veya matematiksel bir şeyse ne olacak? İşin rengi orada biraz değişiyor. Biliyor. Kendinden çok emin bir şekilde sana tamamen yanlış cevabı verebiliyor. Bunu nasıl çözeceğiz? İşte o noktada devreye düşünce zinciri veya chain of thought dediğimiz strateji giriyor."
+    },
+    {
+      "sn": 804,
+      "metin": "Şunu unutmamak lazım. Bu sistemler temelde bir hesap makinesi değil. Bunlar bir sonraki kelimeyi tahmin eden dil modelleri. Bu yüzden karmaşık, çok adımlı mantık problemlerinde kafaları karışıyor sanırım. Evet, kitaptaki o meşhur elinin elmaları örneğini hatırlayalım. Neydi o? Elinin dört elması var, üç tane daha alıyor, sonra iki tanesini yiyor, geriye kaç elması kalır?"
+    },
+    {
+      "sn": 827,
+      "metin": "Bize çok basit gelen bu süreçte yapay zeka bazen doğrudan nihai cevaba atlamaya çalışır ve yanlış bir kelime tahmininde bulunabilir. Çözümse komutun sonuna o sihirli cümleyi eklemektir. Bunu adım adım düşün. Aynen öyle. Bunu adım adım düşün dersen işler değişir. Ama bu bana hep çok mantıksız gelmiştir itiraf edeyim."
+    },
+    {
+      "sn": 850,
+      "metin": "Adım adım düşün demek benim kelime limitimi yani token hakkımı harcamıyor mu? Sırf bunu dedim diye ekranda bana upuzun paragraf paragraf hesaplamalar döküyor ve asıl cevabı bulmak için o metin duvarını kaydırıp durmam gerekiyor. Neden onun sesli düşünmesini izlemek zorundayım ki? Bu harika bir soru ve arkasındaki mühendislik gerçeği çoğu kullanıcıyı gerçekten şaşırtır."
+    },
+    {
+      "sn": 874,
+      "metin": "Evet o metin duvarı senin token limitinden harcıyor doğru. Ancak yapay zekanın düşünme şekli o kelimeleri üretmektir. Nasıl yani? Kafasının içinde hesap yapamıyor mu? Hayır. Biz insanlar gibi kafasının içinde kapalı bir alanda hesap yapıp sonra sonucu pat diye ekrana yazamaz. O ürettiği her bir kelimeyi yani token'ı bir sonraki kelimeyi tahmin etmek için basamak olarak kullanır."
+    },
+    {
+      "sn": 896,
+      "metin": "Aaa anladım. Eğer sen ona doğrudan sonucu sorarsan ara basamaklar olmadığı için o koca uçurumdan atlamaya çalışır ve genelde düşer. Ama adım adım düşün dersen önce eli 4 elmayla başlar sonra 3 tane alır 4 artı 3 eşittir 7 yazar. Ve o 7 kelimesini ekrana yazdığı için bir sonraki cümlede 7 eksi 2 eşittir 5 hesaplamasını doğru yapabilir."
+    },
+    {
+      "sn": 922,
+      "metin": "İnanılmaz. Yani o ekranda gördüğün uzun metin sistemin tam anlamıyla kendi kendine işlem yapma sürecinin ta kendisidir. Ona zaman ve alan tanımış olursun. Yani ürettiği kelimeler aslında onun düşünce adımlarının fiziksel hali. O zaman işin bir de bunu büyük projelere uygulama kısmı var. Buna da istem zincirleme diyoruz."
+    },
+    {
+      "sn": 942,
+      "metin": "Çok önemli bir konsept. Bazen görüyorum insanlar sohbet kutusuna girip bana yapay zekanın geleceği hakkında 50 sayfalık kaynakçalı bir rapor yaz diyor. Ve sonra çıkan o tekrarlarla dolu anlamsız metne bakıp hayal kırıklığına uğruyorlar. Çünkü devasa bir Everest dağını tek bir adımda tırmanmasını istiyorlar ondan. Kesinlikle."
+    },
+    {
+      "sn": 962,
+      "metin": "Bunun yerine bu sistemi masanın karşısında oturan ve adım adım yönlendirilmesi gereken bir iş arkadaşı gibi kullanmamız gerekiyor. Sen nasıl yapıyorsun bunu mesela? Ben bunu şöyle yapıyorum. Birinci adımda diyorum ki bana teknoloji dünyasıyla ilgili yazabileceğim beş tane blog fikri üret."
+    },
+    {
+      "sn": 982,
+      "metin": "Bana fikirleri veriyor. Onları okuyorum. İçinden birini seçiyorum. Ve ikinci zincire geçiyorum. Diyorum ki üçüncü fikri beğendim. Şimdi sadece bu fikir için bana dört ana başlıktan oluşan bir iskelet çıkar. Yani süreci küçük yutulabilir lokmalara bölüyorsun. İskeleti tartışıyoruz ve üçüncü adımda diyorum ki şimdi sadece giriş bölümünü yaz."
+    },
+    {
+      "sn": 1005,
+      "metin": "İstem zincirleme sana sürecin her adımında direksiyonda olma imkanı verir. Sistemin yanlış bir yöne sapmasına baştan engel olursun. Ve bir şeyler ters giderse o 50 sayfalık raporu tamamen çöpe atmak yerine sadece o spesifik adımdaki komutunu düzeltirsin. Çok daha pratik. Ancak yönlendirme ve kontrol demişken eğer bu konuyu biraz büyük resme bağlayacaksak yapay zekanın doğasında var olan çok temel ve tehlikeli bir kusurla yüzleşmemiz gerekiyor."
+    },
+    {
+      "sn": 1031,
+      "metin": "Eyvah! O kusursuz asistanımızın karanlık sırları mı var yoksa? Karanlık değil ama oldukça insani bir kusur diyelim buna. Yapay zeka yalan söyler. Hadi ya! Ve bunu o kadar iyi yapar ki ruhunuz bile duymaz. Literatürde biz buna halüsinasyon diyoruz. Algoritmalar her zaman doğruyu söylemek üzere değil, mantıklı ve kulağa hoş gelen bir sonraki kelimeyi üretmek üzere tasarlanmıştır."
+    },
+    {
+      "sn": 1055,
+      "metin": "Doğruluk kontrolü yapmıyor yani? Hayır. Michael Miller kitabında bunu açıklamak için o çok sevdiğim analojiyi kullanıyor, Cliff karakteri. Cliff mi? Klasik Amerikan dizisi Cheers'daki bar taburesinde oturan o meşhur Cliff Cleven karakterini bilir misin? Aa evet hatırladım. Her konuda mutlaka bir fikri olan, her şeyi biliyormuş gibi konuşan ama aslında tamamen uyduran o meşhur bar müdavimi."
+    },
+    {
+      "sn": 1079,
+      "metin": "Tam olarak o. Yapay zeka da bir cevabı bilmediğinde ben bunu bilmiyorum demek yerine içindeki o Cliff'i ortaya çıkarır, sana gerçekte hiç olmayan akademik bir makaleyi referans gösterebilir. Vay canına! Hiç yaşanmamış tarihi bir olayı o kadar kendinden emin ve otoriter bir dille anlatır ki, internette doğrulatma ihtiyacı bile duymazsın."
+    },
+    {
+      "sn": 1100,
+      "metin": "Çünkü o bir kütüphane gibi değil, kelimeleri ihtimallere göre dizen bir tahmin makinesi gibi çalışır. Peki biz içindeki bu Cliff'i nasıl susturacağız? Bu halüsinasyonları engellemenin bir yolu yok mu? Yüzde yüz engellemek şu anki mimariyle zor. Ama onu kısıtlayabilirsin. İşte bölümün başında konuştuğumuz kısıtlamalar kısmı burada hayat kurtarıyor."
+    },
+    {
+      "sn": 1123,
+      "metin": "Nasıl bir kısıtlama koymalıyım? Ona uzun bir metin verip sorular soracaksan, komutunun sonuna kesinlikle sadece sana verdiğim bu metindeki bilgileri kullanarak cevap ver demelisin. Dışarıdan bilgi ekleme ve cevabı bulamazsan, bilmiyorum de diye kurallar koymalısın. Sınırları ben çizeceğim yani, ipleri elimizde tutacağız."
+    },
+    {
+      "sn": 1143,
+      "metin": "Evet. Bir de aynalama durumu var tabii. Bu sistemler bizim kendi verilerimizle eğitildikleri için ön yargılarımızı ayna gibi yansıtabiliyorlar. Ön yargılar derken? Cinsiyet, yaş veya ırk klişeleri gibi. Mesela bir patron ve sekreter hikayesi istediğinde, eski veriler nedeniyle otomatik olarak patronu erkek, sekreteri kadın yapabilir."
+    },
+    {
+      "sn": 1165,
+      "metin": "Ya da teknoloji dahisi dediğinde, anında 20'li yaşlarda bir Z kuşağı karakteri uydurabilir. O yüzden komut verirken yönlendirici dil kullanmamak çok önemli. Anladım. Hazır sınırların genişlemesinden bahsetmişken, bu sistemlerin artık sadece metinle sınırlı olmadığını da dinleyicilerimize hatırlatalım. Multimodal dönem."
+    },
+    {
+      "sn": 1185,
+      "metin": "Evet. Çok modlu sistemler. Klavye başında yazmak zorunluluğu kalkıyor yavaş yavaş. Çekmeceden çıkan o eski yıpranmış, siyah-beyaz bir aile fotoğrafını yükleyip, bunu onar ve kimin hangi dönemde yaşadığını tahmin et diyebiliyorsun. Veya o karmaşık sıkıcı Excel finansal tablosunun ekran görüntüsünü atıp, Ben finansçı değilim, bana bu verilerin ne anlama geldiğini 3 basit maddede özetle diyebiliyorsun."
+    },
+    {
+      "sn": 1211,
+      "metin": "Çok modlu sistemler, yapay zekanın dünyayı bizim gördüğümüz gibi görsel ve işitsel olarak algılamasını sağlıyor. Bu da bizim problem çözme hızımızı bambaşka bir boyuta taşıyor. Peki tüm bu anlattıklarımız günlük hayatımız için ne anlama geliyor? Şu an bizi işe giderken, kulaklıklarıyla yürüyüş yaparken veya masasında çalışırken dinleyen sen."
+    },
+    {
+      "sn": 1233,
+      "metin": "Dinleyicilerimiz artık o metin kutusundan korkmamalı. Aynen öyle. Artık o beyaz boş metin kutusuna baktığında kendini bir sınava giriyormuş gibi hissetmene gerek yok. O kutu sıradan bir arama motoru çubuğu değil, karşılıklı iletişim kuracağın bir çalışma masası. Görevini belirle, formatını seç, bağlamı sağla, ona bir rol ver ve sınırlarını hatırlat."
+    },
+    {
+      "sn": 1256,
+      "metin": "Sistemi doğru yönlendirdiğinde o inatçı algoritmanın aniden senin en üretken çalışma arkadaşına dönüştüğünü göreceksin. Tüm bu taktikleri konuştuk ama Miller'ın kitabının yapay zekanın geleceğine odaklanan 24. bölümünde çok çarpıcı bir projeksiyon var. Oradan ilham alarak dinleyicilerimize felsefi bir soru bırakmak istiyorum."
+    },
+    {
+      "sn": 1277,
+      "metin": "Dinliyoruz. Bugün en iyi sonuçları almak için derdimizi nasıl anlatacağımızı öğreniyoruz. Ancak gelecekte istemsiz yapay zeka yani Promptless AI devri başladığında algoritmalar hayatımıza o kadar entegre olacak ki biz daha klavyeye dokunmadan ne istediğimizi bilecekler. Yani ben daha bana bir uyku vakti hikayesi yaz demeden o çocuğun uyku saatinin geldiğini bilip hikayeyi kendisi ve hazır edecek."
+    },
+    {
+      "sn": 1304,
+      "metin": "Tam olarak öyle. İhtiyaçlarımızı biz daha onları ifade etmeden karşılandığında ne olacak asıl soru bu. Nasıl yani? Eğer makineler zihnimizi okuyabilen mükemmel birer dinleyiciye dönüşürse biz insanlar hayal kurma, hikayemizi kurgulama ve düşüncelerimizi kelimelere dökme pratiğimizi kaybedecek miyiz?"
+    },
+    {
+      "sn": 1325,
+      "metin": "Bu çok derin bir mesele. İhtiyaçlarımızı formüle etme zorunluluğu ortadan kalktığında kendi aramızda bile nasıl konuşacağımızı unutma riskiyle karşı karşıya mıyız? Vay canına! Bu cidden çok ağır ve çok kışkırtıcı bir düşünce. Demek ki bugün o boş kutuya yazdığımız her kelime doğru komutu bulma çabamız sadece makinayı değil kendi zihnimizi ve ifade yeteneğimizi de canlı tutuyor."
+    },
+    {
+      "sn": 1350,
+      "metin": "Aynen öyle. Sevgili dinleyicimiz seni bugünlük bu derin düşünceyle kelimelerin değerinin belki de makineler her şeyi anladığında daha çok ortaya çıkacağı o gelecek vizyonuyla baş başa bırakıyoruz. Kendi sesini, kendi kelimelerini kaybetmediğin ve o dijital algoritmalarla harika hikayeler yazdığın bir hafta olsun. Bir sonraki yolculuğumuzda yepyeni ufukları keşfetmek üzere."
+    },
+    {
+      "sn": 1373,
+      "metin": "Hoşçakal."
+    }
+  ]
+}
