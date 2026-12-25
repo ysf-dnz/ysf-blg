@@ -1,0 +1,245 @@
+{
+  "surum": 1,
+  "dil": "tr",
+  "sureSn": 1366,
+  "kaynak": "Yerel konuşma tanıma (ggml-large-v3-turbo)",
+  "olusturuldu": "2026-12-25",
+  "paragraflar": [
+    {
+      "sn": 0,
+      "metin": "Hoş geldin. Biliyorum teknoloji dünyasındaki bu baş döndürücü hıza yetişmek bazen gerçekten imkansız gibi hissettiriyor. Kesinlikle öyle. Hele konu yapay zeka olduğunda, hani her gün yeni bir devrim, her gün yeni bir kıyamet senaryosu duyuyoruz ya. İşte sadece manşetleri okuyup geçmek yerine işin aslına o bilgi yığınının altındaki somut gerçeklere ulaşmak isteyenlerden sen şu an tam olarak doğru yerdesin."
+    },
+    {
+      "sn": 29,
+      "metin": "Bugünkü derinlemesine analizimizde masamızda tam da bu amaca hizmet eden fazlasıyla ufuk açıcı bir kaynak var. 2026 yılında CSIRO Publishing'den çıkan Jon Whittle'ın yazdığı İş Dünyası İçin Yapay Zeka Rehberini inceliyoruz. Ki yazarın arka planı gerçekten çok sağlam."
+    },
+    {
+      "sn": 49,
+      "metin": "Aynen öyle. Yani adam 1999'da Edinburgh Üniversitesi'nde yapay zeka doktorasını yapmış. NASA'da otonom uzay araçları üzerine çalışmış ve son olarak da Avustralya'nın Ulusal Bilim Ajansı CSIRO Data61'ı yönetmiş. Yani karşımızda... Hem o laboratuvardaki kodları yazan hem de kurumsal yönetim kurullarındaki o havayı çok iyi soluyan biri var."
+    },
+    {
+      "sn": 75,
+      "metin": "Kesinlikle. Zaten bugünkü detaylı analizimizin ana misyonu da tam olarak yazarın bu dengeli perspektifini yakalamak. Yani hepimizin maruz kaldığı o teknolojik abartıyı, o bitmek bilmeyen hype fırtınasını bir kenara bırakacağız. Bir organizasyonun yapay zekaya iş süreçlerine sadece şov için değil, gerçekten nasıl ve neden entegre etmesi gerektiğini konuşacağız."
+    },
+    {
+      "sn": 99,
+      "metin": "Tabii bunu yaparken işin o eğlenceli ve öğretici kısımlarını da es geçmeyeceğiz çünkü... Çünkü yapay zeka artık sırf IT departmanlarına bırakılmayacak kadar stratejik bir mesele. Doğru, çok doğru. Bak işin ciddiyetini anlamak için McKinsey'nin o çok çarpıcı öngörüsünü bir hatırlayalım. Yapay zekanın küresel ekonomiye yıllık 4.4 trilyon dolar değer katabileceği tahmin ediliyor."
+    },
+    {
+      "sn": 125,
+      "metin": "İnanılmaz bir rakam. Evet, çoğu ülkenin gayri safi yurt içi hasılasından bile büyük. Ama işin bir de karanlık tarafı var. Yani tarihsel verilere baktığımızda o şirketlerin büyük umutlarla kalkıştığı dijital dönüşümlerin %70'i... %70'i maalesef çöp oluyor. Evet, hüsranla sonuçlanıyor."
+    },
+    {
+      "sn": 146,
+      "metin": "Ortada tam bir tezat var işte. Bir yanda trilyonlarca dolarlık bir potansiyel, diğer yanda o %70'lik hüsran ihtimali... İşte bu tablo liderler için çok net bir soru doğuruyor aslında. Hangi soru? Yani sen o çoğunluğun arasına katılıp başarısız bir dönüşüm faturası mı ödeyeceksin... ...yoksa o %30'luk başarılı dilime giren, ne yaptığını çok iyi bilen bir yapay zeka okuryazarı lider mi olacaksın?"
+    },
+    {
+      "sn": 172,
+      "metin": "Çoğumuzun hedefi o başarılı %30'luk kesimde olmak tabii ki. Ve bunun içinde bence atılması gereken ilk adım çok temel bir yanılsamayı ortadan kaldırmak. Nedir o? Ünlü yazar Arthur C. Clarke'ın o meşhur sözü var ya... ...yeterince gelişmiş herhangi bir teknoloji sihirden farksızdır der."
+    },
+    {
+      "sn": 194,
+      "metin": "Evet, muazzam bir lafdır o. Bugün yaşadığımız his de tam olarak bu değil mi? Hani ChatGPT'nin karşısına geçiyorsun, ondan saniyeler içinde edebi bir metin yazmasını istiyorsun... ...veya şey diyorsun, bana tahtada karmaşık matematik problemleri çözen yaşlı bir büyücü resmi çiz diyorsun ve anında yaratıyor. Saniyeler içinde."
+    },
+    {
+      "sn": 214,
+      "metin": "Bu deneyim işin arka planını bilmeyen biri için kelimenin tam anlamıyla bir sihir. Büyülenmemek elde değil. Ama işte hepimizin bildiği ama o hype yüzünden bazen unuttuğu bir gerçek var. Yapay zeka sihir falan değil, bayağı devasa bir matematiksel işlemdir. Yazarımız kitapta bunu çok net vurguluyor."
+    },
+    {
+      "sn": 234,
+      "metin": "Yapay zeka öyle niyetleri, arzuları veya bilinci olan bir varlık değil. Aynen, bilinçli bir varlık değil. Bu bağlamda kitapta Kaliforniya Üniversitesi'nden psikolog Alison Gopnik'in bence durumu en iyi özetleyen o çok eğlenceli bir alıntısı var. Gopnik, modern yapay zeka sistemlerini büyük ölçekli istatistiksel örüntü eşleştirme makineleri olarak tanımlıyor."
+    },
+    {
+      "sn": 256,
+      "metin": "Uzun ama çok doğru bir tanım. Ve şunu da ekliyor. Eğer ona baştan sadece bu uzun ve sıkıcı ismi verseydik, emin olun kimse etrafta koşuşturup, eyvah büyük ölçekli istatistiksel örüntü eşleştirme makinesi işlerimizi elimizden almaya geliyor diye paniğe kapılmazdı diyor. Harika. Gerçekten kelimelerin gücü tam da burada ortaya çıkıyor."
+    },
+    {
+      "sn": 278,
+      "metin": "O makinelerin aslında sadece gelişmiş birer hesap makinesi olduğunu bilmek rahatlatıcı. Kesinlikle rahatlatıcı. O halde iş dünyasındaki bir liderin bilmesi gereken o teknik detaylara biraz inelim. Şimdi 70 yıllık akademik terimlere karmaşık ağ yapılarına girmemize hiç gerek yok. Yazar süreci anlamamız için temelde iki yapıdan bahsediyor."
+    },
+    {
+      "sn": 300,
+      "metin": "Kural tabanlı ve veri odaklı yapay zeka. Bu iki ayrımı kafamızda oturtmak, strateji kurmak için şart. Kural tabanlı sistemler o bildiğimiz eğer bu olursa şunu yap mantığıyla çalışan. Geleneksel sistemler. Evet geleneksel, kesin talimatlara dayalı sistemler. Veri odaklı sistemler ise bugünün o meşhur yıldızları."
+    },
+    {
+      "sn": 320,
+      "metin": "Yani devasa veri yığınlarını inceleyip kendi içindeki örüntüleri bulan makine öğrenimi modelleri. Ama kitabın asıl vurguladığı ve iş dünyası için bence kurtarıcı olan yapı bu ikisinin birleşiminden doğan şey. Nöro sembolik yapay zeka. Ah o kısımdaki barista ay örneği nöro sembolik yapay zekayı çok iyi açıklıyordu."
+    },
+    {
+      "sn": 343,
+      "metin": "Şöyle düşün. Mutfağında yapay zeka destekli bir kahve makinen var. Veri odaklı sistem senin aylardır içtiğin kahvelerin verisini işliyor. Sabahları sert bir espresso istiyorsun, öğleden sonraları da böyle yumuşak bir latte seviyorsun diyelim. Ama bu veri odaklı sistem sadece ihtimaller üzerine çalıştığı için bazen saçmalayabilir."
+    },
+    {
+      "sn": 365,
+      "metin": "Gidip sana gece yarısı uykudan hemen önce sek bir espresso önerebilir. İşte uydurma dediğimiz, halüsinasyon dediğimiz şey. Aynen öyle. İşte tam bu anda kural tabanlı sistem devreye girer. Orada çok net bir kural vardır. Uyumadan hemen önce asla kafein verilmez diye. Veri odaklı kısmın o esnekliği, kural tabanlı kısmın katı sınırlarıyla birleşiyor."
+    },
+    {
+      "sn": 388,
+      "metin": "Böylece o uydurma problemi çözülüyor. Bu o kadar kritik bir denge ki bunu alıp devasa bir tedarik zincirine uygulayalım mesela. Veri odaklı model hava durumuna, sosyal medyadaki trendlere falan bakıp gelecek ay fırtına bekleniyor. Ham madde krizine karşı stokları üç katına çıkar diyebilir. Ve sen sadece bu sisteme güvenirsen makine bir anda milyonlarca dolarlık gereksiz bir sipariş geçebilir."
+    },
+    {
+      "sn": 414,
+      "metin": "Kesinlikle. Ama nöro sembolik bir mimari kurduysan o kural tabanlı sistem bir fren görevi görüyor. Diyor ki onaysız bütçe aşım limiti maksimum 50 bin dolardır veya sadece ağ kalite sertifikalı yerlerden alım yapılabilir. Şirketin anayasası gibi çalışıyor yani. Aynen anayasası. Böylece sistemin şirketi iflasa sürüklemesi engellenmiş oluyor."
+    },
+    {
+      "sn": 437,
+      "metin": "Esneklik ve kontrolün mükemmel uyumu bence. Ama işin pratiği ne? Şirketlerin şu an neler yaptığına baktığımızda durum biraz daha trajikomik aslında. Nasıl yani? Kitapta geçen o eski ama hala çok geçerli olan o şakayı hatırlasana. Yapay zeka ergen cinselliği gibidir. Herkes hakkında konuşur, herkesin yaptığını sanır ama aslında kimse gerçekten yapmıyordur der."
+    },
+    {
+      "sn": 461,
+      "metin": "Harika bir benzetme gerçekten. İş dünyasında o kadar çok şirket biz operasyonlarımızı yapay zekaya entegre ettik falan diyor ki arka plana bir bakıyorsun sadece birkaç personel Excel'de makro yazıyor veya arada bir ChatGPT'den e-posta taslağı falan alıyor. Yani o organizasyon çapında devasa dönüşümü başarabilenler çok nadir."
+    },
+    {
+      "sn": 482,
+      "metin": "2025 McKinsey anketi de bu şakayı doğrular nitelikte aslında. Ankete göre yapay zeka iş dünyasında adeta bir İsviçre çakısına dönüştü. Ama... Ama her departman bu çakıyı aynı verimlilikte kullanamıyor. Kullanamıyor. Aynen kullanamıyor. Mesela satış ve pazarlama departmanları yüzde 42'lik bir penetrasyonla açık ara zirvede."
+    },
+    {
+      "sn": 504,
+      "metin": "Çünkü pazarlama metni yazmak, müşteri talebini sınıflandırmak bugünün modellerinin en iyi yaptığı iş. Ama üretime yani o imalat sektörüne baktığımızda bu oranın sadece yüzde 5'te kaldığını görüyoruz. İnsanın aklına da ilk hep o fabrikalardaki otomasyon ve robotlar gelir. Halbuki üretimin yüzde 5'te kalması dışarıdan bakıldığında şaşırtıcı."
+    },
+    {
+      "sn": 527,
+      "metin": "Neden bu kadar gerideler? İşin sırrı tamamen verinin doğasında. Yani dijital bir dünyada internetteki o trilyonlarca metni tarayıp öğrenmek nispeten kolay. Ama fiziksel üretim süreçlerini dijitalleştirmek, yapay zekanın bunu anlamasını sağlamak korkunç bir maliyet. Nasıl bir maliyetten bahsediyoruz? Mesela üretim bandındaki bir kameranın hatalı bir parçayı tanıması için ona önceden bakın bu parça kırık, bu çizik, bu sağlam diye manuel olarak etiketlenmiş yüz binlerce fotoğraf göstermeniz lazım."
+    },
+    {
+      "sn": 560,
+      "metin": "Buna etiketlenmiş veri deniyor. E tabi fiziksel dünyada o fotoğrafları tek tek çekmek, temizlemek, uzmanlara etiketletmek. Dijital bir mail yazdırmaktan fersah fersah daha pahalı ve yorucu bir operasyon. Demek ki endüstriden endüstriye çok ciddi bir bariyer farkı var. O zaman bizi dinleyen ve hani ben kendi şirketimde nereden başlayacağım diyen liderler için somut bir yol haritası çizelim istersen."
+    },
+    {
+      "sn": 587,
+      "metin": "Tabi harika olur. Yazar Whittle şirketin yapay zeka olgunluğunu değerlendirmek için dört net seviyeden bahsediyor. İlk seviye aslında herkesin ulaşabileceği bir şey temel otomasyon. Bu en düşük riskli ve maliyeti en az olan adım. Mesela çalışanlara toplantı notlarını özetlemeleri için güvenli bir yapay zeka erişimi vermek gibi."
+    },
+    {
+      "sn": 611,
+      "metin": "Küçük ama çok verimli bir adım. Kesinlikle çok verimli. İkinci adımdaysa işler biraz daha tahmin boyutuna geçiyor. Yani statik tahmin seviyesi. Burada model o geçmiş verileri analiz edip geleceğe dair bazı öngörülerde bulunuyor. Nasıl bir öngörüm? Şöyle düşün, geçmiş yılların müşteri alım alışkanlıklarını, dönemsel dalgalanmaları inceleyip önümüzdeki çeyrek için çok tutarlı bir satış tahmini yapıyor."
+    },
+    {
+      "sn": 638,
+      "metin": "Ama sistem sadece bilgiyi veriyor, aksiyonu yine insan alıyor. Üçüncü seviyede ise işin içine artık zaman faktörü giriyor. Dinamik adaptasyon diyoruz buna. Sistem sadece o geçmiş verilere bakıp rapor sunmuyor, anlık değişen koşullara da gerçek zamanlı tepki veriyor. Dinamik fiyatlandırma gibi mi? Aynen öyle."
+    },
+    {
+      "sn": 658,
+      "metin": "O uçak bileti alırken ya da araç çağırma uygulamalarında gördüğümüz anlık değişen fiyatlandırma algoritmaları bu seviyenin en güzel örneği. Sistemin otonomi alanı biraz daha genişliyor burada. Ve geldik dördüncü yani nihai seviyeye. Karmaşık karar verme. Burada artık tamamen yüksek riskli insan müdahalesinin minimumda olduğu otonom sistemlerden bahsediyoruz."
+    },
+    {
+      "sn": 681,
+      "metin": "Otonom sürücüsüz kamyon filoları falan. Evet veya devasa bir deponun tüm lojistik trafiğini yöneten mimariler. Yatırım inanılmaz boyutta. Alınacak riskler en üst noktada ama elde edilecek potansiyel avantaj da bir o kadar büyük. Bu dört seviye gerçekten zihinde çok temiz bir harita oluşturuyor."
+    },
+    {
+      "sn": 702,
+      "metin": "Ancak yazarın burada çok kritik bir uyarısı var. O FOMO yani fırsatı kaçırma korkusu hakkında. Çok önemli bir nokta orası. Düşünsene şirketinin veri altyapısı veya çalışanlarının okur yazarlığı henüz birinci veya ikinci seviyedeyken sırf rakipler yapıyor diye ya da yönetim kurulunda havalı görünmek için doğrudan o dördüncü seviyeye atlamaya çalışmak Tam bir felaket reçetesi."
+    },
+    {
+      "sn": 728,
+      "metin": "Aynen öyle felaket reçetesi. Bina inşa ederken temeli atmadan çatıya çıkılmaz ki. Yazar da önce o temel otomasyon ve statik tahmin seviyelerinden başlanması gerektiğini söylüyor. Organizasyon içinde o yapay zekanın değerini küçük adımlarla kanıtlamak şart. İnsanlar sistemin işlerini kolaylaştırdığını gördükçe güven inşa edilecek."
+    },
+    {
+      "sn": 750,
+      "metin": "Kesinlikle. Sırf biz de yapay zeka kullanıyoruz diyebilmek için rastgele süreçlere algoritma yığmak bir strateji değil. O sadece pahalı bir halkla ilişkiler çalışması. Bu noktada da meselenin felsefesine o asıl büyük neden sorusuna geliyoruz bence. Neden onca zahmete girip bu dönüşümü yapıyoruz?"
+    },
+    {
+      "sn": 770,
+      "metin": "Yani evet operasyonlar hızlanır, hatalar azalır, maliyet düşer, daha hızlı, daha iyi, daha ucuz, kulağa çok hoş geliyor. Ama işin asıl oyun değiştiren kısmı bu değil tabii. Değil. Asıl devasa değer o endüstriyi yıkıcı bir şekilde disruptive dediğimiz şekilde baştan yaratmaktır. Biyolojide yıllardır o çözülemeyen protein katlanması problemini çözen alfa fold modelini düşün."
+    },
+    {
+      "sn": 796,
+      "metin": "Onların amacı laboratuvar %10 hızlandırmak falan değildi. Onlar imkansızı mümküne çevirdiler. İşte bu yıkıcı inovasyon kavramını anlamak için otomotivin öncüsü Henry Ford'a atfedilen o ünlü düşünce deneyine gitmek lazım. Ne der Ford? İnsanlara ne istediklerini sorsaydım bana sadece daha hızlı atlar derlerdi."
+    },
+    {
+      "sn": 817,
+      "metin": "Çok iyi laf. Eğer stratejini sadece mevcut süreçleri iyileştirmek üzerine kurarsan, eline geçen şey sadece çok iyi beslenmiş, hızlı koşan bir at olur. Yıkıcı bir strateji o insanların yıllardır kabullendiği sorunları kökünden kazıyıp yerine otomobili icat etmeyi hedefler. Peki koca bir kurumsal yapı bu otomobili icat edecek vizyona nasıl ulaşacak?"
+    },
+    {
+      "sn": 841,
+      "metin": "Kitapta bunun için beş aşamalı bir inovasyon formülü var. Keşfet, yeniden çerçevele, icat et, prototip üret ve ölçeklendir. Benim burada en çok ilgimi çeken o yeniden çerçevele, reframe adım oldu. Yıllarca aynı iş modelini kullanan köklü bir şirketin alıştığı sorunları yeniden çerçevelemesi neden bu kadar zor?"
+    },
+    {
+      "sn": 864,
+      "metin": "Aslında kurumsal hafıza ve uzmanlık paradoksu yüzünden zor. Sektördeki deneyimli insanlar neyin yapılamayacağını o kadar iyi biliyorlar ki, yeni bir teknoloji geldiğinde bile eski sorunlarla ufak ufak yaşamaya devam etmeyi kabulleniyorlar. Yenilikçi düşünemiyorlar. Aynen. Yazar da tam bu ataleti kırmak için karar odasına mutlaka bir aykırı ses, bir outsider oturtulması gerektiğini söylüyor."
+    },
+    {
+      "sn": 889,
+      "metin": "Aykırı ses derken? Yani şirketin o köklü geleneklerine körü körüne bağlı olmayan, teknolojiyi anlayan ama asıl gücü statükoyu sorgulamak olan biri. Herkesin bu iş böyle yapılır dediği yerde neden tamamen farklı bir yoldan yapmıyoruz diyebilecek yaratıcı bir zihin. O aykırı ses o masadaki bütün dinamikleri değiştirecektir muhtemelen."
+    },
+    {
+      "sn": 910,
+      "metin": "Bu da bizi aslında stratejik olarak nerede durduğumuza getiriyor. Yazar liderlerin seçebileceği üç net duruş tanımlamış. Neydi onlar? Yıkıcılar yani sektörün kurallarını tamamen baştan yazanlar, uyarlayıcılar, var olan modele yapay zekayı akıllıca entegre edenler ve izleyiciler, şimdilik büyük riskler almayıp kenarda duran ve izleyenler."
+    },
+    {
+      "sn": 936,
+      "metin": "İzleyici olmak genelde iş dünyasında böyle vizyonsuzluk gibi algılanır ama yazar buna hiç katılmıyor. Bence de katılmalı çünkü izleyici olmak ticari olarak çok mantıklı bir savunma stratejisi olabilir bazen. Yıkıcı olmak devasa ARGE bütçeleri, sayısız başarısız prototip demek."
+    },
+    {
+      "sn": 956,
+      "metin": "Evet korkunç riskler var. Bazen izleyici konumunda kalıp teknolojinin ucuzlamasını, regülasyonların netleşmesini beklemek çok zekicedir. Başkalarının o yaktığı milyonlarca dolarlık hatalardan bedavaya ders çıkarırsın. Çok mantıklı. Yazarın üstünde durduğu nokta şu, hiçbir strateji diğerinden mutlak üstün değil. Ama şirket hangi konumda olduğunu baştan ve çok bilinçli olarak seçmeli."
+    },
+    {
+      "sn": 981,
+      "metin": "Eğer net bir duruş belirlemezsen ne oluyor? O zaman işte stratejiden yoksun bir şekilde sağa sola yapay zeka araçları serpiştiren, hiçbir değer üretemeyen o meşhur yapay zeka kurcalayıcılarından oluyorsun. Kurcalayıcı olmak hakikaten hem parayı hem de motivasyonu çöpe atmak demek. Ve motivasyon demişken işin bence gelip dayandığı en kritik noktaya o insan faktörüne geçelim."
+    },
+    {
+      "sn": 1006,
+      "metin": "İstediğiniz kadar muazzam bir nörosembolik altyapı kurun. Eğer insanları bu sürece hazırlamazsanız o strateji kağıt üzerinde kalmaya mahkum. Yüzde yüz katılıyorum. Kitaptaki verilere göre dünya çapında çalışanların yüzde altmışı yapay zekaya hala güvenmiyor. Ya işimi elimden alırsa korkusu ya sisteme ayak uyduramazsam kaygısı çok yaygın."
+    },
+    {
+      "sn": 1028,
+      "metin": "E tabi güveni inşa etmenin tek yolu var o da doğru tasarlanmış bir eğitim. Ama bu eğitim insanları odaya toplayıp bakın sisteme buradan girilir demek olamaz. Nasıl bir eğitim peki? Odak noktası teknolojinin o kişinin günlük angarya işlerini nasıl azaltacağı ve yeteneklerini nasıl artıracağı olmalı."
+    },
+    {
+      "sn": 1048,
+      "metin": "Çalışan bu aracın kendi faydasına olduğunu hissettiğinde o direnç anında kırılır. Bir de yazarın görünür yapay zeka liderliği kavramı var. Yani dediğimi yap yaptığımı yapma mantığı burada işlemiyor. Asla işlemez. Şirket CEO'su bu araçları kendi günlük işlerinde şeffaf ve görünür bir şekilde kullanmıyorsa alt kademedeki personelin bunu benimsemesini beklemek hayal olur."
+    },
+    {
+      "sn": 1074,
+      "metin": "Liderlik örnek olmaktır. Yönetim ve liderlik demişken de asıl büyük yangının yönetim kurullarında çıktığını söylemek lazım. 2024 Deloitte anketine göre dünyadaki büyük yönetim kurullarının yüzde ellisinin gündeminde yapay zeka diye bir madde bile yok. İnanılmaz gerçekten. Ve yüzde sekseninin bilgisi çok kısıtlı. Trilyon dolarlık bir sunami geliyor."
+    },
+    {
+      "sn": 1096,
+      "metin": "Geminin kaptanları henüz dalganın ne olduğunu anlamış değil. Bu dehşet verici tabloyu değiştirmek için çok pratik bir çözüm öneriyor. Yönetim kurulunun teknolojiyi yaşayarak öğrenmesi için toplantılarda bir yapay zeka modelini sanki yedek bir yönetim kurulu üyesi gibi konumlandırmayı öneriyor. Bir saniye yani o büyük masaya bir makineyi nasıl entegre edecekler fiziksel olarak?"
+    },
+    {
+      "sn": 1120,
+      "metin": "Fiziksel bir koltuk vererek değil tabi ki hayati bir karar tartışılırken o kararın tüm arka planını, verileri, gelişmiş bir dil modeline yüklüyorsun ve ondan bağımsız bir tavsiye istiyorsun. Sonra makinenin ürettiği bu analizi insanların masada aldığı kararla karşılaştırıyorsun. Kararı ona bırakmıyoruz yani."
+    },
+    {
+      "sn": 1141,
+      "metin": "Kesinlikle hayır. Amaç kararı makineye bırakmak değil, masadaki insanların o göremediği veri boşluklarını, kör noktaları yakalamak. Herkesin birbirine onayladığı o hatalı grup kararlarını fark edip yapay zekayı adeta duygusuz bir şeytanın avukatı gibi kullanmak. Aslında çok zekice, makine yorulmaz, patrona yaranmaya çalışmaz, egosu yoktur, sadece veriye bakar ve stratejinizde boşluklar var diyebilir."
+    },
+    {
+      "sn": 1169,
+      "metin": "İnsanlar da o analiz gücünü bizzat gözleriyle gördüklerinde adaptasyon çok daha hızlı olur. Aynen öyle. Fikirlerden falan bahsetmişken, kitabı incelerken karşılaştığım ve böyle yüzümde kocaman bir tebessüm yaratan o meta sürprizden bahsetmek istiyorum. Ah, yazarın o şeffaf itirafından bahsediyorsun değil mi?"
+    },
+    {
+      "sn": 1189,
+      "metin": "Ta kendisi. Yazar Jon Whittle, kitabın girişinde son derece dürüst bir şekilde diyor ki, ben bu rehberin yazım sürecinde bizzat yapay zeka araçları kullandım. Metnin dilini akıcı hale getirmek, karmaşık tabloları sentezlemek için hep ChatGPT'den yararlanmış. Sadece ufak düzeltmeler de değil aslında, işin en şaşırtıcı kısmı kitabın beşinci bölümü bence."
+    },
+    {
+      "sn": 1212,
+      "metin": "Tamamen örnek vaka çalışmalarına ayrılmış o bölüm. Whittle bu bölümü sıfırdan yazmak yerine kitabın teorik metnini sisteme yüklemiş. Harika. Ve yapay zekaya demiş ki, hedef kitlem, iş dünyası liderleri, onların anlayacağı dilde bu kurallara uyan gerçekçi vaka çalışmaları yaz. Hatta o prompt diyaloglarını bile kitapta okuyucuyla adım adım paylaşmış."
+    },
+    {
+      "sn": 1236,
+      "metin": "Sırf teoriyi dinlemeyin, kendi işime nasıl entegre ettiğimi somut olarak görün diyor aslında. Muazzam bir güven göstergesi. Kesinlikle öyle. Öğütlediğini bizzat uygulayan bir lider örneği. O halde bugünkü incelememizi toparlayalım yavaş yavaş. Bugün duyduklarından çıkartman gereken temel ders şu, yapay zeka sırf rakiplerden geri kalmak için işaretlenecek bir kutucuk değil."
+    },
+    {
+      "sn": 1260,
+      "metin": "Net bir neden etrafında şekillenen, aşamalı bir strateji gerektiren, uzun soluklu bir dönüşüm. Büyüye veya sihre değil o arkasındaki matematiğe ve iyi bir stratejiye güvenmeniz gerekiyor. Çok güzel bir özet oldu. Ben de tam bu noktada, kaynağın sınırlarının bir adım ötesine geçip, duyduklarımızı biraz daha derinleştirecek, kışkırtıcı bir son düşünce bırakmak istiyorum."
+    },
+    {
+      "sn": 1284,
+      "metin": "Tabii nedir o? Biraz önce yapay zekanın yönetim kurullarında harika bir şeytanın avukatı olabileceğinden, o duygusal önyargıları ne kadar iyi yakalayabileceğinden bahsettik ya, makinenin patrona yaranma derdi de yok dedik. Evet. Peki sence bir noktada bu denklem tamamen tersine dönebilir mi? Sadece veri işleyen, tamamen rasyonel ölçümler yapan bu sistem, günün birinde o masadaki yöneticilerin performansını hatta bizzat CEO'nun liderlik yeteneklerini doğrudan değerlendiren ana otorite haline gelebilir mi?"
+    },
+    {
+      "sn": 1314,
+      "metin": "Vay canına! Eğer yapay zeka insanların hatalarını bu kadar net görebiliyorsa, bir gün o şirketin zarar etmemesi için bizzat yöneticileri işten çıkarma yetkisine bile kavuşabilir mi? Yani makine o masanın asıl sahibi konumuna geldiğinde bizim liderlik kelimesini sözlük anlamını baştan yazmamız gerekecek mi sence?"
+    },
+    {
+      "sn": 1335,
+      "metin": "Bir sonraki toplantıda bunu bir düşün bence. Gerçekten tüyler ürpertici ama bir o kadar da ufuk açıcı bir düşünce. Bir gün CEO'ları kovan algoritmalar görür müyüz? Yoksa insan faktörü gücünü korur mu? Bunu zaman gösterecek. Bizimle birlikte bu bilgi dolu yolculuğa çıktığın için çok teşekkür ederiz. Umarım burada konuştuğumuz o abartıdan uzak eğlenceli gerçekleri bir sonraki toplantında masaya yatırır ve odadaki en hazırlıklı kişi sen olursun."
+    },
+    {
+      "sn": 1362,
+      "metin": "Bir sonraki derinlemesine analizimizde görüşmek üzere."
+    }
+  ]
+}
