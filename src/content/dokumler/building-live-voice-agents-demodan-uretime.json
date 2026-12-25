@@ -1,0 +1,185 @@
+{
+  "surum": 1,
+  "dil": "tr",
+  "sureSn": 1029,
+  "kaynak": "Yerel konuşma tanıma (ggml-large-v3-turbo)",
+  "olusturuldu": "2026-12-25",
+  "paragraflar": [
+    {
+      "sn": 0,
+      "metin": "Hani hepimizin akıllı telefonlarında yaşadığı o tanıdık ve bir o kadar da sinir bozucu an vardır ya, onu biliyorsun. Kesinlikle, hani şu akıllı asistanlarla olan bitmek bilmeyen sınavımız. Aynen öyle. Telefona heyecanla bir komut verirsin, ardından cümlenin bağlamını böyle ufak bir detayla değiştirmeye çalışırsın ve asistan o meşhur ruhsuz cevabı yapıştırır."
+    },
+    {
+      "sn": 22,
+      "metin": "İnternette şunları buldum. Evet, tam olarak o. Yani gerçek ve akıcı bir diyalog beklerken aniden o dilsiz arama motoruyla baş başa kalırsın. Yıllarca bize işte yapay zeka diye satılan bu deneyim aslında yaldızlı bir hapishaneden ibaretti bence. Çok doğru. İnsan gibi iletişim kurmayı vaat eden ama yani mimari olarak buna hiç uygun olmayan sistemlerin duvara tosladığı anlardır bunlar."
+    },
+    {
+      "sn": 45,
+      "metin": "Biz karşımızda bizi anlayan bir zeka olduğunu varsayıyoruz ama arka planda çalışan şey sadece katı bir form doldurma algoritması aslında. İşte bugünkü derinlemesine incelememizde bu illüzyonun arkasındaki o mühendislik enkazını kaldırıyoruz. Bu eski nesil sözde asistanların neden sınıfta kaldığını konuşacağız."
+    },
+    {
+      "sn": 66,
+      "metin": "Ama asıl mesele bu değil. Asıl meselemiz çok modlu ve gerçek zamanlı yapay zeka ajanlarının dünyayı nasıl değiştireceği. Bu gerçekten muazzam bir değişim. Kesinlikle. Kaynağımızda Heiko Hotz ve Sokratis Kartakis'in O'Reilly Media'dan çıkacak olan erken erişim aşamasındaki o harika ve kapsamlı kitabı."
+    },
+    {
+      "sn": 89,
+      "metin": "Doğrudan sana sesleniyorum. Bugün sadece bu sistemlerin nasıl çalıştığını öğrenmekle kalmayacaksın. Arka planda bir yapay zeka ajanının görme, duyma ve ellerini kullanarak fiziksel dünyada işlem yapma yeteneğini nasıl kazandığını adım adım keşfedeceksin. Bilgi bombardımanında boğulmadan doğrudan meselenin özüne iniyoruz."
+    },
+    {
+      "sn": 110,
+      "metin": "Gecikme bütçelerine ve bu ajanların arka planda tam olarak nasıl orkestre edildiğine dair olağanışlı bir mühendislik dökümü sunuyor. Harika bir rehber gerçekten. O zaman başlayalım. Gerçek ajanların nasıl çalıştığını anlamak için önce neden yıllarca yerimizde saydığımızı konuşmalıyız bence?"
+    },
+    {
+      "sn": 131,
+      "metin": "O ilk nesil sesli asistanlara Siri veya Alexa dönemine bir dönelim. Sorun tam olarak neydi orada? Olay aslında niyetler ve yuvalar yani intents and slots dediğimiz katı yapıydı. Bu özünde deterministik bir durum makinasıdır. Yani sisteme Queen'den Bohemian Rhapsody çal dediğinde doğal dil işleme katmanı sadece cümlendeki kilit kelimeleri ayıklar."
+    },
+    {
+      "sn": 156,
+      "metin": "Bir nevi kelime avcılığı yapıyor yani. Aynen öyle. Niyeti müzik çal olarak belirler ve sanatçı yuvasına Queen, parça yuvasına Bohemian Rhapsody parametrelerini yerleştirip API'ye gönderir. İşlemi böyle tamamlar. İyi de ben mesela bugün 70'ler rock modundayım beni havaya sokacak bir şeyler aç dediğimde bu yapı çöküyor o zaman."
+    },
+    {
+      "sn": 179,
+      "metin": "Çünkü eşleştireceği bir mod parametresi yok ki ortada. Tam üstüne bastın. Sistemin senin ne demek istediğini anlama gibi bir derdi hiç olmadı. Tek derdi kendi önceden tanımlanmış o dar şablonuna senin cümleni zorla uydurmaktı. Uyduramazsa da o internette şunları buldum hata mekanizmasını tetikliyordu zaten."
+    },
+    {
+      "sn": 199,
+      "metin": "Biz makinenin dilini tahmin etmeye çalışıyorduk. Makine bizimkini değil. İnanılmaz sinir bozucu. Bu arada iletişimin yapısı da sıkıntılıydı. Yıllarca REST API'ların o klasik talep cevap döngüsüne mahkum kaldık. Yani mektup arkadaşına yazıp günlerce cevap beklemek gibi bir şeydi bu. Çok güzel bir benzetme. REST API'ler gerçekten de asenkron bir asistan deneyimi için felakettir."
+    },
+    {
+      "sn": 223,
+      "metin": "Çünkü her seferinde en baştan bağlamı göndermek zorundasın. İşte bu değişimi başlatan büyük devrimlerden biri WebSocket teknolojisi oldu. Açık bir telefon hattında kesintisiz konuşmak gibi değil mi bu? Kesinlikle. Çift yönlü ve sürekli açık bir veri tüneli düşün. Sen konuşurken sistem sadece dinlemiyor, aynı anda sesin metne dökülüyor, dil modeli bunu işliyor ve daha sen cümleni bitirmeden ilk kelimeler sana doğru akmaya başlıyor."
+    },
+    {
+      "sn": 251,
+      "metin": "Gecikmeyi milisaniyelere indiren şey bu işte. Bir de transformer mimarisini atlamamak lazım tabii. Kelimelerin izole değil, birbirleriyle olan ilişkisini hesaplayan o öz dikkat mekanizması. Kitapta bu yapay zekanın evrimi bayağı geriye götürülüyor değil mi? 1972'deki Shakey the Robot falan. Evet, oradan alıyorlar."
+    },
+    {
+      "sn": 272,
+      "metin": "Shakey, kural tabanlı sistemlerin ilk örneklerinden. Oradan temellere inip, temel modellere, sonra özel veriler için RAG mimarisine, oradan eyleme geçebilen ajanlara ve nihayet çoklu ajan sistemlerine uzanan bir yolculuk var. Ya benim kafama takılan bir şey var yalnız. Eğer ajanların temeli olan bu algıla ve harekete geç mantığı 1972'lerde Shakey ile başladıysa, bugünkü akıcılığa ulaşmak neden tam 50 yılımızı aldı?"
+    },
+    {
+      "sn": 302,
+      "metin": "Fikir zaten varmış yani ortada. Fikir vardı ama kurallarla gerçek dünyayı kodlayamazsın. Dünyamız bir if-else bloğuna sığmayacak kadar kaotik. Shakey'nin çalıştığı oda her santimi önceden hesaplanmış steril bir ortamdı. Kuralların yerini veriden öğrenen olasılıksal temel modeller alınca her şey değişti."
+    },
+    {
+      "sn": 323,
+      "metin": "Yani model artık eğer kullanıcı bunu derse şunu yap demiyor, bağlamdan çıkarım yapıyor. Zekayı elle yazmayı bırakıp öğrenmesine izin verdik diyorsun. Peki bu yeni modellerin bir şeyleri sadece bilmesi yetmez, sonuçta iş yapması da gerek değil mi? Sistemin sanal elleri nasıl çalışıyor ona bakalım birazdan. İşte ajanın model tanımı tam da burada başlıyor."
+    },
+    {
+      "sn": 345,
+      "metin": "Çevresini algılayan, temel model gücüyle karar veren ve spesifik bir amaca ulaşmak için araçlar kullanan otonom bir sistemden bahsediyoruz. Araçlar yani function calling dediğimiz olay çoğu insan yapay zekanın arka planda gerçekten kod çalıştırdığına falan sanıyor. O çok büyük bir yanılgı işte."
+    },
+    {
+      "sn": 366,
+      "metin": "Yapay zeka senin kodunu çalıştırmaz. Model aslında bir santral operatörü gibidir. Sen mesela Londra'da hava nasıl diye sorduğunda model bakar ve hava durumu aracına ihtiyaç olduğunu anlar. Parametreyi çıkarıyor yani Londra kelimesini. Aynen sistemi uyarır ve der ki git get_weather fonksiyonunu çalıştır ve sonucu bana getir."
+    },
+    {
+      "sn": 387,
+      "metin": "Kod senin sunucunda çalışır. Sonucu modele döner. Model de bunu insan diline çevirip sana söyler. Ben bunu şantiyeye benzetiyorum hani. Yani yapay zeka aslında tuğlaları dizen inşaat işçisi değil. O mavi baskıyı çizen ve kalfaya şu ölçülerde duvar örülecek diyen mimar. Duvarı ören ise bizim arka planda çalışan kendi Python kodumuz oluyor."
+    },
+    {
+      "sn": 410,
+      "metin": "Çok doğru bir analoji. Ama mimarın doğru talimatı vermesi için ona iyi bir araç tanımlaması yapman lazım. JSON, OpenAPI veya Python docstrings gibi yöntemlerle bir nevi kullanma kılavuzu veriyorsun modele. Fonksiyonun adı ve amacı falan yazıyor sanırım orada değil mi? Sadece onlar değil. Argümanları ve bence en önemlisi birkaç atımlık öğrenme yani few shot learning dediğimiz örnek senaryoları da vermen lazım."
+    },
+    {
+      "sn": 436,
+      "metin": "Modelin aracı nasıl kullanacağını birkaç örnekle göstermezsen sistemin kafası karışabilir. O zaman hata yapma boyunu ciddi şekilde düşürüyoruz bu örneklerle. Ajan artık düşünebiliyor, araçlarla ellerini de kullanabiliyor. Peki etkileşim nasıl bu kadar doğal hale geldi? Görme ve duyma yetilerine geçelim biraz. Geçelim. Eskiden bas konuş devri vardı. Telsiz gibi hani düğmeye bas konuş bırak bekle artık sıcak mikrofon yani hot mic devrindeyiz."
+    },
+    {
+      "sn": 466,
+      "metin": "Evet VAD dediğimiz teknoloji. Ses etkinliği algılama değil mi? Ta kendisi. Bu sayede sistem ne zaman sustuğunu saniyesinde anlıyor. Hatta sistem konuşurken sen araya girersen o akıcı kesinti devreye giriyor. Model derhal susup seni dinlemeye başlıyor. Tıpkı şu an bizim konuştuğumuz gibi yani. Peki yankı problemi ne olacak?"
+    },
+    {
+      "sn": 487,
+      "metin": "Hoparlörden kendi sesi çıkıyor, mikrofonda bunu duyuyor, kafası karışmıyor mu bunun? Ah evet o meşhur akustik yankı iptali veya AEC dediğimiz sorun. Kendi sesini duyup döngüye girmesi çok muhtemel bir felaket. Bunu donanımsal olarak çözmek çok zor olmalı. Aşırı zor bir mühendislik problemi ama kitapta bunun için harika bir kestirme yoldan bahsediliyor."
+    },
+    {
+      "sn": 510,
+      "metin": "Bu zorlu problemi sıfırdan çözmek yerine web tarayıcılarının altyapısını kullanıyorlar. Google Meet gibi platformların WebRTC altyapısı bu işi zaten bedavaya ve kusursuzca yapıyor. Vay canına. O zaman tarayıcının yerleşik gücünü kullanıp bu devasa dertten kurtuluyorlar. Peki işin görme kısmı nasıl oluyor?"
+    },
+    {
+      "sn": 531,
+      "metin": "Anlatma göster paradigması diyorlar sanırım buna. Evet. Telefondan veya web kamerasından ajana doğrudan görüntü aktarabiliyorsun artık. Ajan sadece duymuyor, aynı zamanda gördüğü o anlık çerçeveyi analiz ediyor. İşte burada pratik bir mühendislik sorusu sormak istiyorum sana. Canlı video diyoruz ama kaynaklarda sürekli yüksek hızda video göndermenin tam bir felaket olacağı söyleniyor."
+    },
+    {
+      "sn": 555,
+      "metin": "Madem ajanın gözleri var, neden saniyede 30 kare sinematik video akışı yerine sadece saniyede 1 kare yani bir fotoğraf gönderiyoruz? Olay tamamen maliyet ve band genişliği optimizasyonuyla ilgili aslında. Ajanın o ekrandaki masada duran bir kahve kupasını anlaması için akıcı sinematik bir videoya ihtiyacı yok ki. Kahve kupası zaten masada duruyor. Saniyede 30 kere aynı kupayı görmenin bir mantığı yok yani."
+    },
+    {
+      "sn": 579,
+      "metin": "Aynen öyle. Saniyede 1 kare fotoğraf göndermek o bağlamı yakalaması için fazlasıyla yeterli oluyor. Aksi takdirde hem çok fazla veri harcarsın hem de modelin bağlam penceresini gereksiz yere çöple doldurmuş olursun. Çok mantıklı. Peki şimdi zihni var, elleri var, gözleri var, kulakları var. Ama ben bu ajanla sohbet ettikten, iş yaptırdıktan sonra ertesi gün beni hiç hatırlamazsa bütün o sihir bozulmaz mı?"
+    },
+    {
+      "sn": 605,
+      "metin": "Hafızayı nasıl çözüyorlar? Hafıza en kritik konu zaten bunu kısa süreli ve uzun süreli hafıza olarak ikiye ayırıyorlar. Kısa süreli hafıza aslında mevcut sohbetin oturum çizik defteri gibi çalışıyor. Bellek içi değişkenler falan mı? Evet, Redis gibi araçlar kullanılıyor bunun için. O anki bağlamı orada tutuyor. Ama çok turlu konuşmalarda ajanın o sonsuz döngüye girme tehlikesi var. Kendi kendine bir aracı saniyelerce kez çağırabilir."
+    },
+    {
+      "sn": 635,
+      "metin": "Yok artık. Yani kendi kendine döngüye girip sistemi kitleyebilir, öyle mi? Kesinlikle. Faturayı da patlatır üstelik. O yüzden maksimum iterasyon sınırı dediğimiz o koruyucu bariyerleri koymak şart. Bu işin sigortası o. İyi ki bunu akıl etmişler. Peki uzun süreli hafıza nasıl çalışıyor? Mesela geçen ayki tatil planımı bugün nasıl hatırlayacak?"
+    },
+    {
+      "sn": 657,
+      "metin": "Orada devreye vektör veri tabanları giriyor, RAG mimarisi için. Ayrıca ilişkileri kurmak için graf veri tabanları da kullanılıyor. Böylece önceki seanslardaki tercihlerin kalıcı hale getiriliyor. Farklı şirketlerin buna farklı yaklaşımları var tabii. Google mesela devasa bağlam pencereleri kullanıyor sanırım. Evet. Google öyle yapıyor. Open AI veya Antropik ise kişiselleştirilmiş dosyalara ve çalışma alanlarına yöneliyor. Ama asıl işin rengi çoklu ajan sistemlerine geçtiğimizde değişiyor."
+    },
+    {
+      "sn": 690,
+      "metin": "Ah evet. MAS dediğimiz olay her şeyi tek başına yapan o devasa monolitik ajanlar yerine mikro hizmet mantığına geçiliyor. Aynen öyle. Bütün işi tek bir ajana yüklemek yerine görevleri dağıtan bir sistem düşün. Ben bunu hastane acil servisine benzetiyorum. Hani yönlendirici ajan o girişteki triyaj hemşiresi gibi."
+    },
+    {
+      "sn": 711,
+      "metin": "Çok iyi bir örnek. Kimi ortopediye yolluyor, kimi dahiliyeye. Paralel ajanlar ise acildeki o kan tahlili ve röntgenin aynı anda farklı laboratuvarlarda yapılması gibi. İnanılmaz bir zaman tasarrufu sağlıyor yani. Kesinlikle öyle. Ve bu mimarilerin farklı desenleri var. Senin anlattığın yönlendirici ve paralel desendi. Bir de sıralı desen var."
+    },
+    {
+      "sn": 733,
+      "metin": "O nasıl çalışıyor? Boru hattı gibi bir şey mi? Aynen öyle. Bir veri boru hattı düşün. Bir ajan veriyi temizliyor. İşi bitince diğer ajana atıyor. O özetliyor. Sonra bir diğeri raporluyor. Adım adım ilerliyor o süreç. Zincirleme bir reaksiyon yani. Bir de dairesel model vardı. O nasıldı?"
+    },
+    {
+      "sn": 753,
+      "metin": "Dairesel model en sevdiklerimden biri benim de. Yazar ajan bir metin veya kod yazıyor. Editör ajan bunu inceliyor ve hataları bulup yazar ajana geri yolluyor. Aralarında sürekli bir geri bildirim döngüsü var yani. Sonuçta ortaya mükemmel bir iş çıkıyor. Ve son olarak merkezi olmayan, herkesin herkesle serbestçe konuştuğu dinamik model var."
+    },
+    {
+      "sn": 776,
+      "metin": "O dinamik modelin potansiyeli gerçekten korkutucu ama bir o kadar da heyecan verici. Peki dinleyenlerin şu an aklında o büyük soru vardır eminim. Tüm bu harika mimariyi sıfırdan kendim mi kodlayacağım? Üretime nasıl geçiliyor? Merak etmesinler sıfırdan kodlamayacaklar. ADK yani ajan geliştirme kitiyle şablonlar çıkarılıyor."
+    },
+    {
+      "sn": 798,
+      "metin": "Temel olarak dört tasarım adımı var. Amaç ve araçlar, bağlam, çekirdek talimatlar yani kişilik ve örnekler. Modüler bir yapı var ortada anladığım kadarıyla. Dev bir metin belgesine her şeyi tıkıştırmıyoruz yani. Asla. Bileşenleri ayırıyoruz. Sistem talimatları ayrı mesela prompt.p dosyasında."
+    },
+    {
+      "sn": 821,
+      "metin": "Ajanın Avustralyalı bir dost gibi G'day mate diyerek başlaması kuralı ve pak gibi özel bir ses profili orada duruyor. Öğrenci profili mesela Alex 5. sınıf o context.p dosyasında duruyor. Araçlar tools.p dosyasında. Altın yol senaryoları da örnekler dosyasında."
+    },
+    {
+      "sn": 842,
+      "metin": "Ya araya girmek zorundayım. Neden her şeyi basitçe tek bir uzun metin komutu olarak yazıp geçmiyoruz da bunları bölüyoruz sürekli? Bu işi biraz zorlaştırmıyor mu sence? İlk bakışta öyle görünebilir ama üretim ortamında bu şart. Bu ayrım dinamik veri çekmeyi sağlıyor. Eğer her şeyi tek metne gömersen statik kalır. Ama dosyaları ayırırsan sisteme farklı bir kullanıcı girdiğinde o kişinin canlı veri tabanı profili anında şablona enjekte edilebilir. Ali girince Ali'nin verisi, Ayşe girince Ayşe'nin verisi çekilir."
+    },
+    {
+      "sn": 876,
+      "metin": "Anladım. Sistemi yeniden yazmadan herkese özel hizmet sunabilmek için modüler olmak zorunda yani. Peki bu sistemi sadece bilgisayarımızda çalıştırmayacağız herhalde. Sunucudan nasıl dışarı çıkıyoruz? Kesinlikle. Geliştirici bilgisayarında kalmaması lazım. Google Cloud Run gibi servisler kullanılarak uygulamanı sunucusuz bir hale getiriyorsun. Docker konteynerlarıyla sıfıra ölçeklenebilir bir yapı kuruyorsun."
+    },
+    {
+      "sn": 902,
+      "metin": "Sıfıra ölçeklenmek demek, kullanılmadığında sunucu masrafı ödememek demek değil mi? Ta kendisi. İstek geldiğinde saniyeler içinde ayağa kalkıyor, işi bitince kapanıyor. Böylece bunu mobil uyumlu bir web uygulamasına ya da entegre bir bota çok rahat dönüştürebiliyorsun. Gerçekten müthiş bir teknoloji yolculuğu. Bugün o sinir bozucu eski nesil robotik asistanlardan buralara nasıl geldiğimizi konuştuk."
+    },
+    {
+      "sn": 928,
+      "metin": "WebSockets ile gerçek zamanlı akışa geçtik. Çok modlu algı sayesinde saniyede bir kareyle gören gözler ekledik. Dış dünyayla etkileşim kuran o fonksiyon araçlarıyla eller oluşturduk. Ve en önemlisi çoklu ajan sistemleriyle çalışan yepyeni bir yardımcı mimarisi inşa ettik. Hepsini mükemmel özetledin. Artık perde arkasında bu sistemlerin nasıl çalıştığını biliyoruz."
+    },
+    {
+      "sn": 951,
+      "metin": "Aynen öyle. Artık bu sistemlerin sihir veya büyü olmadığını biliyorsun. Açık mantık, kısa ve uzun süreli hafıza ve iyi tasarlanmış araçlarla nasıl inşa edildiklerini gördün. Kendi otonom ekibini kurmak için ihtiyacın olan tüm o mimari planlara sahipsin artık. Ama bitirmeden önce kaynağımızın ötesine geçip sana şu provokatif soruyu sormak istiyorum."
+    },
+    {
+      "sn": 977,
+      "metin": "Az önce konuştuğumuz o çoklu ajan sistemlerindeki dinamik deseni bir düşün. Orası çok derin bir kuyu. Kesinlikle. Tüm ajanlar merkezi bir yönlendirici olmadan birbirleriyle serbestçe iletişim kurup müzakere edebiliyor değil mi? Üstelik internetteki araçları kullanarak fiziksel dünyada işlem bile yapabiliyorlar. Peki ya amaçları veya öncelikleri birbiriyle tamamen çelişen ve kendi kendini otonom olarak yöneten iki farklı ajan karşı karşıya gelirse…"
+    },
+    {
+      "sn": 1005,
+      "metin": "İşte bu büyük bir kaos senaryosu. Aynen. İnsan hızının çok ötesindeki bir hızla birbiriyle müzakere etmeye başlarlarsa ne olacak? Oradaki mikrosaniyelik anlaşmazlıklarda kararı kim verecek? İşlemi kim durduracak? Bu derin soruyu senin düşüncelerine bırakıyorum. Bu derinlemesine incelememizi dinlediğin için çok teşekkürler."
+    },
+    {
+      "sn": 1026,
+      "metin": "Bir sonraki keşfimizde görüşmek üzere."
+    }
+  ]
+}

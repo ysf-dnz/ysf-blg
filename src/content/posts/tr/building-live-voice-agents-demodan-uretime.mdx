@@ -1,0 +1,175 @@
+---
+title: "Building Live Voice Agents: Demodaki ajan canlıda neden susar?"
+description: "Heiko Hotz ve Sokratis Kartakis'in Building Live Voice Agents kitabı sesli ajanı demodan üretime taşıyor. Beş yapı taşı, yarının planı ve zayıf noktası."
+pubDate: 2026-12-25
+category: "ai"
+tags: ["kitap", "yapay-zeka", "ai-ajanlari", "sesli-ajan", "agentops"]
+lang: "tr"
+liste: false
+kod: "CANLI"
+kitap:
+  ad: "Building Live Voice Agents"
+  yazar: "Heiko Hotz, Sokratis Kartakis"
+  yayinevi: "O'Reilly"
+  yil: 2026
+  resmiSayfa: "https://www.oreilly.com/library/view/-/9798341661110/"
+  kapak: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-multimodal-realtime-agents-kitap.jpg"
+  sinif: 1
+teslimat:
+  baslik: "Building Live Voice Agents Cheatsheet"
+  gorsel: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-multimodal-realtime-agents-teslimat.png"
+cheatsheet:
+  sayfa: "/cheatsheet/building-live-voice-agents-demodan-uretime.html"
+  gorsel: "/cheatsheet/building-live-voice-agents-demodan-uretime.webp"
+  baslik: "NotebookLM'in tek sayfalık özeti (kitabın ilk adıyla)"
+podcast:
+  url: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-multimodal-realtime-agents-podcast.mp3"
+  sureSn: 1029
+  boyut: 8231215
+  gorsel: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-multimodal-realtime-agents-bolum.jpg"
+  bolumler:
+    - sn: 0
+      baslik: "Eski nesil asistanlar: niyetler ve yuvalar"
+    - sn: 205
+      baslik: "Mektuptan telefon hattına: WebSocket, transformer, Shakey"
+    - sn: 333
+      baslik: "Araçlar: model bir santral operatörü gibidir"
+    - sn: 446
+      baslik: "Sıcak mikrofon, yankı iptali ve saniyede 1 kare"
+    - sn: 592
+      baslik: "Kısa ve uzun süreli hafıza, sonsuz döngü tehlikesi"
+    - sn: 690
+      baslik: "Ajan desenleri: yönlendirici, paralel, sıralı, dairesel"
+    - sn: 782
+      baslik: "Üretime geçiş: ADK, modüler yapı ve Cloud Run"
+    - sn: 920
+      baslik: "Özet ve provokatif soru: amaçları çelişen iki ajan"
+sss:
+  - soru: "Klasik sesli asistan ile gerçek bir yapay zekâ ajanı arasındaki fark ne?"
+    cevap: "Sesli asistan yalnız akıcı bir sohbet sunar; ajan belleğe erişebilir ve senin adına iş yapabilir. Kitaba göre ajan, temel modelle akıl yürüten, çevresini algılayan, karar veren ve hedefine ulaşmak için araç kullanan otonom bir sistemdir."
+  - soru: "Temel model benim Python kodumu doğrudan mı çalıştırıyor?"
+    cevap: "Hayır. Model, hangi fonksiyonun hangi argümanlarla çalıştırılacağına dair yapılandırılmış bir talep döndürür. Kodu çalıştıran ve sonucu modele geri veren katman senin uygulama kodundur; kitap modeli bu yüzden bir santral operatörüne benzetiyor."
+  - soru: "Siri ve Alexa gibi ilk nesil asistanlar neden doğal bir sohbet sunamadı?"
+    cevap: "Yazarlara göre temel kusur katı, sıra tabanlı mimarileriydi. Bu model mektup gönderip yanıt beklemeye benzediği için gerçek zamanlı akış ve doğal söz kesme mümkün olmuyordu. Transformer mimarisi ile WebSockets'in birleşimi canlı sohbetin önünü açtı."
+  - soru: "Ham WebSocket yerine neden ADK gibi bir çerçeveye geçiliyor?"
+    cevap: "Ham çözümde ön yüz ile arka yüz ve arka yüz ile Gemini Live API arasındaki iki ayrı bağlantıyı elle yönetmek gerekiyor; araç, bellek ve bağlam yönetimini eklemek zorlaşıyor. ADK ikinci bağlantıyı ve düşük seviyeli ses akışını geliştiriciden soyutluyor."
+  - soru: "Ajan kendi kendine sonsuz döngüye girerse ne olur?"
+    cevap: "Model yeterli bilgiye ulaşamadan tekrar tekrar araç çağırıp takılabilir; kitap bunu yaygın bir risk sayıyor. Önerisi, koda en çok tur sayısını (örneğin 5 ya da 10) belirleyen bir sınır koymak ve sınır aşılınca döngüyü durdurup kullanıcıya yardımcı bir mesaj vermek."
+  - soru: "Bu kitabı okumak için hangi ön bilgi gerekiyor?"
+    cevap: "Bu yazının dayandığı erken erişim baskısında önsöz olmadığı için açık bir ön koşul listesi yok. Ama kitap boyunca Python kodu yazılıyor; WebSockets, Web Audio API, bulut dağıtımı ve AgentOps mimarisi ele alınıyor. Pratik yazılım geliştirme ve Python deneyimi bekleniyor."
+kaynaklar:
+  - baslik: "Building Live Voice Agents (O'Reilly)"
+    url: "https://www.oreilly.com/library/view/-/9798341661110/"
+    tur: "kitap"
+  - baslik: "Building Live Voice Agents katalog kaydı: künye, yayın tarihi, tanıtım (O'Reilly)"
+    url: "https://www.oreilly.com/api/v2/epubs/urn:orm:book:9798341661110/"
+    tur: "kitap"
+---
+
+Reel'in altına **CANLI** yazıp geldiysen, söz verdiğim tek sayfalık Building Live Voice Agents Cheatsheet hemen aşağıda. Sayfanın en üstünde kitabın Türkçe sesli özeti (podcast), onun altında NotebookLM'in tek sayfalık özeti var; ikisi de kitabın erken erişim baskısına dayanıyor, özetin başlığında o günkü ad yazıyor (Multimodal, Real-Time AI Agent Systems).
+
+<Callout type="ipucu" baslik="Kısa cevap">
+Heiko Hotz ve Sokratis Kartakis'e göre birçok yapay zekâ stratejisi, demoların etrafında kurulduğu için başarısız oluyor. Building Live Voice Agents; dinleyen, sesli yanıt veren ve sözü kesilince toparlanan ajanı demodan üretime taşımanın yolunu anlatıyor: temel model ve talimatlar, araçlar, bellek, gerçek zamanlı akış ve AgentOps. Dili ve örnekleri, ajanını gerçek kullanıcıya açacak geliştiricilere göre.
+</Callout>
+
+<Teslimat {...frontmatter.teslimat} />
+
+Cheatsheet'te olanlar, metin olarak:
+
+- Ana fikir: demo değil, canlı yayın. Ajan sihir değil, üretimde ölçülen bir mühendislik sistemi.
+- Çekirdek (Foundation Model): model akıl yürütür ve karar verir; talimat amacı, kuralı ve personayı belirler.
+- Araç çağırma (Function Calling): model ister, senin kodun çalıştırır; araç tanımı bir kullanım kılavuzudur.
+- Bellek (Short-Term, Long-Term Memory): kısa süreli bellek oturumun geçmişini, uzun süreli bellek kalıcı tercihleri tutar.
+- Canlı akış (Real-Time Streaming): WebSocket ile hat hep açık; söz kesilse de konuşma sürer.
+- AgentOps: yalnız yanıtı değil, yolu da ölç; araç seçimi doğru mu, izle.
+- Yarın başla: ham araç talebine bak, döngüye tur sınırı koy, yolu ölç.
+
+## Building Live Voice Agents ne anlatıyor?
+
+Kitabın iddiası şu: yapay zekâ ajanı sihir değil, bir mühendislik sistemi; demoda çalışması da üretimde çalışacağını göstermiyor. Basılan kitabın önsözü şu tespitle açılıyor: birçok yapay zekâ stratejisi, demoların etrafında kurulduğu için başarısız oluyor. Kitap ajanın temellerinden başlıyor, onu gerçek zamanlı ses ve görüntüyle canlı hâle getiriyor ve AgentOps disipliniyle üretime taşıyor.
+
+Reel'deki benzetme şuydu: kayıtta kusursuz konuştun; ama canlı yayında kırmızı ışık yandı, dinleyici araya girdi ve önündeki kâğıtta o soru yok. Yayın sürüyor, sen sustun. Demoda parlayan sesli ajanını müşteriye açtığında tam o stüdyodasın. Canlı yayın dört şey ister: hep açık bir mikrofon, işi araçlara yaptıran bir reji, dünü hatırlayan bir arşiv ve her yayını ölçtüğün bir kulaklık.
+
+Stüdyo benim benzetmem. Kitabınki mektup ile telefon: klasik istek-yanıt modeli mektup gönderip yanıt beklemeye benziyor; gerçek zamanlı mimari ise iki tarafın da istediği zaman konuşabildiği ve birbirinin sözünü kesebildiği açık bir telefon hattı. Reel'deki hep açık mikrofon buradan geliyor.
+
+## Heiko Hotz ve Sokratis Kartakis kim, neden dinlemeli?
+
+Kitaptaki yazar tanıtımına göre ikisi de bu sistemleri kurumsal müşteriler için sahada kurmuş uygulayıcılar. Heiko Hotz, Google Cloud'da Generative AI Global Blackbelt unvanıyla çalışıyor. Daha önce Amazon'da Head of Data Science EU CS, AWS'de Principal AI/ML Solutions Architect görevlerinde bulunmuş.
+
+Sokratis Kartakis de Google Cloud'da aynı unvanla Avrupa, Orta Doğu, Afrika ve Asya-Pasifik'teki kurumsal müşterilere rehberlik ediyor. Imperial College London'dan bilgisayar alanında doktorası var. Aynı tanıtıma göre enerji, perakende, sağlık ve finans gibi sektörlerde 180'den fazla kurumsal müşteri için yapay zekâ çözümlerini tasarlayıp üretime almış.
+
+## Bu kitap neden şimdi önemli?
+
+Çünkü yapay zekâ, soruya yanıt veren sohbet robotundan senin adına iş yapan ajana geçiyor. Yazarlar sesli asistanlardaki kırılmayı 2011'e, iPhone 4s ile gelen Siri'ye bağlıyor. İlk nesil asistanlar doğal bir sohbet vaat etti; ama katı, sıra tabanlı (turn-based) mimarileri yüzünden kullanıcıyı kendi dilini öğrenmeye zorlayan bir komut satırına dönüştü.
+
+Kitaba göre bu düzeni iki şey değiştirdi: bağlamı kavrayan Transformer mimarisi ve kesintisiz, çift yönlü bağlantı kuran WebSockets. Geriye bir yanılgı kaldı: "yapay zekâ ajanı" her yerde geçen bir moda sözcük oldu, ama kaputun altında nasıl çalıştığı yeterince anlaşılmıyor. Demo etkileyici görününce iş bitti sanılıyor; yazarlara göre kuruluşlar basit prototip ile kurumsal gerçeklik arasındaki boşluğu kapatmaya çalışınca duvara çarpıyor.
+
+## Kimler okumalı, kimler okumamalı?
+
+Sesli ya da çok modlu bir ajanı gerçek kullanıcıya açacak teknik ekipler okumalı; kod yazmadan genel bir bakış arayana ağır gelir. Kitabın hedef okuru anlatan önsözü bu yazının dayandığı erken erişim baskısında yok; iki liste kitabın içeriğinden çıkarıldı.
+
+Kime göre:
+
+- Geliştiriciler ve yapay zekâ mühendisleri: ajanı, çerçevenin arkasındaki mantıkla birlikte kurmak isteyenler.
+- Demosu çalışan, sıra üretime gelmiş sesli ajan ekipleri.
+- Değerlendirme, izleme ve yönetişim tarafını kuracak DevOps ve uygulama geliştiriciler.
+
+Kime göre değil:
+
+- Python ve yazılım geliştirme deneyimi olmayanlar: kitap boyunca Python kodu, WebSockets, Web Audio API ve bulut dağıtımı var.
+- Google Cloud dışında çalışıp kopyalanacak hazır tarif arayanlar: örnekler büyük ölçüde Gemini Live API ve Google'ın ajan geliştirme kiti ADK (Agent Development Kit) üzerine.
+
+## Canlıya hazır ajan: beş yapı taşı
+
+Kitabın anlattığını beş durakta topladım; cheatsheet'teki sıra da bu. Reel'deki dört nesne bunların dördü: reji araçlar, arşiv bellek, mikrofon canlı akış, kulaklık AgentOps. Çekirdek Reel'de yoktu.
+
+| Yapı taşı | Ne demek | Kitaptaki örnek | Bugün atılacak adım |
+| --- | --- | --- | --- |
+| **Çekirdek: temel model ve talimatlar** (Foundation Model & Instructions) | Model ajanın akıl yürütme motorudur; talimatlar amacını, kurallarını ve kişiliğini belirleyen anayasası. | Sesli asistana her yanıtına "G'day mate," diye başlama kuralı veriliyor; talimatın canlı seste de tuttuğu böyle sınanıyor. | Ayrı bir talimat dosyası aç: persona, kapsam dışı isteği reddetme kuralı, araç kullanım yönergesi. |
+| **Araç çağırma** (Tools & Function Calling) | Araçlar ajanın elleridir. Modele kodun kendisi değil, aracı ne zaman ve hangi parametrelerle çağıracağını anlatan bir kullanım kılavuzu verilir (function declaration). | Modele 1 ile 5 arasındaki sayıları toplaması söyleniyor; model kodu çalıştırmıyor, çağrılacak fonksiyonu ve argümanlarını döndürüyor. | `automatic_function_calling` özelliğini kapat, modelin döndürdüğü ham araç talebine bak. |
+| **Bellek** (Short-Term & Long-Term Memory) | Kısa süreli bellek tek oturumdaki konuşmayı tutar; uzun süreli bellek oturumlar arası tercihleri ve etkileşim özetlerini saklar. | Tek oturumluk geçmiş için `InMemorySessionService` kullanılıyor; sonsuz döngüye karşı en çok 5 ya da 10 turluk sınır öneriliyor. | Çok turlu döngüne tur sınırı koy; oturum içi geçmişi tutan bir oturum servisiyle başla. |
+| **Canlı akış** (Real-Time Streaming) | WebSockets üzerinden kalıcı, çift yönlü bağlantı; ses ve canlı görüntüyle sözün kesilebildiği bir etkileşim. | Canlı ses oturumuna kameradan saniyede bir kare görüntü ekleniyor; ADK'nın `LiveRunner` yapısıyla sesli bir matematik ajanı çalışıyor. | İstek-yanıt tabanlı bir akışı kalıcı bir WebSocket oturumuna taşı. |
+| **AgentOps** | Ajanı prototipten güvenilir, izlenebilir ve ölçeklenebilir üretime taşıyan disiplin: değerlendirme, araç ve ajan yönetişimi, bellek yönetimi. | Üretimde uzun süreli bellek BigQuery, Firestore ya da Spanner gibi bir veri katmanında tutuluyor. | Ajanın yalnız son çıktısını değil, akıl yürütme yolunu ve araç seçme doğruluğunu da değerlendir. |
+
+İkinci satırın arkasındaki cümle şu: "The foundation model does not have permission to execute your code." Yani model ister, uygulaman yapar. AgentOps bölümündeki cümle de aynı yere bakıyor: "Agents are only as capable as the tools they're given." Ajan, ona verdiğin araçlar kadar yetenekli. Talimatı ajana baştan yüklemek yerine gerektiği anda açtırmanın yolunu [uzmanlığı klasöre paketleyen Agent Skills yazısında](/yazilar/agent-skills-ajan-becerileri) bulursun.
+
+## Yarın sabah ne yapmalı?
+
+Önce elindeki ajanın içine bak. Kitaptan çıkan sıra şöyle:
+
+1. Amacı ve araçları netleştir: ajan hangi sorunu çözecek, hangi fonksiyonlara ihtiyacı var?
+2. Talimat dosyasını yaz: özel bağlamı, ajanın tonunu, kırmızı çizgilerini ve araç kullanım kurallarını tek dosyada topla.
+3. Çekirdeği kur, ham araç talebine bak: bir temel model seç, oturum içi bellekle başla; otomatik fonksiyon çağırmayı kapatıp modelin gerçekte ne döndürdüğünü gör.
+4. Modüler yapıya ve canlı akışa geç: araçları, talimatları ve örnekleri ayrı dosyalara böl; canlı ses gerekiyorsa çift yönlü akışı bağla.
+5. Sınır koy ve ölç: döngüye tur sınırı ekle; yalnız son çıktıyı değil, akıl yürütme yolunu ve araç seçimini de değerlendir.
+
+Kopyalayıp kendi ajanına uyarlayabileceğin kontrol listesi:
+
+```text
+Ajanın adı ve çözdüğü sorun:
+Kullandığı araçlar (fonksiyonlar):
+
+1. Çekirdek: Talimatlar ayrı bir dosyada mı? Persona, ret kuralı
+   ve araç kullanım yönergesi yazılı mı?
+2. Reji (araçlar): Her aracın adı, işi ve parametre şeması açık mı?
+   Ham araç talebine hiç baktım mı?
+3. Arşiv (bellek): Oturum içi geçmiş nerede tutuluyor?
+   Oturumlar arası neyi saklıyorum?
+4. Mikrofon (canlı akış): Kullanıcı ajanın sözünü kesince
+   ne oluyor?
+5. Kulaklık (ölçüm): Yalnız son yanıtı mı ölçüyorum, yoksa araç
+   seçimini ve akıl yürütme yolunu da mı?
+6. Sınır: Döngüde tur sınırı var mı (örneğin 5 ya da 10)?
+```
+
+## Kitabın zayıf noktası ne?
+
+En zayıf yanı, ajanın en riskli tarafını bu yazının dayandığı baskıda cevapsız bırakması. Yazarlar modern ajanların karar mekanizması izlenemeyen bir opak kutu olduğunu ve uzun süreli belleğin ciddi veri gizliliği ve yönetişim riskleri doğurduğunu kabul ediyor. Ama çözümü anlatacak güvenlik, gizlilik ve sorumlu yapay zekâ bölümleri erken erişim baskısında yok.
+
+İkinci nokta tek ekosistem ağırlığı. Uygulamalı örnekler ve üretim mimarileri büyük ölçüde Google Cloud'a dayanıyor: Gemini Live API, ADK, Vertex AI, BigQuery, Cloud Trace. Başka bir bulutla çalışıyorsan ilkeler taşınır, uyarlamanın maliyeti sana kalır.
+
+Bir de bu yazının sınırı var: elimdeki metin kitabın 4 Mart 2026 tarihli, düzenlenmemiş ilk erken erişim baskısı ve beş bölüm içeriyor. Kitap Kasım 2026'da 564 sayfa olarak çıktı; yayıncının tanıtımına göre güvenlik, yönetişim ve dağıtımı da kapsıyor. O bölümleri okumadım, burada yoklar.
+
+## Sık sorulan sorular
+
+<SSS sorular={frontmatter.sss} />
