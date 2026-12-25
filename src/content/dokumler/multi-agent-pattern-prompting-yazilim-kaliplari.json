@@ -1,0 +1,225 @@
+{
+  "surum": 1,
+  "dil": "tr",
+  "sureSn": 1225,
+  "kaynak": "Yerel konuşma tanıma (ggml-large-v3-turbo)",
+  "olusturuldu": "2026-12-25",
+  "paragraflar": [
+    {
+      "sn": 0,
+      "metin": "Bir an için o yapay zekanın sihirli parıltısını, haberlerdeki o devasa abartılı manşetleri falan tamamen unut. Gözünü kapat ve sadece şey düşün, sorun çıkaran, sürekli geciken, çıktıları böyle son derece kararsız ve ne yapacağı belli olmayan eski usul bir yazılım parçası."
+    },
+    {
+      "sn": 20,
+      "metin": "Yani bildiğimiz o baş belası sistemler. Aynen öyle. Genellikle bir bilişim sistemi kurduğumuzda tıkır tıkır işleyen bir saat mekanizması bekleriz değil mi? Kod çalışır, koşul doğruysa A yoluna, yanlışsa B yoluna gider. Her şey öngörülebilirdir. Ama üretken yapay zeka dünyasına adım attığında o kesinlik bir anda kayboluyor ve insanlar buna hemen sihir demeye başlıyor."
+    },
+    {
+      "sn": 45,
+      "metin": "Ki sihir kelimesi mühendislikte aslında henüz nasıl çalıştığını anlamadık demenin çok kibar bir yoludur. Kesinlikle. İşte bu yüzden bugün senin için hazırladığımız bu derinlemesine incelemenin çok net bir misyonu var. Bu sihirli kutu yanılsamasını ortadan kaldırmak ve sana kaputun altında dönen o gerçek mühendisliği göstermek."
+    },
+    {
+      "sn": 68,
+      "metin": "Bugün masaya yatırdığımız kaynak da tam olarak bu işi yapıyor zaten. Tim O'Brien'ın Mayıs 2026'da Packt'tan çıkan kitabı. Adı Building Complex Multi-Agent Systems Using Pattern Prompting. Oldukça uzun bir isim. Evet biraz öyle. O'Brien eski bir Google mühendisi ve kitapta yaptığı şey gerçekten çok net."
+    },
+    {
+      "sn": 89,
+      "metin": "Yapay zekayı alıp yazılım dünyasının on yıllardır kullandığı o katı sıkıcı ama kaya gibi sağlam tasarım kalıplarının tam ortasına oturtuyor. Eğer sen de yapay zeka araçlarının gerçekte nasıl çalıştığını anlamak istiyorsan doğru yerdesin. Seni öyle anlamsız akademik jargonlara boğmadan, bilgi bombardımanına tutmadan en temel ve güçlü aydınlanma anlarını yaşatacağız."
+    },
+    {
+      "sn": 114,
+      "metin": "Çünkü bir şeyi yönetebilmek için önce onun dilini konuşmak gerekir. Değil mi? Kesinlikle öyle. Fakat şu an sektörde devasa bir iletişim kopukluğu var. Yapay zeka araştırmacılarıyla arka uç geliştiricileri yani back-end mühendisleri aynı projede buluştuklarında sanki biri antik Yunanca, diğeri modern Japonca konuşuyor gibi bir durum ortaya çıkıyor."
+    },
+    {
+      "sn": 136,
+      "metin": "İki taraf da birbirini zerre kadar anlamıyor yani. Aynen öyle. Kitabın kelime dağarcığı köprüsü olarak adlandırdığı bölüm bu kaosu çok güzel özetliyor aslında. Teknoloji dünyasında yeni bir dalga koptuğunda genellikle eski kavramların hafifçe makyajlanıp fütüristik isimlerle piyasaya sürüldüğünü görürüz. Bunu biraz açalım. Bu havalı isimler tam olarak neler?"
+    },
+    {
+      "sn": 157,
+      "metin": "Mesela bugün herkesin dilindeki o meşhur ajan kelimesini ele alalım. Geleneksel yazılım mimarisinde bunun karşılığı bildiğimiz bileşendir yani komponent. Ortada bağımsız bir irade falan yok sadece belirli bir görevi yerine getiren bir yazılım modülü var. Bekle yani o çok havalı otonom ajan lafı aslında sadece veri tabanına bağlanıp sorgu atan sıradan bir mikroservis bileşeni mi?"
+    },
+    {
+      "sn": 185,
+      "metin": "Tam olarak bu. Modellerin geçmişi hatırlaması için kullanılan o kısa vadeli bellek kavramı var ya. Evet çok duyuyoruz onu. O da web geliştiricilerinin 20 yıldır kullandığı oturum durumu yani session state mekanizmasından başka bir şey değil. Yapay zekanın internette arama yapmasını veya hesap makinesi kullanmasını sağlayan araç kavramı ise bildiğimiz adaptör kalıbı."
+    },
+    {
+      "sn": 210,
+      "metin": "İnanılmaz sadece etiketleri değiştirmişler. Bunu büyük resimle birleştirirsek bütün bu süslü terimlerin arkasında şirketlerin petabaytlarca veri toplayıp içgörü çıkarmaya çalıştığı o on yıllardır süre gelen büyük veri hayalinin vücut bulmuş hali yatıyor. Sadece bu sefer o büyük veri yığını bizimle doğal dilde konuşmayı öğrendi."
+    },
+    {
+      "sn": 232,
+      "metin": "O'Brien'ın kitapta büyük dil modellerini tanımlarken kullandığı bir ifade var ki bence sektörün en dürüst tanımı olabilir bu. Hangi ifadeden bahsediyorsun? LLM'leri kötü davranan bir RESTful uç noktası olarak adlandırıyor. Düşünsene iş yerinde inanılmaz zeki, şirkete milyonlar kazandıran ama toplantılara sürekli geç kalan, bazen tamamen saçmalayan, ne zaman çökeceği belli olmayan o garip iş arkadaşı gibi."
+    },
+    {
+      "sn": 260,
+      "metin": "Çok doğru bir benzetme ve o iş arkadaşını sırf karakteri veya tuhaflıkları yüzünden kovmazsın. Asla kovmazsın çünkü şirkete inanılmaz bir değer katıyor. Aynen. Bunun yerine onun bu düzensizliğini yönetecek, şirketin geri kalanını bu kaostan koruyacak sistemler kurarsın. Yani etrafına duvarlar örersin, onu izole edersin."
+    },
+    {
+      "sn": 282,
+      "metin": "Kesinlikle, öyle yaparsın. Eğer bağlandığın LLM uç noktası gecikmeli cevap veriyorsa veya halüsinasyon görüyorsa, sorunu yapay zekanın büyüsünün bozulmasında arama. Geleneksel kurumsal entegrasyon kalıplarını devreye sokman gerekir. O arıza çıkaran uç noktayı alıp etrafına RabbitMQ veya Kafka gibi mesaj kuyrukları kurarsın."
+    },
+    {
+      "sn": 303,
+      "metin": "Hata tolerans sistemleri eklersin. Evet, devre kesiciler eklersin. Otomatik yeniden deneme mekanizmaları yazarsın. Projelerin başarısız olmasının sebebi genellikle yapay zekanın yetersizliği değil, bu entegrasyon katmanında o eski usul sağlam mühendislik prensiplerinin tamamen es geçilmesidir. Ama burada durup bir itiraz etmem gerekiyor."
+    },
+    {
+      "sn": 325,
+      "metin": "Tamam, yapay zeka modelleri altyapısal olarak kötü huylu bir uç nokta olabilir. Ancak işin mantık kısmına gelirsek, bana LLM'lerde if-else mantığı yok, her şey sadece olasılık deme. Neden demeyeyim? Çünkü geçen gün bir modele, inanılmaz karmaşık, döngüler ve koşullarla dolu, hatasız çalışan bir Python kod bloğu yazdırdım."
+    },
+    {
+      "sn": 348,
+      "metin": "Arkada katı bir mantık motoru yoksa o kodu nasıl yazdı? Bu sadece bir sonraki kelimeyi tahmin etme işi olamaz herhalde. Açıkçası beklentinin aksine tam olarak bir sonraki kelimeyi tahmin etme işi bu. LLM'in içinde gizli bir Python derleyicisi veya bir mantık doğrulayıcısı falan yok. O senin istediğin o kodu düşünerek veya kodun mantığını kavrayarak yazmadı."
+    },
+    {
+      "sn": 369,
+      "metin": "Hadi canım, e nasıl hatasız yazdı o zaman? Şöyle düşün, tüm GitHub'ı, Stack Overflow'u, internetteki milyarlarca satır kodu daha önce okudu. Ve senin yazdığın komuttan sonra istatistiksel olarak gelmesi gereken en olası karakter dizilimini, yani jetonları peş peşe sıraladı."
+    },
+    {
+      "sn": 390,
+      "metin": "Trilyonlarca parametre seviyesine çıktığında bu olasılık hesabı dışarıdan bakıldığında sana kusursuz bir mantık gibi görünmeye başlar. Yani Amazon veya Google'daki arama çubuğu otomatik tamamlaması gibi bir şey mi bu? Ama aklın alamayacağı devasa bir ölçekte. Tam olarak öyle. Ölçek her şeyi değiştirir."
+    },
+    {
+      "sn": 410,
+      "metin": "Arama motoruna yeni bir yazdığında sana bisiklet veya ceket önermesi çok basit bir istatistiktir. Ancak bir model yüz milyarlarca parametreyle eğitildiğinde sadece bir sonraki kelimeyi tahmin etmez. Bir sonraki kelimenin ait olduğu kavramsal çatıyı, cümlenin tonunu, kodun söz dizimi kurallarını da olasılık dahilinde tahmin eder."
+    },
+    {
+      "sn": 433,
+      "metin": "Mantığı anlamıyor ama neyin neyden sonra geleceğini ezbere biliyor diyorsun. Yani sistem senin Python kodundaki if koşulunun mantıksal sonucunu zerre kadar anlamaz. Sadece if x büyüktür 5 yazıldıktan sonra internetteki kodların %99'unda bir girinti yani boşluk bırakıldığını ve ardından bir işlem geldiğini istatistiksel bir kesinlikle bilir."
+    },
+    {
+      "sn": 457,
+      "metin": "İşte işin gerçekten ilginçleştiği o can alıcı nokta burası. Sana soruyorum dinleyici, devasa bir papağanla mı karşı karşıyayız? Aslında evet, matematiksel bir papağan diyebiliriz. İyi de eğer her şey sadece otomatik tamamlamaysa, yapay zeka bir kelimenin barındırdığı o ince nüansları, kelime oyunlarını, ironiyi falan nasıl anlıyor?"
+    },
+    {
+      "sn": 479,
+      "metin": "Papağanın ötesine geçmemiz lazım. Bir papağan kelimeleri sadece yan yana diziyorsa, iki kavramın birbirine nasıl bağlandığını nereden bilebilir? İroni dediğimiz şey bir olasılık hesabı mıdır? İroniyi veya anlamı çözebilmek için yapay zekanın bu anlamı nerede ve nasıl sakladığını konuşmamız gerek. Bu sistemler kelimelerin anlamlarını açıp bir sözlükten okumazlar."
+    },
+    {
+      "sn": 502,
+      "metin": "İnsanların çocukken dili öğrenme şeklini bir düşün. Yani maruz kalarak öğreniyorlar. Evet. Bir çocuğa ironi kelimesinin sözlük anlamını okuyarak öğretemezsin. O kelimeyi yıllar içinde farklı bağlamlarda duyarak ne anlama geldiğini kendi kendine çıkarır. LLM'ler de kelimeleri hep bağlam içinde görür ve bunu matematiksel bir forma dönüştürür."
+    },
+    {
+      "sn": 523,
+      "metin": "İşte bu yapay zekanın gizli dilinin adı vektör gömüleridir veya İngilizce tabiriyle embeddings. Vektör gömüleri, yani anlamı sayılara dönüştürme fikri. Bu gerçekten baştan aşağı büyüleyici bir konsept. Ve aslında oldukça mekanik bir süreç. Modeller milyarlarca cümleyi tararken bir kelimenin diğer hangi kelimelerle ne kadar sık yan yana geldiğine bakar."
+    },
+    {
+      "sn": 545,
+      "metin": "Buna yakınlık yani affinity denir. Kimin kiminle arkadaş olduğuna bakıyor yani. Aynen. Her kelime binlerce farklı boyutu olan devasa bir uzayda koordinatlara sahip bir noktaya, yani bir vektöre dönüştürülür. Kitaptaki o park örneğine bakalım mesela. Bu konuyu çok iyi aydınlatan spesifik bir örnektir. Aa evet, o örnek meseleyi gerçekten çok net somutlaştırıyor."
+    },
+    {
+      "sn": 569,
+      "metin": "Yapay zekanın park kelimesinin vektör tablosuna baktığını düşün. Bu tabloda sayılar sıfıra ne kadar yakınsa iki kelime arasındaki anlamsal bağ o kadar güçlü demek. Kitaba göre park ile araba kelimesi arasındaki yakınlık skoru 0.6545. İkisi de bir şekilde ulaşım ve durma eylemiyle bağlantılı."
+    },
+    {
+      "sn": 591,
+      "metin": "Ancak tabloya bakmaya devam ettiğinde ilginç bir şey daha görüyorsun. Park kelimesinin piknik kelimesiyle yakınlığı 0.2313. Ooo, bayağı düşük bir rakam. Yani sıfıra çok daha yakın. Evet, yani arabaya olduğundan çok daha yakın. Anlamsal bağ çok daha güçlü. Öte yandan menü kelimesiyle yakınlığı ise 0.999990. Aralarında neredeyse hiçbir bağ yok. Menü ve park. Tamamen alakasız."
+    },
+    {
+      "sn": 616,
+      "metin": "Kesinlikle. Yani sistem aslında park kelimesinin tek bir anlamı olmadığını matematiksel olarak kanıtlamış oluyor, değil mi? Bir tarafta araba park etmeyi temsil eden bir seyahat adası var. Diğer tarafta insanların çimlerde oturduğu, sandviç yediği bir doğa ve dinlenme adası var. Kelime bu iki anlamsal adada aynı anda yaşıyor."
+    },
+    {
+      "sn": 638,
+      "metin": "Asıl büyü de tam olarak burada başlıyor işte. Kullanıcı çıkıp parka nasıl gidebilirim diye bir soru sorduğunda sistem sadece tekil kelimelere bakmıyor. Gitmek kelimesi seyahat adasında yer alıyor. Park ise hem seyahat hem de dinlenme adasında. Yapay zeka bu iki kavramsal kümenin kesişimini buluyor."
+    },
+    {
+      "sn": 659,
+      "metin": "Bildiğimiz, lisede öğrendiğimiz Venn şeması gibi. Ve o kesişimi ararken teknemi kürekleyerek falan gibi saçma sapan istatistiksel ihtimalleri anında eliyor. Çünkü park kelimesinin tekneyle bir bağı yok. Geriye sadece arabanı sürerek veya yürüyerek kalıyor. Gerçekten mükemmel bir sistem. Mükemmel, haklısın ancak arkasında devasa bir mühendislik problemi barındırıyor."
+    },
+    {
+      "sn": 684,
+      "metin": "Kavramsal adaları bulmak veya Venn şemaları çizmek insan zihninde çok kolaydır. Ancak internetteki milyarlarca kelime ve trilyonlarca olasılık arasında bu tabloya tek tek bakmak pratik olarak imkansızdır. Çok fazla veri var çünkü. Çok fazla. Her kelimeyi diğeriyle tek tek karşılaştırarak o yakınlık skorunu hesaplamaya çalışırsan, dünyanın en güçlü sunucuları bile o soruyu sen hayattayken cevaplayamaz."
+    },
+    {
+      "sn": 707,
+      "metin": "Peki tüm bunlar ne anlama geliyor? Yani nasıl oluyor da bilgisayarlar bu yakınlığı biz daha enter tuşuna basar basmaz ışık hızında hesaplayabiliyor? İşin içinde milyarlarca karşılaştırma varsa bu hız fizik kurallarına falan aykırı değil mi? Değil. Çünkü bilgisayar aslında bir kelimenin anlamına falan bakmıyor. İşin o muazzam matematiksel hilesini kullanıyor."
+    },
+    {
+      "sn": 727,
+      "metin": "Sadece iki nokta arasındaki açıyı ölçüyor. Açıyı mı? Evet. Buna kosinüs benzerliği yani cosine similarity diyoruz. Şunu biraz açalım istersen. Boyutlardan bahsediyoruz hem de binlerce boyutlu bir uzaydan. Biz normalde üç boyutlu bir dünyada yaşıyoruz. Beynimiz dördüncü boyutu bile hayal etmekte bu kadar zorlanırken binlerce boyutlu bir uzayda açı ölçmek tam olarak nasıl çalışıyor?"
+    },
+    {
+      "sn": 755,
+      "metin": "Şöyle kafada canlandırmaya çalış. Her kelimenin bu devasa çok boyutlu uzayda kendisine ait benzersiz bir noktası var. Orijinden yani merkezin o sıfır noktasından başlayıp bu kelimelerin bulunduğu noktalara doğru çekilen oklar çizgiler hayal et. Tamam hayal ettim. Her kelimeye bir ok gidiyor."
+    },
+    {
+      "sn": 775,
+      "metin": "İşte bu çizgiler o kelimenin vektörüdür. Kosinüs benzerliği kelimeler arasındaki fiziksel mesafeyi ölçmek yerine sadece orijinden çıkan bu iki çizgi arasındaki açıyı hesaplar. Açı ne kadar darsa kelimeler anlamsal olarak o kadar benzerdir. Bir saniye mesafe neden önemli değil ki?"
+    },
+    {
+      "sn": 796,
+      "metin": "Eğer köpek kelimesi kedi kelimesine anlamsal olarak çok benziyorsa birbirlerine uzayda çok yakın durmaları gerekmez mi? Neden aradaki uzaklığı bir cetvelle ölçmek yerine o orijinden çıkan çizgilerin açısına bakıyoruz? Harika bir soru. Çünkü dilde anlamın büyüklüğü ve yönü vardır."
+    },
+    {
+      "sn": 816,
+      "metin": "Şöyle düşün. Bir tarafta köpekler hakkında yazılmış 10 sayfalık uzun bir makale var. Diğer tarafta ise sadece köpekleri çok severim yazan kısacık bir tweet var. İkisi de köpeklerle ilgili. Evet ama bu iki metnin vektör uzayındaki mesafesi birbirinden çok ama çok uzaktır. Çünkü kelime sayısına bağlı olarak uzun makale uzayın çok derinlerine doğru uzamıştır."
+    },
+    {
+      "sn": 840,
+      "metin": "Ama ikisinin de konusu yani yönü aynıdır. Haa yönleri aynı. Aynen. Eğer mesafeyi bir cetvelle ölçseydin bilgisayar bu ikisinin alakasız olduğunu düşünürdü. Çünkü aralarında kilometrelerce fark var gibi görünürdü. Ancak kosinüs benzerliğiyle sadece aralarındaki açıya bakarsın."
+    },
+    {
+      "sn": 861,
+      "metin": "Çizgiler ne kadar uzun veya kısa olursa olsun eğer aynı yöne bakıyorlarsa aralarındaki açı sıfıra çok yakındır. İnanılmaz mantıklı. Yani dinleyicimiz bunu devasa binlerce boyutlu bir galaksi haritası gibi düşünebilir. Köpek kelimesi kediyle aynı yıldız sisteminde birbirine dar bir açıyla bakarken araba kelimesi tamamen farklı bir galakside yer alıyor."
+    },
+    {
+      "sn": 885,
+      "metin": "Sistem mesafeyi bir cetvelle değil dev bir açı ölçerle ölçüyor. Çok güzel bir analoji oldu bu ve bilgisayar için iki vektör arasındaki açıyı hesaplamak inanılmaz hızlı ve basit bir trigonometrik işlemdir. Milyarlarca kelimeyi tek tek karşılaştırmıyor sadece matris çarpımı yaparak en dar açıyı şipşak bulup senin önüne getiriyor."
+    },
+    {
+      "sn": 907,
+      "metin": "Dünyaya kendi projelerimize nasıl taşıyacağız? Diyelim ki sen kendi projen için bu modellerden birini seçmek ve kendi verinle bir sistem kurmak istiyorsun. Sıfırdan kendi matematiksel galaksimizi mi inşa etmeliyiz? Hayır. Kesinlikle herkesin kendi vektör modelini sıfırdan üretmesine gerek yok."
+    },
+    {
+      "sn": 928,
+      "metin": "Açık kaynak dünyası özellikle Hugging Face gibi platformlar büyük teknoloji devlerinin aylar boyunca devasa sunucu çiftliklerinde eğittiği hazır modellerle dolu. Bunları indirip kendi projene saniyeler içinde entegre edebilirsin. Yani tekerleği yeniden icat etmeye gerek yok. Asla. Ancak asıl mühendislik becerisi rastgele bir modeli seçmek değil."
+    },
+    {
+      "sn": 953,
+      "metin": "Seçim yaparken dikkat edilmesi gereken çok kritik birkaç kriter var. Neler onlar? Mesela neye bakmalıyız? En önemlilerinden biri boyutlar yani dimensions. Piyasada 384 boyutlu küçük modeller de var, 1536 veya daha fazla boyutlu devasa modeller de var."
+    },
+    {
+      "sn": 973,
+      "metin": "Vektörün boyutu büyüdükçe o dildeki ince nüansları anlama kapasitesi geometrik olarak artar. O zaman neden herkes gidip direkt en yüksek boyutlu, en zeki modeli seçmiyor ki? Daha fazla boyut her zaman daha iyi değil midir? Her zaman değil. Buna veri biliminde boyutluluk laneti deniyor. Boyut sayısı arttıkça bu vektörleri saklamak için gereken bellek yani RAM ve disk alanı devasa boyutlara ulaşır."
+    },
+    {
+      "sn": 1002,
+      "metin": "İşlem gücü gereksinimi inanılmaz artar. Bu da maliyet demek tabii. Hem de nasıl maliyet. Sadece basit bir sıkça sorulan sorular eşleştirmesi yapacak bir sohbet botu için 1536 boyutlu bir model kullanmak, bakkala gitmek için Formula 1 aracı kullanmaya benzer. Çok gereksiz bir israf. Anladım. Başka hangi kriterler var?"
+    },
+    {
+      "sn": 1023,
+      "metin": "Maksimum jeton sınırı var. Yani metnin ne kadar büyük olabileceğini belirleyen sınır. Kimi model tek seferde birkaç cümle alabilirken, kimisi koca bir sayfayı işleyebilir. Bir de sıfır atış yani zero shot yeteneği çok önemli. O tam olarak neydi? Modelin daha önce hiç eğitilmediği, hiç görmediği bir konudaki benzerliği anlama kapasitesi."
+    },
+    {
+      "sn": 1047,
+      "metin": "Yeni bir tıp terimini hiç görmemiş olsa bile bağlamından yola çıkarak onu doğru kavramsal adaya koyabiliyorsa bu çok güçlü bir yetenektir. Bu anlattıkların önemli bir soruyu gündeme getiriyor aslında. Diyelim ki elimde 500 sayfalık, baştan aşağı karmaşık hukuki terimlerle dolu devasa bir şirket sözleşmesi var."
+    },
+    {
+      "sn": 1069,
+      "metin": "Sistemime çok fazla veri yüklediğimde modeli boğmamak için bu metni nasıl besleyeceğim? Çünkü kocaman bir kitabı tek bir vektöre sıkıştırmaya kalkarsan anlam tamamen kaybolur herhalde. Ortalaması alınmış devasa gri bir buluta dönüşür. Evet, işte chunking yani dökümanları mantıklı parçalara ayırması stratejisi tam bu noktada hayat kurtarır."
+    },
+    {
+      "sn": 1091,
+      "metin": "O koca sözleşmeyi sisteme tek parça vermezsin. Ne yaparız? Onu mantıklı bölümlere, paragraflara, hatta bazen sadece cümlelere bölersin. Her bir parça yani chunk vektör veri tabanına ayrı bir nokta olarak kaydedilir. Kullanıcı sözleşmeyle ilgili spesifik bir soru sorduğunda, algoritma o devasa kitabın geneline bakmaz."
+    },
+    {
+      "sn": 1111,
+      "metin": "Sorunun açısıyla birebir örtüşen o spesifik üçüncü sayfadaki ikinci paragrafı bulur ve sana sadece onu getirir. Bilgiyi atomlarına ayırmak ve sonra o atomlar arasında matematiksel bir avcılık yapmak. İnanılmaz. Başlarken sihirli kutunun üzerindeki o örtüyü kaldırmak, bir misyon belirlemek demiştik. Sanırım bu incelemenin misyonunu başarıyla tamamladık."
+    },
+    {
+      "sn": 1134,
+      "metin": "Bence de öyle oldu. Artık yapay zekanın sadece içinden cin çıkan sihirli bir lamba olmadığını, on yıllardır süren yazılım mimarilerinin, iyi bilinen tasarım kalıplarının ve kelimeler arasındaki mesafeyi ölçen binlerce boyutlu matematiksel bir haritanın birleşimi olduğunu çok net biliyoruz. Dinleyenlerimiz kendi araştırmalarında veya bir sonraki şirket toplantılarında bu mantığı kullanarak bilgi yığınında boğulmadan çok daha doğru sorular sorabilirler artık."
+    },
+    {
+      "sn": 1164,
+      "metin": "Kesinlikle. Programı kapatırken sana düşünmen için son bir fikir, kışkırtıcı bir düşünce bırakmak istiyorum. Tamamen kitaptaki o matematik haritasından ilham alan bir şey bu. Şöyle düşün, eğer bir yapay zeka, insan anlayışını ve dilin o muazzam inceliklerini sadece kelimeler arasındaki matematiksel açıları hesaplayarak bu kadar kusursuz bir şekilde taklit edebiliyorsa, Acaba bizim kendi beynimizdeki anlama eylemi de bundan çok farklı değil mi?"
+    },
+    {
+      "sn": 1195,
+      "metin": "Ooo, bu derin bir soru. Öyle değil mi? Belki de bizler de sadece kendi hayat tecrübelerimizle milyarlarca kez eğitilmiş kelimeleri yan yana getiren devasa biyolojik olasılık motorlarıyızdır. Belki de o çok övündüğümüz zekamız sadece nöronlarımız arasındaki dar açıların bir yansımasıdır."
+    },
+    {
+      "sn": 1217,
+      "metin": "Bunu bir düşün, bize katıldığın için teşekkürler, bir sonraki derinlemesine incelemede görüşmek üzere."
+    }
+  ]
+}

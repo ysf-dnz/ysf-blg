@@ -1,0 +1,187 @@
+---
+title: "Pattern Prompting: Yapay zekâ ajanlarına taktik nasıl verilir?"
+description: "Tim O'Brien'a göre çoklu ajan sistemini akıllı istemler değil, adı konmuş yazılım kalıpları ayakta tutar. Beş durak, yarın sabahın adımları ve cheatsheet."
+pubDate: 2026-12-25
+category: "ai"
+tags: ["kitap", "yapay-zeka", "ai-ajanlari", "yazilim-mimarisi"]
+lang: "tr"
+liste: false
+kod: "TAKTİK"
+kitap:
+  ad: "Building Complex Multi-Agent Systems Using Pattern Prompting"
+  yazar: "Tim O'Brien"
+  yayinevi: "Packt"
+  yil: 2026
+  resmiSayfa: "https://www.packtpub.com/en-in/product/building-complex-multi-agent-systems-using-pattern-prompting-9781806114283"
+  kapak: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-multi-agent-pattern-prompting-kitap.jpg"
+  sinif: 1
+teslimat:
+  baslik: "Multi-Agent Systems Using Pattern Prompting Cheatsheet"
+  gorsel: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-multi-agent-pattern-prompting-teslimat.png"
+cheatsheet:
+  sayfa: "/cheatsheet/multi-agent-pattern-prompting-yazilim-kaliplari.html"
+  gorsel: "/cheatsheet/multi-agent-pattern-prompting-yazilim-kaliplari.webp"
+podcast:
+  url: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-multi-agent-pattern-prompting-podcast.mp3"
+  sureSn: 1225
+  boyut: 9803995
+  gorsel: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-multi-agent-pattern-prompting-bolum.jpg"
+  bolumler:
+    - sn: 0
+      baslik: "Sihirli kutu yanılsaması ve gerçek mühendislik"
+    - sn: 120
+      baslik: "Kelime dağarcığı köprüsü: ajan aslında bir bileşen"
+    - sn: 232
+      baslik: "LLM: kötü davranan bir RESTful uç noktası"
+    - sn: 323
+      baslik: "Sonraki kelime tahmini ve matematiksel papağan"
+    - sn: 491
+      baslik: "Vektör gömüleri: anlamı sayılara dönüştürmek, park örneği"
+    - sn: 709
+      baslik: "Kosinüs benzerliği: mesafeyi değil, açıyı ölçmek"
+    - sn: 908
+      baslik: "Model seçimi: boyutlar, jeton sınırı ve parçalara ayırma"
+    - sn: 1125
+      baslik: "Son soru: beynimiz de bir olasılık motoru mu?"
+sss:
+  - soru: "Bu kitabı okumak için yapay zekâ, makine öğrenmesi ya da RabbitMQ bilmek şart mı?"
+    cevap: "Hayır. Kitap yazılım geliştirme kavramlarına aşina deneyimli mühendisler, mimarlar ve teknik liderler için yazılmış; yapay zekâ, makine öğrenmesi, RabbitMQ ya da Airbyte hakkında ön bilgi varsaymıyor. Gereken araçlar bağlam içinde adım adım tanıtılıyor ve seçilen araçlar birçok programlama dilini desteklediği için bildiğin dille ilerleyebiliyorsun."
+  - soru: "Yazar neden ajanik örüntüler terimini kullanmıyor?"
+    cevap: "Gang of Four tanımına göre bir tasarım kalıbının kanonik bir uygulaması, biçimsel yapısı ve tanımlı katılımcıları olmalı. ReAct, Plan-and-Execute ve Reflection ise yazara göre mimari kalıbı değil, dil modeline istem yazma stratejileri. Kitabın ayrımı şu: kalıplar GoF ve EIP'dir, ötekiler bu kalıpların uygulandığı problemlerdir."
+  - soru: "Dil modelleri neden sık sık hatalı kod yazıyor, kalıpla kodlama bunu nasıl azaltıyor?"
+    cevap: "Kitaba göre modeller eğitimde iyi ve kötü milyarlarca satır kod görüyor ve aradaki farkı bilmiyor; bu yüzden tutarsız kod üretebiliyor. Kalıpla kodlama modele serbest tarif yerine küçük, tutarlı ve iyi tanımlanmış kalıp adlarıyla talimat veriyor. Yazara göre böylece halüsinasyon daha seyrek görülüyor ve görüldüğünde kolay fark ediliyor."
+  - soru: "RabbitMQ yerine Kafka, NATS ya da SQS kullanıyorsam Topologos işime yarar mı?"
+    cevap: "Doğrudan yaramaz: Topologos exchange, binding, vhost ve DLX gibi RabbitMQ yapı taşlarına göre tasarlanmış, öteki mesaj aracıları için topoloji ya da altyapı çıktısı üretemiyor. Kitabın üst düzey yaklaşımı, yani ajan akışlarını GoF ve EIP kalıplarına eşlemek, başka aracılara uyarlanabilir. Yazar RabbitMQ'yu ürün tavsiyesi olarak değil, çoklu dil desteği için seçtiğini söylüyor."
+  - soru: "Kitap dil modellerinin gerçekten akıl yürütebildiğini savunuyor mu?"
+    cevap: "Hayır. Kitap büyük dil modellerini, bir sonraki simgeyi istatistiksel olarak tahmin eden olasılıksal papağanlar (stochastic parrot) olarak anlatıyor. 10. bölümde Chomsky, Searle, Penrose ve Bender'ın argümanlarına dayanarak bugünkü mimarileri büyütmenin yapay genel zekâya götüreceğine dair bilimsel kanıt bulunmadığını söylüyor. Önerisi: modeli hata yapabilen bir yardımcı say, çıktısını doğrulayan mimari kur."
+  - soru: "Topologos'un ürettiği Terraform ve güvenlik çıktıları doğrudan canlıya alınabilir mi?"
+    cevap: "Hayır. Topologos /manifest, /security ve /deploy komutlarıyla JSON manifest, en az yetkili izinler ve Terraform ya da Kubernetes paketleri üretiyor. Kılavuz bu çıktıların tasarım doğruluğu düzeyinde olduğunu, dağıtım testinden geçmiş sayılmaması gerektiğini söylüyor. Canlıya almadan önce gizli anahtarlar, değişken adları ve sağlayıcı sürümleri elle gözden geçirilmeli."
+kaynaklar:
+  - baslik: "Building Complex Multi-Agent Systems Using Pattern Prompting (Packt)"
+    url: "https://www.packtpub.com/en-in/product/building-complex-multi-agent-systems-using-pattern-prompting-9781806114283"
+    tur: "kitap"
+  - baslik: "Packt ürün kaydı: ad, alt başlık, yayın tarihi (15 Mayıs 2026), 1. baskı"
+    url: "https://static.packt-cdn.com/products/9781806114290/summary"
+    tur: "makale"
+  - baslik: "Packt içindekiler kaydı: 10 bölüm ve üç ek"
+    url: "https://static.packt-cdn.com/products/9781806114290/toc"
+    tur: "makale"
+  - baslik: "Packt yazar kaydı: Tim O'Brien"
+    url: "https://static.packt-cdn.com/authors/126869"
+    tur: "makale"
+  - baslik: "Kitabın resmî kod deposu (Packt, GitHub)"
+    url: "https://github.com/PacktPublishing/Building-Complex-Multi-Agent-Systems-Using-Pattern-Prompting"
+    tur: "makale"
+---
+
+Reel'in altına **TAKTİK** yazıp geldiysen, söz verdiğim tek sayfalık Multi-Agent Systems Using Pattern Prompting Cheatsheet hemen aşağıda. Sayfanın en üstünde 20 dakikalık sesli özet (podcast) ve NotebookLM'in tek sayfalık özeti de var. Sesli özet kitabın zeminini anlatıyor: sözlük köprüsü, dil modelinin neden kötü davranan bir uç nokta sayıldığı, vektör gömüleri. Kuyrukları ve hata korumasını aşağıdaki beş durakta bulursun.
+
+<Callout type="ipucu" baslik="Kısa cevap">
+Tim O'Brien'a göre birkaç yapay zekâ ajanını birlikte çalıştıran sistemi ayakta tutan şey akıllı istemler değil, yazılımcıların zaten bildiği, adı konmuş tasarım kalıpları. Kitap her tasarım kararını kod yazılmadan önce bir kalıba bağlamayı, ajanları mesaj kuyruklarıyla konuşturmayı ve hatalı mesajı ayrı kuyruklara ayırmayı anlatıyor. Deneyimli yazılım mühendisleri, mimarlar ve teknik liderler için yazılmış.
+</Callout>
+
+<Teslimat {...frontmatter.teslimat} />
+
+Cheatsheet'te olanlar, metin olarak:
+
+- Ana fikir: yıldız değil, taktik. Çoklu ajan sistemini akıllı istemler değil, adı konmuş tasarım kalıpları ayakta tutar.
+- Sözlük köprüsü (Vocabulary Bridge): ajan bileşendir, araç adaptördür; kısa süreli bellek oturum durumudur.
+- Örüntü dili (GoF ve EIP): kalıp sözlüğü bu iki katalogdur; ReAct kalıp değil, istem tekniğidir.
+- Kalıpla kodlama (Pattern-Guided Coding): koddan önce her karara bir kalıp adı; Strategy, Mediator, Command.
+- Kuyruklar (Topologos ve RabbitMQ): ajanlar birbirini doğrudan çağırmaz, kuyrukla konuşur; Topologos tek `/pattern` komutuyla çalışır.
+- Hata koruması (Multi-Tier DLQ): hata geçici, kalıcı ya da zehirli diye sınıflanır; mesaj önce yeniden denenir, sonra karantinaya alınır.
+- Yarın başla, üç adım: terimleri yeniden adlandır, kalıbı adıyla iste, kuyruğa ölü mektup politikası tanımla.
+
+## Building Complex Multi-Agent Systems Using Pattern Prompting ne anlatıyor?
+
+Kitabın iddiası şu: üretime hazır bir çoklu ajan sistemi, ReAct gibi istem stratejilerini mimari sanarak kurulmaz. Gang of Four (GoF) ve Enterprise Integration Patterns (EIP) kataloglarındaki klasik kalıplar açık bir tasarım sözlüğü olarak kullanılır ve ajanlar bir mesaj kuyruğu altyapısı üzerinde konuşturulur. Kalıp, İngilizce pattern sözcüğünün karşılığı; cheatsheet'te "örüntü" diye geçiyor, ikisi aynı şey.
+
+Reel'deki benzetme şuydu: on bir yıldızı taktik vermeden sahaya sürdün. Hepsi topa koşuyor, kale boş kaldı, ilk gol senin ağlarında. Hepsi yıldız; ama ortada takım yok. Birkaç yapay zekâ ajanını aynı işe koştuğunda tam o sahadasın. Çözüm yıldızları değiştirmek değil. Taktik verirsin: adı konmuş yazılım kalıpları. Kenara bir hoca koyarsın, herkese yerini o söyler: ortadaki orkestratör. Hata yapan kulübeye gider, yeniden girer: yeniden deneme kuyruğu. Aynı yıldızlar; ama bu kez tek takım.
+
+Futbol sahası benim benzetmem; kitapta yok. Kitabın kendi benzetmesi kuyruklar için ve 8. bölümde geçiyor: "Queues are like superhighways in which these messages flow." Yani kuyruklar, mesajların aktığı süper otoyollardır.
+
+## Tim O'Brien kim, neden dinlemeli?
+
+Tim O'Brien eski bir Google mühendisi; yirmi yılı aşkın süredir kurumsal sistem tasarlıyor ve yapay zekâ şirketleri kurmuş bir girişimci. Kitabın kendi tanıtımı ile yayınevinin yazar kaydı ayrıntıda ayrışıyor (şirket adları ve sayıları farklı); bu yüzden burada yalnız ikisinin ortak söylediğini yazdım.
+
+Onu dinlemeye değer kılan şey iki dünyayı birden tanıması: kurumsal sistem tasarımı ve yapay zekâ girişimleri. Kitap da bu yüzden prototipe değil, prototipi üretime hazır, güvenli ve ölçeklenebilir bir sisteme çevirmeye bakıyor.
+
+## Bu kitap neden şimdi önemli?
+
+Çünkü üretken yapay zekâ projeleri hızla başlıyor, ama çoğu üretime ulaşamıyor. Kitabın önsözü 2025'te manşetlere yansıyan bir veriyi aktarıyor: şirketlerdeki üretken yapay zekâ pilot projelerinin %95'i başarısız oldu. Rakam yazarın kendi ölçümü değil; onu, mühendislik pratiği ile yapay zekâ uzmanlığı arasındaki kopukluğun bedeli olarak okuyor.
+
+Yazarın gördüğü yanılgı üç parçalı. Birincisi, bu projelerin yepyeni teknolojiler ve sıfırdan yaklaşımlar gerektirdiğini sanmak. İkincisi, tek bir istemle kurulan prototipin doğrudan üretime taşınabileceğini düşünmek. Üçüncüsü, istem stratejilerini yazılım tasarım kalıbı sanmak. Reel'deki "daha çok koşun demek yeter sanıyorsun" cümlesi bunun karşılığı: ajana daha uzun bir istem yazmak, takıma taktik vermek değildir.
+
+Kitap aynı çizgide, belirsiz tariflerle kod ürettirip üretime dayanıksız prototip çıkarma alışkanlığını da (vibe coding) hedef alıyor. O alışkanlığın bedelini [okumadan onaylanan kodu anlatan Beyond Vibe Coding yazısında](/yazilar/beyond-vibe-coding-yuzde-yetmis-problemi) bulursun.
+
+## Kimler okumalı, kimler okumamalı?
+
+Çoklu ajan sistemi kuran deneyimli yazılımcılar okumalı; tek bir aracın kullanım kılavuzunu arayan için doğru kitap değil.
+
+Kime göre:
+
+- Yazılım geliştirme kavramlarına aşina mühendisler, yazılım mimarları ve teknik liderler.
+- İyi yazılımın standartlarından vazgeçmeden araç kutusuna üretken yapay zekâ eklemek isteyenler.
+- Yapay zekâya ve RabbitMQ'ya yeni olanlar: kitap bu konularda ön bilgi varsaymıyor.
+
+Kime göre değil:
+
+- Belirli bir ajan aracını ya da ürününü öğrenmek isteyenler.
+- Derin makine öğrenmesi matematiği arayanlar.
+- Yalnız tek bir programlama diline bağlı eğitim bekleyenler.
+
+Kitapta ayrı bir "kimler okumasın" listesi yok; bu üç grup, kitabın hedeflemediğini kendi söylediği okurlar.
+
+## Kalıpla kodlama (Pattern-Guided Coding): beş durak
+
+Kitabın çözümünü beş durakta topladım; cheatsheet'teki sıra da bu. Reel'deki taktik ikinci ve üçüncü durak, hoca üçüncü duraktaki Mediator kalıbı, kulübe beşinci durak.
+
+| Yapı taşı | Ne demek | Kitaptaki örnek | Bugün atılacak adım |
+| --- | --- | --- | --- |
+| **Sözlük köprüsü** (Vocabulary Bridge) | Yeni yapay zekâ terimlerini yazılımın yerleşik karşılıklarına çeviren tablo: ajan bileşendir, kısa süreli bellek oturum durumudur, araç adaptördür. | 1. bölümdeki Tablo 1.1: `Short-term memory` oturum durumuyla (`Session state`), `Long-term memory` kayıt sistemiyle (`System of record`) eşleşiyor. | Projendeki yapay zekâ terimlerini bu karşılıklarla yeniden adlandır; ekibin tasarım dokümanını sadeleştir. |
+| **Örüntü dili** (GoF ve EIP) | Tasarım sözlüğü bu iki klasik kalıp kataloğudur. ReAct, Plan-and-Execute ve Reflection kalıp değil, dil modeline istem yazma stratejisidir. | Yazar "ajanik örüntü" terimini kullanmıyor. Ona göre kalıplar GoF ve EIP'dir; ötekiler bu kalıpların uygulandığı problemlerdir. | Sisteminde kalıp dediğin şeyleri listele; hangisi istem stratejisi, hangisi gerçek tasarım kalıbı, ayır. |
+| **Kalıpla kodlama** (Pattern-Guided Coding) | Kod yazılmadan önce her kritik tasarım kararı adı olan bir kalıba bağlanır. Karar görünür olur; kodlama asistanı küçük ve tutarlı bir sözlükle yönlendirilir. | 8. bölüm: yönlendirme anahtarına göre davranış seçen ajan `Strategy`, merkezi orkestratör `Mediator`, yeniden oynatılabilir ajan eylemi `Command` diye adlandırılıyor. | Kodlama asistanından özellik isterken serbest tarif yerine istediğin kalıbın adını söyle. |
+| **Kuyruklar** (Topologos ve RabbitMQ) | Ajanlar birbirini doğrudan API çağrısıyla değil, dayanıklı mesaj kuyrukları üzerinden konuşur. Topologos bu tasarımı tek komutla dört aşamadan geçiren sistem istemidir. | Tek bir `/pattern` oturumunda tek modelli bir RAG (getirmeyle zenginleştirilmiş üretim) mimarisi iki modelli Scatter-Gather yapısına genişliyor: 3 yeni exchange, 3 yeni kuyruk, 4 yeni binding, 2 tüketici tanımı. | Ajan akışındaki yanıt bekleyen (Request-Reply) ve beklemeyen (fire-and-forget) mesajları ayır. |
+| **Hata koruması** (Multi-Tier Dead-Letter Queue) | Hatalar geçici, kalıcı ya da zehirli diye sınıflanır; başarısız mesaj süreli yeniden deneme kuyruklarından karantina kuyruğuna yönlenir. | 9. bölüm: ReAct döngüsünün `react.commands.retry1.queue` kuyruğu, 30.000 milisaniyelik süre dolunca mesajı `react.dlq.retry2.exchange` üzerinden karantina katmanına aktarıyor. | Her kuyruk için bir ölü mektup kuyruğu (DLQ) politikası tanımla. |
+
+Beş durağın altında bir de zemin var: kitap güvenliği sonradan eklenen bir katman olarak değil, tasarımın parçası olarak ele alıyor. En az yetkiyle verilen izinler ve Circuit Breaker ile Retry gibi güvenilirlik kalıpları sistemi izlenebilir kılıyor.
+
+## Yarın sabah ne yapmalı?
+
+Yeni bir araç kurarak değil, elindeki tasarımı yeniden adlandırarak başla. Kitaptan çıkan sıra şöyle:
+
+1. Terimleri çevir: tasarım dokümanındaki "ajan", "kısa süreli bellek" ve "araç" sözcüklerinin yanına yerleşik karşılıklarını yaz.
+2. Kalıbı adıyla iste: kodlama asistanına serbest tarif vermek yerine uygulamasını istediğin GoF ya da EIP kalıbını söyle.
+3. Akışları ayır: hangi mesaj yanıt bekliyor, hangisi gönderilip bırakılıyor, listele.
+4. Her kuyruğa bir ölü mektup politikası yaz: hangi hata yeniden denenir, hangisi karantinaya gider.
+5. RabbitMQ ve Claude kullanıyorsan Topologos'u dene: kitabın sistem istemini yükle, "Topologos online" yanıtını gör, `/pattern` komutuyla ilk topolojini üret.
+
+Kopyalayıp kendi sistemine uyarlayabileceğin kontrol listesi:
+
+```text
+Sistemin adı ve işi:
+Ajanlar (her biri tek satır):
+
+1. Sözlük: Her "ajan", "bellek" ve "araç" için yerleşik karşılığı yaz
+   (bileşen, oturum durumu, kayıt sistemi, adaptör).
+2. Taktik: Her tasarım kararının yanına bir kalıp adı yaz
+   (ör. Strategy, Mediator, Command, Scatter-Gather).
+   Adı olmayan karar hangisi?
+3. Hoca: Ajanlara sırayı ve yeri kim söylüyor?
+   Ortada bir orkestratör var mı?
+4. Kuyruk: Hangi mesaj yanıt bekliyor, hangisi beklemiyor?
+   Ajanlar birbirini doğrudan mı çağırıyor?
+5. Kulübe: Hatalı mesaj nereye gidiyor? Kaç kez yeniden deneniyor,
+   ne zaman karantinaya alınıyor?
+6. Doğrulama: Modelin çıktısını kim ya da ne denetliyor?
+```
+
+## Kitabın zayıf noktası ne?
+
+En zayıf yanı, pratik aracının dar bir ekosisteme bağlı olması. Topologos, sistem istemi olarak paketlenmiş bir beceri; yalnız RabbitMQ'nun yapı taşlarıyla ve Claude ekosistemiyle çalışıyor, Kafka, NATS ya da SQS için doğrudan çıktı üretemiyor. Ajan akışlarını GoF ve EIP kalıplarına eşleyen üst düzey akıl yürütme başka mesaj aracılarına uyarlanabilir, ama o uyarlamayı kendin yaparsın. Uzmanlığı böyle paketleyip ajana yüklemenin mantığı için [Agent Skills yazısına](/yazilar/agent-skills-ajan-becerileri) bakabilirsin.
+
+İkinci nokta çıktının olgunluğu. Topologos'un ürettiği Terraform ve altyapı dosyaları, kılavuzun kendi ifadesiyle tasarım doğruluğu düzeyinde; dağıtım testinden geçmiş değil. Gizli anahtarları, değişken adlarını ve sağlayıcı sürümlerini canlıya almadan önce elle incelemen gerekiyor. Yani kitap sana taktiği veriyor, ama maçı senin sahanda oynamıyor.
+
+## Sık sorulan sorular
+
+<SSS sorular={frontmatter.sss} />
