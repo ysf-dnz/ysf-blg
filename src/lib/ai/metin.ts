@@ -62,7 +62,7 @@ export function parcala(metin: string, enCok = 1400): string[] {
 
 /** Arama sonucunda gösterilecek kısa alıntı: sorgu sözcüğünün geçtiği yerden, sözcük bölmeden */
 export function alinti(metin: string, kokler: string[], sade: (s: string) => string, uzunluk = 220): string {
-  const duz = metin.replace(/\s+/g, " ").trim();
+  const duz = metin.replace(/^\s*[-*•·]\s+/gm, "").replace(/\s+/g, " ").trim();
   if (duz.length <= uzunluk) return duz;
   const s = sade(duz);
   // sadeleştirme harf sayısını korur (NFC + tek harfe tek harf); korunmadıysa baştan al

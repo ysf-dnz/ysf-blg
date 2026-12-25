@@ -24,7 +24,10 @@ function aramaSonucu(bulgular: Bulgu[], soru: string) {
   const kokler = sozcukler(soru);
   const gorulen = new Set<string>();
   return bulgular
-    .filter((b) => b.kapsam >= 0.3 && !gorulen.has(b.parca.url) && gorulen.add(b.parca.url))
+    .filter(({ kapsam, parca: { url } }) => {
+      const sayfa = url.split("#")[0]!; // aynı sayfanın iki bölümü listeyi doldurmasın
+      return kapsam >= 0.3 && !gorulen.has(sayfa) && gorulen.add(sayfa);
+    })
     .map(({ parca: p }) => ({ ...kunye(p), alinti: p.tur === "kitap" ? p.metin : alinti(p.metin, kokler, sadelestir) }));
 }
 

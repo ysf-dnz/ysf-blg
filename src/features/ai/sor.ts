@@ -209,6 +209,7 @@ async function oner(form: HTMLFormElement) {
   }
 }
 
+// Yakalama aşamasında: ClientRouter gönderimi üstlenip sayfayı yenilemeden önce
 document.addEventListener("submit", (e) => {
   const form = e.target as HTMLFormElement;
   if (form.matches("[data-sor-form], [data-sor-devam]")) {
@@ -222,7 +223,7 @@ document.addEventListener("submit", (e) => {
     e.preventDefault();
     void oner(form);
   }
-});
+}, true);
 
 document.addEventListener("click", (e) => {
   const ornek = (e.target as HTMLElement).closest<HTMLElement>("[data-sor-ornek]");

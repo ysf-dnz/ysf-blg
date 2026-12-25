@@ -54,18 +54,22 @@ for (const width of [390, 420, 640, 768])
       });
   });
 
-// Yüzen "Kütüphaneye sor" düğmesi bir ekran kaydırınca belirir ve main'e alt boşluk verir; kapatılınca kalkar
-test("yüzen düğme görünürken içeriğin sonunda boşluk var, kapatınca kalkar (375 px)", async ({ page }) => {
+// Yüzen "Kütüphaneye sor" düğmesi bir ekran kaydırınca belirir, sayfa altı görününce çekilir (içeriğin sonunu örtmez)
+test("yüzen düğme ortada görünür, sayfanın başında ve sonunda gizlidir, kapatınca dönmez (375 px)", async ({ page }) => {
   await page.setViewportSize({ width: 375, height: 812 });
   await page.goto("/", { waitUntil: "load" });
-  const altBosluk = () => page.locator("main#icerik").evaluate((m) => parseFloat(getComputedStyle(m).paddingBottom));
-  await expect(page.locator("#nudge-sor")).toBeHidden();
-  await page.evaluate(() => scrollTo({ top: innerHeight * 1.5, behavior: "instant" }));
-  await expect(page.locator("#nudge-sor")).toBeVisible();
-  expect(await altBosluk()).toBeGreaterThanOrEqual(80);
+  const dugme = page.locator("#nudge-sor");
+  const kaydir = (y: number) => page.evaluate((top) => scrollTo({ top, behavior: "instant" }), y);
+  await expect(dugme).toBeHidden();
+  await kaydir(1200);
+  await expect(dugme).toBeVisible();
+  await kaydir(1e6);
+  await expect(dugme).toBeHidden();
+  await kaydir(1200);
   // dispatchEvent: dev araç çubuğu (<astro-dev-toolbar>) 375 px'te kapat düğmesinin tıklamasını yutuyor
-  await page.locator("#nudge-sor [data-nudge-kapat]").dispatchEvent("click");
-  await expect.poll(altBosluk).toBeLessThan(80);
+  await dugme.locator("[data-nudge-kapat]").dispatchEvent("click");
+  await kaydir(1400);
+  await expect(dugme).toBeHidden();
 });
 
 // Kitap yazısı 375 px (Instagram uygulama içi tarayıcısı): tablo kendi kabında kayar, sayfa yana taşmaz

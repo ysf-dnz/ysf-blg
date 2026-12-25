@@ -221,8 +221,9 @@ const isActive = (href: string) => path === href || path.startsWith(href + "/");
           </details>
         </nav>
       </div>
-      <slot name="below-header" />
     </header>
+    {/* Hikâye şeridi yapışkan başlığın DIŞINDA: telefonda kaydırınca ekranın 200 pikselini kapatıyordu */}
+    <slot name="below-header" />
 
     <main id="icerik" class="mx-auto w-full max-w-5xl flex-1 px-4 py-8">
       <slot />

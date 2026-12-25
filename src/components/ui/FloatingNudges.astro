@@ -2,8 +2,8 @@
 /**
  * Yüzen tek düğme: "Kütüphaneye sor" (sağ alt). Eski Öğren / Üret çifti telefonda içeriğin üstünü kapatıyordu;
  * o kısayollar menüde ve sayfa altında (features/site/menuler.ts).
- * Nazik: ancak okur bir ekran boyu kaydırınca belirir, tek dokunuşla kapanır ve oturum boyunca dönmez.
- * Görünürken main'e alt boşluk verilir (global.css `body:has([data-nudge]…)`).
+ * Nazik: ancak okur bir ekran boyu kaydırınca belirir; yazı altı yardımcısı ya da sayfa altı görününce çekilir
+ * (içeriğin sonunu örtmesin); tek dokunuşla kapanır ve oturum boyunca dönmez.
  */
 import { R } from "@/lib/routes.ts";
 ---
@@ -33,20 +33,28 @@ import { R } from "@/lib/routes.ts";
       return false;
     }
   };
-  const goster = () => {
+  const ortulur = () =>
+    [...document.querySelectorAll("body > footer, [data-yazi-yardimci]")].some((x) => {
+      const k = x.getBoundingClientRect();
+      return k.top < innerHeight && k.bottom > 0;
+    });
+  const guncelle = () => {
     const kutu = document.getElementById("nudge-sor");
-    if (!kutu?.hidden || scrollY < innerHeight || kapali()) return;
-    kutu.hidden = false;
-    safeAnimate(
-      kutu,
-      [
-        { opacity: 0, transform: "translateY(12px)" },
-        { opacity: 1, transform: "translateY(0)" },
-      ],
-      { duration: 400, easing: "cubic-bezier(0.16,1,0.3,1)" },
-    );
+    if (!kutu) return;
+    const gizli = scrollY < innerHeight || kapali() || ortulur();
+    if (kutu.hidden === gizli) return;
+    kutu.hidden = gizli;
+    if (!gizli)
+      safeAnimate(
+        kutu,
+        [
+          { opacity: 0, transform: "translateY(12px)" },
+          { opacity: 1, transform: "translateY(0)" },
+        ],
+        { duration: 400, easing: "cubic-bezier(0.16,1,0.3,1)" },
+      );
   };
-  addEventListener("scroll", goster, { passive: true });
+  addEventListener("scroll", guncelle, { passive: true });
   document.addEventListener("click", (e) => {
     if (!(e.target as HTMLElement).closest("[data-nudge-kapat]")) return;
     document.getElementById("nudge-sor")!.hidden = true;
