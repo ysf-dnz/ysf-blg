@@ -1,0 +1,200 @@
+---
+title: "Build a DeepSeek Model (From Scratch): Güç değil, sıkışan yer"
+description: "Build a DeepSeek Model (From Scratch), DeepSeek'in yeniliklerini tüketici donanımında sıfırdan kodlatıyor. Beş yapı taşı, yarının planı ve zayıf noktası."
+pubDate: 2026-12-25
+category: "ai"
+tags: ["kitap", "yapay-zeka", "llm", "deepseek", "pytorch"]
+lang: "tr"
+liste: false
+kod: "KAVANOZ"
+kutuphaneNode: "c7da4194-d357-4eb9-a87f-a6dca2df141b"
+kitap:
+  ad: "Build a DeepSeek Model (From Scratch)"
+  yazar: "Raj Abhijit Dandekar, Rajat Dandekar, Sreedath Panat, Naman Dwivedi"
+  yayinevi: "Manning"
+  yil: 2026
+  resmiSayfa: "https://www.manning.com/books/build-a-deepseek-model-from-scratch"
+  kapak: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-build-a-deepseek-model-kitap.jpg"
+  sinif: 1
+teslimat:
+  baslik: "Build a DeepSeek Model (From Scratch) Cheatsheet"
+  gorsel: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-build-a-deepseek-model-teslimat.png"
+cheatsheet:
+  sayfa: "/cheatsheet/build-a-deepseek-model-sifirdan-dil-modeli.html"
+  gorsel: "/cheatsheet/build-a-deepseek-model-sifirdan-dil-modeli.webp"
+podcast:
+  url: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-build-a-deepseek-model-podcast.mp3"
+  sureSn: 1366
+  boyut: 10928096
+  gorsel: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-build-a-deepseek-model-bolum.jpg"
+  bolumler:
+    - sn: 0
+      baslik: "Kaba kuvvet değil, zekice tasarlanmış algoritmalar"
+    - sn: 90
+      baslik: "Kapalı devler, açık kaynak ve DeepSeek R1 makalesi"
+    - sn: 194
+      baslik: "Dört aşamalı yol haritası ve çıkarım darboğazı"
+    - sn: 399
+      baslik: "KV Cache'in şişirdiği bellek ve MLA'nın gizli uzayı"
+    - sn: 565
+      baslik: "MoE: uzmanların karışımı ve yönlendirici"
+    - sn: 689
+      baslik: "MTP, FP8 ve DualPipe: gelişmiş eğitim teknikleri"
+    - sn: 959
+      baslik: "Eğitim sonrası: saf pekiştirmeli öğrenme"
+    - sn: 1140
+      baslik: "Bilgi damıtma ve sentetik veri sorusu"
+slaytlar:
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-build-a-deepseek-model-slayt-02.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-build-a-deepseek-model-slayt-03.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-build-a-deepseek-model-slayt-04.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-build-a-deepseek-model-slayt-05.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-build-a-deepseek-model-slayt-06.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-build-a-deepseek-model-slayt-07.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-build-a-deepseek-model-slayt-08.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-build-a-deepseek-model-slayt-09.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-build-a-deepseek-model-slayt-10.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-build-a-deepseek-model-slayt-11.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-build-a-deepseek-model-slayt-12.webp"
+sss:
+  - soru: "Bu kitabı izlemek için güçlü bir ekran kartı ya da süper bilgisayar gerekiyor mu?"
+    cevap: "Hayır. Uygulamalar tüketici donanımında çalışacak ölçüde küçültülmüş. İyi bir işlemcili dizüstü örneklerin çoğunu yavaş da olsa çalıştırır; 8-12 GB VRAM'li tek bir ekran kartı ya da Google Colab işi akıcılaştırır. Uzman karışımı deneyleri için 24-48 GB VRAM öneriliyor."
+  - soru: "Kitap DeepSeek'in kendi ağırlıklarını ya da eğitim verisini veriyor mu?"
+    cevap: "Hayır. Kitap DeepSeek'in tescilli eğitim verisini ya da birebir model ağırlıklarını kopyalamayı amaçlamıyor. Küçük veri setleriyle mimariyi ve eğitim tekniklerini sıfırdan kurup gözlemlemene odaklanıyor."
+  - soru: "Başlamadan önce ne bilmem gerekiyor?"
+    cevap: "Makine öğrenmesi ve derin öğrenmede temel bilgi gerekiyor. Python'da rahat kod yazman, PyTorch'un temel işlemlerini ve geri yayılımı bilmen, Transformer mimarisine aşina olman bekleniyor. Transformer'ı daha önce kendin kodlamış olman şart değil."
+  - soru: "MLA, kaliteyi düşürmeden belleği nasıl küçültüyor?"
+    cevap: "MQA ve GQA, dikkat başlıklarının kendine özgü anahtar ve değer izdüşümlerini azaltarak yer açar; bu da başlıkların uzmanlaşmasını engeller. MLA ise tek bir sıkıştırılmış gizli matrisi önbelleğe alır ve hesap anında her başlık için ayrı eğitilmiş matrislerle yeniden açar. Bellek küçülür, başlık çeşitliliği kalır."
+  - soru: "RoPE neden MLA ile doğrudan çalışmıyor?"
+    cevap: "MLA'nın verimi, sorgu ve anahtar ağırlıklarını konumdan bağımsız olarak önceden birleştiren bir hesap hilesine (absorption trick) dayanıyor. Standart RoPE konuma bağlı döndürme uyguladığı için bu hileyi bozuyor. DeepSeek dikkati, sıkıştırılmış bir içerik yolu ile RoPE uygulanan ayrı bir konum yoluna bölerek sorunu çözüyor (Decoupled RoPE)."
+  - soru: "Kitap modeli üretimde sunmayı ya da güvenliği anlatıyor mu?"
+    cevap: "Hayır. Kapsam mimariyi, eğitimi ve eğitim sonrası teknikleri sıfırdan anlamakla sınırlı. Modeli milyonlarca kullanıcıya sunmak, güvenlik filtreleri ve içerik denetimi kitabın dışında kalıyor."
+kaynaklar:
+  - baslik: "Build a DeepSeek Model (From Scratch) (Manning)"
+    url: "https://www.manning.com/books/build-a-deepseek-model-from-scratch"
+    tur: "kitap"
+  - baslik: "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning (arXiv, Ocak 2025)"
+    url: "https://arxiv.org/abs/2501.12948"
+    tur: "makale"
+  - baslik: "Kitabın kod deposu (VizuaraAILabs/DeepSeek-From-Scratch)"
+    url: "https://github.com/VizuaraAILabs/DeepSeek-From-Scratch"
+    tur: "makale"
+  - baslik: "Build a DeepSeek Model (From Scratch) kapak görseli (Manning)"
+    url: "https://images.manning.com/book/8/0ee4ce1-32e1-4b89-8224-8c34975437f9/Dandekar-HI.png"
+    tur: "kitap"
+---
+
+Reel'in altına **KAVANOZ** yazıp geldiysen, söz verdiğim tek sayfalık Build a DeepSeek Model (From Scratch) Cheatsheet hemen aşağıda. En üstte kitabın sesli özeti ve NotebookLM'in tek sayfalık özeti de var.
+
+<Callout type="ipucu" baslik="Kısa cevap">
+Raj Abhijit Dandekar ve üç yazara göre güçlü bir dil modelini anlamak için dev bütçe ya da süper bilgisayar gerekmiyor. Kitap DeepSeek'in yeniliklerini tek tek ele alıyor: önce standart yaklaşımın tıkandığı yeri gösteriyor, sonra çözümü sıfırdan kodlatıyor ve parçaları tüketici donanımında çalışan küçük bir DeepSeek'te birleştiriyor. Python ve PyTorch bilen, modelin içini merak edenler için yazılmış.
+</Callout>
+
+<Teslimat {...frontmatter.teslimat} />
+
+Cheatsheet'te olanlar, metin olarak:
+
+- Ana fikir: güç değil, sıkışan yer.
+- Önbellek (KV Cache): geçmiş token yeniden hesaplanmaz; bedeli büyüyen bellek.
+- Gizli dikkat (Multi-Head Latent Attention): anahtar ve değer tek gizli matriste; her başlık için yeniden kurulur.
+- Uzman karışımı (Mixture-of-Experts): her token'a birkaç uzman; paylaşılan genelci uzmanlar.
+- Eğitim (Multi-Token Prediction, FP8): birden çok token'ı birden tahmin; 8 bitlik FP8 kuantizasyonu, eğitim hattı.
+- Damıtma (Knowledge Distillation): dev modelin bilgisi küçüğe; ince ayar, pekiştirmeli öğrenme.
+- Yarın başla: Colab ya da tek ekran kartı; depoyu aç, dört dikkati ölç.
+
+## Build a DeepSeek Model (From Scratch) ne anlatıyor?
+
+Kitabın iddiası şu: bir dil modelinin bellek, ölçek, eğitim ve akıl yürütme yeniliklerini kavramak için süper bilgisayara ihtiyacın yok. Tüketici donanımında küçük bir DeepSeek'i parça parça kendin kurabilirsin.
+
+Reel'deki benzetme şuydu: mutfakta bir kavanoz açılmıyor. Abin havluyla sıktı, havlu yırtıldı. Baban asıldı, bileği burkuldu. Sen bıçak soktun, bıçak kırıldı. Anneannen ise hiç asılmadı; sıkışan yeri buldu, kaşığı soktu, hafifçe çevirdi. Çünkü kapağı güç değil, içeri giren hava açar.
+
+Kavanoz benim benzetmem, kitapta yok. Karşılıkları ise kitabın: sıkışan yer bellek, kaşık sıkıştıran dikkat (MLA), hafifçe çevirmek damıtma, açılan kapak da dizüstünde çalışan küçük DeepSeek. Kitabın kendi cümlesi daha kısa: "Don't worry, you won't need a supercomputer!" Yani merak etme, süper bilgisayara ihtiyacın olmayacak.
+
+## Dandekar, Dandekar, Panat ve Dwivedi kim, neden dinlemeli?
+
+Dört yazarın ortak yanı, bu konuyu kitaptan önce binlerce öğrenciye anlatmış olmaları. Manning'in sayfasına göre Raj Abhijit Dandekar, Rajat Dandekar ve Sreedath Panat, yapay zekâ ajanları ve uygulamaları üzerine onlarca eğitim veren Vizuara Labs'in kurucu ortakları. Naman Dwivedi ise yapay zekâ araştırmacısı.
+
+Kitabın çıkış noktası, Şubat 2025'te başlayan "Build DeepSeek from Scratch" adlı YouTube serisi. Orada DeepSeek'ten ilham alan bir dil modelinin her parçasını kodlayarak anlattılar. Kitap, DeepSeek ekibinin açıkça yayımladığı teknik raporları adım adım izlenen bir rehbere çeviriyor. Anlattıklarını ölçmüşler de: dört dikkat mekanizmasını sıfırdan kurup TinyStories veri setinde 5.000 eğitim adımı boyunca kıyaslamışlar.
+
+## Bu kitap neden şimdi önemli?
+
+Çünkü daha çok paranın daha iyi model demek olduğu varsayımı Ocak 2025'te sarsıldı. Kitabın anlattığına göre 2020'lerin başında büyük dil modelleri, OpenAI'ın GPT serisi ve Google'ın PaLM'ı gibi kapalı ve yalnız ücretli API'yle erişilen sistemlerdi; açık kaynaklı modeller bir nesil geriden geliyordu.
+
+Sonra Meta, LLaMA ve LLaMA-2'yi araştırmacılara açtı; 2023'te Çin'de Liang Wenfeng liderliğinde kurulan DeepSeek de model ağırlıklarını serbestçe paylaştı. Kitabın aktardığına göre Ocak 2025'te yayımlanan DeepSeek-R1 makalesi, açık kaynaklı bir modelin AIME 2024 matematik testinde ve Codeforces kodlama yarışmalarında OpenAI'ın o1 modeliyle başa baş geldiğini ya da onu geçtiğini gösterdi.
+
+Maliyet tarafı bir açıklama: modelin, önde gelen OpenAI modellerinin eğitim maliyetinin çok küçük bir kısmıyla eğitildiği duyuruldu. Kitap da böyle aktarıyor. Reel'deki "Daha çok para, daha iyi model sanıyorsun. Değil." cümlesi buradan geliyor.
+
+İkinci baskı bellek. Model her yeni token'da geçmişi yeniden hesaplamasın diye anahtar ve değer matrislerini önbellekte tutar; bağlam uzadıkça önbellek şişer. Kitaba göre API sağlayıcılarının büyük bağlam pencereleri için daha yüksek ücret istemesinin doğrudan nedeni bu.
+
+## Kimler okumalı, kimler okumamalı?
+
+Modelin içini kod yazarak görmek isteyen okumalı; hazır bir modeli kullanmak ya da üretime almak isteyen için doğru kitap değil.
+
+Kime göre:
+
+- Python'da rahat kod yazan, PyTorch'un temel işlemlerini ve geri yayılımı bilen geliştiriciler.
+- Transformer mimarisine aşina olan ve yapay zekâ araştırmacısı olmayı hedefleyenler.
+- Süper bilgisayarı olmayanlar: makul bir işlemcili dizüstü, 8-12 GB bellekli (VRAM) tek bir ekran kartı ya da Google Colab yetiyor.
+
+Kime göre değil:
+
+- Makine öğrenmesi, Python ve PyTorch temeli olmayanlar: kitap bunları ön koşul sayıyor.
+- DeepSeek'in tescilli eğitim verisini ya da birebir ağırlıklarını arayanlar.
+- Dev modellerin dağıtık eğitim altyapısını, modeli milyonlarca kullanıcıya sunmayı ya da güvenlik filtrelerini öğrenmek isteyenler.
+
+## Küçük DeepSeek'in yol haritası: beş yapı taşı
+
+Kitap yolu dört aşamaya bölüyor: önbellek temeli, çekirdek mimari, gelişmiş eğitim teknikleri ve eğitim sonrası. Çekirdek mimarinin iki parçasını ayrı sayınca beş yapı taşı çıkıyor.
+
+| Yapı taşı | Ne demek | Kitaptaki örnek | Bugün atılacak adım |
+| --- | --- | --- | --- |
+| **Anahtar-değer önbelleği** (Key-Value Cache; Multi-Query Attention, Grouped-Query Attention) | Model geçmişi her token'da baştan hesaplamasın diye anahtar ve değer matrislerini saklar. Bedeli büyüyen bellek; ilk çözümler (MQA, GQA) ifade gücünden ödün verir. | DeepSeek-V3 ölçeğinde 100.000 token'lık bir dizinin önbelleği kuramsal olarak yaklaşık 400 GB. MQA bunu 3 GB'ın biraz üstüne indiriyor, ama bütün başlıkları tek temsile zorluyor. | Basit bir metin üretim döngüsü kodla; `num_groups` ayarını değiştirip bellek ve başarım farkına bak. |
+| **Gizli dikkat ve ayrıştırılmış konum kodlaması** (Multi-Head Latent Attention, Decoupled Rotary Positional Encoding) | Anahtar ve değer tek bir sıkıştırılmış gizli matriste tutulur, hesap anında her başlık için yeniden açılır. Konum bilgisi ayrı bir yoldan taşınır. | Aynı 400 GB yaklaşık 57 kat küçülüp 7 GB dolayına iniyor. Yazarların deneyinde önbellek 48 MB'tan 12 MB'a düşerken doğrulama şaşkınlığı (perplexity) iyileşiyor: 10,06'ya karşı 10,72. | Deponun 3. bölüm klasöründeki kıyaslamayı çalıştır: standart dikkat, MQA, GQA ve MLA aynı veride. |
+| **Uzman karışımı** (DeepSeek Mixture-of-Experts) | Yoğun katmanın yerine küçük uzman ağlar geçer; bir yönlendirici her token için yalnız birkaçını çalıştırır. Paylaşılan genelci uzmanlar ve ana eğitimi bozmayan yük dengeleme eklenir. | Yazarların deneyinde klasik yardımcı kayıpla 7 ve 17 numaralı uzmanlar aşırı yükleniyor, 10 ve 16 atıl kalıyor; dinamik sapma yöntemiyle dağılım dengeleniyor. | 4. bölümdeki yönlendiriciyi çalıştır, hangi uzmanın ne sıklıkla seçildiğini çizdir. |
+| **Çoklu token tahmini ve FP8** (Multi-Token Prediction, FP8 quantization) | MTP modeli art arda birkaç token'ı tahmin edecek biçimde eğitir. FP8 ağırlıkları ve aktivasyonları 8 bite indirir, hassas hesapları yüksek hassasiyette bırakır. | Tahmin derinliği 3 iken model, girdinin son token'ından sonraki üç sözcüğü sırayla tahmin ediyor. | 5. bölümdeki MTP modülünü kısa bir metinde dene; tek ve çok adımlı tahmini karşılaştır. |
+| **Eğitim sonrası** (Supervised Fine-Tuning, Reinforcement Learning, Knowledge Distillation) | İnce ayar ve pekiştirmeli öğrenme modele adım adım akıl yürütme kazandırır; sonra büyük öğretmen modelin bilgisi küçük öğrenci modellere damıtılır. | 1. bölümdeki özete göre, yaklaşık 671 milyar parametreli DeepSeek-V3'e dayanan R1'den 1,5 milyar parametreye kadar inen öğrenci modeller damıtılıp açık kaynak yayımlandı. | 1,5 ya da 7 milyar parametreli damıtılmış modellerden birini indir, akıl yürütme çıktısını incele. |
+
+Beşinci satıra bir not: bu yazının dayandığı erken erişim baskısı 5. bölümde bitiyor; ince ayar, pekiştirmeli öğrenme ve damıtma o baskıda yalnız 1. bölümdeki özetle geçiyor. Bu tekniklerden ikisini küçük bir modelde kodlanmış görmek istersen [ödülle eğitimi ve damıtmayı adım adım kuran Build a Reasoning Model yazısına](/yazilar/build-a-reasoning-model-akil-yurutme) bak.
+
+## Yarın sabah ne yapmalı?
+
+İşe ön koşulları ve ortamı hazırlayarak başla. Kitaptan çıkan sıra şöyle:
+
+1. Ön koşulları yokla: Python, PyTorch'un temel işlemleri, geri yayılım ve Transformer'ın genel yapısı.
+2. Ortamı kur: 8-12 GB VRAM'li bir ekran kartı ya da kitabın Google Colab yapılandırması.
+3. [Kitabın GitHub deposunu](https://github.com/VizuaraAILabs/DeepSeek-From-Scratch) aç; bölümlerin çalışan PyTorch kodları orada.
+4. İlk iki aşamayı çalıştır: önce önbellek darboğazını gözle, sonra 3. ve 4. bölümün kodlarıyla MLA'yı ve uzman karışımını küçük veriyle eğit.
+5. Üçüncü aşamaya geç: 5. bölümdeki çoklu token tahminini ve FP8'i dene.
+
+Kopyalayıp kendi deneyine uyarlayabileceğin ölçüm defteri:
+
+```text
+Deney: dört dikkat mekanizması, aynı veri seti, aynı adım sayısı
+Donanım (işlemci / ekran kartı ve VRAM / Colab):
+
+Mekanizma        Önbellek boyutu    Doğrulama şaşkınlığı
+Standart dikkat (MHA):
+MQA:
+GQA (num_groups = ...):
+MLA:
+
+1. Bellek en çok hangi geçişte küçüldü?
+2. Şaşkınlık (perplexity) hangisinde bozuldu, hangisinde korundu?
+3. Sıkışan yer neresiydi: işlemci mi, bellek mi?
+```
+
+## Kitabın zayıf noktası ne?
+
+En zayıf yanı, bu yazının dayandığı baskının yarım olması. Yazı kitabın erken erişim baskısına (ikinci sürüm) dayanıyor ve o baskı 5. bölümün sonunda bitiyor: eğitim hattı, ince ayar ile pekiştirmeli öğrenme ve damıtma bölümleri orada yok. Kitabın son baskısı 24 Kasım 2026'da çıktı ve Manning'in sayfasına göre sekiz bölüm; son üç bölüm bu yazıya girmedi.
+
+İkinci nokta kapsam. Kitap bilerek küçük veri setleri ve küçültülmüş modellerle çalışıyor; dev ölçekli eğitim altyapısı, modeli kullanıcıya sunmak ve güvenlik filtreleri kapsam dışında. Tablodaki 400 GB ve 7 GB da kuramsal hesap; yazarların kendi deneyi megabaytlarla ölçülüyor. Dizüstündeki küçük model sana mekanizmayı öğretir, aynı mekanizmanın dev ölçekte nasıl davrandığını göstermez.
+
+## Slaytlar
+
+NotebookLM ile üretilmiş bir özettir, kitabın yerine geçmez.
+
+<Slaytlar gorseller={frontmatter.slaytlar} />
+
+## Sık sorulan sorular
+
+<SSS sorular={frontmatter.sss} />

@@ -1,0 +1,241 @@
+{
+  "surum": 1,
+  "dil": "tr",
+  "sureSn": 1366,
+  "kaynak": "Yerel konuşma tanıma (ggml-large-v3-turbo)",
+  "olusturuldu": "2026-12-25",
+  "paragraflar": [
+    {
+      "sn": 0,
+      "metin": "Öğrenmeye, sistemlerin arka planındaki asıl mekanizmaları keşfetmeye aç olan sana kocaman bir merhaba. Bugün masamızda şey var, teknoloji dünyasında kartların tamamen yeniden dağıtılmasına sebep olan bir konu. Evet, gerçekten ezber bozan bir mimariyi konuşacağız bugün. Aynen öyle. Bu derinlemesine incelemede kapalı kapılar ardında böyle devasa veri merkezleri ve sınırsız bütçelerle dönen modern yapay zeka yarışının kurallarını değiştiren o meşhur modeli analiz edeceğiz."
+    },
+    {
+      "sn": 31,
+      "metin": "Temel kaynağımız da Raj Abhijit Dandekar ve ekibi tarafından kaleme alınan bir kitabın erken erişim nüshası. Build a DeepSeek Model, From Scratch, MIP V2 sürümü değil mi? Kendisi. Amacımız da şu, trilyon dolarlık şirketlerin domine ettiği bu alanda DeepSeek gibi görece çok daha küçük bir açık kaynak projesi bu donanım kısıtlamalarını nasıl aştı?"
+    },
+    {
+      "sn": 54,
+      "metin": "Yani o devlere nasıl kafa tuttu? Hem de sadece kaba kuvvetle değil. Kesinlikle. Yani daha fazla GPU yığarak değil de zekice tasarlanmış algoritmalarla bunu nasıl başardıklarını sanki modeli şu an seninle birlikte kodluyormuşuz gibi inceleyeceğiz. Görece daha kısıtlı bir bütçeyle en son teknoloji seviyesinde bir model nasıl inşa edilir diyorsan şu an tam doğru yerdesin."
+    },
+    {
+      "sn": 79,
+      "metin": "Ya bu gerçekten de teknoloji tarihinde nadir görülen bir kırılma noktası. Yani donanım ve yazılım optimizasyonunun sınırlarının bu kadar zorlandığı çok az an vardır. Bu noktaya nasıl geldiğimizi anlamak için önce yapay zeka ekosisteminin o yakın geçmişteki dinamiklerine bir bakmamız lazım. O tablo çok netti aslında yakın zamana kadar."
+    },
+    {
+      "sn": 101,
+      "metin": "Kesinlikle. Bir yanda OpenAI'ın o kapalı ekosistemdeki modelleri var. GPT serisi falan. Diğer yanda Google'ın o devasa kaynaklarla eğittiği PaLM gibi mimariler. Açık kaynak dünyasında ise evet iyi modeller vardı. Ama genel kabul gören bir gerçek vardı sektörde. Hep bir adım geriden gelirler algısı."
+    },
+    {
+      "sn": 121,
+      "metin": "Aynen öyle. Açık kaynak her zaman o kapalı devlerin bir veya iki nesil gerisinden gelirdi. Ancak işte 2023 yılında Liang Wenfeng liderliğinde Çin'de kurulan bu laboratuvarın hamleleri, özellikle de Ocak 2025'te yayınladıkları o DeepSeek R1 makalesi bu durumu tamamen değiştirdi."
+    },
+    {
+      "sn": 141,
+      "metin": "Kitaptaki verilere bakınca insan gerçekten inanamıyor. O zorlu AIME 2024 matematik testlerinde veya Codeforces kodlama yarışmalarında R1 doğrudan OpenAI'ın o1 modeliyle kafa kafaya yarışıyor. Hatta bazı yerlerde geçiyor. Ve bunu o şirketlerin harcadığı bütçenin sadece çok ufak bir kısmıyla yapıyorlar."
+    },
+    {
+      "sn": 162,
+      "metin": "İşte bu yüzden bu konu seni yani dinleyicimizi çok yakından ilgilendiriyor. Bu işin sadece bir şirket başarısı olmasından ziyade yapay zekanın demokratikleşmesi anlamına geliyor bu. Çünkü API arkasına saklamadılar modeli. Evet model ağırlıklarını açtılar. Bu da demek oluyor ki artık böyle devasa bir süper bilgisayara sahip olmadan da tüketici donanımlarında bile en üst düzey yapay zeka çalıştırılabiliyor."
+    },
+    {
+      "sn": 189,
+      "metin": "Peki bunu tam olarak nasıl başardılar? Yani o verimlilik sıçramasını sağlayan şey ne? Kaynak metnimiz bu süreci kurarken temelde dört aşamalı bir yol haritası sunuyor aslında. Doğru. Dört ana sütun üzerine inşa ediyorlar sistemi. Dinleyicimiz için bunu bir özetleyeyim önce. Birinci aşama KV Cache yani anahtar değer önbelleği temeli."
+    },
+    {
+      "sn": 210,
+      "metin": "İkinci aşama o çekirdek mimari dediğimiz kısım yani MLA ve MoE teknolojileri. Üçüncü aşamada gelişmiş eğitim teknikleri var. Bu MTP ve FP8 konuları. Ve son aşamada eğitim sonrası yani RL ve bilgi damıtma. Harika bir özet oldu ama bu aşamaların çözdüğü asıl problemi anlamadan bu terimler havada kalır biraz."
+    },
+    {
+      "sn": 233,
+      "metin": "Çıkarım dar boğazına inmemiz gerekiyor bence. Otokorelasyonlu yani otoregresif metin üretimi. Bizi dinleyen herkes ekranında o kelimelerin tek tek nasıl aktığını bilir JetGPT kullanırken falan. Kelimelerin ekrana daktilo gibi düşme anı evet. İşte o kaputun altına baktığımızda ekrana düşen her bir yeni kelime için sistemin inanılmaz yani akıl almaz bir hesaplama yükü altına girdiğini görüyoruz."
+    },
+    {
+      "sn": 261,
+      "metin": "Neden böyle bu? Ya burada eğitim süreci ile çıkarım yani inference süreci arasındaki o devasa fark kilit rol oynuyor. Eğitimde trilyonlarca veriyi okur model ama çıkarımda sen bir soru sorduğunda modelin mimarisinden geçen her girdi o standart transformerların kalbi olan çoklu başlı dikkat yani multi-head attention mekanizmasına girer."
+    },
+    {
+      "sn": 285,
+      "metin": "Orada ciddi bir matematik dönüyor arka planda. Hem de nasıl modele verdiğin metindeki her bir kelime aslında her bir token diyelim 3 farklı ağırlık matrisi ile çarpılır ve 3 yeni vektöre dönüşür. Sorgu yani query, anahtar yani key ve değer yani value. Klasik QKV matrisleri."
+    },
+    {
+      "sn": 306,
+      "metin": "Bu QKV mantığını zihne canlandırmak için benim çok sevdiğim bir analoji var. Düşünsene cümleyi bir kokteyl partisi gibi düşün. Sorgu matrisi bir kelimenin cümlenin geri kalanına yönelttiği şeydir. Benim bağlamım için kimde ne bilgi var sorusudur. Çok güzel bir benzetme. Anahtar da o zaman yakalarındaki isimlikler oluyor."
+    },
+    {
+      "sn": 328,
+      "metin": "Aynen öyle. Anahtar matrisi diğer kelimelerin yaka kartıdır. Benim taşıdığım bilgi türü budur der. Değer matrisi de o kelimenin cüzdanındaki asıl paradır. Yani öz bilginin asıl anlamın kendisidir. Ve modelde hangi kelimenin hangisiyle ne kadar ilişkili olduğunu bulmak için sorguyla anahtar matrislerini çarpar, dikkat skorlarını elde eder, sonra bunu normalize edip değer matrisiyle çarpar, böylece kelime o bağlamla zenginleşmiş olur."
+    },
+    {
+      "sn": 361,
+      "metin": "Ama işte sorun tam burada başlıyor değil mi? Kaynaktaki o meşhur the next day is bright örneği. Evet, kitap o örnek üzerinden çok net açıklıyor darboğazı. Diyelim model the next day is kısmını okudu ve bright kelimesini tahmin edecek. O bright kelimesini bulmak için tüm cümleyi baştan işliyor."
+    },
+    {
+      "sn": 381,
+      "metin": "Sonraki kelime için, diyelim ki sunny kelimesi gelecek, the next day is bright sunny demek için her şeyi en baştan bir daha hesaplıyor. Ya bu inanılmaz bir işlem gücü israfı. Yani üretilen her bir tekil token için devasa mimarinin içinden tam bir hesaplama geçişi yapılıyor. İşte bu israfı önlemek için endüstri standardı olarak KV Cache kullanılır."
+    },
+    {
+      "sn": 405,
+      "metin": "Yani geçmiş kelimelerin anahtar ve değer matrisleri bellekte tutulur ki her seferinde baştan hesaplanmasın. Ama o da belleği şişiriyor tabii. Aynen öyle. Bağlam penceresi uzadıkça, sen uzun uzun promptlar girdikçe o KV Cache devasa boyutlara ulaşıyor. GPU'nun belleğini tamamen dolduran ve sistemi yavaşlatan asıl suçlu bu ön bellek şişmesi zaten."
+    },
+    {
+      "sn": 428,
+      "metin": "Yani modeli yavaşlatan şey aslında o meşhur çip gücü, işlemci gücü falan değil. Baya bellek kapasitesi. MQA gibi eski yöntemler bunu sıkıştırmaya çalışıyordu ama o da kaliteyi bozuyordu. İşte kitabın birinci ve ikinci aşamasında bahsettiği o büyük yenilik, DeepSeek'in MLA mimarisi burada devreye giriyor. Multi Head Latent Attention."
+    },
+    {
+      "sn": 450,
+      "metin": "Belleği daraltırken doğruluğu nasıl koruyorlar? MLA mimarisinin arkasındaki asıl mühendislik dehası o gizli uzay. Yani Latent Space dedikleri kavram. MLA her bir dikkat başlığı için böyle ayrı ayrı koca koca anahtar ve değer matrislerini bellekte tutmuyor. Bunun yerine bu matrisleri çok daha düşük boyutlu tek bir gizli vektöre sıkıştırıyor."
+    },
+    {
+      "sn": 476,
+      "metin": "Bir tür kayıpsız zip dosyası gibi. Çok benzer bir mantık. Model geçmişteki bir kelimenin bağlamına ihtiyaç duyduğunda gidip o sıkıştırılmış küçük vektörü alıyor ve anında sadece o anlık işlem için K ve V matrislerini yeniden açıyor. Peki kelimelerin sırası ne olacak? Çünkü bir dil modelinde kelimelerin sırası cümlenin anlamı için her şeydir."
+    },
+    {
+      "sn": 500,
+      "metin": "Belleği bu kadar agresif bir şekilde sıkıştırırken cümlenin yapısını bozmadan bunu nasıl yapıyorlar? İşte MLA'yin o en zekici hamlesi devreye giriyor burada. Ayrıştırılmış konumsal kodlama. Kitaptaki İngilizce tabiriyle Decoupled RoPE. Model kelimelerin içerik bilgisini o küçük gizli vektöre sıkıştırıyor."
+    },
+    {
+      "sn": 523,
+      "metin": "Evet ama kelimenin cümlede nerede durduğunu belirten konum bilgisini sıkıştırmıyor. Onu dışarıda bırakıyor yani. Aynen. Konum bilgisi içerikten bağımsız olarak ayrı bir şekilde taşınıyor. Bu sayede bellek kullanımı standart yöntemlerin onda birine kadar düşerken model metnin yapısına dair hiçbir şey unutmuyor."
+    },
+    {
+      "sn": 545,
+      "metin": "Olağanüstü bir verimlilik sıçraması bu. MLA ile o bellek tıkanıklığını aştıklarını anladık ama sorun bitmiyor ki. Elimizde hala parametre sayısı açısından devasa bir model var. Yani 671 milyar parametreden bahsediyoruz. Her token için bu milyarlarca parametrenin çalışması demek, evdeki bilgisayarın alev alması demek. Burada da çekirdek mimari adımındaki ikinci büyük olay devreye giriyor."
+    },
+    {
+      "sn": 569,
+      "metin": "MoE. Mixture of Experts, uzmanların karışımı. Evet, bunu nasıl entegre ediyorlar? Şöyle düşün, standart yoğun sinir ağlarında modele giren tek bir veri için bile sistemdeki tüm nöronlar ayağa kalkar, hepsi çalışır. Bu kadar büyük modellerde bu sürdürülebilir bir şey değil. Enerji yetmez buna."
+    },
+    {
+      "sn": 590,
+      "metin": "MoE mimarisinde ise ağ, her biri belli bir konuda uzmanlaşmış, yüzlerce küçük alt ağa bölünüyor. Uzmanlara bölünüyor yani. Evet, modele bir veri geldi diyelim. Mesela sen karmaşık bir Python kodu verdin. Sistemdeki bir yönlendirici, bir router mekanizması var. Bu veriyi analiz ediyor ve girdiyi tüm ağa yaymak yerine sadece kodlama konusunda özel olarak eğitilmiş 8 tane uzmana yönlendiriyor."
+    },
+    {
+      "sn": 618,
+      "metin": "İnanılmaz. Yani toplamda 671 milyarlık bir kapasite var ortada ama tek bir kelime işlenirken aktif olarak çalışan parametre sayısı sadece 37 milyar civarında kalıyor. Donanım optimizasyonunun zirvesi resmen. Peki bu router yani yönlendirici arkadaş hangi uzmanın doğru uzmanı olduğunu nereden biliyor?"
+    },
+    {
+      "sn": 639,
+      "metin": "Kaynak metinde noisy top-k gating diye havalı bir terim geçiyor. Yönlendirici aslında kendi içinde çalışan minik bir sinir ağı, eğitimi sırasında hangi uzmanların hangi veri türlerinde başarılı olduğunu, nerede düşük hata verdiğini öğreniyor. Gelen her kelime için uzmanlara bir skor atıyor ve en yüksek skoru alan K sayıdaki uzmanı mesela en iyi 8 uzmanı aktif ediyor."
+    },
+    {
+      "sn": 665,
+      "metin": "O baştaki noisy yani gürültü kısmı ne işe yarıyor peki? O çok kritik, araya eklenen o gürültü faktörü modelin hep aynı popüler uzmanlara yüklenmesini engelliyor. Eğer o olmasaydı model her şey için aynı birkaç uzmana giderdi, diğer uzmanlar atıl kalırdı. Yük dengesini sağlayarak ağın tamamının verimli bir şekilde eğitilmesini garantiliyorlar bu sayede."
+    },
+    {
+      "sn": 689,
+      "metin": "Çok mantıklı, yani MLA ile bellek sorunu çözüldü, MoE ile işlemci yükü hafifledi, yol haritasının üçüncü aşamasına geldik şimdi, gelişmiş eğitim teknikleri. Burada kaynakta gözüme ilk çarpan şey MTP oldu, Multi Token Prediction. Normalde modellerin sadece bir sonraki kelimeyi tahmin ettiğini konuşmuştuk az önce."
+    },
+    {
+      "sn": 713,
+      "metin": "MTP bu kuralı nasıl yıkıyor? Geleneksel modeller hep bir adım sonrasını düşünür, adım adım gider. Ama DeepSeek eğitim aşamasında modele diyor ki, hayır sadece sıradaki kelimeyi değil, aynı anda iki adım ve üç adım sonrasını da tahmin edeceksin. Yani aynı anda N plus 1, N plus 2, N plus 3'ü bulmaya çalışıyor."
+    },
+    {
+      "sn": 735,
+      "metin": "Aynen öyle. Ortak bir taban model üzerinden farklı tahmin başlıkları paralel çalışıyor. Bunun çok büyük iki avantajı var. Birincisi, çıkarım hızı inanılmaz artıyor. İkincisi ve asıl önemlisi, modeli çok daha iyi planlamaya zorluyor bu durum. Nasıl yani? Sadece bir adım sonrasını düşünen bir model, cümlenin sonunu nasıl bağlayacağını bilemeyebilir."
+    },
+    {
+      "sn": 757,
+      "metin": "Kervan yolda düzülür mantığıyla ilerler. Ama üç adım sonrasını aynı anda düşünmek zorunda kalırsan, gramer ve mantık yapısını baştan çok daha derinlemesine kurman gerekir. Satrançta üç hamle sonrasını düşünmek gibi. Kesinlikle öyle. Bir de FP8 kuantizasyonu konusu var. Benim gibi böyle donanım mimarisine meraklı biri için işin en pratik yanlarından biri bu bence."
+    },
+    {
+      "sn": 780,
+      "metin": "Çünkü yapay zeka eğitiminde yıllarca FP16 veya BF16 dediğimiz o 16 bit kayan noktalı sayılar kullanıldı. Çözünürlük, hassasiyet önemliydi ama adamlar bunu 8 bit formatında yapmayı başarmış. Kuantizasyon aslında tam bir dengeleme sanatıdır. Sayıları temsil etmek için kullandığın bit sayısını yarı yarıya düşürdüğün an, bellek bant genişliği gereksinimi de yarı yarıya azalır, veri donanım üzerinde iki kat daha hızlı akar."
+    },
+    {
+      "sn": 809,
+      "metin": "Ama doğruluk kaybı riski var ortada. İşte ince çizgi o. DeepSeek'in buradaki asıl yeniliği tüm modeli körü körüne 8 bite düşürmemek oldu. Ağın özellikle böyle hassas hesaplamalar gerektiren belli başlı kritik noktaları var. Oraları yüksek çözünürlükte bıraktılar, genel büyük matriz çarpımlarını FP8'e sıkıştırdılar."
+    },
+    {
+      "sn": 830,
+      "metin": "Seçici davrandılar yani. Evet. Sinir ağları zaten doğası gereği bir miktar gürültüye toleranslıdır. Önemli olan hangi verinin sıkıştırılacağına doğru karar vermektir. Bu donanım optimizasyonlarından bahsetmişken, kitabın çok üzerinde durduğu o DualPipe mimarisine de girmek istiyorum. Çünkü devasa bir veri merkezinde binlerce GPU'nun aynı anda çalışmasını koordine etmek, inanın o modelin kodunu yazmaktan daha zor olabilir."
+    },
+    {
+      "sn": 857,
+      "metin": "Senkronizasyon kabusu resmen. Ben bu DualPipe'ı bir tür böyle hiç durmayan endüstriyel bir mutfak gibi düşündüm okurken. Yani şef bir siparişi hazırlayıp fırına veriyorsa ve o fırının boşalmasını beklerken boş boş duruyorsa o mutfaktan verim alamazsın. DualPipe paralelinde GPU bir veri kümesi için ileri yönlü o forward pass hesaplamasını yaparken, saniye bile beklemeden bir önceki verinin geriye dönük backward pass hata yayılımını işlemeye başlıyor."
+    },
+    {
+      "sn": 884,
+      "metin": "İletişim ve hesaplama döngüleri o kadar kusursuz iç içe geçiyor ki donanım asla boşta beklemiyor. Gerçekten muazzam bir orkestrasyon. Verdiğin mutfak örneği çok yerinde. Binlerce işlemcin var elinde, verinin bir çipten diğerine aktarılması milisaniyeler sürer. Bu da büyük ölçekte inanılmaz bir gecikme yaratır normalde."
+    },
+    {
+      "sn": 907,
+      "metin": "DualPipe o veri iletim sürelerini hesaplama sürelerinin tam arkasına gizliyor. Biri bitmeden diğeri başladığı için iletişim maliyeti neredeyse sıfıra iniyor. DeepSeek'in o dev modelleri rakiplerinin onda bir maliyetle eğitebilmesinin sırrı işte donanım seviyesindeki bu hatasız orkestrasyonda."
+    },
+    {
+      "sn": 928,
+      "metin": "O zaman buraya kadar olan kısmı bir toparlayayım dinleyicimiz için. MLA ile belleği çözdük, MoE ile işlemciyi rahatlattık, MTP ile modeli ileri görüşlü yaptık, FP8 ile hızı katladık ve DualPipe ile de mutfağı hiç durdurmadık. Harika. Ama bunların hepsi modelin hızlı ve ucuz olmasını sağlayan altyapısal şeyler."
+    },
+    {
+      "sn": 949,
+      "metin": "Evet, henüz zekadan bahsetmedik. Tam olarak onu diyeceksin. Bir modelin verimli çalışması onun zeki veya mantıklı olduğu anlamına gelmez ki. İşte kitabın son aşaması, R1 modelinin doğuşunu sağlayan post-training yani eğitim sonrası süreci burada parlıyor. Bir yapay zeka o zorlu matematik testlerini çözecek analitik derinliği nasıl kazanıyor?"
+    },
+    {
+      "sn": 973,
+      "metin": "İşte post-training süreci yapay zeka tarihinde gerçek bir paradigma değişimidir. Eskiden şöyleydi, bir modele muhakeme veya kodlama yeteneği kazandırmak istiyorsan, ona insanların adım adım çözdüğü binlerce problemi göstermen gerekirdi. İnsan verisiyle denetimli öğrenme. Aynen. Ama bu hem çok pahalı hem de insan zekasıyla, insanın hızıyla sınırlı bir yöntem."
+    },
+    {
+      "sn": 999,
+      "metin": "DeepSeek R1'in devrimi saf pekiştirmeli öğrenme, yani pure RL kullanması oldu. İnsanların hazırladığı o uzun düşünce zincirlerini modele vermek yerine modele sadece problemi verdiler. Ve bir de sonucu doğrulayabilecekleri kuralları verdiler."
+    },
+    {
+      "sn": 1019,
+      "metin": "Yani resmen cevap 42'dir ama oraya hangi yoldan gideceğini sen bul diyerek modeli devasa bir labirente attılar. Tam olarak bu oldu. Matematik ve kodlama zaten doğası gereği deterministik alanlar. Yazdığın kod ya çalışır ya çalışmaz, hata verir. Model kendi kendine binlerce farklı yol deniyor."
+    },
+    {
+      "sn": 1041,
+      "metin": "Yanlış sonuca gittiğinde sistemden eksi puan yiyor, doğru sonuca ulaştığında ödüllendiriliyor. Kendi kendini eğitiyor bir nevi. Evet, hiç insan yönlendirmesi olmadan uzun düşünme stratejileri geliştiriyor. Mesela hata yaptığını fark edip geriye dönmeyi öğreniyor. Bizi dinleyenler mutlaka görmüştür o think etiketleri arasında yazan uzun metinleri."
+    },
+    {
+      "sn": 1064,
+      "metin": "Evet, bir anda saniyelerce düşünüyor model ekranda. İşte o uzun akıl yürütme metinleri bu deneme yanılma labirentinin bir ürünü. Peki model bu kendi ürettiği başarılı stratejileri sonrasında nasıl kullanıyor? Kaynaklarda rejection sampling yani reddetme örneklemesi geçiyordu. Kendi kendini etiketleme konusu bence burada çok çarpıcı."
+    },
+    {
+      "sn": 1086,
+      "metin": "Kesinlikle. Model problemi çözerken bir sürü farklı yol üretiyor dedik ya, sonra geri dönüp kendi ürettiği o çözümlere bakıyor, en temiz, en mantıklı, en kısa yoldan gidenleri seçip bunları kendi sentetik eğitim verisi olarak kullanıyor. İnanılmaz. Model kendi kendinin öğretmeni oluyor yani."
+    },
+    {
+      "sn": 1108,
+      "metin": "İnsanların aylarca uğraşıp yazabileceği o kaliteli akıl yürütme verisini makine kendi başına dakikalar içinde binlerce kez üretebiliyor. Ve bu verilerle modelin genel dil ve mantık becerileri çok daha keskin hale getiriliyor. Ölçeklenme potansiyeli gerçekten korkutucu derecede iyi. Ama tüm bu anlattığımız süreçlerin sonunda elimize yine o 671 milyar parametreli koca çınar kalıyor."
+    },
+    {
+      "sn": 1134,
+      "metin": "Başında sen de söyledin, evimizdeki tüketici donanımlarıyla bu boyutta bir şeyi çalıştırmak imkansız. İşte bence kitabın anlattığı en vizyoner adım bilgi damıtma yani knowledge distillation burada sahneye çıkıyor. Bilgi damıtma demin bahsettiğimiz o demokratikleşme meselesinin kalbidir. Şimdi elimizde ayrı ayrıca pekiştirmeli öğrenme ile eğitilmiş, kusursuz mantık yürüten devasa bir R1 modeli var değil mi?"
+    },
+    {
+      "sn": 1160,
+      "metin": "Bunu öğretmen model olarak bir köşeye koyuyorlar. Ve o küçük modelleri getiriyorlar. Evet. Qwen veya Llama mimarileri üzerine kurulu 1.5 milyardan başlayıp 70 milyar parametreye kadar çıkan nispeten küçük açık kaynaklı öğrenci modelleri alıyorlar. Öğrenci modeller problemleri çözerken öğretmen modelin o ürettiği düşünce zincirlerini nasıl akıl yürüttüğünü satır satır inceliyor ve onu taklit etmeye çalışıyor."
+    },
+    {
+      "sn": 1191,
+      "metin": "Yani öğretmenin sahip olduğu o devasa ansiklopedik dünya bilgisini ezberlemeye çalışmıyorlar. Öğretmenin olaylara nasıl yaklaştığını nasıl düşündüğünü kopyalıyorlar. Tam üstüne bastın mantığı kopyalıyorlar. Bu damıtma işlemi sayesinde normalde devasa bir sunucu tarlası gerektiren o soyut muhakeme gücü boyut olarak senin evindeki bir dizüstü bilgisayara sığacak kadar küçülüyor."
+    },
+    {
+      "sn": 1214,
+      "metin": "Düşünsene trilyon dolarlık şirketlerin sır gibi sakladığı o analiz yeteneğini alıyorsun, açık kaynaklı 8 milyarlık küçük bir modelin içine enjekte ediyorsun. Gerçekten tek kelimeyle mühendislik devrimi bu. Tüm bunları birleştirdiğinde yani MLA'yle aşılanan bellek sorunundan bilgi damıtmaya kadar inovasyonun sadece daha fazla çip satın almak olmadığını görüyorsun."
+    },
+    {
+      "sn": 1237,
+      "metin": "Yazılım mimarisi zekice kurulmuş bir matematik kaba kuvvete karşı her zaman kazanır. Peki tüm bu algoritmik detayları, donanımı falan konuştuk gerçekten doyurucu oldu. Ama büyük resme baktığımızda aklıma bir şey takılıyor. Özellikle o post-training kısmında anlattığın saf pekiştirmeli öğrenme ve kendi ürettiği veriyle kendi kendini eğitme mevzusu."
+    },
+    {
+      "sn": 1261,
+      "metin": "Bu teknoloji felsefesi açısından biraz sarsıcı bir yöne gitmiyor mu sence? Çok derin bir yere gidiyor hem de. Bak bugüne kadar yapay zekanın gelişimindeki en büyük korku neydi biliyor musun? İnsanlığın ürettiği kaliteli verinin tükenmesi. İnternetin sonuna gelmek. Aynen. İnternetteki makaleler, kitaplar, yazılmış kodlar bir noktada bitecek, sınıra ulaşacaktı."
+    },
+    {
+      "sn": 1285,
+      "metin": "Ama R1'in bu sentetik veri üretme kapasitesi bize bambaşka bir ufuk açıyor. Eğer bir yapay zeka modeli dışarıdan hiçbir insan müdahalesi olmadan sadece temel kurallarla tamamen kendi kendine matematiksel ispatlar, yeni kod mimarileri, kusursuz mantıksal argümanlar üretebiliyorsa…"
+    },
+    {
+      "sn": 1308,
+      "metin": "Ve biz de bu sentetik veriyi alıp bir sonraki nesil modelleri eğitmek için kullanabiliyorsan… İşte soru da bu. İnsan verisinin bir darboğaz olmaktan çıktığı, yapay zekanın kendi mantıksal döngüsü içinde kendi evrimini hızlandırdığı o eşiği çoktan geçmiş olabilir miyiz? Sentetik verinin insan verisini tamamen gölgede bıraktığı bir döngü."
+    },
+    {
+      "sn": 1331,
+      "metin": "Bu gerçekten bilgi üretiminin ve zekanın gelişim tanımını baştan yazıyor. Düşünsene, insanlığın ürettiği internetin boyutu artık bir sınır değil. Bu çok çarpıcı bir düşünce. Bizi dinlerken eminim senin de zihninde yeni kapılar açılmıştır. Bu karmaşık mimarilerin, optimizasyonların ve mühendislik dehasının labirentine bizimle girdiğin için teşekkürler."
+    },
+    {
+      "sn": 1353,
+      "metin": "Kendi zihninde bu sistemleri deşmeye, arka planda çalışanı görünmez mekanizmaları sorgulamaya ve büyük soruları sormaya devam et. Zihnini her zaman açık tut. Başka bir derinlemesine incelemede görüşmek üzere."
+    }
+  ]
+}
