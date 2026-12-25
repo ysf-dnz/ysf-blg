@@ -291,7 +291,7 @@ export function ekonomiOzeti(h: EkonomiHam) {
 export const SUISTIMAL_ESIK = 5;
 
 /** Kişisel veri saklama (gün) — cron temizlikleri ve /gizlilik metni aynı sayıyı okur */
-export const SAKLAMA_GUN = { kayitImzasi: 7, davetZiyareti: 30 } as const;
+export const SAKLAMA_GUN = { kayitImzasi: 7, davetZiyareti: 30, aiIstek: 2 } as const;
 
 /**
  * Davet çiftliği şüphesi — lib/ekonomi.ts suistimalCte'nin SAF EŞLENİĞİ (ikisi birlikte değişir).

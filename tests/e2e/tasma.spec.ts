@@ -4,7 +4,7 @@ import { expect, test, type Page } from "@playwright/test";
 // "orantısız genişlik" gösterir (/kutuphane 320–375 px'te 577 px'e açılıyordu). Taşan, kırpılmamış öğeler mesajda;
 // düzeltme o öğede (grid-cols-1, min-w-0, flex-wrap, break-words) — body'ye overflow-x: hidden DEĞİL.
 const KITAP = "1E9H87IkhEepEAO0KddTg2NzO_JoUZUJ2"; // pdf: kilit kartında önizleme paneli var
-const SAYFALAR = ["/", "/kutuphane", `/kutuphane/kitap/${KITAP}`, "/topluluk", "/kurslar", "/etkinlikler", "/kulupler", "/harita", "/lider", "/uyeler", "/gundem", "/u/elif-celik",
+const SAYFALAR = ["/", "/sor", "/kutuphane", `/kutuphane/kitap/${KITAP}`, "/topluluk", "/kurslar", "/etkinlikler", "/kulupler", "/harita", "/lider", "/uyeler", "/gundem", "/u/elif-celik",
   // Kitap yazısı (Instagram DM bağlantısından telefonla gelinir): tablo, kopyala bloğu, künye, harita
   "/yazilar/context-engineering"];
 
@@ -54,16 +54,17 @@ for (const width of [390, 420, 640, 768])
       });
   });
 
-// B5: yüzen Öğren/Üret çubuğu (fixed bottom-4) görünürken main'e alt boşluk verilir; kapatılınca kalkar
-test("yüzen çubuk görünürken içeriğin sonunda boşluk var, kapatınca kalkar (375 px)", async ({ page }) => {
+// Yüzen "Kütüphaneye sor" düğmesi bir ekran kaydırınca belirir ve main'e alt boşluk verir; kapatılınca kalkar
+test("yüzen düğme görünürken içeriğin sonunda boşluk var, kapatınca kalkar (375 px)", async ({ page }) => {
   await page.setViewportSize({ width: 375, height: 812 });
-  await page.goto("/", { waitUntil: "domcontentloaded" });
+  await page.goto("/", { waitUntil: "load" });
   const altBosluk = () => page.locator("main#icerik").evaluate((m) => parseFloat(getComputedStyle(m).paddingBottom));
-  await expect(page.locator("#nudge-uret")).toBeVisible({ timeout: 10_000 }); // 4 sn sonra belirir
+  await expect(page.locator("#nudge-sor")).toBeHidden();
+  await page.evaluate(() => scrollTo({ top: innerHeight * 1.5, behavior: "instant" }));
+  await expect(page.locator("#nudge-sor")).toBeVisible();
   expect(await altBosluk()).toBeGreaterThanOrEqual(80);
   // dispatchEvent: dev araç çubuğu (<astro-dev-toolbar>) 375 px'te kapat düğmesinin tıklamasını yutuyor
-  await page.locator("#nudge-uret [data-nudge-kapat]").dispatchEvent("click");
-  await page.locator("#nudge-ogren [data-nudge-kapat]").dispatchEvent("click");
+  await page.locator("#nudge-sor [data-nudge-kapat]").dispatchEvent("click");
   await expect.poll(altBosluk).toBeLessThan(80);
 });
 

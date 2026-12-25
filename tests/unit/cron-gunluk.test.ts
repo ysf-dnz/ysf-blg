@@ -91,6 +91,7 @@ describe("GET /api/cron/gunluk (DB'siz)", () => {
       "bekleyen",
       "davet-ziyaret-temizlik",
       "imza-temizlik",
+      "ai-istek-temizlik",
       "etkinlikSonrasiIsle",
       "canlilik-havuzu",
     ]);
@@ -110,7 +111,7 @@ describe("GET /api/cron/gunluk (DB'siz)", () => {
       expect(vi.mocked(birKezCalistir).mock.calls.find((c) => c[0] === "ozel-lig")?.[1]).toBe("9");
       expect(await r.json()).toMatchObject({ ok: true, ozelLigHata: ["9: itest: lig sıralaması patladı"] });
       expect(hata).toHaveBeenCalledWith("ozelLigKapat", 9, expect.any(Error));
-      expect(h.log.slice(-5)).toEqual(["bekleyen", "davet-ziyaret-temizlik", "imza-temizlik", "etkinlikSonrasiIsle", "canlilik-havuzu"]);
+      expect(h.log.slice(-6)).toEqual(["bekleyen", "davet-ziyaret-temizlik", "imza-temizlik", "ai-istek-temizlik", "etkinlikSonrasiIsle", "canlilik-havuzu"]);
     } finally {
       h.ligler = [];
       hata.mockRestore();
@@ -144,7 +145,7 @@ describe("GET /api/cron/gunluk (DB'siz)", () => {
     hata.mockRestore();
     expect(r.status).toBe(200);
     expect(await r.json()).toMatchObject({ ok: true, suistimalHata: "itest: tarama patladı" });
-    expect(h.log.slice(1)).toEqual(["bayat-gorev", "aktifSezon", "ozelLigleriKapat", "bekleyen", "davet-ziyaret-temizlik", "imza-temizlik", "etkinlikSonrasiIsle", "canlilik-havuzu"]);
+    expect(h.log.slice(1)).toEqual(["bayat-gorev", "aktifSezon", "ozelLigleriKapat", "bekleyen", "davet-ziyaret-temizlik", "imza-temizlik", "ai-istek-temizlik", "etkinlikSonrasiIsle", "canlilik-havuzu"]);
   });
 
   it("işaretlenen sayısı rapora yazılır", async () => {
@@ -183,7 +184,7 @@ describe("GET /api/cron/gunluk (DB'siz)", () => {
       expect(r.status).toBe(200);
       expect(await r.json()).toMatchObject({ ok: true, sezonKapandi: ["2026 Eylül"], sezonHata: ["2026 Ağustos: itest: sezon patladı"] });
       expect(hata).toHaveBeenCalled();
-      expect(h.log.slice(-5)).toEqual(["bekleyen", "davet-ziyaret-temizlik", "imza-temizlik", "etkinlikSonrasiIsle", "canlilik-havuzu"]);
+      expect(h.log.slice(-6)).toEqual(["bekleyen", "davet-ziyaret-temizlik", "imza-temizlik", "ai-istek-temizlik", "etkinlikSonrasiIsle", "canlilik-havuzu"]);
     } finally {
       h.bitenler = [];
       h.patlayanSezon = "";

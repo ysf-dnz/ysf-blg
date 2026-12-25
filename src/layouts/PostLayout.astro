@@ -15,6 +15,7 @@ import Kunye from "@/features/posts/Kunye.astro";
 import KitapCagri from "@/features/posts/KitapCagri.astro";
 import IlgiliYazilar from "@/features/posts/IlgiliYazilar.astro";
 import YazarKutusu from "@/features/posts/YazarKutusu.astro";
+import YaziYardimcisi from "@/features/ai/YaziYardimcisi.astro";
 import Podcast from "@/components/mdx/Podcast.astro";
 import CheatSheet from "@/components/mdx/CheatSheet.astro";
 import { ilgiliYazilar, siradakiKitap } from "@/lib/ilgili.ts";
@@ -52,6 +53,8 @@ const kitapYazisi = Boolean(data.kitap);
 const listedekiler = allPosts.filter((p) => listedeMi(p.data));
 const ilgili = kitapYazisi ? ilgiliYazilar(post, listedekiler, 4) : [];
 const siradaki = kitapYazisi ? siradakiKitap(post, listedekiler) : undefined;
+// Yardımcının "Sırada" satırı: kitap yazısında en ilgili kitap, ötekilerde arşivdeki komşu yazı
+const sonrakiYazi = siradaki?.yazi ?? prev ?? next;
 // Çağrı kutusunun kütüphane bağlantısı: defter (kutuphaneNode) ya da adı eşleşen kitap
 const ad = data.kitap?.ad.toLocaleLowerCase("tr").trim();
 const kutuphaneKitabi = ad
@@ -187,6 +190,14 @@ const kutuphaneHedefi = notebook
       <div class="prose prose-lg max-w-[68ch] dark:prose-invert prose-headings:font-display prose-a:text-accent prose-blockquote:border-accent">
         <slot />
       </div>
+
+      {data.lang === "tr" && (
+        <YaziYardimcisi
+          slug={postSlug(post)}
+          headings={headings}
+          siradaki={sonrakiYazi && { baslik: sonrakiYazi.data.title, url: postPath(sonrakiYazi) }}
+        />
+      )}
 
       {data.kaynaklar && <Kaynaklar kaynaklar={data.kaynaklar} />}
 

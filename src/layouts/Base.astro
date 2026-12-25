@@ -12,7 +12,9 @@ import SocialLinks from "@/features/site/SocialLinks.astro";
 import FloatingNudges from "@/components/ui/FloatingNudges.astro";
 import Analytics from "@/features/site/Analytics.astro";
 import markaGorseli from "@/assets/marka/yusuf-deniz.webp";
+import { menuGruplari } from "@/features/site/menuler.ts";
 import { SAKLAMA_GUN } from "@/lib/economy.ts";
+import { R } from "@/lib/routes.ts";
 import type { SeoProps } from "@/features/seo/Seo.astro";
 
 interface Props {
@@ -32,12 +34,16 @@ const { title, description = t("site.description"), seo, ownJsonLd, sade } = Ast
 const pageTitle = title ? `${title} · ${t("site.title")}` : t("site.title");
 
 const nav = [
+  // Yardımcı yalnız Türkçe konuşur: İngilizce sayfalarda bağlantısı yok
+  ...(lang === "tr" ? [{ href: R.sor, label: t("nav.sor") }] : []),
   { href: "/topluluk", label: "Topluluk" },
   { href: localizePath("/yazilar", lang), label: t("nav.yazilar") },
   { href: localizePath("/kutuphane", lang), label: t("nav.kutuphane") },
   { href: localizePath("/projeler", lang), label: t("nav.projeler") },
   { href: localizePath("/hakkimda", lang), label: t("nav.hakkimda") },
 ];
+
+const gruplar = menuGruplari(lang);
 
 const path = Astro.url.pathname.replace(/\/$/, "") || "/";
 const isActive = (href: string) => path === href || path.startsWith(href + "/");
@@ -157,7 +163,7 @@ const isActive = (href: string) => path === href || path.startsWith(href + "/");
             </SignInButton>
           </Show>
           <Show when="signed-in">
-            {/* Girişli başlık (5 bağlantı + Panom + ✉️ + 🔔 + avatar) ~890 px'in altında sığmaz (640–880 px'te sayfa
+            {/* Girişli başlık (6 bağlantı + Panom + ✉️ + 🔔 + avatar) ~950 px'in altında sığmaz (640–880 px'te sayfa
                yana taşıyordu): bağlantılar ve Panom lg'den itibaren, altında mobil menüde */}
             <a
               href="/uye"
@@ -181,30 +187,36 @@ const isActive = (href: string) => path === href || path.startsWith(href + "/");
               </svg>
             </summary>
             <div
-              class="menu-pop absolute right-0 top-full z-40 mt-2 w-48 rounded-xl border border-line bg-surface-raised p-2 shadow-lg"
+              class="menu-pop absolute right-0 top-full z-40 mt-2 max-h-[calc(100dvh_-_var(--header-h)_-_1rem)] w-[min(22rem,calc(100vw-2rem))] overflow-y-auto overscroll-contain rounded-2xl border border-line bg-surface-raised p-3 shadow-lg"
             >
-              {
-                nav.map((item, i) => (
-                  <a
-                    href={item.href}
-                    style={`--i:${i}`}
-                    aria-current={isActive(item.href) ? "page" : undefined}
-                    class:list={[
-                      "block rounded-md px-3 py-2.5 text-sm transition-colors hover:bg-accent-soft hover:text-accent-strong",
-                      isActive(item.href)
-                        ? "font-semibold text-accent"
-                        : "text-ink",
-                    ]}
-                  >
-                    {item.label}
-                  </a>
-                ))
-              }
               <Show when="signed-in">
-                <a href="/uye" class="block rounded-md px-3 py-2.5 text-sm text-ink transition-colors hover:bg-accent-soft hover:text-accent-strong">
+                <a href="/uye" class="mb-2 flex min-h-11 items-center rounded-lg bg-accent-soft px-3 text-base font-medium text-accent-strong">
                   {t("uye.panel")}
                 </a>
               </Show>
+              {
+                gruplar.map((g, i) => (
+                  <div style={`--i:${i}`} class:list={[i > 0 && "mt-2 border-t border-line pt-2"]}>
+                    <p class="px-3 py-1 text-xs font-medium text-ink-muted">{g.baslik}</p>
+                    <ul class="grid grid-cols-2">
+                      {g.linkler.map((l) => (
+                        <li>
+                          <a
+                            href={l.href}
+                            aria-current={isActive(l.href) ? "page" : undefined}
+                            class:list={[
+                              "flex min-h-11 items-center rounded-lg px-3 text-base transition-colors hover:bg-accent-soft hover:text-accent-strong",
+                              isActive(l.href) ? "font-semibold text-accent" : "text-ink",
+                            ]}
+                          >
+                            {l.ad}
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))
+              }
             </div>
           </details>
         </nav>
@@ -245,12 +257,28 @@ const isActive = (href: string) => path === href || path.startsWith(href + "/");
       document.addEventListener("astro:page-load", initMotion);
     </script>
 
-    {!sade && <FloatingNudges />}
+    {!sade && lang === "tr" && !path.startsWith("/uye") && <FloatingNudges />}
 
     <footer class="girih-texture border-t border-line">
-      <div class="mx-auto max-w-5xl px-4 py-6 text-sm text-ink-muted">
+      <div class="relative mx-auto max-w-5xl px-4 py-8 text-sm text-ink-muted">
+        <nav class="mb-6 grid grid-cols-2 gap-x-6 gap-y-6 sm:grid-cols-3" aria-label={t("footer.menu")}>
+          {
+            gruplar.map((g) => (
+              <div>
+                <p class="font-medium text-ink">{g.baslik}</p>
+                <ul class="mt-1">
+                  {g.linkler.map((l) => (
+                    <li>
+                      <a href={l.href} class="inline-flex min-h-9 items-center hover:text-accent hover:underline">{l.ad}</a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))
+          }
+        </nav>
         <SocialLinks />
-        <div class="mt-3 flex items-center justify-between">
+        <div class="mt-3 flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
           <p>© {new Date().getFullYear()} {t("site.title")}</p>
           <span class="flex gap-4">
             <a href="/gizlilik" class="hover:text-accent">{t("footer.gizlilik")}</a>

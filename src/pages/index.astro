@@ -7,6 +7,8 @@ import ModuleList from "@/features/modules/ModuleList.astro";
 import { getCollection, getEntry } from "astro:content";
 import { getListedPosts } from "@/lib/posts.ts";
 import { useTranslations, localizePath } from "@/lib/i18n/index.ts";
+import { ORNEK_SORULAR } from "@/lib/ai/ornekler.ts";
+import { R } from "@/lib/routes.ts";
 
 const t = useTranslations("tr");
 const posts = (await getListedPosts("tr")).slice(0, 6);
@@ -19,7 +21,7 @@ const defterSayisi = (await getCollection("libraryNotebooks")).length;
 
 <Base>
   <StoryRing slot="below-header" />
-  <section class="girih-texture -mx-4 px-4 py-16 sm:py-20">
+  <section class="girih-texture -mx-4 px-4 py-8 sm:py-16">
     <p class="text-sm font-medium uppercase tracking-wide text-accent" data-reveal>
       Bilgi burada ödüldür
     </p>
@@ -38,7 +40,28 @@ const defterSayisi = (await getCollection("libraryNotebooks")).length;
       Oku, üret, paylaş; her katkın seni bir sonraki kitaba, kulübüne ve
       geleceğine bir adım daha yaklaştırsın.
     </p>
-    <div class="hero-sub mt-6 flex flex-wrap items-center gap-3">
+    <form action={R.sor} method="get" class="hero-sub relative mt-7 max-w-2xl" data-sor-ana>
+      <label for="ana-soru" class="block text-sm font-medium text-ink">Kütüphaneye bir şey sor</label>
+      <div class="mt-2 flex items-center gap-2 rounded-2xl border border-line bg-surface-raised p-1.5 pl-4 shadow-sm focus-within:border-accent focus-within:ring-2 focus-within:ring-accent/30">
+        <input
+          id="ana-soru"
+          name="s"
+          type="text"
+          maxlength="300"
+          autocomplete="off"
+          enterkeyhint="send"
+          placeholder="Merak ettiğin ne?"
+          class="min-h-11 min-w-0 flex-1 bg-transparent text-base text-ink placeholder:text-ink-muted focus:outline-none"
+        />
+        <button type="submit" class="min-h-11 shrink-0 cursor-pointer rounded-xl bg-accent px-5 font-medium text-surface">Sor</button>
+      </div>
+      <p class="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-sm">
+        <a href={R.sor} data-sor-git class="inline-flex min-h-9 items-center text-accent hover:underline">{ORNEK_SORULAR[0]}</a>
+        <a href={R.sor} data-sor-git class="inline-flex min-h-9 items-center text-accent hover:underline">{ORNEK_SORULAR[2]}</a>
+        <a href={`${R.sor}#kitap-oner`} class="inline-flex min-h-9 items-center font-medium text-ink hover:text-accent hover:underline">Bana kitap öner</a>
+      </p>
+    </form>
+    <div class="hero-sub relative mt-6 flex flex-wrap items-center gap-3">
       <a
         href="/uye/hosgeldin"
         class="rounded-full bg-accent px-7 py-3.5 font-medium text-surface shadow-lg shadow-accent/25 transition-transform hover:scale-105 active:scale-[0.97]"
@@ -118,3 +141,7 @@ const defterSayisi = (await getCollection("libraryNotebooks")).length;
     <MindMapMini />
   </section>
 </Base>
+
+<script>
+  import "@/features/ai/niyet.ts";
+</script>
