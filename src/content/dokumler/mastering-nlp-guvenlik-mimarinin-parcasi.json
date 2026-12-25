@@ -1,0 +1,273 @@
+{
+  "surum": 1,
+  "dil": "tr",
+  "sureSn": 1565,
+  "kaynak": "Yerel konuşma tanıma (ggml-large-v3-turbo)",
+  "olusturuldu": "2026-12-25",
+  "paragraflar": [
+    {
+      "sn": 0,
+      "metin": "Merhaba, sürekli öğrenmeyi, sistemlerin arka planında yatan o karmaşık mimarileri çözmeyi seven o doymak bilmez merakınla yine buradasın. Hoş geldin. Evet, kesinlikle hoş geldiniz. Bugün seninle birlikte inanılmaz bir teknolojik evrimin haritasını çıkaracağız. Hem de çok daha derin bir perspektiften."
+    },
+    {
+      "sn": 21,
+      "metin": "Yani zamanına ne kadar değer verdiğini çok iyi biliyorum. Yüzeysel tanımlarla falan vakit kaybetmek yerine doğrudan işin mimarisine girmek istiyorsun. O sistem tasarımındaki hani aydınlanma anlarına, aha anlarına ulaşmak istiyorsun. Aynen öyle. Ve önümüzdeki kaynak tam da bu tür bir derinlemesine inceleme için biçilmiş kaftan."
+    },
+    {
+      "sn": 43,
+      "metin": "Lior Gazit ve Meysam Ghaffari tarafından yazılan o kapsamlı rehber masamızda duruyor. Kitabın adı Mastering NLP From Foundations to Agents Ki bu alanın şu anki en güncel haritalarından biri diyebiliriz bu kaynak için. Kesinlikle öyle. Bu incelemedeki görevimiz ve vizyonumuz oldukça net."
+    },
+    {
+      "sn": 65,
+      "metin": "Yapay zeka dünyasında o tekil, statik ve izole dil modellerinden... Kendi araçlarını kullanan ajanlara geçiş süreci. Evet, veri tabanlarıyla konuşan, otonom kararlar alan hatta kendi mimarisini optimize eden o ajan ordularına nasıl geçiş yaptığımızı mimari düzeyde anlamak istiyoruz."
+    },
+    {
+      "sn": 85,
+      "metin": "Senle mantıksal bir yolculuğa çıkacağız bugün. Temelden başlayıp o karmaşık ağlara doğru gideceğiz. Önce devasa modelleri, donanım bütçelerini patlatmadan nasıl kendi verimizle eğittiğimizi konuşacağız. Yani modern ince ayar yöntemlerini masaya yatıracağız. Ardından bu modellere dinamik, gerçek dünya bilgisini nasıl entegre ettiğimizi RAG sistemleri üzerinden inceleyeceğiz."
+    },
+    {
+      "sn": 110,
+      "metin": "Orası çok kritik bir köprü zaten. Sonrasında da bu sistemlerin dış dünyayla ve farklı modellerle nasıl güvenli bir standartta iletişim kurduğunu çözeceğiz. Bunu da model bağlam protokolüyle yapacağız. Ve en son o zirve noktası var tabii. Aynen. Zirve noktasında ajan orkestrasyonunun ve kendi kendini yöneten sistemlerin o karmaşık dünyasına dalacağız."
+    },
+    {
+      "sn": 134,
+      "metin": "Hazırsan o meşhur kalıbımla başlamak istiyorum. Tamam, hadi bunu biraz açalım. Harika bir giriş. Nereden başlıyoruz? Şeyden başlayalım. Modern LLM'ler var ya, hani milyarlarca parametreye sahip olanlar. Llama 3 veya işte GPT varyantlarını düşün. Devasa sistemler. Bir organizasyonun bu modelleri baştan sona eğitmesi veya tam bir ince ayar, yani full fine tuning sürecine sokması…"
+    },
+    {
+      "sn": 161,
+      "metin": "Dastalı GPU kümeleri gerektiriyor. İnanılmaz bir maliyet. Sırf modelin gradyanlarını, optimize edici durumlarını bellekte tutmak bile aşılmaz bir duvar. İşte kaynak bu noktada bizi geleneksel yöntemlerden tamamen uzaklaştırıyor. Burada büyüleyici olay şey de bu zaten. Sektördeki çoğu ekibin karşılaştığı o donanım duvarını aşmak için kaynağın ilk odaklandığı yer PEFT, yani Parameter-Efficient Fine-Tuning yaklaşımları."
+    },
+    {
+      "sn": 189,
+      "metin": "Parametre verimli ince ayar diyebiliriz. Aynen öyle. Özellikle LoRA, yani Low Rank Adaptation tekniğinin o mimari zarafeti üzerinde çok duruluyor kaynakta. Düşün ki bir modeli tam ince ayara soktuğunda o milyarlarca ağırlığın hepsini güncellemeye çalışırsın. Peki bu tam bir bellek katliamı. Kesinlikle bellek katliamı."
+    },
+    {
+      "sn": 210,
+      "metin": "LoRA ise ana modelin ağırlık matrislerini tamamen donduruyor. Onları sabit bir referans olarak kabul ediyor. Yani devasa kütüphaneye dokunmuyoruz. Dokunmuyoruz. Bunun yerine özellikle dikkat, yani attention mekanizmalarına ve MLP katmanlarına paralel olarak çok daha küçük, düşük dereceli matrisler enjekte ediliyor. Eğitim sırasında gradyanlar sadece bu küçük matrisler üzerinden hesaplanıyor."
+    },
+    {
+      "sn": 233,
+      "metin": "O bilginin içinden yeni göreve giden spesifik yolları çiziyoruz. Evet, adeta minik matematiksel köprülerle yeniden inşa ediyoruz o yolları. Koca bir kitabı yeniden yazmak yerine sadece kenarlarına stratejik notlar almak gibi. Ana modeli dondurup sadece küçük matrisleri eğitmek çok mantıklı."
+    },
+    {
+      "sn": 254,
+      "metin": "Kaynakta belirtildiği gibi bu sadece işlem gücünden değil, depolamadan da büyük tasarruf sağlıyor. Her görev için terabaytlarca kopyaya gerek kalmıyor. Sadece birkaç megabaytlık LoRA adaptörlerini saklıyorsun. Bu harika. Ancak kitabın daha da ileri gidip QLoRA, yani Quantized LoRA konseptini detaylandırması benim çok dikkatimi çekti."
+    },
+    {
+      "sn": 277,
+      "metin": "Şimdi burada biraz şüpheci yaklaşmak istiyorum sana. Tabii, buyur. Temel modeli 4 bit hassasiyetine kadar kuantize etmekten, yani aslında sıkıştırmaktan bahsediyoruz. Evet, 4 bit. 16 bit veya 32 bit kayan noktalı sayılarla eğitilmiş bir zekayı alıp 4 bite sıkıştırdığımızda modelin muhakeme yeteneğinde dramatik bir düşüş yaşamamız gerekmez mi?"
+    },
+    {
+      "sn": 303,
+      "metin": "Yani bu kayıpsız bir işlem olamaz gibi geliyor bana. Bu harika bir mühendislik sorusu. Ve aslında sektörde de ilk başlarda en çok tartışılan konulardan biri tam olarak buydu. Kuantizasyon elbette bir miktar bilgi kaybı yaratır. Bu kaçınılmaz. E peki nasıl çözüyorlar bunu? QLoRA'nın dahiyane tarafı sıradan bir yuvarlama işlemi yapmamasıdır."
+    },
+    {
+      "sn": 325,
+      "metin": "Kaynakta NF4 yani Normal Float 4 veri tipinden bahsediliyor. Bu sıradan bir sıkıştırma değil. Nasıl bir farkı var? Ağırlıkların istatistiksel dağılımına göre optimize edilmiş özel bir veri tipi bu. Yani önemli, aykırı değerleri, o outliers dediğimiz uç noktaları korurken yoğunlaşmış ağırlıkları daha agresif sıkıştırıyor."
+    },
+    {
+      "sn": 345,
+      "metin": "Anladım. Zekanın kritik noktalarını koruyor. Aynen. Dahası QLoRA bellek yönetimini bir adım öteye taşıyarak sayfalandırılmış optimize ediciler yani Paged Optimizers kullanıyor. O nasıl çalışıyor tam olarak? Bir GPU'nun belleği dolmaya başladığında sistemin çökmesini engellemek için optimize edici durumlarını anlık olarak CPU belleğine taşıyor."
+    },
+    {
+      "sn": 369,
+      "metin": "İşlem bitince veya gerektiğinde tekrar geri çağırıyor. Ooo yani taşmayı engelliyor. Evet. Bu sayede milyarlarca parametreli o devasa modeller tek bir GPU'ya sığıyor. O kaynayan bellek sıçramaları yönetilebilir hale geliyor. Zeka kaybı ise LoRA adaptörlerinin yüksek hassasiyetle eğitilmesiyle telafi ediliyor."
+    },
+    {
+      "sn": 389,
+      "metin": "Anlıyorum. Yani temeli sıkıştırsak bile o yeni öğrenen kısmı yüksek çözünürlükte tutuyoruz. Ve sayfalandırmayla darboğazları atlatıyoruz. Peki modeli eğittik diyelim. Sadece doğru kelimeyi tahmin etmesi onun kurumsal düzeyde veya son kullanıcıya dönük bir üründe güvenle kullanılabileceği anlamına gelmiyor. Kesinlikle gelmiyor. O sadece kelime tahmincisi olur."
+    },
+    {
+      "sn": 412,
+      "metin": "Kaynakta hizalama yani alignment süreçlerine özel bir bölüm ayrılmış. Eskiden sadece RLHF duyuyorduk. İnsan geri bildirimiyle pekiştirmeli öğrenme. Evet her şey RLHF üzerine kuruluydu. Modele bir ahlaki pusula vermek için koca bir ödül modeli eğitiliyordu ekstra olarak. Ancak kitap DPO yani doğrudan tercih optimizasyonu yöntemini çok daha güçlü bir alternatif olarak sunuyor."
+    },
+    {
+      "sn": 437,
+      "metin": "RLHF'teki o karmaşık ödül modelini aradan çıkarıp doğrudan insan tercih verileri üzerinden optimizasyon yapmak sistemi epey basitleştiriyor olmalı. RLHF gerçekten de mimari olarak çok kırılgan bir yapı. Uygulaması çok zor bir boru hattıdır. Ayrı bir ödül modeli eğitmek, o pekiştirmeli öğrenme döngülerini stabilize etmeye çalışmak ciddi bir mühendislik eforu gerektirir."
+    },
+    {
+      "sn": 461,
+      "metin": "Hep bir dengesizlik riski var. Kesinlikle. DPO'nun asıl getirdiği yenilik, senin de belirttiğin gibi doğrudan bir matematiksel kısayol olması. Modeli bir ödül maksimizasyonu probleminden çıkarıyor. Neye dönüştürüyor peki? Doğrudan bir sınıflandırma problemine dönüştürüyor. İnsanların bu cevap iyi, şu cevap kötü şeklindeki o tercih veri setini alıyor ve modelin kayıp fonksiyonunu doğrudan bu tercihleri yansıtacak şekilde güncelliyor."
+    },
+    {
+      "sn": 490,
+      "metin": "Aradaki o ekstra ödül modeline gerek kalmıyor yani. Aynen öyle. Bu özellikle kendi özel modellerini kendi sunucularında hizalamak isteyen organizasyonlar için inanılmaz bir maliyet ve zaman tasarrufu demek. O halde elimizde kendi donanımımızda eğitilmiş, QLoRA ile maliyeti optimize edilmiş ve DPO ile de hizalanmış harika bir model var."
+    },
+    {
+      "sn": 514,
+      "metin": "Kurumsal kullanıma hazır gibi duruyor. Gibi duruyor ancak işte işin gerçekten ilginçleştiği nokta burası. Burada sistem mimarisindeki o büyük zaman problemine çarpıyoruz. Zaman hapsi de diyebiliriz buna. Evet. Bu modeli bugün eğittiysek bilgisi bugün de donup kalıyor. Eğer sen bu modeli kendi şirketinin müşteri hizmetlerine entegre edersen ve model dünkü yeni iade politikasını bilmezse o zeki sistemin hiçbir anlamı kalmaz."
+    },
+    {
+      "sn": 542,
+      "metin": "Tamamen işlevsizleşir. Statik modellerin bu bilgi hapsini kırmak için RAG yani Retrieval Augmented Generation sistemlerine geçiyoruz. Ancak kitabın vurguladığı gibi RAG sadece modele basit bir arama eklentisi takmak değil. Kesinlikle değil. Baştan uca tasarlanması gereken karmaşık bir boru hattı. RAG'in kurumsal sistemlerdeki en büyük kurtarıcı olmasının sebebi tam olarak bu statik doğayı kırması."
+    },
+    {
+      "sn": 568,
+      "metin": "Ancak bu boru hattını kurarken yapılan ölümcül hatalar var. Ne gibi hatalar? Veri alımı, parçalama, yerleştirme, geri çağırma ve üretim aşamalarından oluşan bu mimaride en çok ihmal edilen kısım parçalama yani chunking aşamasıdır. Aa o metinleri bölme kısmı. Evet, eğer elindeki yüzlerce sayfalık bir hukuki sözleşmeyi sadece token sınırlarına göre körlemesine kesersen, bağlamı tamamen yok edersin."
+    },
+    {
+      "sn": 596,
+      "metin": "Kitapta bununla ilgili parçalama stratejilerinin ne kadar kritik olduğuna dair verilen örnekler gerçekten çok çarpıcıydı. Düşün ki elindeki veri tabanını sisteme yüklüyorsun. Veya pdf'leri. Evet. Eğer sözleşme iptal edilirse ceza bedeli ödenmeyecektir cümlesini tam ortasından o ceza bedeli kısmından kesip iki farklı vektör olarak kaydedersen, model o belgeyi okuduğunda anlamı tamamen ters yüz edebilir."
+    },
+    {
+      "sn": 624,
+      "metin": "Ceza bedeli ödenecektir gibi algılayabilir. Aynen. Semantik sınırları korumak, anlamsal bütünlüğe göre parçalama yapmak bu RAG boru hattının resmen bel kemiği. Anlamı korumak zorundayız. Parçalanan bu veriler yerleştirme modelleriyle çok boyutlu vektör uzaylarına dönüştürülüyor. Kullanıcı bir soru sorduğunda en yakın vektörler geri çağrılıp modele kanıt olarak sunuluyor."
+    },
+    {
+      "sn": 648,
+      "metin": "Sistemin temeli bu, evet. Ancak burada benim sistem tasarımcısı şapkamla gördüğüm çok büyük bir ölçeklenme sorunu var. Senin binlerce kullanıcın varsa ve her gün yüzlercesi aynı veya benzer soruyu soruyorsa, sürekli o devasa vektör veri tabanında arama yapmak ve LLM'e baştan üretim yaptırtmak inanılmaz bir işlem maliyeti yaratmaz mı?"
+    },
+    {
+      "sn": 672,
+      "metin": "Bunun altından nasıl kalkacağız? İşte kaynak tam bu darboğazı çözmek için semantik ön belleğe alma, yani semantik caching ve CAG mimarilerini öne çıkarıyor. Klasik ön bellekten farkı ne bunun? Klasik ön bellek sistemleri tam eşleşme arar. A sorusu gelirse B cevabını ver gibi. Ancak yapay zekada kullanıcılar aynı şeyi binlerce farklı şekilde sorabilir."
+    },
+    {
+      "sn": 697,
+      "metin": "İnsan dili sonuçta çok esnek. Kesinlikle. Semantik ön bellek soruların kelimelerine değil, vektörel anlamlarına bakar. Yani kargo ücreti nedir sorusuyla gönderim bedeli ne kadar sorusunun vektör uzayında aynı noktaya işaret ettiğini algılar. Kelimeler farklı ama anlam aynı. Eğer o bağlam ve cevap daha önce işlenmişse, RAG boru hattındaki o ağır geri çağırma ve üretim aşamalarını tamamen bypass eder."
+    },
+    {
+      "sn": 725,
+      "metin": "Sistemi inanılmaz derecede hızlandırırken API ve işlem maliyetlerini de minimize eder. Maliyetleri düşürmek harika, işin bir boyutu bu. Yetenekleri artırmak ise diğer boyutu bence. Kaynak sadece metin tabanlı RAG'lerden bahsetmiyor. Günümüz veri mimarisinde dünya sadece JSON dosyalarından ibaret değil ki."
+    },
+    {
+      "sn": 746,
+      "metin": "Metinlerin ötesine geçiyoruz artık. Görüntüler var, ses kayıtları var, videolar var. Çok modlu RAG, yani MM-RAG sistemlerinin mimarisi ilgimi çok çekti. En heyecan verici kısımlardan biri. Geleneksel metin kodlayıcıları kullanmak yerine tüm veri tiplerini aynı potada eritebiliyorlar."
+    },
+    {
+      "sn": 767,
+      "metin": "CLIP gibi görsel kodlayıcıları veya Whisper gibi ses kodlayıcılarını kullanarak her şeyi birleşmiş bir yerleştirme uzayına yansıtıyorlar. Unified Embedding Store diyorlar buna. O birleşik yerleştirme uzayı konsepti gerçekten de yapay zekanın dünyayı algılayış biçiminde tam bir dönüm noktası. Farklı veri tipleri aynı matematiksel dile çevriliyor."
+    },
+    {
+      "sn": 789,
+      "metin": "Kitabın tıp alanından verdiği o MM-RAG senaryosunu ele alalım. Evet, o teşhis asistanı örneği. Ve hastanın durumunu sorduğunda arka plandaki RAG mimarisi sadece hastanın geçmiş laboratuvar metinlerini okumakla kalmıyor. Aynı anlamsal düzlemde yer alan radyoloji görüntülerini de geri çağırıyor."
+    },
+    {
+      "sn": 811,
+      "metin": "Röntgenler, MR sonuçları… İkisi aynı uzayda birleşiyor yani. Metinsel semptomlar ve görsel anormallikler aynı vektör uzayında eşleşiyor. Ve dil modeline eksiksiz, çok modlu bir bağlam olarak sunuluyor. Yani model hem okuyor hem de görüyor. Ve bu iki farklı duyuyu aynı kanıt havuzunda birleştiriyor."
+    },
+    {
+      "sn": 832,
+      "metin": "Bu sistemlerin yeteneğini muazzam ölçüde arttıran bir şey. Ancak diyelim ki mimariyi kurduk. MM-RAG devrede, modeller harika eğitildi. Burada çok temel, altyapısal bir problem karşımıza çıkıyor. Bağlantı problemi. Evet. Tüm bu modellerin şirketinizin içindeki canlı sistemlerle konuşması gerekiyor."
+    },
+    {
+      "sn": 853,
+      "metin": "SQL veritabanlarıyla, GitHub depolarıyla, Jira'yla veya anlık hava durumu API'larıyla. Eskiden tam bir kabustu bu. Düne kadar her araç ve her LLM için özel, kırılgan entegrasyon kodları yazılıyordu. Bir model güncellendiğinde tüm API bağlantıları çökebiliyordu. Kaynak bu kaosu çözmek için model bağlam protokolü, yani MCP standardını detaylandırıyor."
+    },
+    {
+      "sn": 876,
+      "metin": "Bence sektörün en çok ihtiyaç duyduğu şey buydu. Bunu biraz deşelim. Çünkü geliştiriciler için kelimenin tam anlamıyla hayat kurtaran bir protokol bu. Bunu büyük resimle bağdaştırırsak, MCP aslında yapay zeka ekosisteminin kendi içindeki iletişim standardını belirleyen devrim niteliğinde bir katman. Yazılım dünyası için REST API veya GraphQL ne ifade ediyorsa…"
+    },
+    {
+      "sn": 898,
+      "metin": "Dil modelleri için de MCP onu ifade ediyor. Tam olarak öyle. Modellerin dış dünyayla konuşmasını standartlaştırıyor. Bunu yaparken modelleri, araçları ve sunucuları birbirinden tamamen izole ediyor. Bağımlılıkları koparıyor yani. Evet, böylece sen bir veri tabanı sorgu aracı geliştirdiğinde bunun GPT-4'le mi, Claude'la mı yoksa senin yerel Llama 3 modelinle mi konuşacağını dert etmiyorsun."
+    },
+    {
+      "sn": 926,
+      "metin": "MCP protokolünü destekleyen her model senin aracınla sorunsuzca iletişim kurabiliyor. Kitap bu iletişimin teknik altyapısını da çok güzel özetlemiş. MCP bilgiyi öyle rastgele metin yığınları olarak göndermiyor. Her şey durumsuz bir mimaride yani stateless bir şekilde yapılandırılmış JSON bağlam paketleri olarak iletiliyor."
+    },
+    {
+      "sn": 949,
+      "metin": "Context packets diyorlar buna, evet. Bu paketlerin içinde bağlam kimlikleri, meta veriler ve eylem şemaları var. Üstelik bu iletişim HTTP üzerinden veya daha düşük gecikme gerektiren durumlar için WebSockets üzerinden sürekli açık bir kanal olarak sağlanabiliyor. Gerçek zamanlı etkileşim için çok kritik."
+    },
+    {
+      "sn": 969,
+      "metin": "Özellikle kurumsal yapılar için bu JSON paket yapısının en büyük getirisi izlenebilirlik. Yani auditability bence. Düşün ki model senin üretim veri tabanında bir kayıt sildi. Neden sildi? Hangi talimata uydu? Bunu bilmek zorundasın. MCP sayesinde her istek ve yanıt paketinin benzersiz ID'sini takip edip geriye dönük net bir denetim yapabiliyorsun."
+    },
+    {
+      "sn": 994,
+      "metin": "Güvenlik tamamen protokol seviyesinde çözülmüş durumda. Kesinlikle öyle. Kurumsal dünyada kara kutu yapay zeka sistemlerine yer yoktur. Her adımın loglanması ve yetkilendirmenin net olması gerekir. Üstelik MCP'nin yarattığı bu evrensel dil sayesinde çoklu model ekosistemleri kurmak mümkün hale geliyor. Multimodel yapılar yani."
+    },
+    {
+      "sn": 1015,
+      "metin": "Pratikte nasıl işliyor bu? Pratikte şöyle düşün. Büyük bir veri analizi görevin var. Karmaşık mantıksal planlamayı yapmak için GPT-4o'yu kullanıyorsun. GPT-4o, MCP üzerinden şirket veri tabanına bağlanıp o ham metrikleri çekiyor. Tamam, planlama onda. Ancak bu ham veriyi işlemek ve şirket kurallarına göre denetlemek için bu veriyi bir MCP paketi olarak açık kaynaklı bir Llama 3 modeline iletiyor."
+    },
+    {
+      "sn": 1041,
+      "metin": "Çünkü Llama 3 kendi iç sunucularında güvenli. Görevi devrediyor bir nevi. Llama 3 denetimi bitirdiğinde veriyi Claude 3'e aktarıyor. Ve Claude meşhur akıcı dil yeteneğiyle veriyi bir yönetici özetine dönüştürüyor. Hepsi farklı sağlayıcıların modelleri ama hepsi MCP üzerinden veri sızıntısı olmadan bir takım olarak çalışıyor."
+    },
+    {
+      "sn": 1064,
+      "metin": "İşte bu. Farklı modellerin bir bayrak yarışı gibi birbirine iş devretmesi bizi aslında kitabın ve bu derinlemesine incelemenin zirve noktasına getiriyor. Agent Orchestration konusu. En karmaşık ve en güçlü aşama. Yıllarca bu modellere sabit yönlendirmeli döngüler verdik."
+    },
+    {
+      "sn": 1084,
+      "metin": "DAG sistemleri diyoruz bunlara. Adım adım ne yapacaklarını biz kodladık. Ancak şimdi zincirleri kırıp kontrolü modelin kendi muhakemesine bırakıyoruz. ReAct paradigması yani Reasoning and Acting burada devreye giriyor. Ajan kavramının doğduğu yer burası. Ajanlar artık sadece bir sonraki adımı tahmin etmiyor."
+    },
+    {
+      "sn": 1106,
+      "metin": "Ellerindeki alet çantasına bakıyorlar. Mevcut durumu analiz edip hangi aracı kullanmalıyım diye kendi kendilerine karar veriyorlar. Gözlemliyorlar. Hata yaparlarsa geri dönüp başka bir araç deniyorlar. Tam bir otonomi. Ancak tek bir ajanın kapasitesi de bir yere kadar sınırlı. Görevler büyüdükçe çoklu ajan mimarilerine geçiş yapıyoruz."
+    },
+    {
+      "sn": 1128,
+      "metin": "Multi-Agent Topologies. Kaynaktaki bu mimari tasarımlar bence sistem tasarımı açısından çok kritik. Kesinlikle çok kritik. Çünkü tek bir ajanın hem araştırmacı, hem yazılımcı, hem test uzmanı, hem de yönetici olması imkansızdır. Bağlam penceresi tıkanır ve halüsinasyonlar başlar. O yüzden o topolojiler hayati önem taşıyor."
+    },
+    {
+      "sn": 1150,
+      "metin": "Hangi topolojiler var kaynakta öne çıkan? Hub-and-spoke var mesela, merkez ve uçlar mimarisi. Merkezde güçlü bir koordinatör ajan vardır ve görevi alt uzman ajanlara böler. Kontrolü elinde tutmak isteyen yapılar için idealdir. Biraz daha hiyerarşik bir yapı. Evet. Bir de peer-to-peer, yani uçtan uca mimari var."
+    },
+    {
+      "sn": 1170,
+      "metin": "Burada ajanlar doğrudan birbiriyle iletişim kurar, tartışır. Yaratıcı çözümler için harikadır ama kaosa dönüşme riski vardır. Denetimi zor tabii. Pipeline, yani boru hattı mimarisi. Bu daha deterministik. Birinin çıktısının diğerinin girdisi olduğu çok daha güvenli bir endüstriyel bant sistemidir. Mimari modeller teoride gerçekten çok mantıklı duruyor ama pratik gerçeklikte, özellikle o peer-to-peer gibi esnek mimarilerde bu ajanların sonsuz bir tartışma döngüsüne girmesini nasıl engelliyoruz?"
+    },
+    {
+      "sn": 1203,
+      "metin": "API maliyetlerini milyonlarca dolara çıkarmalarını mesela. Kontrol mekanizmaları şart. Bankalar, hastaneler veya büyük teknoloji şirketleri bu sistemleri başıboş bırakamaz sonuçta. İşte tam bu noktada kaynak kurumsal dünyanın bu ajanları nasıl kontrol altında tuttuğuna dair MAF yani Microsoft Agent Framework gibi yapıları örnek gösteriyor."
+    },
+    {
+      "sn": 1226,
+      "metin": "MAF gerçekten endüstri standardı olma yolunda. MAF'nin sadece bir planlama ve eylem döngüsü sunmadığı, aynı zamanda sistemin merkezine OpenTelemetry desteğini yerleştirdiği belirtiliyor kaynakta. Bu detay benim için bir sistem tasarımcısı olarak çok ama çok önemli. OpenTelemetry entegrasyonu az önce o bahsettiğimiz kara kutu korkusunu tamamen ortadan kaldıran şeydir."
+    },
+    {
+      "sn": 1249,
+      "metin": "MAF üzerinde çalışan ajanların attığı her adım izlenir, kullandıkları her MCP aracı, bekledikleri her milisaniyelik gecikme ve harcadıkları her token maliyeti anlık olarak loglanır. Gözetim altında tutuluyorlar sürekli. Kurumsal bir yapıda bu ajan neden veri tabanında 5 saniye bekledi sorusunun cevabını Telemetri verileriyle anında görebilirsin."
+    },
+    {
+      "sn": 1271,
+      "metin": "Ayrıca MAF'nin kullandığı kara tahta yani blackboard tasarım deseni de çok zariftir. Kara tahta mimarisini ben çok beğeniyorum. Nasıl işliyor o? Ajanların birbirine doğrudan mesaj atıp bağlamı şişirmesi yerine hepsinin okuyup yazabildiği ortak bir paylaşımlı bellek alanı vardır. Araştırmacı ajan bulgularını tahtaya yazar, yazar ajan oradan taslağı oluşturur, denetçi ajan gelip o tahtadaki hataları işaretler."
+    },
+    {
+      "sn": 1296,
+      "metin": "Sistemin durumu her zaman o kara tahtada şeffaf bir şekilde bellidir. Kara tahta mimarisi, ajanların birbirinin ayağına basmadan çalışmasını sağlayan çok zarif bir asenkron çalışma modeli. Ama kaynakta okuduğum ve sistem tasarımının geldiği son nokta olarak tanımlanan bir kavram var ki… SOAG'lardan bahsedeceksin sanırım. Evet, orkestrasyonun sınırlarını tamamen zorluyor."
+    },
+    {
+      "sn": 1320,
+      "metin": "SOAGs, yani kendi kendini optimize eden ajan grafikleri. Self-Optimizing Agent Graphs. Şimdiye kadar konuştuğumuz tüm o mimarilerde orkestrasyonu, yani hangi ajanın kimle konuşacağını biz insanlar tasarlıyoruz. Sistem mühendisleri yapıyor bunu. Boru hattını biz çiziyoruz normalde. SOAG'lardaysa sistem kendi mimarisini çalışma zamanında, yani runtime'da değiştirebiliyor."
+    },
+    {
+      "sn": 1346,
+      "metin": "Eğer sistem belli bir API çağrısında sürekli gecikme yaşıyorsa veya belli bir ajanın kararları doğruluk testinden geçemiyorsa, sistem canlı yayında kendi düğümlerini yeniden yapılandırıyor. A yolunu bırak, B rotasını oluştur diyerek kendi akış şemasını anlık olarak baştan çiziyor."
+    },
+    {
+      "sn": 1366,
+      "metin": "SOAG'lar aslında yazılım mühendisliğinin ulaştığı en uç paradigmalardan biri şu anda. Sabit, kaskatı kodlanmış bir yazılımdan ziyade değişen koşullara ayak uyduran, biyolojik bir ağ gibi davranıyorlar. Kesinlikle organizma gibi. API kesintilerine, maliyet dalgalanmalarına anında tepki veriyorlar."
+    },
+    {
+      "sn": 1386,
+      "metin": "Performansını ve topolojisini insan müdahalesi olmadan optimize ediyorlar. Sisteme sadece ana hedefi ve performans metriklerini veriyorsun, o hedefe en düşük maliyetle, en yüksek hızla ulaşacak mimariyi zaman içinde kendisi evrimleştiriyor. İnanılmaz bir ufuk. Seninle birlikte bugün gerçekten büyük bir haritayı adım adım katettik."
+    },
+    {
+      "sn": 1408,
+      "metin": "Eğitimi donanım açısından erişilebilir kılan, bellek yönetimini optimize eden o LoRA ve QLoRA yöntemleriyle başladık. Temelleri çok sağlam attık. Modellerin sadece akıllı değil, DPO ile hizalanmış, güvenli birer asistan olmasını sağladık. Sonra RAG ve özellikle çok modlu RAG sistemleriyle bu modellere güncel dünyanın verisini, şirketimizin iç dokümanlarını yükledik."
+    },
+    {
+      "sn": 1433,
+      "metin": "Röntgenlerini, ses kayıtlarını bile verdik. Tüm bu ekosistemin dış dünyayla ve kendi aralarında güvenle konuşması için MCP'nin o JSON tabanlı izlenebilir yapısını kurduk. Ve son olarak ReAct paradigmasıyla zincirleri kırıp, MAF ve kara tahta mimarisiyle orkestre edilen, hatta SOAG'lar ile kendi mimarisini yeniden inşa eden otonom ajan ekosistemlerine ulaştık."
+    },
+    {
+      "sn": 1458,
+      "metin": "Statik kelime tahmin makinelerinden dinamik, otonom zeka şirketleri kurmaya giden yolu bence çok net anladık. Çok temel ve bence çok kışkırtıcı bir soruyu gündeme getiriyor. Nedir o soru? Eğer kurduğumuz bu çoklu ajan sistemleri, dış dünyadan aldıkları gecikme, maliyet ve hata payı sinyalleriyle kendi mimarilerini sürekli olarak optimize edebiliyorlarsa, ve eğer MCP aracılığıyla ihtiyaç duydukları yeni araçları kendi kendilerine sisteme dahil edebiliyorlarsa, insan mühendislerin bu sistemleri kodlayan, mimariyi inşa eden kişiler olmaktan çıkması sadece bir an meselesi mi?"
+    },
+    {
+      "sn": 1497,
+      "metin": "Sadece otonom bir ekosistemin bütçesini onaylayan ve onu uzaktan denetleyen yöneticilere mi dönüşeceğiz? Bir sistem tasarımcısı olarak beni en çok düşündüren nokta da bu aslında. Altyapıyı kuran inşaatçılardan ziyade sadece ekosistemin sınırlarını çizen birer regülatör veya zeka yöneticisi mi oluyoruz?"
+    },
+    {
+      "sn": 1517,
+      "metin": "Bu kışkırtıcı soruyu doğrudan sana bırakıyorum, şu an bizi dinlerken, kendi projelerinde mimari tasarımlar yaparken veya sadece teknolojinin bir sonraki adımını hayal ederken bu soruyu aklının bir köşesinde tut. Düşünmek için harika bir konu. Bu derinlemesine incelemede bizimle birlikte yapay zekanın sadece metin üretmekten çıkıp nasıl otonom bir ekosisteme dönüştüğüne adım adım tanık oldun."
+    },
+    {
+      "sn": 1545,
+      "metin": "Umarım bu detaylı yolculuk kafandaki o karmaşık parçaları birleştirmene ve sistemlerin asıl mimarisini kavramana yardımcı olmuştur. Her zaman meraklı kal, öğrenmeye ve sistemleri sorgulamaya devam et. Bir sonraki incelememizde seni buralarda görmeyi sabırsızlıkla bekliyorum. Görüşmek üzere."
+    }
+  ]
+}
