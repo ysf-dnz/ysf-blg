@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=794" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'" />
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" />
+  <style>html{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{size:A4 portrait;margin:0}</style>
+  
+  <title>Yaratıcı Eylem: Bir Var Olma Biçimi: Rick Rubin</title>
+  
+  
+  
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      background-color: #000000;
+      color: #FFFFFF;
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+      display: flex;
+      justify-content: center;
+    }
+
+    .page {
+      position: relative;
+      width: 210mm;
+      height: 297mm;
+      padding: 12mm;
+      background-color: #000000;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    /* Kapak kartının arkasındaki tek seferlik dairesel parıltı */
+    .ambient-glow {
+      position: absolute;
+      top: -18mm;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 175mm;
+      height: 85mm;
+      background: radial-gradient(ellipse at center, #5A1025 0%, #4B175F 45%, rgba(0, 0, 0, 0) 75%);
+      opacity: 0.85;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .content-layer {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 4.5mm;
+      height: 100%;
+    }
+
+    /* 1. KAPAK KARTI */
+    .cover-card {
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 52%, #D02CC0 100%);
+      border-radius: 26px;
+      padding: 5.5mm 7mm;
+      transform: rotate(-1.8deg);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 5mm;
+      margin-top: 1mm;
+    }
+
+    .cover-text {
+      flex: 1;
+    }
+
+    .cover-author {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 8.5pt;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #FFFFFF;
+      opacity: 0.9;
+      margin-bottom: 1.5mm;
+    }
+
+    .cover-title {
+      font-size: 20pt;
+      font-weight: 800;
+      line-height: 1.1;
+      color: #FFFFFF;
+      margin-bottom: 2mm;
+    }
+
+    .cover-thesis {
+      font-size: 10.5pt;
+      font-weight: 700;
+      line-height: 1.3;
+      color: #FFFFFF;
+    }
+
+    .cover-mascot {
+      width: 24mm;
+      height: 24mm;
+      flex-shrink: 0;
+    }
+
+    /* BÖLÜM ETİKETİ HAP ROZETİ */
+    .pill-badge {
+      display: inline-block;
+      background-color: #FFFFFF;
+      border-radius: 999px;
+      padding: 1mm 3.5mm;
+      margin-bottom: 2mm;
+    }
+
+    .pill-badge span {
+      font-size: 8pt;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: #702FF5;
+    }
+
+    /* İÇERİK KARTLARI */
+    .glass-card {
+      background-color: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 3.8mm 5mm;
+    }
+
+    /* 2. NEDEN ÖNEMLİ */
+    .why-text {
+      font-size: 9.2pt;
+      line-height: 1.42;
+      color: #FFFFFF;
+    }
+
+    .src-tag {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 7.5pt;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.7);
+      margin-left: 1.5mm;
+    }
+
+    /* 3. YOLCULUK */
+    .journey-section {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 2.2mm;
+    }
+
+    .journey-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .journey-track {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 2.6mm;
+    }
+
+    .winding-path-svg {
+      position: absolute;
+      top: 4mm;
+      left: 5mm;
+      width: 12mm;
+      height: calc(100% - 8mm);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .stop-row {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      gap: 3.5mm;
+    }
+
+    .stop-num {
+      width: 10mm;
+      height: 10mm;
+      border-radius: 50%;
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      color: #FFFFFF;
+      font-size: 13pt;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .stop-card {
+      flex: 1;
+      background-color: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 2.8mm 4mm;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 3.5mm;
+    }
+
+    .stop-body {
+      flex: 1;
+    }
+
+    .stop-title-line {
+      display: flex;
+      align-items: baseline;
+      gap: 2mm;
+      margin-bottom: 0.8mm;
+    }
+
+    .stop-title {
+      font-size: 10pt;
+      font-weight: 800;
+      background: linear-gradient(180deg, #702FF5 0%, #D02CC0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: #D02CC0;
+    }
+
+    .bridge-chip {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 7pt;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.7);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .stop-idea {
+      font-size: 9pt;
+      font-weight: 600;
+      line-height: 1.32;
+      color: #FFFFFF;
+      margin-bottom: 0.8mm;
+    }
+
+    .stop-analogy {
+      font-size: 8.8pt;
+      font-weight: 400;
+      line-height: 1.32;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .stop-analogy strong {
+      color: #FFFFFF;
+      font-weight: 700;
+    }
+
+    .stop-svg {
+      width: 15mm;
+      height: 15mm;
+      flex-shrink: 0;
+    }
+
+    /* ALT BÖLÜM: YARIN BAŞLA + TUZAKLAR */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 4mm;
+    }
+
+    .action-card {
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 52%, #D02CC0 100%);
+      border-radius: 24px;
+      padding: 4mm 5mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .action-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.8mm;
+    }
+
+    .action-list li {
+      font-size: 9.2pt;
+      font-weight: 700;
+      line-height: 1.3;
+      color: #FFFFFF;
+      display: flex;
+      align-items: flex-start;
+      gap: 2mm;
+    }
+
+    .action-num {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 9pt;
+      font-weight: 700;
+      color: #FFFFFF;
+      flex-shrink: 0;
+    }
+
+    .trap-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.8mm;
+    }
+
+    .trap-list li {
+      font-size: 9pt;
+      line-height: 1.32;
+      color: rgba(255, 255, 255, 0.7);
+      padding-left: 3mm;
+      position: relative;
+    }
+
+    .trap-list li::before {
+      content: "×";
+      position: absolute;
+      left: 0;
+      color: #FFFFFF;
+      font-weight: 800;
+    }
+
+    /* 6. ALINTI + İMZA */
+    .footer-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 5mm;
+      margin-top: auto;
+    }
+
+    .quote-card {
+      flex: 1;
+      background-color: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 3mm 5mm;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 3mm;
+    }
+
+    .quote-text {
+      font-size: 10pt;
+      font-weight: 700;
+      line-height: 1.3;
+      color: #FFFFFF;
+    }
+
+    .signature-pill {
+      background-color: #FFFFFF;
+      border-radius: 999px;
+      padding: 1.4mm 4mm;
+      flex-shrink: 0;
+      margin-left: 2mm;
+    }
+
+    .signature-pill span {
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      font-size: 9pt;
+      font-weight: 800;
+      text-transform: lowercase;
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: #702FF5;
+      letter-spacing: 0.01em;
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="ambient-glow" aria-hidden="true"></div>
+
+    <div class="content-layer">
+      <!-- 1. KAPAK KARTI -->
+      <header class="cover-card">
+        <div class="cover-text">
+          <div class="cover-author">Rick Rubin</div>
+          <h1 class="cover-title">Yaratıcı Eylem: Bir Var Olma Biçimi</h1>
+          <p class="cover-thesis">Yaratıcılık doğuştan gelen nadir bir yetenek değil, dünyayı algılayıp kendi süzgecinden geçirerek var olma biçimidir.</p>
+        </div>
+        <!-- Maskot: Kapak pozu (antenleriyle evrene açık, gülümseyen yuvarlak dost) -->
+        <svg class="cover-mascot" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M40 12V20" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="40" cy="10" r="4" fill="#FFFFFF"/>
+          <rect x="16" y="22" width="48" height="44" rx="22" fill="#FFFFFF"/>
+          <circle cx="32" cy="42" r="3.5" fill="#000000"/>
+          <circle cx="48" cy="42" r="3.5" fill="#000000"/>
+          <path d="M34 51C36.5 54 43.5 54 46 51" stroke="#000000" stroke-width="3.2" stroke-linecap="round"/>
+          <path d="M12 40C10 34 12 28 16 28" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+          <path d="M68 40C70 34 68 28 64 28" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+      </header>
+
+      <!-- 2. NEDEN ÖNEMLİ -->
+      <section class="glass-card">
+        <div class="pill-badge"><span>Neden Önemli?</span></div>
+        <p class="why-text">
+          Çoğumuz yaratıcılığı yalnızca doğuştan yetenekli sanatçılara özgü, raflara satılacak ürün koyma işi sanırız. Oysa bu yanılgı bizi tıkar; kitap yaratıcılığın insan olmanın ayrılmaz bir parçası olduğunu gösterir.<span class="src-tag">(s. 1)</span>
+        </p>
+      </section>
+
+      <!-- 3. YOLCULUK -->
+      <section class="journey-section">
+        <div class="journey-header">
+          <div class="pill-badge" style="margin-bottom: 0;"><span>Yolculuk</span></div>
+        </div>
+
+        <div class="journey-track">
+          <!-- Kıvrılan yol çizgisi -->
+          <svg class="winding-path-svg" viewBox="0 0 40 400" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="pathGrad" x1="0" y1="0" x2="0" y2="400" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#702FF5"/>
+                <stop offset="50%" stop-color="#9A20DD"/>
+                <stop offset="100%" stop-color="#D02CC0"/>
+              </linearGradient>
+            </defs>
+            <path d="M18 10 C32 50, 4 90, 18 130 C32 170, 4 210, 18 250 C32 290, 4 330, 18 390" stroke="url(#pathGrad)" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="6 6"/>
+          </svg>
+
+          <!-- Durak 1 -->
+          <div class="stop-row">
+            <div class="stop-num">1</div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <div class="stop-title-line">
+                  <span class="stop-title">Kaynak ve Farkındalık</span>
+                </div>
+                <p class="stop-idea">Evren fikirlerle doludur; önce farkındalığı açıp çevremizdeki işaretleri toplamalıyız.<span class="src-tag">(s. 14)</span></p>
+                <p class="stop-analogy"><strong>Şöyle düşün:</strong> Yağmuru toplamak için bahçeye boş bir kova koyup gökyüzünü izlemek gibi.</p>
+              </div>
+              <!-- Maskot Poz 1: Yağmur damlalarını kova ile toplayan maskot -->
+              <svg class="stop-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M22 10V16M32 7V14M42 10V16" stroke="#D02CC0" stroke-width="3" stroke-linecap="round"/>
+                <rect x="14" y="22" width="24" height="24" rx="12" fill="#702FF5"/>
+                <circle cx="22" cy="33" r="2.2" fill="#FFFFFF"/>
+                <circle cx="30" cy="33" r="2.2" fill="#FFFFFF"/>
+                <path d="M38 38H52L49 52H41L38 38Z" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Durak 2 -->
+          <div class="stop-row">
+            <div class="stop-num">2</div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <div class="stop-title-line">
+                  <span class="stop-title">Hazne ve Süzgeç</span>
+                  <span class="bridge-chip">• çünkü</span>
+                </div>
+                <p class="stop-idea">Algıladığımız veriler kişisel süzgecimizden geçer ve iç haznemizde birikir.<span class="src-tag">(s. 18)</span></p>
+                <p class="stop-analogy"><strong>Şöyle düşün:</strong> Yağmur suyu toprağın yapısına göre süzülüp yeraltı deposunda toplanır.</p>
+              </div>
+              <!-- Maskot Poz 2: Süzgeçten geçen damlaları haznede tutan maskot -->
+              <svg class="stop-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M16 14H48L36 28H28L16 14Z" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round"/>
+                <rect x="18" y="34" width="28" height="22" rx="11" fill="#9A20DD"/>
+                <circle cx="27" cy="44" r="2.2" fill="#FFFFFF"/>
+                <circle cx="37" cy="44" r="2.2" fill="#FFFFFF"/>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Durak 3 -->
+          <div class="stop-row">
+            <div class="stop-num">3</div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <div class="stop-title-line">
+                  <span class="stop-title">Tohumlar</span>
+                  <span class="bridge-chip">• ardından</span>
+                </div>
+                <p class="stop-idea">İlgi çeken fikirleri yargılamadan ve kıyaslamadan bolca biriktiririz.<span class="src-tag">(s. 110)</span></p>
+                <p class="stop-analogy"><strong>Şöyle düşün:</strong> Hangisinin tutacağını seçmeden toprağa yüzlerce farklı tohum serpmek gibi.</p>
+              </div>
+              <!-- Maskot Poz 3: Toprağa tohum serpen maskot -->
+              <svg class="stop-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="10" y="20" width="24" height="24" rx="12" fill="#702FF5"/>
+                <circle cx="18" cy="31" r="2.2" fill="#FFFFFF"/>
+                <circle cx="26" cy="31" r="2.2" fill="#FFFFFF"/>
+                <circle cx="42" cy="32" r="2.8" fill="#D02CC0"/>
+                <circle cx="48" cy="38" r="2.8" fill="#FFFFFF"/>
+                <circle cx="41" cy="44" r="2.8" fill="#D02CC0"/>
+                <path d="M36 52H54" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Durak 4 -->
+          <div class="stop-row">
+            <div class="stop-num">4</div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <div class="stop-title-line">
+                  <span class="stop-title">Deneme Yanılma</span>
+                  <span class="bridge-chip">• sonra</span>
+                </div>
+                <p class="stop-idea">Tohumların nasıl büyümek istediğini görmek için kuralsızca olasılıkları deneriz.<span class="src-tag">(s. 116)</span></p>
+                <p class="stop-analogy">Bitkilerin büyümesi için en uygun koşulları yaratan bir bahçıvan gibi.<span class="src-tag">(s. 116)</span></p>
+              </div>
+              <!-- Maskot Poz 4: Filizi sulayan bahçıvan maskot -->
+              <svg class="stop-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="10" y="24" width="24" height="24" rx="12" fill="#9A20DD"/>
+                <circle cx="18" cy="35" r="2.2" fill="#FFFFFF"/>
+                <circle cx="26" cy="35" r="2.2" fill="#FFFFFF"/>
+                <path d="M46 52V34" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+                <path d="M46 38C46 32 54 30 54 30C54 30 52 38 46 38Z" fill="#D02CC0"/>
+                <path d="M46 42C46 36 38 34 38 34C38 34 40 42 46 42Z" fill="#FFFFFF"/>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Durak 5 -->
+          <div class="stop-row">
+            <div class="stop-num">5</div>
+            <div class="stop-card">
+              <div class="stop-body">
+                <div class="stop-title-line">
+                  <span class="stop-title">Üretim ve Tamamlama</span>
+                  <span class="bridge-chip">• böylece</span>
+                </div>
+                <p class="stop-idea">Yön netleşince eseri el emeğiyle kurar, budar ve dünyayla paylaşırız.<span class="src-tag">(s. 126)</span></p>
+                <p class="stop-analogy"><strong>Şöyle düşün:</strong> Filizlenen dalları budayıp olgunlaşan meyveyi sepete toplamak gibi.</p>
+              </div>
+              <!-- Maskot Poz 5: Meyve sepeti tutan mutlu maskot -->
+              <svg class="stop-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="10" y="22" width="24" height="24" rx="12" fill="#D02CC0"/>
+                <circle cx="18" cy="33" r="2.2" fill="#FFFFFF"/>
+                <circle cx="26" cy="33" r="2.2" fill="#FFFFFF"/>
+                <path d="M38 38H54L51 50H41L38 38Z" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round"/>
+                <circle cx="44" cy="34" r="3.5" fill="#702FF5"/>
+                <circle cx="50" cy="34" r="3.5" fill="#FFFFFF"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. YARIN BAŞLA & 5. TUZAKLAR -->
+      <section class="bottom-grid">
+        <div class="action-card">
+          <div class="pill-badge"><span>Yarın Başla</span></div>
+          <ol class="action-list">
+            <li><span class="action-num">01</span><span>Sabah ekran ışığından önce güneş ışığına bakıp üç derin nefes al. (s. 102)</span></li>
+            <li><span class="action-num">02</span><span>Gün içinde ilgini çeken bir fikri yargılamadan tohum olarak not et. (s. 110)</span></li>
+            <li><span class="action-num">03</span><span>Bir nesneye alışılmış özelliklerini yitirecek kadar yakından ya da uzaktan bak. (s. 14)</span></li>
+          </ol>
+        </div>
+
+        <div class="glass-card">
+          <div class="pill-badge"><span>Tuzaklar</span></div>
+          <ul class="trap-list">
+            <li>Yeterince iyi olmadığına inanıp başlamaktan vazgeçmek.<span class="src-tag">(s. 102)</span></li>
+            <li>Kabul edilmiş kuralları değişmez mutlak doğrular sanmak.<span class="src-tag">(s. 102)</span></li>
+            <li>Sadece başkaları beğensin ya da satsın diye üretmek.<span class="src-tag">(s. 22)</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 6. AKILDA KALACAK CÜMLE + İMZA -->
+      <footer class="footer-row">
+        <div class="quote-card">
+          <div class="pill-badge" style="margin-bottom: 0; flex-shrink: 0;"><span>Akılda Kalacak Cümle</span></div>
+          <p class="quote-text">“Yaratıcılık, insan olmanın ayrılmaz bir parçasıdır.”<span class="src-tag">(s. 1)</span></p>
+        </div>
+        <div class="signature-pill">
+          <span>yusufdeniz.com</span>
+        </div>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
