@@ -1,0 +1,261 @@
+{
+  "surum": 1,
+  "dil": "tr",
+  "sureSn": 1554,
+  "kaynak": "Yerel konuşma tanıma (ggml-large-v3-turbo)",
+  "olusturuldu": "2026-12-25",
+  "paragraflar": [
+    {
+      "sn": 0,
+      "metin": "Hoş geldin. İster yaklaşan çok önemli bir mimari tasarım toplantısına hazırlanıyor ol, ister sadece her gün sırtımızı dayadığımız o modern yazılım altyapılarının perde arkasında tam olarak nasıl tıkır tıkır çalıştığını merak ediyor ol. Şu an kesinlikle doğru yerdesin. Çünkü bugün senin için hazırladığımız bu derinlemesine, inceleme tam olarak bu konuları masaya yatırıyor."
+    },
+    {
+      "sn": 25,
+      "metin": "Evet, çok çok doğru bir nokta bu. Bugün önümüzde gerçekten heyecan verici taze bir kaynak var. Dr. Gabriel N. Schenker tarafından kaleme alınan kitabın adı The Ultimate Docker Container Book, 4th Edition. Bunun erken erişim sürümünden derlediğimiz son derece çarpıcı notlar var masamızda."
+    },
+    {
+      "sn": 45,
+      "metin": "Kesinlikle. Ve hani bu kaynak sadece işte şunu nasıl kurarım, bu komut ne işe yarar falan tarzı basit bir teknik rehber olmanın çok ötesine geçmiş. Yazılım geliştirme, dağıtım ve en önemlisi üretim ortamlarındaki güvenlik süreçlerinin baştan aşağı nasıl yapılandırıldığını çok net, yani analitik bir bakış açısıyla ortaya koyuyor. Aynen öyle. Bu analizimizdeki misyonumuz da zaten oldukça net. O boğucu teknolojik jargonu bir kenara bırakacağız, ancak işin teknik derinliğinden de asla ödün vermeyeceğiz."
+    },
+    {
+      "sn": 77,
+      "metin": "Yazılım dünyasının mimarisini temelden sarsan container kavramı, bu devrimin arkasındaki deha dolu Moby projesine ve özellikle 2022 sonrasında… O olgunluk çağı dediğimiz dönem… Tam olarak o. Yani bu teknolojinin artık olgunluk çağına girdiği o devasa ekosistemde nelerin değiştiğini hep birlikte anlayacağız."
+    },
+    {
+      "sn": 98,
+      "metin": "Şimdi bunu biraz açalım. Yazar, kitabın hemen başında o meşhur taşımacılık analojisine değiniyor. Klasiktir ama çok işe yarar. Kesinlikle. Biz teknoloji dünyasında bu hikayeyi çok iyi biliyoruz aslında. Limana gelen o farklı boyutlardaki çuvalları, şarap fıçılarını bir gemiden diğerine yüklemenin yarattığı kaosu anlatıyor önce."
+    },
+    {
+      "sn": 120,
+      "metin": "Hani tekerlekten önce falan develerle, eşeklerle taşınırdı ya mallar. Evet evet, her malın şekli şemali farklı. Aynen. Sonra ardından standart metal konteynerlerin icadıyla tüm dünyanın, yani vinçlerin, kamyonların, kargo gemilerinin tek bir standarta nasıl optimize edildiğini anlatıyor."
+    },
+    {
+      "sn": 141,
+      "metin": "Nakleyicinin tek bir mottosu var. İçinde ne olduğu umurumda değil, bu sadece standart bir metal kutu. O nostaljik fiziksel analoji hala gücünü koruyor çünkü yazılım dünyasında yaşadığımız sancıları kusursuz bir şekilde özetliyor aslında. Bunu büyük resimle bağlarsak, geliştiricilerin yazdığı kodun, ihtiyaç duyduğu onlarca farklı kütüphane ve dış bağımlılıkla birlikte işletme mühendislerine standart bir kara kutu olarak teslim edilmesi felsefesi çıkıyor karşımıza."
+    },
+    {
+      "sn": 169,
+      "metin": "Yani modern DevOps kültürünün temeli. Aynen öyle. Artık operasyon ekibi içeride hangi framework'ün hangi versiyonunun çalıştığıyla ilgilenmiyor, sunucu o standart kutuyu çalıştırabiliyorsa gerisi tamamen bir teslimat meselesi haline geliyor. Tabii, hepimiz o karanlık günleri hatırlıyoruz. Sadece basit bir mikroservis çalıştırmak için gigabaytlarca RAM yiyen, devasa sanal makineler, yani VM'ler ayağa kaldırdığımız o dönemleri."
+    },
+    {
+      "sn": 200,
+      "metin": "Kitaptaki o çarpıcı benzetme çok hoşuma gitti benim. Muz kamyonu benzetmesi değil mi? Evet, sırf bir kamyon dolusu muzu taşımak için koskoca bir kargo gemisini kullanmak diyor. Sanal makinelerin her biri tam teşekküllü ağır bir işletim sistemi çekirdeği gerektirirken, konteynerler sadece gerekli olanı taşıyan inanılmaz hafif araçlar olarak hayatımıza girdi."
+    },
+    {
+      "sn": 224,
+      "metin": "Aradaki en büyük fark bu zaten. Konteynerler o devasa gemiyi değil, sadece o metal kutunun kendisini getiriyor. İçine muz mu koyarsın, araba parçası mı koyarsın, sana kalmış. Ama burada sana dönmek ve doğrudan sormak istiyorum. Evet, şu an bizi dinleyen sana soruyorum. Tüm bunlar senin için neden önemli? Özellikle işin mutfağından ziyade işin stratejisiyle veya maliyetiyle ilgileniyorsan, bu mimari senin dünyanı nasıl etkiliyor?"
+    },
+    {
+      "sn": 254,
+      "metin": "Bu aslında işin en can alıcı noktası. Kitaptaki istatistikler, meselenin sadece teknik bir şov olmadığını çok net kanıtlıyor. Büyük şirketler, o hantal ve eski legacy uygulamalarını konteyner mimarisine geçirdiklerinde, bakım ve altyapı maliyetlerinde %50 ila %60 oranında devasa bir düşüş raporluyorlar."
+    },
+    {
+      "sn": 274,
+      "metin": "%50-60 inanılmaz bir rakam, kurumsal bir bütçe için. Kesinlikle. Daha da önemlisi pazara çıkış hızı. Yeni sürümlerin, güncellemelerin piyasaya sürülme süresi %90'a kadar hızlanıyor. Eskiden aylar süren sürüm planlamaları artık günlere, hatta saatlere inmiş durumdu. Tam bu noktada biraz şeytanın avukatlığını yapmak istiyorum. Maliyetlerde %60 düşüş ve %90 hızlanma, kulağa neredeyse sihirli bir değnek gibi geliyor. Ama dürüst olalım, bu kadar kolay mı gerçekten?"
+    },
+    {
+      "sn": 306,
+      "metin": "Eski, devasa bir monolitik uygulamayı alıp mikroservislere bölmek, ardından tüm bir operasyon ekibini Kubernetes veya Modern Container Orkestrasyonu konusunda eğitmek falan, inanılmaz bir efor değil mi? Ortada çok ciddi bir öğrenme eğrisi var sonuçta. %50'lik, %60'lık maliyet düşüşü, ilk geçiş sancıları atlatıldıktan sonra ve sistem rayına oturduktan sonraki uzun vadeli yatırım getirisidir aslında. Asıl tasarruf, kaynak kullanımındaki optimizasyondan geliyor."
+    },
+    {
+      "sn": 339,
+      "metin": "Donanımı daha iyi kullanmaktan yani? Evet, eskiden %10 kapasiteyle çalışan onlarca atıl sanal makine yerine, donanımın her zerresini verimli kullanan yoğunluğu yüksek konteyner kümelerine geçiyorsunuz. Bakım maliyetlerini düşüren şey, bu altyapının otomasyona ne kadar yatkın olduğu gerçeğidir. Donanımı verimli kullanmak harika. Peki ya güvenlik? Yani yüzlerce binlerce konteynerin aynı sunucuda yan yana çalıştığını düşünürsek, izolasyon konusunda ciddi endişeler doğmaz mı?"
+    },
+    {
+      "sn": 369,
+      "metin": "İlk bakışta öyle görünüyor. Gartner'in yayınladığı rapora değinen yazar, tam aksine konteyner içinde çalışan uygulamaların dışarıdakilere göre çok daha güvenli olduğunu savunuyor kitapta. Bu mimari geleneksel yöntemleri güvenlikte nasıl alt edebiliyor? Çünkü konteyner mimarisi tekerleği yeniden icat etmiyor. Çok uzun zamandır var olan ve kendini defalarca kanıtlamış Linux çekirdeği özelliklerini ustalıkla kullanıyor."
+    },
+    {
+      "sn": 396,
+      "metin": "Bunlardan ikisi kritik öneme sahip. Namespaces yani isim alanları ve cgroups yani kontrol grupları. Namespaces'i biraz açalım istersen. Tabii. Namespaces çalışan süreçleri birbirinden ve ana sistemden tamamen izole eder. Her konteyner sadece kendi dosya sistemini, kendi ağ arayüzünü, kendi süreç ağacını görür."
+    },
+    {
+      "sn": 420,
+      "metin": "Adeta tek başına bir sunucudaymış gibi bir illüzyon içinde yaşar. Başka birinin varlığından haberi bile yoktur. Evet, izolasyonu anlıyorum. Peki ya kaynak tüketimi? Hani şu gürültücü komşu sendromu dediğimiz olay? Noisy neighbor. ... olan bir Java uygulaması yüzünden koca sunucudaki tüm RAM sömürülmüş ve şirketin bütün kritik iç araçları, domino taşı gibi peş peşe çökmüştü."
+    },
+    {
+      "sn": 446,
+      "metin": "İşte cgroups tam da o kabusları bitirmek için var. cgroups bir uygulamanın ne kadar CPU, ne kadar bellek, ne kadar disk kullanabileceğine donanım seviyesinde kesin sınırlar koyar. O kötü yazılmış Java uygulamanız kontrolden çıksa bile cgroups ona dur bakalım der. Sınırlarını hatırlatır yani."
+    },
+    {
+      "sn": 466,
+      "metin": "Aynen öyle. Senin sınırın sadece 2 GB RAM, daha fazlasını alamazsın der. Sistem o konteynerı yalıtır veya sonlandırır ancak sunucudaki diğer hiçbir uygulama bu durumdan etkilenmez. Gürültücü komşu kendi küçük odasında gürültü yapmaya devam eder ama sesi dışarı çıkmaz. Harika bir mekanizma. Gerçekten konteynerların bu çevik faydalarından bahsederken kitapta geçen ve geliştiricilerin hayatını nasıl değiştirdiğine dair o çok basit ama akılda kalıcı örneği de atlamamamız lazım."
+    },
+    {
+      "sn": 498,
+      "metin": "Veri tabanı örneğini diyorsun. Evet, sıradan bir geliştiricinin dizüstü bilgisayarında devasa bir Oracle veya PostgreSQL veri tabanını kurmasının o eski acı verici günleri, o indirilen gigabaytlarca dosya, bitmek bilmeyen yapılandırma ayarları, kayıt defterinde bırakılan çöpler…"
+    },
+    {
+      "sn": 519,
+      "metin": "Tam bir eziyet. Sırf küçük bir test yapmak için katlanılan bu eziyeti düşün, konteynerlar sayesinde bu veri tabanlarını saniyeler içinde bir, iki, üç diyerek ayağa kaldırabiliyorsun. Testin bittiğinde de konteyneri siliyorsun ve bilgisayarında o veri tabanının varlığına dair tek bir iz bile kalmıyor. Geliştiricilerin üretim ortamının birebir kopyasını, kendi yerel makinelerinde hiçbir sistemsel kirlilik yaratmadan çalıştırabilmesi inanılmaz bir şey."
+    },
+    {
+      "sn": 548,
+      "metin": "Bu, kod kalitesini ve test süreçlerini tahmin edemeyeceğimiz kadar hızlandıran bir faktör. O meşhur sözü de bitirdi. Benim bilgisayarımda çalışıyordu bahanesi değil mi? Bunu tarihin tozlu raflarına kaldıran şey tam olarak bu zaten. İşte burası gerçekten ilginçleşiyor. Geliştirici deneyimindeki bu kusursuzluğun kendi kendine oluşmadığını biliyoruz."
+    },
+    {
+      "sn": 569,
+      "metin": "İşin biraz da mutfağına, kaputun altındaki o devasa ekosisteme ve Moby projesi meselesine girelim istiyorum. Çok kritik bir dönüşüm noktası orası. Docker, 2010'ların ortasında o kadar büyüdü ve konteyner kelimesiyle o kadar eş anlamlı hale geldi ki, marka bütünlüğünü korumak devasa bir soruna dönüştü."
+    },
+    {
+      "sn": 591,
+      "metin": "Rakiplerin veya kötü niyetli aktörlerin bu ismi istismar etmesini önlemek için çok keskin bir hamle yaptılar. Açık kaynak bileşenlerini kendi ticari adlarından ayırıp Moby projesi adlı bağımsız bir çatı altında topladılar. Neden böyle bir mimari ayrışmaya gitmek zorunda kaldılar? Moby projesini anlamak için onu devasa bir Lego setine benzetebiliriz."
+    },
+    {
+      "sn": 615,
+      "metin": "Docker ekibi, sektördeki diğer devlerin kendi konteyner sistemlerini yaratmak için tekerleği sıfırdan yeniden icat etmesini istemedi. Yani herkes kendi standartını oluşturmasın dediler. Aynen öyle. Bunun yerine alın, bu bizim çekirdek teknolojimiz, kendi sistemlerinizi bunun üzerine inşa edin dediler. Konteyner yaşam döngüsünü yöneten containerd, işletim sistemiyle konuşan runc ve içerik güvenliği için kullanılan Notary gibi temel yapı taşlarını bu Lego setinin parçaları olarak sundular."
+    },
+    {
+      "sn": 646,
+      "metin": "Hatta daha da ileri gittiler. Evet, bu bileşenlerin yönetimini Cloud Native Computing Foundation'a yani kısa adıyla CNCF'e bağışlayarak tamamen tarafsız bir zemine taşıdılar. Bu sektörde standartlaşmayı getirdi. Kaputun altından bahsetmişken bu Lego parçalarının nasıl bir araya geldiğini kitabın sunduğu o net konteyner anatomisi üzerinden zihnimizde canlandıralım."
+    },
+    {
+      "sn": 671,
+      "metin": "Çok katmanlı, hiyerarşik bir yapı var orada. En altta temelimizi oluşturan Linux işletim sistemi yer alıyor. Hani o demin detaylandırdığımız namespaces ve cgroups özelliklerini çalıştıran zemin. Temel katmanımız o. Onun bir tık üstünde konteyner çalışma zamanı yani konteyner runtime var. Peki burada tam olarak ne oluyor?"
+    },
+    {
+      "sn": 693,
+      "metin": "Kitapta Docker Engine'in en üstte olduğunu görüyoruz. Peki en alttaki o CNCF'e bağışlanan runc tam olarak ne iş yapıyor? Bu modüler yapının güzelliği görev dağılımında gizli aslında. En üstteki Docker Engine işin beyin takımıdır. Kullanıcılardan gelen REST API isteklerini alır, imajları indirir, ağ ayarlarını falan yapar."
+    },
+    {
+      "sn": 716,
+      "metin": "Ancak asıl kirli işi o konteynerı fiziksel olarak var etme işini aşağıya devreder. Alt kademeye paslıyor yani. Kesinlikle. Docker Engine görevi containerd'ye iletir. containerd de işin düşük seviyeli kısmını halletmesi için runc adlı o küçük ama inanılmaz kritik aracı çağırır."
+    },
+    {
+      "sn": 737,
+      "metin": "runc'ın tek bir görevi vardır. Doğrudan Linux çekirdeğiyle konuşmak, o namespaces ve cgroups duvarlarını örmek ve sürecin içine hapsolduğu o izole odayı inşa etmek. Odayı kurup çıkıyor işin içinden. Tam olarak öyle. İşi bitince de devreden çıkar. Bu hiyerarşi, sistemin herhangi bir parçasının diğerlerini bozmadan güncellenebilmesini veya değiştirilebilmesini sağlıyor."
+    },
+    {
+      "sn": 763,
+      "metin": "Bu çok mantıklı. Parçaların bu kadar bağımsız olması inovasyonun da önünü açıyor haliyle. Tabi arka plandaki bu açık kaynak stratejisinin yanı sıra işin bir de ticari boyutu var. 2019'da Docker'ın yaptığı o son derece radikal stratejik hamleyi konuşmadan geçemeyiz. Mirantis satışı."
+    },
+    {
+      "sn": 783,
+      "metin": "Kurumsal sürümünü, yani içinde Universal Control Plane ve Docker Trusted Registry gibi ağır kurumsal araçların bulunduğu Docker Enterprise Edition'ı Mirantis'e sattılar. İlk duyduğumda bir şirketin en çok para getirecek kurumsal kolunu neden kesip atacağını çok sorgulamıştım ben. Arka planda yatan asıl motivasyon neydi sence?"
+    },
+    {
+      "sn": 805,
+      "metin": "Bu hamleyi anlamak için o dönemin pazar dinamiklerine bakmamız gerekiyor. Konteyner ekosisteminde o yıllarda çok sert bir Kubernetes fırtınası esiyordu. Google'ın başını çektiği bu orkestrasyon aracı kurumsal pazarı tamamen domine etmişti. Docker da Swarm ile direnmeye çalışıyordu. Aynen. Docker bir yandan kendi orkestrasyon aracı olan Swarm ile kurumsal pazarda devlere karşı savaşmaya çalışıyor."
+    },
+    {
+      "sn": 831,
+      "metin": "Bir yandan da geliştirici araçlarını ayakta tutmaya çabalıyordu. Bu çift cepheli savaş şirketi finansal ve odak olarak tüketiyordu haliyle. O yüzden küçülmeye gittiler. Mirantis'e yapılan bu satış aslında Docker'ın küçülerek büyüme stratejisiydi. Bir nevi özgürlük ilanıydı diyebiliriz. Kurumsal rekabetin getirdiği o ağır yüklerden kurtulup asıl kalplerinin attığı yere, yani doğrudan geliştiricilerin dünyasına döndüler."
+    },
+    {
+      "sn": 859,
+      "metin": "Docker Desktop ve Docker Hub gibi ürünlere odaklanarak geliştirici deneyiminde teker atına geldiler. Ve zaman gösterdi ki bu inanılmaz doğru bir manevraydı. Kesinlikle. Kurumsal cephedeki o kanlı savaşı bırakıp geliştiricinin kalbini kazanmak çok daha stratejik bir zafer oldu. Peki zaman tünelinde biraz ileri saralım."
+    },
+    {
+      "sn": 881,
+      "metin": "Başta da söylediğimiz gibi teknoloji yerinde saymıyor. Kitabın bu dördüncü baskısı özellikle 2022 ve sonrasına konteynerizasyonun olgunluk çağı dediği döneme mercek tutuyor. Çok önemli değişimler var orada. Bu yeni dönemde her şeyin çok daha entegre ve güvenli hale geldiğini görüyoruz."
+    },
+    {
+      "sn": 901,
+      "metin": "Notlarda en çok vurgulanan konulardan biri tedarik zinciri güvenliği, yani supply chain security. Eskiden kodumuzu yazar, imajı oluşturur, belki temel bir taramadan geçirir ve sunucuya gönderirdik. Artık bu yaklaşımın neden çok riskli olduğunu konuşuyoruz. Çünkü tehdit ortamı tamamen değişti artık."
+    },
+    {
+      "sn": 923,
+      "metin": "Saldırganlar sizin korunaklı sunucularınıza doğrudan saldırmak yerine uygulamanızın içine çektiği 3. parti kütüphanelere, yani o tedarik zincirine sızmayı tercih ediyorlar. Arka kapıdan giriyorlar. Tabii. Siz o kütüphaneyi konteynerınıza dahil ettiğiniz an, Truva atını kendi ellerinize içeri almış oluyorsunuz. İşte bu yüzden post 2022 döneminde sadece imajları taramak yetmiyor."
+    },
+    {
+      "sn": 946,
+      "metin": "O imajın kaynağından hedef sunucuya gidene kadar yolda değiştirilmediğinden, içine yabancı bir kod enjekte edilmediğinden %100 emin olmanız gerekiyor. Tam burada imaj imzalama ve doğrulama süreçleri devreye giriyor anladığım kadarıyla. Notary v2 ve Cosign gibi araçlardan bahsedilmiş kitapta. Kriptografik imzalarla korunan bir yapı bu değil mi?"
+    },
+    {
+      "sn": 969,
+      "metin": "Doğru. Tıpkı resmi bir evrakı mühürlemek gibi düşünebilirsiniz bunu. Geliştirici imajı oluşturduğunda Cosign gibi bir araçla bu imajı dijital olarak imzalar. Sunucu da bu imajı çalıştırmadan önce o imzayı kontrol eder. Ya imza tutmazsa? Eğer imza doğrulanamazsa veya imajın üzerinde tek bir byte bile değiştirilmişse, Kubernetes veya Docker Engine o konteyneri çalıştırmayı anında reddeder."
+    },
+    {
+      "sn": 997,
+      "metin": "Bu, sisteme sızmaya çalışan bir kodun yolda manipüle edilmesini matematiksel olarak imkansız hale getiriyor. Tedarik zinciri güvenliği dendiğinde notlarda çok kalın harflerle çizilmiş bir diğer kavram da SBOM yani yazılım malzeme listesi, Software Bill of Materials. Yazar, Syft ve Anchore gibi araçların SBOM oluşturmak için nasıl hayati önem taşıdığını anlatıyor."
+    },
+    {
+      "sn": 1023,
+      "metin": "Kesinlikle çok kritik bir konu. SBOM'u bir nevi gıda paketlerinin arkasındaki o içindekiler etiketine benzetebilir miyiz? Nasıl oluşturuluyor bu liste tam olarak? Harika bir benzetme bu. Konteynerınızın içinde hangi kütüphanenin, hangi işletim sistemi paketinin, tam olarak hangi sürüm numarasıyla bulunduğunu gösteren standart, makine tarafından okunabilen bir belgedir, SBOM."
+    },
+    {
+      "sn": 1049,
+      "metin": "Syft gibi araçlar, siz imajı oluşturduğunuz anda o imajın içini derinlemesine analiz eder ve bu envanteri çıkartır. Neden bu kadar önemli peki bu envanter? Bunun neden hayati olduğunu anlamak için çok uzağa gitmemize gerek yok. Log4j krizini düşünün. Ah evet, tüm dünyayı ayağa kaldıran o korkunç güvenlik açığı."
+    },
+    {
+      "sn": 1070,
+      "metin": "Kesinlikle. Log4j patladığında binlerce büyük şirket, acaba bizim on binlerce konteynerimizden hangilerinde bu sorunlu Java kütüphanesi var diye panik içinde sunucu sunucu tarama yapmak zorunda kaldı. Haftalarca süren bir kabustu. Ama elinde SBOM olanlar… Eğer elinizde sistemlerinizin tam bir SBOM'u, yani malzeme listesi varsa, güvenlik ekibiniz veri tabanına basit bir sorgu atarak, evet, üretim ortamındaki şu 42 konteynerda Log4j'nin sorunlu versiyonu çalışıyor diyebilir ve müdahale saniyeler içinde başlar."
+    },
+    {
+      "sn": 1106,
+      "metin": "Aksi takdirde samanlıkta iğne ararsınız. Gerçekten müthiş bir görünürlük sağlıyor. Hazır üretim ortamı ve kriz anı demişken, Kubernetes tarafında notlarda gördüğüm ve resmen bir mühendislik harikası olarak değerlendirdiğim bir gelişmeye değinmek istiyorum. Geçici konteynerler, namı diğer Ephemeral Containers."
+    },
+    {
+      "sn": 1127,
+      "metin": "O gerçekten inanılmaz bir özellik. Gözümüzde canlandıralım dinleyicilerimizle, üretim ortamında, canlıda, kritik bir finansal işlem yapan bir sistem aniden sapıtmaya başlıyor. Eskiden olsa ne yapardın? Sistemi mecburen durdurman, logları alman, belki aynı ortamı yerelde yaratıp sorunu bulmaya çalışman gerekirdi. Müşteri de o sırada hata ekranına bakardı."
+    },
+    {
+      "sn": 1149,
+      "metin": "Aynı namespace içine kısa ömürlü bir hata ayıklama, yani debugging konteyneri iliştirebiliyorsun. Bu geçici konteynerın içinde Jorl, Netcat, Stray's, TCP dump gibi ihtiyaç duyacağın tüm o ağır teşhis araçları var. Yan odadan müdahale etmek gibi. Ana uygulama çalışmaya devam ederken, sen yan odadan onun ağ trafiğini veya bellek kullanımını canlı canlı izliyorsun."
+    },
+    {
+      "sn": 1175,
+      "metin": "Sorunu buluyorsun ve o geçici konteyneri çöpe atıyorsun. Bu, resmen kalp atarken açık kalp ameliyatı yapmak gibi bir şey. Operasyon ve SRE, yani Site Reliability Engineering ekipleri için bu özellik kelimenin tam anlamıyla oyun değiştirici oldu. Geleneksel sistemlerde, teşhis araçlarını güvenlik nedeniyle üretim imajlarına asla dahil etmezdiniz."
+    },
+    {
+      "sn": 1199,
+      "metin": "Bu da hata ayıklamayı kör uçuşuna çevirirdi. Ephemeral Containers, hem üretim imajınızı ince ve güvenli tutmanızı sağlıyor, hem de kriz anında size tam donanımlı bir alet çantası sunuyor. Geliştiriciler tarafında da benzer bir sorunu erkenden çözme kültürü oturuyor sanırım. Docker Desktop cephesinde büyük yenilikler var."
+    },
+    {
+      "sn": 1220,
+      "metin": "Docker Desktop eklentileri sayesinde Snyk ve Trivy gibi güvenlik tarama araçları doğrudan ara yüze entegre edilmiş. Doğru, geliştirici daha kodunu uzak bir sunucuya veya depoya göndermeden, kendi bilgisayarında çalışırken imajındaki güvenlik açıklarını yakalayabiliyor artık. O sola kaydırma muhabbeti? Shift-Left Security, evet."
+    },
+    {
+      "sn": 1241,
+      "metin": "Yani güvenliği sürecin en sonundan en başına, geliştiricinin kucağına kaydırmak. Geri bildirim döngüsünü saatlerden saniyelere indirmek, modern yazılım döngüsünün en kritik adımıdır. Tabii bir de işin işletim sistemi seviyesindeki olgunlaşma evresi var. Yazarın bahsettiği cgroups v2 adaptasyonu ve Rootless çalışma modları artık 2022 sonrası dönemin altın standartları oldu."
+    },
+    {
+      "sn": 1267,
+      "metin": "Evet, bu rootless mode konusu güvenlik açısından kitabın en iddialı olduğu yerlerden biri. 2022 öncesinde deneysel olan, kurması saç başı yoldurtan bu özellik artık üretim ortamlarında güvenle ve standart olarak kullanılabiliyor. Dinleyicilerimiz için bunun önemini biraz daha açalım istersen."
+    },
+    {
+      "sn": 1288,
+      "metin": "Konteyner motorunu Root yani kök yetkisi olmadan çalıştırmak saldırganın işini tam olarak nasıl zorlaştırıyor? Geleneksel olarak Docker Engine, sunucuda en yüksek yetki olan Root haklarıyla çalışırdı. Konteynerin içindeki süreçleri izole etseniz de eğer bir saldırgan konteynerden kaçmayı başarıp ana sunucuya sıçrarsa, Docker servisi Root olduğu için saldırgan da o yetkileri ele geçirebilirdi."
+    },
+    {
+      "sn": 1314,
+      "metin": "Bütün krallığın anahtarlarını alırdı yani. Kesinlikle. Rootless Mode ise User Namespace Mapping denilen zekice bir yöntem kullanır. Konteyner içindeki uygulama kendini Root sanır ve mutlu bir şekilde çalışır. Ancak gerçekte host makinede yani ana sunucuda bu süreç tamamen sıradan hiçbir kritik yetkisi olmayan kısıtlı bir kullanıcı olarak çalışmaktadır."
+    },
+    {
+      "sn": 1340,
+      "metin": "Yani hapishaneden kaçıyor ama dışarıda kimliksiz biri. Harika bir analoji oldu bu. Saldırgan konteynerden kaçmayı başarsa bile ana sunucuda hiçbir zarar veremez çünkü sadece sıradan bir kullanıcı hesabına düşmüş olur. Bu konteyner güvenliğinin ulaştığı en üst düzey savunma hattıdır diyebiliriz."
+    },
+    {
+      "sn": 1361,
+      "metin": "İnanılmaz zarif bir çözüm gerçekten. Peki kitabın derinliklerinden çıkıp büyük resme baktığımızda tüm bu konuştuğumuz harika detaylar toparlandığında ne anlama geliyor? Her şeyin temeline iniyoruz. Artık çok net görüyoruz ki konteynerler yıllar önce geliştiricilerin bilgisayarlarını temiz tutan veya o klasik benim makinemde çalışıyordu problemini çözen basit kullanışlı araçlar olmaktan çoktan çıktı."
+    },
+    {
+      "sn": 1389,
+      "metin": "Onlar artık dayanıklı, ölçeklenebilir, her katmanı denetlenebilir ve kriptografik olarak doğrulanabilir modern teknoloji altyapılarının temel yapı taşları. Aynen öyle. O %50'lik 60'lık bakım tasarruflarından, cgroups 2'nin getirdiği kaynak kontrolüne, SBOM ile sağlanan şeffaflıktan, Rootless mimarinin sunduğu çelik gibi güvenliğe kadar, günümüzün ve geleceğin dijital dünyası tamamen bu standart metal kutuların sürekli evrimleşen dijital versiyonları üzerinde yükseliyor."
+    },
+    {
+      "sn": 1424,
+      "metin": "Çok doğru bir özet yaptın. Karşımızda sadece bir teknolojiye bir yazılım aracı yok aslında. Yazılımı nasıl hayal ettiğimizi, nasıl tasarladığımızı, dış dünyayla nasıl entegre edip nasıl güvenli tuttuğumuzu baştan aşağı değiştiren çok derin bir metodolojik evrimden bahsediyoruz. Bu standartizasyonun ve modülerleşmenin endüstriye kazandırdığı hız, güven ve esneklik gerçekten paha biçilemez bir değer taşıyor."
+    },
+    {
+      "sn": 1452,
+      "metin": "Kesinlikle katılıyorum. Çok ufuk açıcı bir sohbetti. Şimdi, bugünkü analizimizi noktalamadan önce sana, yani bizi dinleyen sana, kendi başına düşünmen ve belki de kendi araştırmalarını yapman için kışkırtıcı bir fikir bırakmak istiyorum. Konteynerlerin yazılımı ne kadar standart, izole, öngörülebilir ve taşınabilir hale getirdiğini konuştuk."
+    },
+    {
+      "sn": 1475,
+      "metin": "Muazzam bir düzen var ortada. Tüm bu altyapı, insan müdahalesini en aza indirecek şekilde tıkır tıkır işliyor. API'lar üzerinden konuşan, katman katman birbirine bağlı devasa bir ağ var. Peki ya bu yapının içine yapay zeka tam anlamıyla otonom bir aktör olarak entegre olduğunda ne olacak?"
+    },
+    {
+      "sn": 1497,
+      "metin": "İşte asıl bilim kurgu orada başlıyor. Düşünsene, yapay zekanın sorunları analiz edip, kendi kodunu yazdığı bu kodları paketleyip, otonom olarak kendi konteynerlerine oluşturduğu bir senaryo. Dünya çapındaki bu standart bulut ağlarında, ihtiyaç duyduğu kaynaklara göre kendi kendini dağıtmaya, yönetmeye ve ölmeye yüz tutmuş parçalarını yenilemeye başladığı o kırılma noktasında bizi neler bekliyor?"
+    },
+    {
+      "sn": 1524,
+      "metin": "Kontrol tamamen makineye geçiyor. Biz geliştiriciler ve sistem yöneticileri, kendi kendini inşa eden, izleyen ve evrimleştiren bu otonom yazılım tedarik zincirinin sadece birer seyircisi, birer bekçisi mi olacağız? Bunu bir düşün. Bu derinlemesine incelemede bize katıldığın ve perde arkasındaki bu zihin açıcı yolculuğu bizimle paylaştığın için çok teşekkürler."
+    },
+    {
+      "sn": 1549,
+      "metin": "Bir sonraki araştırmamızda yepyeni ufuklarda görüşmek üzere, hoşçakal."
+    }
+  ]
+}

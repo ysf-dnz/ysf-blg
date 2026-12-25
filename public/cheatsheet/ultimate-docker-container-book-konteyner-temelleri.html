@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=794" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'" />
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" />
+  <style>html{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{size:A4 portrait;margin:0}</style>
+  
+  <title>The Ultimate Docker Container Book: Görsel Öğrenme Sayfası</title>
+  
+  
+  
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    html, body {
+      background: #000000;
+      color: #FFFFFF;
+      font-family: "Plus Jakarta Sans", Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+    }
+
+    .page {
+      position: relative;
+      width: 210mm;
+      height: 297mm;
+      padding: 12mm;
+      background: #000000;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 4.5mm;
+    }
+
+    /* Kapak kartının arkasındaki tek seferlik dairesel parıltı */
+    .ambient-glow {
+      position: absolute;
+      top: -16mm;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 175mm;
+      height: 82mm;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 45%, #5A1025 0%, #4B175F 48%, rgba(0, 0, 0, 0) 76%);
+      filter: blur(18px);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .content-layer {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 4.2mm;
+      height: 100%;
+    }
+
+    /* Ortak bileşenler */
+    .pill {
+      display: inline-block;
+      background: #FFFFFF;
+      border-radius: 999px;
+      padding: 1.1mm 3.4mm;
+      font-size: 8pt;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      line-height: 1.1;
+    }
+
+    .pill-text {
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 3.6mm 4.6mm;
+    }
+
+    .src {
+      font-family: "JetBrains Mono", "Courier New", monospace;
+      font-size: 8pt;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.7);
+      margin-left: 1.2mm;
+    }
+
+    /* 1. Kapak Kartı */
+    .cover-card {
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 52%, #D02CC0 100%);
+      border-radius: 28px;
+      padding: 5mm 6mm;
+      transform: rotate(-1.6deg);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 5mm;
+      margin-top: 1mm;
+    }
+
+    .cover-text {
+      flex: 1;
+    }
+
+    .cover-author {
+      font-family: "JetBrains Mono", "Courier New", monospace;
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #FFFFFF;
+      opacity: 0.92;
+      margin-bottom: 1.4mm;
+    }
+
+    .cover-title {
+      font-size: 19pt;
+      font-weight: 800;
+      line-height: 1.12;
+      color: #FFFFFF;
+      margin-bottom: 2.2mm;
+      letter-spacing: -0.02em;
+    }
+
+    .cover-thesis {
+      font-size: 10.2pt;
+      font-weight: 700;
+      line-height: 1.32;
+      color: #FFFFFF;
+    }
+
+    .cover-mascot {
+      width: 26mm;
+      height: 26mm;
+      flex-shrink: 0;
+    }
+
+    /* 2. Neden Önemli */
+    .why-box {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 2mm;
+    }
+
+    .why-text {
+      font-size: 9.4pt;
+      line-height: 1.38;
+      color: #FFFFFF;
+      font-weight: 500;
+    }
+
+    /* 3. Yolculuk */
+    .journey-section {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 2.4mm;
+      flex: 1;
+    }
+
+    .journey-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .journey-track {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 2.5mm;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .winding-path {
+      position: absolute;
+      left: 5.5mm;
+      top: 4mm;
+      bottom: 4mm;
+      width: 10mm;
+      height: calc(100% - 8mm);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .stop-row {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 11mm 1fr 16mm;
+      align-items: center;
+      gap: 3mm;
+    }
+
+    .stop-num {
+      width: 10.5mm;
+      height: 10.5mm;
+      border-radius: 50%;
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13pt;
+      font-weight: 800;
+      color: #FFFFFF;
+      flex-shrink: 0;
+    }
+
+    .stop-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 22px;
+      padding: 2.5mm 3.8mm;
+    }
+
+    .stop-top {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 1.5mm;
+      margin-bottom: 1mm;
+    }
+
+    .bridge {
+      font-family: "JetBrains Mono", "Courier New", monospace;
+      font-size: 8.2pt;
+      font-weight: 700;
+      color: #FFFFFF;
+      background: rgba(255, 255, 255, 0.12);
+      padding: 0.4mm 1.8mm;
+      border-radius: 999px;
+    }
+
+    .stop-idea {
+      font-size: 9.3pt;
+      font-weight: 700;
+      color: #FFFFFF;
+      line-height: 1.28;
+    }
+
+    .stop-analogy {
+      font-size: 9pt;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.7);
+      line-height: 1.28;
+    }
+
+    .stop-analogy strong {
+      color: #FFFFFF;
+      font-weight: 700;
+    }
+
+    .stop-svg {
+      width: 16mm;
+      height: 16mm;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* 4. Yarın Başla & 5. Tuzaklar */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 3.8mm;
+    }
+
+    .start-card {
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 52%, #D02CC0 100%);
+      border-radius: 24px;
+      padding: 3.6mm 4.4mm;
+      display: flex;
+      flex-direction: column;
+      gap: 2mm;
+    }
+
+    .start-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.4mm;
+    }
+
+    .start-list li {
+      font-size: 9.2pt;
+      font-weight: 700;
+      line-height: 1.3;
+      color: #FFFFFF;
+    }
+
+    .start-list .src {
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .traps-card {
+      display: flex;
+      flex-direction: column;
+      gap: 2mm;
+    }
+
+    .traps-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 1.4mm;
+    }
+
+    .traps-list li {
+      font-size: 9pt;
+      font-weight: 500;
+      line-height: 1.3;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    /* 6. Akılda Kalacak Cümle & İmza */
+    .footer-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 4mm;
+    }
+
+    .quote-card {
+      flex: 1;
+      padding: 2.8mm 4.2mm;
+      display: flex;
+      align-items: center;
+      gap: 3mm;
+    }
+
+    .quote-text {
+      font-size: 9.2pt;
+      font-weight: 700;
+      font-style: italic;
+      color: #FFFFFF;
+      line-height: 1.3;
+    }
+
+    .signature-pill {
+      display: inline-block;
+      background: #FFFFFF;
+      border-radius: 999px;
+      padding: 1.4mm 3.8mm;
+      font-size: 9pt;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+      flex-shrink: 0;
+      margin-bottom: 0.4mm;
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="ambient-glow" aria-hidden="true"></div>
+
+    <div class="content-layer">
+      <!-- 1. KAPAK KARTI -->
+      <header class="cover-card">
+        <div class="cover-text">
+          <div class="cover-author">Dr. Gabriel N. Schenker · 4. Baskı (Erken Erişim)</div>
+          <h1 class="cover-title">The Ultimate Docker Container Book</h1>
+          <p class="cover-thesis">Konteynerler, uygulamaları standart bir kutuda paketleyerek geliştirme ile operasyon arasındaki sürtünmeyi ve güvenlik risklerini azaltır. <span class="src" style="color: rgba(255,255,255,0.88);">(B1)</span></p>
+        </div>
+        <!-- Özgün Kutu-Kaptan Maskotu -->
+        <svg class="cover-mascot" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+          <rect x="16" y="24" width="68" height="58" rx="18" fill="#000000" stroke="#FFFFFF" stroke-width="5"/>
+          <path d="M36 24C36 16 64 16 64 24" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="38" cy="49" r="5" fill="#FFFFFF"/>
+          <circle cx="62" cy="49" r="5" fill="#FFFFFF"/>
+          <path d="M42 62C46 66 54 66 58 62" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+          <path d="M8 50H16M84 50H92" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+        </svg>
+      </header>
+
+      <!-- 2. NEDEN ÖNEMLİ -->
+      <section class="card why-box">
+        <span class="pill"><span class="pill-text">Neden Önemli</span></span>
+        <p class="why-text">
+          Geliştirici ve operasyon ekipleri uyumsuz bağımlılıklar yüzünden aylarca sürtünme yaşar; siber saldırılar ise doğrulanmamış yazılımları vurur<span class="src">(B1)</span>. Kitap, konteynerlerin yalnızca mikroservisler için veya "hafif sanal makineler" olduğu yanılgısını düzeltir<span class="src">(B1)</span>.
+        </p>
+      </section>
+
+      <!-- 3. YOLCULUK -->
+      <section class="journey-section">
+        <div class="journey-header">
+          <span class="pill"><span class="pill-text">Yolculuk</span></span>
+        </div>
+
+        <div class="journey-track">
+          <!-- Kıvrılan Yol Çizgisi -->
+          <svg class="winding-path" viewBox="0 0 40 400" preserveAspectRatio="none" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="pathGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#702FF5"/>
+                <stop offset="50%" stop-color="#9A20DD"/>
+                <stop offset="100%" stop-color="#D02CC0"/>
+              </linearGradient>
+            </defs>
+            <path d="M20 0 C34 45, 6 85, 20 130 C34 175, 6 215, 20 260 C34 305, 6 345, 20 400" stroke="url(#pathGrad)" stroke-width="5" stroke-linecap="round"/>
+          </svg>
+
+          <!-- Durak 1 -->
+          <article class="stop-row">
+            <div class="stop-num">1</div>
+            <div class="stop-card">
+              <div class="stop-top">
+                <span class="bridge">Çünkü</span>
+                <span class="stop-idea">Uygulama ve bağımlılıklar standart bir konteynere konur; her yerde aynı çalışır.<span class="src">(B1)</span></span>
+              </div>
+              <p class="stop-analogy">Limanda elma ve şarap fıçılarını tek tek taşımak yerine aynı boyutta kargo konteyneri kullanmak gibi.<span class="src">(B1)</span></p>
+            </div>
+            <div class="stop-svg">
+              <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <rect x="14" y="18" width="36" height="32" rx="10" fill="#702FF5" stroke="#FFFFFF" stroke-width="3.5"/>
+                <circle cx="26" cy="32" r="2.8" fill="#FFFFFF"/>
+                <circle cx="38" cy="32" r="2.8" fill="#FFFFFF"/>
+                <path d="M27 40H37" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Durak 2 -->
+          <article class="stop-row">
+            <div class="stop-num">2</div>
+            <div class="stop-card">
+              <div class="stop-top">
+                <span class="bridge">Üstelik</span>
+                <span class="stop-idea">Konteynerler tam işletim sistemi taşımaz; Linux çekirdeğini <em>namespaces</em> ve <em>cgroups</em> ile paylaşır.<span class="src">(B1, B3)</span></span>
+              </div>
+              <p class="stop-analogy"><strong>Şöyle düşün:</strong> Bir kamyonet muz için koca gemi değil, tek gemide kilitli bölmeler kullanmak gibi.<span class="src">(B1, B3)</span></p>
+            </div>
+            <div class="stop-svg">
+              <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <rect x="10" y="20" width="44" height="28" rx="9" fill="#000000" stroke="#FFFFFF" stroke-width="3.5"/>
+                <line x1="32" y1="20" x2="32" y2="48" stroke="#9A20DD" stroke-width="3.5"/>
+                <circle cx="20" cy="33" r="2.5" fill="#FFFFFF"/>
+                <circle cx="44" cy="33" r="2.5" fill="#FFFFFF"/>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Durak 3 -->
+          <article class="stop-row">
+            <div class="stop-num">3</div>
+            <div class="stop-card">
+              <div class="stop-top">
+                <span class="bridge">Böylece</span>
+                <span class="stop-idea"><em>Dockerfile</em> talimatları salt okunur katmanlar örer; çok aşamalı derleme imajı küçültür.<span class="src">(B4)</span></span>
+              </div>
+              <p class="stop-analogy"><strong>Şöyle düşün:</strong> Kargo paketini şeffaf katmanlarla mühürleyip yalnızca gerekli ürünü son kutuya aktarmak gibi.<span class="src">(B4)</span></p>
+            </div>
+            <div class="stop-svg">
+              <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <rect x="14" y="38" width="36" height="12" rx="5" fill="#702FF5" stroke="#FFFFFF" stroke-width="3"/>
+                <rect x="18" y="26" width="28" height="12" rx="5" fill="#9A20DD" stroke="#FFFFFF" stroke-width="3"/>
+                <rect x="22" y="14" width="20" height="12" rx="5" fill="#D02CC0" stroke="#FFFFFF" stroke-width="3"/>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Durak 4 -->
+          <article class="stop-row">
+            <div class="stop-num">4</div>
+            <div class="stop-card">
+              <div class="stop-top">
+                <span class="bridge">Ancak</span>
+                <span class="stop-idea">Konteyner silinince içindeki veri uçar; kalıcılık veri hacimleri (<em>volumes</em>) ile sağlanır.<span class="src">(B5)</span></span>
+              </div>
+              <p class="stop-analogy"><strong>Şöyle düşün:</strong> Kargo gemisi değişse bile limandaki sabit depoda malların güvenle kalması gibi.<span class="src">(B5)</span></p>
+            </div>
+            <div class="stop-svg">
+              <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <path d="M12 28L32 14L52 28V50H12V28Z" fill="#000000" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round"/>
+                <rect x="24" y="33" width="16" height="17" rx="4" fill="#D02CC0" stroke="#FFFFFF" stroke-width="2.8"/>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Durak 5 -->
+          <article class="stop-row">
+            <div class="stop-num">5</div>
+            <div class="stop-card">
+              <div class="stop-top">
+                <span class="bridge">Son olarak</span>
+                <span class="stop-idea">Resmi imaj, SBOM, zafiyet taraması ve imzalama tedarik zincirini baştan korur.<span class="src">(B1, B4)</span></span>
+              </div>
+              <p class="stop-analogy"><strong>Şöyle düşün:</strong> Her kargo kutusunun içindekiler listesini çıkarıp limandan çıkmadan mühürlü imzayla doğrulamak gibi.<span class="src">(B1, B4)</span></p>
+            </div>
+            <div class="stop-svg">
+              <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <path d="M32 12L50 20V34C50 44 42 51 32 54C22 51 14 44 14 34V20L32 12Z" fill="#9A20DD" stroke="#FFFFFF" stroke-width="3.5" stroke-linejoin="round"/>
+                <path d="M24 33L30 39L41 27" stroke="#FFFFFF" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. YARIN BAŞLA & 5. TUZAKLAR -->
+      <section class="bottom-grid">
+        <div class="start-card">
+          <div><span class="pill"><span class="pill-text">Yarın Başla</span></span></div>
+          <ol class="start-list">
+            <li>1. Docker Desktop veya <em>rootless</em> Podman kurup <code>hello-world</code> konteynerini çalıştır.<span class="src">(B2)</span></li>
+            <li>2. Küçük bir uygulama için <em>Dockerfile</em> yaz; çok aşamalı derlemeyle küçült.<span class="src">(B4)</span></li>
+            <li>3. Kalıcı veriyi <em>volume</em> ile ayır; imajı Trivy veya Scout ile tara.<span class="src">(B4, B5)</span></li>
+          </ol>
+        </div>
+
+        <div class="card traps-card">
+          <div><span class="pill"><span class="pill-text">Tuzaklar</span></span></div>
+          <ul class="traps-list">
+            <li>• Konteynerleri tam işletim sistemi taşıyan sanal makine sanmak.<span class="src">(B1)</span></li>
+            <li>• Kalıcı veriyi konteyner katmanında tutmak; silinince kaybolur.<span class="src">(B5)</span></li>
+            <li>• Güvenliği dağıtım sonrasına bırakmak ve <em>root</em> yetkisiyle çalışmak.<span class="src">(B1, B4)</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 6. AKILDA KALACAK CÜMLE & İMZA -->
+      <footer class="footer-row">
+        <div class="card quote-card">
+          <span class="pill"><span class="pill-text">Akılda Kalacak Cümle</span></span>
+          <p class="quote-text">“For testers and operations engineers, a container is just a black box.” <span class="src">(B1)</span></p>
+        </div>
+        <div class="signature-pill">
+          <span class="pill-text">yusufdeniz.com</span>
+        </div>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>

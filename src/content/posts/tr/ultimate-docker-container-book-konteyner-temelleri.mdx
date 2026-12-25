@@ -1,0 +1,197 @@
+---
+title: "The Ultimate Docker Container Book: Kodunu kendi suyuyla taşı"
+description: "Dr. Gabriel N. Schenker'in Docker kitabı konteyneri sıfırdan kurduruyor: hafif sanal makine değil, standart bir kutu. Beş yapı taşı ve yarın sabahın planı."
+pubDate: 2026-12-25
+category: "yazilim"
+tags: ["kitap", "docker", "konteyner", "devops", "yazilim-muhendisligi"]
+lang: "tr"
+liste: false
+kod: "BALIK"
+kutuphaneNode: "725de797-81ff-4ff8-88be-3983d5f476f4"
+kitap:
+  ad: "The Ultimate Docker Container Book"
+  yazar: "Dr. Gabriel N. Schenker"
+  yayinevi: "Packt"
+  yil: 2026
+  resmiSayfa: "https://www.packtpub.com/product/TheUltimateDockerContainerBook/9781805804390"
+  kapak: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-ultimate-docker-container-kitap.jpg"
+  sinif: 2
+teslimat:
+  baslik: "The Ultimate Docker Container Book Cheatsheet"
+  gorsel: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-ultimate-docker-container-teslimat.png"
+cheatsheet:
+  sayfa: "/cheatsheet/ultimate-docker-container-book-konteyner-temelleri.html"
+  gorsel: "/cheatsheet/ultimate-docker-container-book-konteyner-temelleri.webp"
+  baslik: "NotebookLM'in tek sayfalık özeti (erken erişim sürümünden)"
+podcast:
+  url: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-ultimate-docker-container-podcast.mp3"
+  sureSn: 1554
+  boyut: 12435257
+  gorsel: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-ultimate-docker-container-bolum.jpg"
+  bolumler:
+    - sn: 0
+      baslik: "Erken erişim sürümünden notlar: Docker kitabı"
+    - sn: 98
+      baslik: "Taşımacılık analojisi: standart kutu ve DevOps"
+    - sn: 185
+      baslik: "Sanal makineler ve muz kamyonu benzetmesi"
+    - sn: 236
+      baslik: "Maliyet, güvenlik ve izolasyon: namespaces, cgroups"
+    - sn: 562
+      baslik: "Moby projesi, containerd, runc ve Kubernetes"
+    - sn: 878
+      baslik: "2022 sonrası: tedarik zinciri güvenliği, SBOM ve Log4j"
+    - sn: 1111
+      baslik: "Geçici konteynerler, Docker Desktop ve rootless mod"
+    - sn: 1364
+      baslik: "Büyük resim ve yapay zekâ üzerine kışkırtıcı bir fikir"
+slaytlar:
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-ultimate-docker-container-slayt-01.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-ultimate-docker-container-slayt-02.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-ultimate-docker-container-slayt-03.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-ultimate-docker-container-slayt-04.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-ultimate-docker-container-slayt-05.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-ultimate-docker-container-slayt-06.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-ultimate-docker-container-slayt-07.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-ultimate-docker-container-slayt-08.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-ultimate-docker-container-slayt-10.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-ultimate-docker-container-slayt-12.webp"
+sss:
+  - soru: "Konteyner aslında hafif bir sanal makine mi?"
+    cevap: "Hayır, kitap bunu yaygın bir yanılgı sayıyor. Sanal makine tek bir uygulama için bile eksiksiz bir işletim sistemi barındırır; konteyner ana makinenin Linux çekirdeğindeki namespaces ve cgroups özellikleriyle süreçleri yalıtır. Bu yüzden çok daha hafif ve verimlidir."
+  - soru: "Konteyner yalnız sıfırdan yazılan mikroservisler için mi işe yarar?"
+    cevap: "Hayır. Kitaba göre eski, tek parça uygulamalar da iş mantığı yeniden yazılmadan konteynere alınabilir; yöntemin adı Lift and Shift. Yazarın aktardığına göre bunu yapan şirketler bakım maliyetinde yüzde 50 ya da daha fazla tasarruf ve daha hızlı sürüm döngüleri elde etti."
+  - soru: "Docker Desktop yerine Podman kullanabilir miyim?"
+    cevap: "Evet. Kitaba göre Podman çoğu Docker komutuyla uyumlu; arka plan servisi olmadan ve kök yetkisiz çalıştığı için daha güvenli, kaynak tüketimi daha düşük. Docker Desktop ise özellikle macOS ve Windows'ta olgun bir grafik arayüz ve daha geniş bir eklenti ekosistemi sunuyor."
+  - soru: "Bu kitaba başlamak için konteyner ya da derin Linux bilgisi gerekiyor mu?"
+    cevap: "Hayır. Kitap konteyner hakkında hiç ya da çok az bilgisi olan okurla başlıyor. İlk bölüm kavramları lojistik benzetmeleriyle anlatıyor, ikinci bölüm çalışma ortamını kurduruyor, üçüncü bölüm komut satırında adım adım uygulatıyor."
+  - soru: "Konteyner silinince içindeki veri kaybolur mu?"
+    cevap: "Veri yalnız konteynerin yazılabilir katmanında duruyorsa evet, konteynerle birlikte gider. Kitap kalıcı veri için Docker'ın yönettiği adlandırılmış veri hacimlerini (named volumes) ya da ana makine hacimlerini (host volumes) öneriyor."
+  - soru: "Kitap 2022 sonrasının hangi gelişmelerini kapsıyor?"
+    cevap: "Yazar dört gelişmeyi öne çıkarıyor: Kubernetes'te canlı sorun giderme için geçici konteynerler, Notary v2 ya da Cosign ile imaj imzalama ve SBOM üretimi, cgroups v2 ve üretimde kararlı hâle gelen kök yetkisiz Docker modları. Bu yazı kitabın erken erişim PDF'inin ilk beş bölümüne dayanıyor; bu konuların sonraki bölümlerdeki ayrıntısını okumadım."
+kaynaklar:
+  - baslik: "The Ultimate Docker Container Book, Fourth Edition (Packt)"
+    url: "https://www.packtpub.com/product/TheUltimateDockerContainerBook/9781805804390"
+    tur: "kitap"
+  - baslik: "Packt ürün kaydı: yayın tarihi, sayfa sayısı, ISBN 9781805804390"
+    url: "https://static.packt-cdn.com/products/9781805804390/summary"
+    tur: "makale"
+  - baslik: "Packt içindekiler kaydı: dört kısım, 21 bölüm"
+    url: "https://static.packt-cdn.com/products/9781805804390/toc"
+    tur: "makale"
+  - baslik: "Packt yazar kaydı: Dr. Gabriel N. Schenker"
+    url: "https://static.packt-cdn.com/authors/106403"
+    tur: "makale"
+  - baslik: "The Ultimate Docker Container Book kapak görseli (O'Reilly)"
+    url: "https://www.oreilly.com/covers/urn:orm:book:9781805804390/1000w/"
+    tur: "kitap"
+---
+
+Reel'in altına **BALIK** yazıp geldiysen, söz verdiğim tek sayfalık The Ultimate Docker Container Book Cheatsheet hemen aşağıda. Podcast sayfanın en üstündeki sesli özet kartında. Onun altındaki kartta NotebookLM'in tek sayfalık özeti duruyor; üst satırında "4. Baskı (Erken Erişim)" yazıyor, çünkü elimdeki kaynak kitabın erken erişim PDF'i.
+
+<Callout type="ipucu" baslik="Kısa cevap">
+Dr. Gabriel N. Schenker'e göre konteyner hafif bir sanal makine değil: uygulamayı ve bütün bağımlılıklarını tek bir standart kutuda taşıyan, ana makinenin çekirdeğini paylaşan bir paket. Kitap bu kutuyu sıfırdan kurduruyor: ilk konteyner, imaj, kalıcı veri ve güvenli tedarik zinciri. Konteynere hiç ya da çok az bilgiyle başlayan geliştiriciler, DevOps mühendisleri ve operasyon uzmanları için yazılmış.
+</Callout>
+
+<Teslimat {...frontmatter.teslimat} />
+
+Cheatsheet'te olanlar, metin olarak:
+
+- Ana fikir: konteyner hafif sanal makine değil; ana makinenin çekirdeğini kullanır, yalnız uygulamayı ve bağımlılıklarını taşır.
+- Standart kutu (Build, ship, run anywhere): kod ve bağımlılıkları tek pakette; her ortamda aynı çalışır.
+- Ortak çekirdek (Namespaces, cgroups): namespaces süreçleri yalıtır, cgroups kaynağı sınırlar.
+- Katman (Image Layers, Dockerfile): imaj salt okunur katmanlardır; çok aşamalı derleme imajı küçültür.
+- Kalıcı veri (Data Volumes): konteyner silinince veri gider; veri hacimde, ayar dışarıda durur.
+- İmza (Supply Chain Security): derlemede SBOM ve zafiyet taraması; imajı Cosign ya da Notary v2 ile imzala.
+- Yarın başla: ilk konteynerini çalıştır, Dockerfile yaz, imajı tara.
+
+## The Ultimate Docker Container Book ne anlatıyor?
+
+Kitabın iddiası şu: konteyner, uygulamayı ve bütün bağımlılıklarını standart, taşınabilir bir kutuya koyar. Böylece geliştirme ile operasyon arasındaki sürtünme kalkar; yazılımın üretime giden yolu, yani yazılım tedarik zinciri, baştan sona daha güvenli olur.
+
+Reel'deki benzetme şuydu: balığın yeni akvaryumda sabaha ters dönmüş çıktı. Cam pırıl pırıl, yem aynı yem, balık aynı balık; değişen tek şey su. Bilgisayarında çalışan kod sunucuda çökünce tam o akvaryumun başındasın. Çözüm balığı suyuyla birlikte taşımak: su kodun bütün ihtiyacı, poşet yanındakiyle karışmaması, düğüm yolda kimsenin açamaması. Konteyner, kodunu kendi suyuyla taşır.
+
+Akvaryum benim benzetmem. Kitabın kendi benzetmesi yük konteyneri: yazar eski yazılım dağıtımını limanda tek tek elle taşınan elma ve şarap fıçılarına, konteyneri lojistiği standartlaştıran kutuya benzetiyor. Her uygulama için tam bir işletim sistemi taşıyan sanal makineyi ise bir kamyonet muz için koca bir gemi kullanmaya benzetiyor. Kutunun içinde ne olduğu taşıyanı ilgilendirmez; kitaptaki cümleyle: "For testers and operations engineers, a container is just a black box." Yani testçi ve operasyon mühendisi için konteyner yalnızca bir kara kutudur.
+
+## Dr. Gabriel N. Schenker kim, neden dinlemeli?
+
+Schenker, yayıncısı Packt'ın yazar kaydına göre yazılım mühendisi, mimar, danışman, eğitmen ve mühendislik lideri olarak 30 yılı aşkın deneyime sahip. Aynı kayda göre hâlen Swiss Re'ye bağlı iptiQ Life & Health EMEA'da Platform Mühendisliği Başkanı ve Baş Mimar. Docker ve Confluent gibi şirketlerle çalışmış, fizik doktorası var.
+
+İkinci neden kitabın kendisi. Bu dördüncü baskı; yazar kitabı, önceki baskının çıktığı 2022'den bu yana değişenlere göre güncellemiş. Anlatım kavramda kalmıyor: konular komut satırı uygulamaları, doğrulama adımları ve bölüm sonu testleriyle ilerliyor.
+
+## Bu kitap neden şimdi önemli?
+
+Çünkü konteyner dünyası 2022'den sonra değişti ve güvenlik artık sonradan eklenen bir adım değil. Kitaba göre önceki baskıdan bu yana ekosistem tek bir Docker Engine'in ya da tek bir orkestratörün etrafında dönmekten çıktı. Bir zamanlar deneysel sayılan kök yetkisiz (rootless) çalışma, cgroups v2 ve Kubernetes'in geçici konteynerleri (ephemeral containers) ana akım üretime girdi.
+
+İkinci baskı güvenlikten geliyor. Yazar, doğrulanmamış imajların açığını gösteren tedarik zinciri saldırılarını, yazılım malzeme listesinin (SBOM, Software Bill of Materials) 2022 ortasında ana akıma girmesini ve log4j gibi tehlikeli bağımlılıkların izlenmesini örnek veriyor.
+
+Üçüncüsü hız. Kitaba göre şirketler yılda bir iki kez değil; haftalar, günler içinde, hatta günde birden çok kez güncelleme yapmak zorunda. Yazarın aktardığına göre DockerCon 2018 ve 2019'da sonuçlarını paylaşan kurumsal müşteriler, eski uygulamalarını konteynerleştirerek bakım maliyetinde yüzde 50 ile 60 arası tasarruf etti, yeni sürüm çıkarma süresini yüzde 90'a kadar kısalttı.
+
+## Kimler okumalı, kimler okumamalı?
+
+Konteynere sıfırdan başlayan herkes okumalı; Docker'ı her gün kullanan biri için ilk bölümler tekrar olur.
+
+Kime göre:
+
+- Konteyner hakkında hiç ya da çok az bilgisi olan geliştiriciler: kitap bu varsayımla başlıyor.
+- Docker'la verimli çalışmak isteyen DevOps mühendisleri ve operasyon uzmanları.
+- Güvenli tedarik zincirinde rolü olan test (QA) mühendisleri.
+
+Kime göre değil (kitap kimseyi açıkça dışarıda bırakmıyor; bu benim okumam):
+
+- Docker'ı zaten her gün kullananlar: ilk beş bölüm temelden başlıyor.
+- Yalnız Kubernetes ve bulut için gelenler: o konular kitabın ilerisinde; okuduğum erken erişim dosyasında yoktu.
+
+## Standart kutu: beş yapı taşı
+
+Kitabın ilk beş bölümü konteyneri beş adımda kurduruyor. Reel'deki su imaj, poşet yalıtım, düğüm imza.
+
+| Yapı taşı | Ne demek | Kitaptaki örnek | Bugün atılacak adım |
+| --- | --- | --- | --- |
+| **Çalışma ortamı** (Docker Desktop, Podman, yerel Kubernetes) | Konteyneri kendi makinende deneyeceğin kurulum: Docker Desktop ya da arka plan servisi olmadan, kök yetkisiz çalışabilen Podman. | 2. bölümde `docker version` ve `docker container run hello-world` ile motor doğrulanıyor; `minikube service nginx` ile yerel bir Kubernetes kümesinde Nginx açılıyor. | Docker Desktop ya da Podman'ı kur; `docker container run hello-world` komutunu çalıştır. |
+| **Yaşam döngüsü ve çekirdek** (Linux namespaces, cgroups) | Namespaces her konteynere yalıtılmış bir görünüm verir; cgroups (control groups) işlemci ve bellek kullanımını sınırlar. İşi `containerd` ve `runc` yürütür. | 3. bölümde `fundamentalsofdocker/trivia:ed4` imajından bir konteyner başlatılıyor; içine girilip sürecin kendi isim alanında PID 1 olarak çalıştığı görülüyor. | Çalışan bir konteynere `docker container exec` ile bağlan; süreçlere ve loglara bak. |
+| **Katmanlı imaj ve Dockerfile** (image layers, Lift and Shift) | İmaj, birleşik dosya sistemiyle (union filesystem) üst üste binen salt okunur katmanlardır; Dockerfile ile tarif edilir. Lift and Shift, eski uygulamayı yeniden yazmadan konteynere almaktır. | 4. bölümde `FROM node:23-bookworm` ile başlayan bir Node.js Dockerfile'ı kuruluyor; çok aşamalı derlemeyle (multi-stage build) imaj küçültülüyor. | Küçük bir uygulaman için Dockerfile yaz; `docker image build` ile ilk imajını oluştur. |
+| **Veri hacimleri ve yapılandırma** (data volumes) | Konteyner geçicidir (ephemeral): silinince yazılabilir katmandaki veri de gider. Kalıcı veri hacimde (volume) durur; ayarlar çalışma anında dışarıdan verilir. | 5. bölümde yerel klasör `-v $(pwd):/usr/share/nginx/html` ile Nginx konteynerine bağlanıyor; imaj yeniden derlenmeden düzenlemeye devam ediliyor. | Bir konteynere `-v` ile adlandırılmış hacim (named volume) bağla; ayarları `--env-file` ile ver. |
+| **Tedarik zinciri güvenliği** (supply chain security) | Güvenlik, imaj dağıtıldıktan sonra yapılan bir tarama değildir; derleme anında başlar. Zafiyet taraması, en az yetki ve kriptografik imza birlikte uygulanır. | 1. ve 4. bölümlerde Syft ya da Anchore ile SBOM üretiliyor; Trivy, Clair ya da Docker Scout ile taranıyor, imaj Notary v2 ya da Cosign ile imzalanıyor. | Bir temel imajı Trivy ya da Docker Scout ile tara; konteyneri `root` yerine en az yetkiyle çalıştır. |
+
+## Yarın sabah ne yapmalı?
+
+İşe tek bir konteyner çalıştırarak başla. Kitaptan çıkan sıra şöyle:
+
+1. Ortamı kur ve doğrula: Docker Desktop'ı, önceliğin güvenlik ve hafiflikse Podman'ı kur; `docker version` ve `docker container run hello-world` ile motorun çalıştığını gör.
+2. Temel komutları dene: Alpine ya da Nginx imajından bir konteyner başlat, `exec` ile içine gir, loglarına bak, işin bitince `rm` ile sil.
+3. İlk Dockerfile'ını yaz: küçük bir uygulaman için `FROM`, `WORKDIR`, `COPY`, `RUN`, `ENTRYPOINT` ve `CMD` kullan; sonra çok aşamalı derlemeyle imajda yalnız çalışma zamanı parçalarını bırak.
+4. Veriyi ve ayarı konteynerden ayır: kalıcı dosyalar için bir veri hacmi oluşturup `-v` ile bağla; ortam değişkenlerini bir dosyadan `--env-file` ile ver.
+5. Güvenlik kontrolünü ekle: imajını Trivy ya da Docker Scout ile tara, mümkünse resmî imajlara geç, üretimden önce Notary v2 ya da Cosign ile imzalamayı planla.
+
+Kopyalayıp kendi projene uyarlayabileceğin kontrol listesi:
+
+```text
+Proje:
+Bugün nerede çalışıyor (bilgisayarım, sunucu, ikisi de):
+
+1. Su (bağımlılıklar): Uygulamanın çalışmak için ihtiyacı olan her şey
+   Dockerfile'da yazılı mı, yoksa bir kısmı yalnız benim makinemde mi?
+2. İmaj: Çok aşamalı derlemeyle imajı küçültebilir miyim?
+3. Poşet (yalıtım): Konteynerim root yerine en az yetkiyle çalışıyor mu?
+4. Kalıcı veri: Konteyner silinirse hangi veriyi kaybederim?
+   O veri bir hacimde (volume) mi? Ayarlar imajın dışında mı?
+5. Düğüm (tarama ve imza): İmajı en son ne zaman taradım?
+   Üretime giden imaj imzalı mı?
+```
+
+## Kitabın zayıf noktası ne?
+
+Benim okuduğum sürümün en zayıf yanı eksik olması. NotebookLM defterimdeki kaynak kitabın erken erişim PDF'i ve 5. bölümün (Data Volumes and Configuration) sonunda bitiyor. Alt başlık Docker, Kubernetes ve bulutla ölçeklemeyi vadediyor; o dosyada ise hata ayıklama, test, ağ ve Kubernetes bölümleri yok. Üstelik `-p 8080:80` ile port yönlendirme gibi bir konu, ayrıntısı 10. bölümde anlatılacak denerek erteleniyor.
+
+Kitabın kendisi artık çıkmış durumda. Yayıncının ürün kaydına göre 31 Mart 2026 tarihli ve 768 sayfa; içindekiler kaydında 21 bölüm var. Yani eksik olan kitap değil, bu yazının dayandığı kaynak. 6. bölümden sonrası için hüküm vermiyorum; okumadığım bölümü övmek de eleştirmek de doğru olmaz.
+
+## Slaytlar
+
+NotebookLM ile üretilmiş bir özettir, kitabın yerine geçmez.
+
+<Slaytlar gorseller={frontmatter.slaytlar} />
+
+## Sık sorulan sorular
+
+<SSS sorular={frontmatter.sss} />
