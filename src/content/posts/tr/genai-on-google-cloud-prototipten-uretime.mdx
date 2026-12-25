@@ -1,0 +1,180 @@
+---
+title: "GenAI on Google Cloud: Demo alkış aldı, ürün neden kalkmıyor?"
+description: "GenAI on Google Cloud'a göre yapay zekâ prototipini üretime taşıyan şey tek başına model değil, çevresindeki mühendislik. Beş yapı taşı ve yarının planı."
+pubDate: 2026-12-25
+category: "ai"
+tags: ["kitap", "yapay-zeka", "ai-ajanlari", "veri", "google-cloud"]
+lang: "tr"
+liste: false
+kod: "TREN"
+kitap:
+  ad: "GenAI on Google Cloud"
+  yazar: "Ayo Adedeji, Lavi Nigam, Sarita A. Joshi, Stephanie Gervasi"
+  yayinevi: "O'Reilly"
+  yil: 2026
+  resmiSayfa: "https://www.oreilly.com/library/view/genai-on-google/9798341623842/"
+  kapak: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-genai-on-google-cloud-kitap.jpg"
+  sinif: 1
+teslimat:
+  baslik: "GenAI on Google Cloud Cheatsheet"
+  gorsel: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-genai-on-google-cloud-teslimat.png"
+cheatsheet:
+  sayfa: "/cheatsheet/genai-on-google-cloud-prototipten-uretime.html"
+  gorsel: "/cheatsheet/genai-on-google-cloud-prototipten-uretime.webp"
+slaytlar:
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-genai-on-google-cloud-slayt-02.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-genai-on-google-cloud-slayt-03.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-genai-on-google-cloud-slayt-04.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-genai-on-google-cloud-slayt-05.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-genai-on-google-cloud-slayt-06.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-genai-on-google-cloud-slayt-07.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-genai-on-google-cloud-slayt-08.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-genai-on-google-cloud-slayt-09.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-genai-on-google-cloud-slayt-10.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-genai-on-google-cloud-slayt-11.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-genai-on-google-cloud-slayt-12.webp"
+sss:
+  - soru: "Üretken yapay zekâ projelerinin çoğu neden pilot aşamasından üretime geçemiyor?"
+    cevap: "Kitaba göre başarılı dağıtımı pilottan ayıran şey nadiren yalnız model kalitesi. Farkı veri hatları, değerlendirme çerçeveleri, izleme sistemleri ve yönetişim kurallarından oluşan çevre altyapı yaratıyor. Olgunluğu düşük kurumlarda alan uzmanları ile teknik ekibin ayrı çalışması da projeleri pilot arafında bırakıyor."
+  - soru: "RAG sistemim testte iyi çalışırken üretimde neden uydurma yanıt veriyor?"
+    cevap: "Tutarsız belge biçimleri yüzünden özensiz yapılan metin parçalama, birbirine ait bilgiyi (örneğin ilaç adı ile dozajı) ayırabiliyor ve model eksik bağlamla uydurma çıktı üretiyor. Ayrıca düz vektör araması yalnız anlam benzerliğini yakalar, varlıklar arasındaki ilişkiyi kaçırır. Kitap bunun için bilgi grafiğiyle çalışan GraphRAG'i ve anlamsal katmanları öneriyor."
+  - soru: "Tek ajan yerine ne zaman çoklu ajan mimarisine geçmeliyim?"
+    cevap: "Tek ajan tek alanlı işlerde yeterli. Teknik teşhis, garanti politikası ve faturalandırma gibi birden çok uzmanlık isteyen sorularda ise sınırına dayanıyor. O noktada işi uzman alt ajanlara dağıtan bir koordinatör, farklı ekiplerin servisleri arasında da A2A protokolü gerekiyor."
+  - soru: "A2A ile MCP arasındaki fark ne?"
+    cevap: "MCP, veritabanı sorgulamak ya da bir API çağırmak gibi girdisi ve çıktısı net, hızlı biten, durum tutmayan araç işlemleri için. A2A ise başka bir ajanla çok turlu, bağlamı koruyan bir iletişim kurup muhakeme ve yargı isteyen hedefleri devretmek için kullanılıyor."
+  - soru: "Modeli özelleştirmek için pahalı donanımda tam ince ayar şart mı?"
+    cevap: "Hayır. Kitaptaki örnekte 7 milyar parametreli bir modelin tam ince ayarı yaklaşık 56 GB bellek istiyor. LoRA gibi parametre verimli yöntemler temel ağırlıkları dondurup yalnız küçük adaptörleri eğiterek ek yükü 1 GB'ın altına indiriyor. Çok düşük gecikme isteyen uç senaryolarda büyük modelin bilgisini küçük modele aktaran damıtma kullanılıyor."
+  - soru: "Agent Engine, Cloud Run ve GKE arasında nasıl seçim yapmalıyım?"
+    cevap: "En hızlı üretime çıkış ve düşük operasyon yükü için tam yönetilen Agent Engine, değişken trafikli ve maliyete duyarlı işlerde Cloud Run öne çıkıyor. En geniş ölçek ve altyapı kontrolü gereken karmaşık senaryolarda GKE, veri egemenliği ya da şirket içi dağıtım gerektiğinde Google Distributed Cloud tercih ediliyor."
+kaynaklar:
+  - baslik: "GenAI on Google Cloud (O'Reilly)"
+    url: "https://www.oreilly.com/library/view/genai-on-google/9798341623842/"
+    tur: "kitap"
+  - baslik: "GenAI on Google Cloud: yayın kaydı (Google Research)"
+    url: "https://research.google/pubs/genai-on-google-cloud-enterprise-generative-ai-systems-and-ai-agents/"
+    tur: "makale"
+  - baslik: "Kitabın ek içerik deposu (GitHub)"
+    url: "https://github.com/ayoisio/genai-on-google-cloud"
+    tur: "makale"
+  - baslik: "GenAI on Google Cloud kapak görseli (O'Reilly)"
+    url: "https://www.oreilly.com/covers/urn:orm:book:9798341623842/1000w/"
+    tur: "kitap"
+---
+
+Reel'in altına **TREN** yazıp geldiysen, söz verdiğim tek sayfalık GenAI on Google Cloud Cheatsheet hemen aşağıda. Sayfanın en üstündeki kartta NotebookLM'in aynı kitap için çıkardığı tek sayfalık özet de var.
+
+<Callout type="ipucu" baslik="Kısa cevap">
+Ayo Adedeji, Lavi Nigam, Sarita A. Joshi ve Stephanie Gervasi'ye göre bir yapay zekâ prototipini üretime taşıyan şey tek başına modelin kalitesi değil, onu çevreleyen mühendislik: veri hatları, ajan takımları, ölçüm, altyapı ve AgentOps. Kitap, demoyu ürüne çevirmek zorunda olan mühendisler, veri ekipleri ve teknik liderler için yazılmış.
+</Callout>
+
+<Teslimat {...frontmatter.teslimat} />
+
+Cheatsheet'te olanlar, metin olarak:
+
+- Ana fikir: lokomotif değil, ray.
+- Veri hazırlığı (Data Readiness): veriyi temizle, parçala, yönet. Tuzak: rastgele parçalama.
+- Ajan takımları (ADK, Multiagent Systems): koordinatör ve uzman alt ajanlar. MCP araca, A2A ajana bağlanır.
+- Ölçüm (Evaluation and Optimization): yalnız yanıtı değil, yolu da ölç. Tuzak: tek metriğe güvenmek.
+- Altyapı (Tuning and Infrastructure): LoRA ile hafif ince ayar, yüke göre dağıtım katmanı.
+- AgentOps (AgentOps, Maturity Framework): izleme, güvenlik, maliyet takibi. Tuzak: pilot arafı.
+- Yarın başla: tek probleme odaklan, veri hattını denetle, ajanı ölç.
+
+## GenAI on Google Cloud ne anlatıyor?
+
+Kitabın iddiası şu: üretken yapay zekâ prototipini güvenilir bir üretim sistemine çeviren şey tek başına model kalitesi değil, modelin çevresine kurulan mühendislik. Yazarlar bu çevreyi veri hatları, değerlendirme çerçeveleri, izleme sistemleri ve yönetişim kuralları diye sayıyor. Önsöz açık konuşuyor: gösterişli bir prototip kurmak işin kolay kısmı.
+
+Reel'deki benzetme şuydu: üç lokomotif değiştirdin, tren hâlâ istasyonda. Tekerlekler dönüyor ama tren kıpırdamıyor, çünkü önünde ray yok. Demon alkış aldı ama ürünün kalkmıyorsa tam o istasyondasın: modeli değiştirip duruyorsun, oysa eksik olan hat.
+
+Tren ve ray benim benzetmem, kitapta yok. Kitap aynı fikri veri boru hatları ve çevre altyapı diye anlatıyor ve lokomotifi büsbütün aklamıyor: model önemli, ama tek başına yetmiyor.
+
+## Dört yazar kim, neden dinlemeli?
+
+Dördü de Google Cloud'da farklı ekiplerde çalışan uygulayıcılar. Kitaptaki tanıtımlarına göre Ayo Adedeji, Google Cloud'un AI Platform ekibinde kıdemli geliştirici ilişkileri mühendisi. Lavi Nigam, Google'da makine öğrenimi mühendisi. Sarita A. Joshi, Google Cloud'da sağlık kuruluşlarıyla çalışan bir yapay zekâ uzmanı. Stephanie Gervasi ise yapay zekâ ve makine öğrenimi alanında kıdemli müşteri mühendisi.
+
+Dinlemek için asıl neden unvan değil, saha. Yazarlar kendilerini kuram anlatıcısı değil, hem başarıyı hem ağır başarısızlığı yakından görmüş uygulayıcılar olarak konumluyor. Kitabın anlatımına göre demo sonrasına birlikte binlerce saat harcamışlar ve Vertex AI'nin girişimlerden Fortune 500 şirketlerine yüzlerce kuruluşu fikirden üretime taşımasına tanık olmuşlar.
+
+Bu bilgiler kitabın kendi tanıtımından. Yayıncının ve Google Research'ün kayıtları yazar adlarını ve künyeyi doğruluyor; unvanları ayrıca doğrulamadım.
+
+## Bu kitap neden şimdi önemli?
+
+Çünkü deneyenlerin sayısı ile sonuç alanların sayısı arasındaki makas açıldı. Kitabın önsözünde aktarılan analist tahminlerine göre 2026'ya kadar işletmelerin %80'inden fazlası üretken yapay zekâyı denemiş olacak, ama pek çoğu kârlılıkta anlamlı bir etki bildiremiyor. İş süreçlerine derinden giren dikey uygulamaların yaklaşık %90'ının pilot aşamasını geçemediği tahmin ediliyor.
+
+Yazarların sahada en sık gördüğü yanılgı, başarının yalnız modele bağlı olduğu inancı. Kitaptaki örnekte ekibi aylarca ince ayar (fine-tuning) yaptığı hâlde üretimde prototipin başarısını yakalayamayan bir teknoloji yöneticisi, büyük dil modellerinin tamamen modelle ilgili olduğunu sandığını söylüyor. Reel'deki "modeli değiştirince düzelir sanıyorsun" cümlesi buradan geliyor.
+
+Reel'deki rakam da kitaptan: 2. bölüme göre bir projede toplam emeğin %80'ine varan kısmı veri hazırlığına gidebiliyor. Yazarlar bu dönemi, elde kurulan ajanların zanaat aşamasından ölçeklenebilir ve güvenilir endüstri aşamasına geçiş diye tanımlıyor.
+
+## Kimler okumalı, kimler okumamalı?
+
+Demoyu ürüne çevirmek sana kaldıysa bu kitap senin için; Python'a ya da buluta yeni başlıyorsan erken.
+
+Kime göre:
+
+- Klasik makine öğreniminden üretken yapay zekâ hatlarına geçen mühendisler.
+- Analitikten yapay zekâ destekli içgörüye geçen veri ekipleri.
+- Python bilen ve yapay zekâ uygulaması geliştirmeye giren yazılımcılar.
+- Yapay zekâ stratejisinden ve uygulamasından sorumlu ürün yöneticileri ve teknik liderler.
+
+Kitap kimi dışarıda bıraktığını saymıyor; ön koşullarından benim çıkardığım liste:
+
+- Python, temel makine öğrenimi ve bulut bilgisi olmayanlar: kitap bu üçünü ön koşul sayıyor.
+- Yalnız kuram ya da hızlı bir prototip tarifi arayanlar.
+- Google Cloud kullanmayan ve adım adım rehber bekleyenler: örneklerin neredeyse tamamı Google Cloud servisleriyle.
+
+## Prototipten üretime: beş yapı taşı
+
+Kitap çözümü tek bir modele değil, beş yapı taşına bağlıyor. Reel'deki dört nesne bunların dördü: ray veri hazırlığı, sinyal ölçüm, köprü altyapı, bakım AgentOps. Beşincisi benzetmeye sığmayan ajan takımları.
+
+| Yapı taşı | Ne demek | Kitaptaki örnek | Bugün atılacak adım |
+| --- | --- | --- | --- |
+| **Veri hazırlığı** (Data Readiness and Accessibility) | Verinin model ve ajanlarca güvenle kullanılabilmesi için temizlenmesi, parçalanması ve yönetilmesi. | Bir sağlık kuruluşunda özensiz metin parçalama (chunking) ilaç adını dozaj bilgisinden ayırdı; sistem geçerli görünen ama uydurma ilaç ve dozajlar önerdi. | Kitabın 2. bölümündeki kontrol listesiyle parçalama tutarlılığını ve veri kayması izlemesini denetle. |
+| **Ajan takımları** (Agent Development Kit, Multiagent Systems) | Google'ın açık kaynaklı ajan geliştirme kiti (ADK) ile tek ajandan uzman ajan takımlarına geçiş. Araç erişimi Model Context Protocol (MCP), ajanlar arası görev devri Agent2Agent (A2A) protokolüyle. | Akıllı ev müşteri desteğinde bir koordinatör ajan arızayı teknik ajana, sipariş geçmişini veritabanı aracına, iadeyi finans ekibinin uzak ajanına devrediyor. | Küçük bir ajan tanımla; sonra bir koordinatörün altında iki uzman alt ajanı sıralı ya da paralel çalıştır. |
+| **Ölçüm** (Evaluation and Optimization Strategies) | Başarıyı tek metriğe indirmemek: insan değerlendirmesi ile otomatik metrikler birlikte. Ajanlarda yalnız son yanıt değil, araç seçimi ve izlenen yol da ölçülür (trajectory evaluation). | Bir ev otomasyonu ajanının değerlendirmesinde çoğu test tam puan alırken biri sıfır aldı: ajan sistemde olmayan bir cihazı kontrol etmeye çalışmıştı. | Elindeki bir ajan için yörünge metriklerini çalıştır. |
+| **Altyapı** (Tuning and Infrastructure) | Tam ince ayarın bellek maliyetini LoRA gibi parametre verimli yöntemlerle ya da küçük modele damıtmayla düşürmek; yüke göre doğru dağıtım katmanını seçmek. | 7 milyar parametreli bir modelin tam ince ayarı 56 GB bellek isteyip 24 GB'lık tek bir ekran kartına sığmazken, LoRA eğitim ek yükünü 42 GB'tan 1 GB'ın altına indiriyor. | İş yükünü operasyon karmaşıklığı, soğuk başlangıç gecikmesi ve veri yerleşimi açısından değerlendir; dağıtım katmanını buna göre seç. |
+| **AgentOps ve olgunluk** (AgentOps, AI and Agentic Maturity Framework) | İlk dört sütunu gözlemlenebilirlik, güvenlik ve maliyet yönetimiyle birleştiren üretim pratikleri. Olgunluk çerçevesi üç aşamalı: taktik, stratejik, dönüşümsel. | Olgunluğu düşük kurumlarda alan uzmanları ile teknik ekip ayrı çalışınca projeler laboratuvarda çalışıp üretimde tökezleyen pilot arafında (pilot purgatory) kalıyor. | Kitabın 8. bölümündeki sorularla kurumunun hangi aşamada olduğunu sapta. |
+
+Veri tarafında kitap düz vektör aramasının ötesine de geçiyor: bilgi grafiğiyle çalışan GraphRAG yalnız anlam benzerliğini değil, varlıklar arasındaki ilişkileri de getiriyor. Yazarların 2. bölümdeki cümlesi: "This improved precision is the difference between a toy and a trustworthy system." Yani bu hassasiyet, oyuncak ile güvenilir sistem arasındaki fark. Parçalama ve geri getirme adımlarını [RAG from First Principles yazısında](/yazilar/rag-from-first-principles-dort-adim) ayrıca anlattım.
+
+## Yarın sabah ne yapmalı?
+
+İşe modeli değil, hattı sorgulayarak başla:
+
+1. Tek probleme odaklan: iş tarafı, alan uzmanları ve mühendislerle aday projeleri uygulama kolaylığı ve iş değeri eksenlerinde puanla, birini seç.
+2. Veri hattını denetle: parçalama tutarlılığına, tablolar arasındaki birim ve tür uyumsuzluklarına, kişisel veri ve erişim kontrollerine bak.
+3. Küçük bir ajan kur: ADK ile en küçük çalışan ajanı yaz, gereken fonksiyonları araç olarak bağla. İş birden çok uzmanlık istiyorsa alt ajanlara böl.
+4. Ölçüm seti hazırla: yalnız son yanıtı değil, araç çağrılarının doğruluğunu ve ajanın izlediği yolu ölç.
+5. Dağıtım katmanını seç, izlemeyi aç: iş yüküne göre Agent Engine, Cloud Run ya da Google Kubernetes Engine (GKE). İzlemeyi, girdi ve çıktı güvenliğini, maliyet takibini devreye al.
+
+Kitabın ek içerik deposu GitHub'da duruyor.
+
+Kopyalanabilir kontrol listesi:
+
+```text
+Proje:
+Çözdüğü tek iş problemi:
+
+1. Ray (veri): Birbirine ait bilgi (ilaç adı ve dozajı gibi)
+   aynı parçada kalıyor mu? Tablolarda birimler tutarlı mı?
+2. Sinyal (ölçüm): Yalnız son yanıtı mı ölçüyorum?
+   Ajan doğru aracı doğru sırayla çağırıyor mu?
+3. Köprü (altyapı): Bu yük için hangi dağıtım katmanı uygun?
+   Tam ince ayar şart mı?
+4. Bakım (AgentOps): İzleme açık mı? Maliyeti ve güvenliği kim görüyor?
+```
+
+## Kitabın zayıf noktası ne?
+
+En zayıf yanı Google Cloud'a bağımlılığı. Yazarlar ilkelerin başka sağlayıcılarda da geçerli olduğunu söylüyor ve AWS Bedrock, Hugging Face, Langfuse gibi alternatifleri anıyor. Ama somut mimarilerin, karşılaştırma tablolarının ve kod örneklerinin neredeyse tamamı Google Cloud servisleri üzerine kurulu; başka bir bulutta uçtan uca bir rehber yok. Dört yazarın da Google Cloud'da çalıştığını akılda tutmak gerek.
+
+İkincisi eskime riski, ve bunu yazarlar kendileri söylüyor: birkaç ayda bir kendini yenileyen bir alanda kod parçaları, araçlar ve model önerileri hızla eskiyecek.
+
+Rakamları da olduğu gibi okumak gerek. Önsözdeki %80 ve %90 analist tahmini, kitabın kendi ölçümü değil. Veri hazırlığındaki %80 ise bir üst sınır: kitap "%80'ine kadar" diyor, ortalama vermiyor.
+
+## Slaytlar
+
+NotebookLM ile üretilmiş bir özettir, kitabın yerine geçmez.
+
+<Slaytlar gorseller={frontmatter.slaytlar} />
+
+## Sık sorulan sorular
+
+<SSS sorular={frontmatter.sss} />
