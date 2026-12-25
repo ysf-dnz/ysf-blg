@@ -1,0 +1,213 @@
+{
+  "surum": 1,
+  "dil": "tr",
+  "sureSn": 1171,
+  "kaynak": "Yerel konuşma tanıma (ggml-large-v3-turbo)",
+  "olusturuldu": "2026-12-25",
+  "paragraflar": [
+    {
+      "sn": 0,
+      "metin": "Merhaba, seni burada görmek gerçekten ne kadar güzel. Kesinlikle, çok güzel. Öğrenmeye, yani yeni şeyler keşfetmeye ve dünyanın nasıl işlediğini anlamaya ne kadar aç olduğunu biliyoruz. İşte tam da bu yüzden şu an buradasın ve bizi dinliyorsun. Bugün senin için o kalın, tozlu ve içi anlaşılmaz terimlerle dolu göz korkutucu ders kitaplarını bir kenara bırakıyoruz."
+    },
+    {
+      "sn": 25,
+      "metin": "Aynen, o sıkıcı kitaplara veda ediyoruz. Öğrenme deneyiminin ne kadar farklı, ne kadar sıra dışı olabileceğini konuşacağımız harika bir konumuz var bugün. Bugünkü kaynak materyalimiz Maaike ve Imke van Putten tarafından yazılan bir kitap. Çok özel bir kitap bu. Evet, adı Python Illustrated, Not Another Boring Python Book, Learn Programming the Fun Way."
+    },
+    {
+      "sn": 49,
+      "metin": "Yani Türkçe'ye çevirirsek resimli Python, başka bir sıkıcı Python kitabı değil, programlamayı eğlenceli yoldan öğrenin. Başlığı bile aslında ne vadettiğini çok net özetliyor. Aynen öyle. Bu derinlemesine incelemedeki misyonumuz çok net. Genellikle çok karmaşık, fazlasıyla teknik ve dürüst olmak gerekirse, çoğu zaman ölümcül derecede sıkıcı olduğu düşünülen bir programlama dilinin aslında ne kadar sevimli, eğlenceli ve öğretici olabileceğini sana göstermek."
+    },
+    {
+      "sn": 80,
+      "metin": "Kodlama dünyası genellikle ekrana saatlerce boş boş baktığımız, sadece dahilerin anlayabileceği gizemli sembollerle dolu bir yer gibi resmedilir genelde. Doğru, böyle bir algı var. Ama tamam, hadi bunu biraz açalım. Bu kaynak işleri tamamen değiştiriyor. İşin içine mizah ve harika illüstrasyonlar katarak kuralları baştan yazıyor resmen."
+    },
+    {
+      "sn": 103,
+      "metin": "Şöyle bir durum var aslında. İşin içine mizahın girmesi sadece kitabı eğlenceli kılmakla kalmıyor, aynı zamanda öğrenme sürecinin biyolojisini de değiştiriyor. Biyolojisini mi? Nasıl yani? Evet, biyolojisini. Nörobilim ve eğitim psikolojisi bize duygusal filtre, yani affective filter adını verdiğimiz bir kavramdan bahseder."
+    },
+    {
+      "sn": 125,
+      "metin": "İnsan beyni stres altındayken veya ben bunu yapamam kaygısı hissederken bu duygusal filtre yükselir. Bir duvar örülüyor yani. Kesinlikle. Ve bu duvar yeni bilginin kalıcı hafızaya geçişini fiziksel olarak engelliyor. Geleneksel bir programlama kitabı sana sadece kuralları dikte ettiğinde zihnin o kuru bilgiyi reddetmeye eğilimli oluyor."
+    },
+    {
+      "sn": 151,
+      "metin": "Kendini tehdit altında hissediyorsun çünkü. Yetersiz hissediyorsun, evet. Ama sen bu karmaşık konuyu tanıdık, esprili ve görsel bir hikayeye sardığında beyin rahatlıyor. O filtre aşağı iniyor. Kahkaha attığında beyin anında dopamin salgılar ve bu da bilgiyi işleme kapasitesini arttırır. Yani mizah sadece bir süsleme değil diyorsun."
+    },
+    {
+      "sn": 172,
+      "metin": "Hayır değil. Yetişkinlerin o sahtekar sendromunu aşıp karmaşık mantığı öğrenebilmeleri için kullanılan çok güçlü bir bilişsel araç bence bu. O halde hemen o filtreyi yerle bir eden karakterlerimizden bahsedelim. Kitabın sözde yazarlarından. En sevdiğim kısım. Sıkı dur. Kitabın eğitmenlerinden biri bir kedi."
+    },
+    {
+      "sn": 192,
+      "metin": "Evet, bir kedi. Zia adında gri bir kedi. Ve hikayesi o kadar tatlı kurgulanmış ki. Zia'nın insanı aslında teknoloji alanında çalışan bir eğitmen. Ve Zia günlerini onun dizinde yatarak, zoom üzerinden verilen dersleri dinleyerek geçiriyor. Ve sadece uyumuyor, kulak misafiri olduğu derslerden yanlışlıkla Python öğreniyor."
+    },
+    {
+      "sn": 213,
+      "metin": "Yanlışlıkla yazılımcı oluyor kedi. Aynen öyle. Şu an geldiği noktada büyük bir teknoloji şirketinde yüzde yüz uzaktan çalışan bir yazılımcı kendisi. Hatta insan kaynakları departmanından kedi olduğunu gizlemek için zoom toplantılarında sürekli insan filtresi kullanıyor. İnanılmaz bir detay bu. Bir de imzaladığı gizlilik sözleşmeleri yüzünden hangi projelerde çalıştığını falan sır gibi saklıyor."
+    },
+    {
+      "sn": 237,
+      "metin": "Klavyenin üzerine oturan kedinin aslında arka planda kod derlediğini hayal etmek bile o soğuk bakış açısını kırıyor bence. Kesinlikle kırıyor. Burada büyüleyici olan şey şu. Zia karakteri okuyucunun yani kodlamaya adım atmak isteyen, senin hissettiğin o yabancılık duygusunu aşmak için kurgulanmış şahane bir empati köprüsü aslında."
+    },
+    {
+      "sn": 257,
+      "metin": "Eğer günün büyük bir kısmını uyuyarak geçiren, zoom'da insan kılığına giren bir kedi kodlama öğrenebiliyorsa… Senin yapamaman için hiçbir sebep yok. Aynen öyle. Dahası kitap o karmaşık mimarileri anlatırken kurumsal şirket örnekleri yerine bu kedinin günlük rutinlerini kullanıyor. Mama saatlerini, şekerleme alışkanlıklarını falan o soğuk duvarlar bir anda evin oturma odasına dönüşüyor."
+    },
+    {
+      "sn": 282,
+      "metin": "Ve o oturma odasında bir de Wiesje var. Hikayeye sonradan dahil olan canımız Wiesje. Zia'nın evlatlık kuzeni… Huysuz kuzen. Evet. Kendisi kahverengi bir sosis köpeği yani bir dachshund. Sürekli huysuzlanan, şikayet eden, mavi renkli olmayan ve kesinlikle Zia'nın o teknoloji esprilerini hiç komik bulmayan alaycı bir karakter."
+    },
+    {
+      "sn": 303,
+      "metin": "Çok zıt karakterler. Kitaptaki kodlama örnekleri boyunca bu iki karakterin atışmalarını okuyoruz. Çizgi roman gibi akıyor. Peki neden Python? Yani dünyada C++ var, Java var, JavaScript var. Bu kedi ve köpek neden Python dünyasında geziyor? Büyük resimle bağdaştırırsak, Python'ın seçilmesi kesinlikle tesadüf değil. Python, söz dizimi yani kodların yazılışı bakımından İngilizce günlük konuşma diline en çok benzeyen dildir."
+    },
+    {
+      "sn": 333,
+      "metin": "Seni o karmaşık süslü parantezlerle veya her satırın sonuna konması zorunlu noktalı virgüllerle boğmaz. Mesela ekrana yazı yazdırmak için İngilizce yazdır anlamına gelen print kelimesini kullanırsın, biter. Bu da yeni başlayanlar için harika bir şey tabii. Harika. Çünkü dikkatini kodun nasıl yazılacağından çok problemi nasıl çözeceğine odaklıyor."
+    },
+    {
+      "sn": 355,
+      "metin": "Ayrıca inanılmaz çok yönlü. Web sitesi yapabilirsin, yapay zeka modeli eğitebilirsin ya da sadece yüzlerce dosyanın adını değiştirmek gibi sıkıcı görevleri otomatikleştirebilirsin. Büyük bir esneklik bu. Öyleyse bu esnekliği kitaptaki evcil hayvan mantığıyla nasıl birleştirdiklerine bakalım yavaş yavaş. Diyelim ki verileri depolamayı öğrenmemiz gerekiyor."
+    },
+    {
+      "sn": 378,
+      "metin": "Listeler ve değişkenler konusu. En temel konular. Normal bir kitapta şey yazar işte. Listeler bellekte ardışık olarak tutulan veri yapılarıdır falan. O an kitabı kapatmak istersin. Ama burada Zia'nın fave nap spots yani favori şekerleme yerleri listesi üzerinden gidiyoruz. Evet Zia'nın listesi. Başlangıçta listede lüks kedi yatağı, insan kucağı ve pencere kenarı var. Sonra Zia fark ediyor ki o pahalı kedi yatağını aslında hiç sevmiyor."
+    },
+    {
+      "sn": 406,
+      "metin": "Klasik kedi davranışı. Aynen. Ve kod kullanarak o öğeyi listeden çıkartıyor. Yerine ne ekliyor sence? Tabii ki bir klavye ve boş bir karton kutu. Listelerde veri güncelleme mantığını böyle öğretmeleri cidden çok sevimli, çok yaratıcı. Bu yaklaşımın pedagojik sırrı tam da burada. Bilgiyi soyutluktan kurtarmasında yatıyor. Sen veri silme komutunu ezberlemiyorsun orada. Zia'nın o yatağı reddedip karton kutuya girme eylemini koda döküyorsun."
+    },
+    {
+      "sn": 434,
+      "metin": "Zihin bunu çok daha kolay tutuyor hafızada. Kesinlikle. Zihin hikayeleri ve eylemleri çok daha hızlı depolar. Veri yapılarının ne kadar esnek olduğunu, içlerindeki elemanların nasıl değiştirilebilir yani mutable olduğunu bu sevimli olay örgüsüyle içselleştiriyorsun. Aynı mantık sözlükler yani Dictionaries bölümünde de var."
+    },
+    {
+      "sn": 456,
+      "metin": "O bölümde çok iyidir. Bizi o personel numarası, ad soyad klişesinden kurtarıp kütüphane veri tabanı kurgusuna götürüyor. Raflarda Jane Eyre var veya If Cats Disappeared from the World yani Dünyadan Kediler Kaybolsaydı kitabı var. Harika kitap seçimleri. Her kitabın yazarı, sayfa sayısı, o an ödünç alınıp alınmadığı kod içinde tutuluyor."
+    },
+    {
+      "sn": 478,
+      "metin": "Bunlar iç içe geçmiş sözlük yapıları. Sonra hikayede huysuz sosis köpeğimiz Wiesje okumak için aldığı Dünyadan Kediler Kaybolsaydı kitabını kütüphaneye geri getiriyor. Bak burası çok kritik. Bu senaryonun gücü sana verinin dünyada nasıl güncellendiğini göstermesi. Sözlük dediğimiz yapı anahtar ve değer ikilileriyle çalışır."
+    },
+    {
+      "sn": 500,
+      "metin": "İngilizcesiyle key value. Gerçek bir sözlük gibi yani? Tıpkı gerçek bir sözlük gibi. Kelimeyi bulup anlama bakarsın. Wiesje kitabı geri getirdiğinde kod üzerinde ödünç alındığı durumunu temsil eden anahtarın değerini değiştiriyorsun ve kimin aldığı bilgisini temizliyorsun. Yani devasa şirketlerin arka planda yaptığı şey aslında bu mu?"
+    },
+    {
+      "sn": 522,
+      "metin": "Ta kendisi. E-ticaret siteleri, bankacılık uygulamaları hep bu mantıkla çalışır. Sepete ürün eklersin, veri güncellenir. Sen bu korkutucu arka plan işlemini kütüphaneden kitap alan bir köpek üzerinden anlattığında o ulaşılamazlık perdesi tamamen kalkıyor ortadan. İşte burası gerçekten ilginçleşiyor çünkü asıl şenlik koşullu ifadeler bölümünde başlıyor bence."
+    },
+    {
+      "sn": 546,
+      "metin": "Karar mekanizmaları, evet. Şu meşhur if-elif yapıları. Kitap bunu mavi sosis köpeği senaryosuyla test ediyor. And yani ve mantıksal operatörünü anlatmak için şu soruyu soruyorlar okuyucuya. Wiesje mavi bir sosis köpeği mi? Mantıksal operatörler bir bilgisayarın nasıl düşündüğünün temelidir aslında."
+    },
+    {
+      "sn": 568,
+      "metin": "Bilgisayarlar dünyayı gri tonlarda görmez. Ya siyahtır ya beyaz. Ya true yani doğrudur ya da false yani yanlıştır. Wiesje örneğinde nasıl işliyor bu peki? And operatörünü anlamak için iki koşulu test ediyorsun. Birinci koşul Wiesje bir sosis köpeği mi? Evet bu gerçek."
+    },
+    {
+      "sn": 588,
+      "metin": "Sonuç true. İkinci koşul Wiesje mavi mi? Hayır kahverengi. Aynen yani sonuç false. And operatörünün kuralı şudur. Bir ifadenin tamamen doğru olması için içindeki tüm koşulların true olması gerekir. Biri true diğeri false ise sistem tüm ifadeyi false olarak değerlendirir."
+    },
+    {
+      "sn": 608,
+      "metin": "Yani bilgisayarın gözünde Wiesje mavi bir sosis köpeği değil. Değil. Bu kadar basit bir eşleştirme aslında karmaşık karar ağaçlarında verinin nasıl filtrelendiğini mükemmel görselleştiriyor bence. Harika bir görselleştirme. Bir de bunun eğer öyle değilse peki şöyle mi kısmı var."
+    },
+    {
+      "sn": 628,
+      "metin": "Yani elif yapısı. Burada bir evcil hayvanın çıkardığı sesi ekrana yazdırmaya çalışıyorlar. Kurallar zinciri var. Yukarıdan aşağıya doğru. Evet. Eğer evcil hayvan kedi ise ekrana miyav yazdır. Eğer köpek ise hav yazdır. Eğer papağansa Polly kraker istiyor yazdır. Çok tatlı. Ve sıkı dur."
+    },
+    {
+      "sn": 649,
+      "metin": "Eğer evcil hayvanın bir tarantula ise uzmanımız araya girebilir burada tarantula ses çıkarır mı? Tarantulalar ses çıkarmaz. Zaten yeterince korkutucudur. Aynen öyle. Ekrana hiçbir hayvan sesi değil sadece bunu yazdırıyorlar. Bilgisayarın şartları adım adım kontrol edip uygun olan tek sonucu seçtiği bu süreci okurken ister istemez gülümsüyorsun."
+    },
+    {
+      "sn": 670,
+      "metin": "Çok zekice bir yaklaşım. Eğlenceli bir zeka oyununa dönüşüyor süreç. Kesinlikle. Ve bu zeka oyunu bizi kodlamanın en çok korkulan konusuna hazırlıyor. Sınıflar yani classes ve nesneler yani object. Nesne yönelimli programlama. Normalde bunu arabalarla falan anlatırlar ama burada karşımıza aksolotl çıkıyor."
+    },
+    {
+      "sn": 692,
+      "metin": "Aksolotl. Şu akvaryumlarda yaşayan sürekli gülümsüyormuş gibi duran o tuhaf su canlıları. Peki bu zor konuyu bir aksolotl üzerinden nasıl temellendiriyorlar? Şöyle düşünmek gerekiyor bunu. Sınıf dediğimiz şey bilgisayar biliminde sadece bir kavramdır. Zihinsel bir taslaktır. Bir sözlük tanımıdır."
+    },
+    {
+      "sn": 713,
+      "metin": "Sen zihninde bir aksolotlın neye benzediğini, özelliklerini, ne yediğini bilebilirsin. Bir kalıp yani. Evet bu kalıp sınıftır. Ancak zihnindeki o soyut aksolotl kavramına fiziksel olarak bir solucan yediremezsin. Onunla oynayamazsın. O kavrama bir şeyler yaptırabilmek için o zihinsel kalıbı kullanarak ete kemiğe bürünmüş gerçek bir aksolotl yaratman gerekir bellekte."
+    },
+    {
+      "sn": 738,
+      "metin": "Ve ona da nesne diyoruz. Tam olarak öyle ona nesne diyoruz. Sınıf bir mimari plandır. Nesne ise o plana bakılarak inşa edilmiş gerçek bir evdir. Bu analojiyi kurduğunda o kocaman yazılım kavramı saniyeler içinde anlaşılır hale geliyor. Sadece okuyorsun ve aa demek object dedikleri şey buymuş diyorsun."
+    },
+    {
+      "sn": 759,
+      "metin": "Benzetmeler çok güçlü. Aynı bölümde bir de DRY prensibi var. Don't repeat yourself. Kendini tekrar etme kuralı. Evet. Aynı kod bloğunu defalarca yazmak büyük bir hata kabul ediliyor kodlamada. Bunu da miras yani inheritance kavramıyla açıklıyorlar. Miras konusu o sınıflar arasındaki hiyerarşiyi belirler."
+    },
+    {
+      "sn": 780,
+      "metin": "Kitap bu karmaşık ilişkileri bir türüdür. Yani is a ve sahiptir. Yani has a konseptleriyle çok net ikiye ayırıyor. Wiesje üzerinden düşünelim bunu. Sosis köpeğimiz Wiesje. Köpeği sınıfını yaratırken köpeklerin temel özelliklerini, havlamasını, kuyruk sallamasını sıfırdan tekrar kodlamana gerek yoktur."
+    },
+    {
+      "sn": 801,
+      "metin": "Sosis köpeği bu özellikleri köpek sınıfından miras alır. Kendini tekrar etme kuralı da tam olarak burada çalışıyor o zaman. Aynen burada devreye girer. Diğer yandan bir köpek bir tasmaya sahiptir. Yani has a konsepti. Tasma köpeğin genetik bir türü değildir. Farklı bir sınıftır. Ve köpek onu sadece kullanır."
+    },
+    {
+      "sn": 821,
+      "metin": "Anladım. Öğrenciler bir e-ticaret sitesinin veri tabanını tasarlarken hangi tablonun hangisinden miras alacağını bu sosis köpeği mantığıyla kurguladıklarında işler asla karışmıyor işte. Tabii ne kadar iyi kurgularsak kurgulayalım hiçbir kod ilk yazıldığında kusursuz çalışmıyor. Maalesef. Keşke çalışsa. Hata ayıklama yani debugging bölümü var kitapta."
+    },
+    {
+      "sn": 842,
+      "metin": "Kod yazarken hataların bugların çok doğal bir parça olduğunu anlatıyor. Çok sevimli bir örnek var. Zia için bir kod yazmışlar. Ekranda kedinin miyav demesi gerekiyor. Ama kedi miyavlamıyor. Kodu bir çalıştırıyorlar. Kedi vuf diye havlıyor. Kodun bir yerinde girintiyi yanlış yapmışlar. Ufak bir hata. Kitap bu hatayı panik yapmadan adım adım nasıl çözeceğini gösteriyor sana."
+    },
+    {
+      "sn": 865,
+      "metin": "O adım adım çözüm süreci öğrenme psikolojisinde çok kritik bir eşik. Yeni başlayanların en büyük korkulu rüyası ekrandaki o uzun kırmızı hata mesajlarıdır. Ben bilgisayarı bozdum hissi. Aynen öyle. Ben yeteneksizim. Bu iş bana göre değil hissi. Oysa bir kedinin kod yüzünden yanlışlıkla havlaması komik, zararsız ve kolayca düzeltilebilir bir şey."
+    },
+    {
+      "sn": 888,
+      "metin": "Hata mesajları sana bağıran düşmanlar değil, nerede yanlış yaptığını söyleyen yardımcı rehberlerdir. Bunu kişisel bir başarısızlık olarak görmemek lazım. Asla. Hataları kabullenmek iyi bir yazılımcı olmanın ilk ve en önemli kuralıdır bence. Peki tüm bunlar ne anlama geliyor? Bizi nereye götürüyor? Sevgili dinleyici, bu kod yazan kediler, huysuz sosis köpekleri, o aksolotllar günün sonunda ne işimize yarayacak?"
+    },
+    {
+      "sn": 915,
+      "metin": "Bu önemli bir soruyu gündeme getiriyor. Kaynak materyalimiz Python'ı bir geçiş dili olarak konumlandırıyor. Gateway language derler buna. Yani bir kapı açıyor bize. Kesinlikle. Sen söz dizimini, veri depolamayı, koşullu algoritmaları bu kadar stressiz, sevimli ve eğlenceli bir ortamda öğrendiğinde, beynin artık arka planda algoritmik düşünmeye başlıyor."
+    },
+    {
+      "sn": 939,
+      "metin": "Temeli sağlam atıyorsun. Aynen. Bu zihinsel altyapıyı oturttuğunda yarın öbür gün C++, Java veya Go gibi çok daha katı kuralları olan dillere geçiş yapmak çok daha kolay olur. Yeni dil öğrenmek, bildiğin mantığı farklı kelimelerle ifade etmek haline gelir sadece. Çok mantıklı. Ama kitap dinleyiciye pratik tavsiyeler de veriyor değil mi?"
+    },
+    {
+      "sn": 963,
+      "metin": "Sadece koltukta uzanıp okuyarak kodlama öğrenilmiyor. Asla öğrenilmez. Elleri klavyeye koymak lazım. Kendi mini projelerini yapman için yönlendirmeler var. Mesela Zia'nın kuzeni Wiesje için yazdığı bir şiir var. Şiiri bilgisayara metin dosyası olarak kaydediyorsun. Sonra Python'ın read metoduyla o dosyaya ulaşıp şiiri ekrana yazdırıyorsun."
+    },
+    {
+      "sn": 987,
+      "metin": "Çok iyi bir pratik. Ya da kulağa çok daha havalı gelen bir örnek, sosis köpeği yarışı veri analizi. Wiener Dog Race Results.CSV dosyası veriliyor sana. Biz bu dosyalarla arka planda tam olarak ne yapıyoruz kodu çalıştırdığımızda? İşte burası sihrin bozulup gerçeğe dönüştüğü yer."
+    },
+    {
+      "sn": 1007,
+      "metin": "Şiir örneği Python'da dosya açma işlemidir. Kapalı bir zarfı alıp içindeki mektubu okumasını söylersin bilgisayara. Gidip dosyayı bulur, kelimeleri alır ve sana sunar. Peki ya sosis köpeği yarışı? O daha da ilginç. O CSV dosyası aslında dijital bir elektronik tablodur. Excel tablolarını düşün."
+    },
+    {
+      "sn": 1029,
+      "metin": "Satırlar, sütunlar, rakamlar. Veri bilimi dendiğinde insanlar o korkutucu istatistiklerden çekinirler. Doğru, göz korkutucudur. Ama konsept sevimli bir köpek yarışı olunca, hangi köpeğin parkuru kaç saniyede bitirdiği gibi bir veriye dönüşünce o veri bilimi baskısı tamamen yok oluyor. Çok eğlenceli bir hale geliyor."
+    },
+    {
+      "sn": 1049,
+      "metin": "Kesinlikle. Python'a tabloyu okumasını, süreleri karşılaştırmasını ve bir kazanan belirlemesini söylüyorsun. Aslında teknoloji devlerinin milyarlarca satırlık veriyi analiz ederken kullandıkları temel mantığın aynısını yapıyorsun. Sadece çok daha risksiz ve keyifli bir kum havuzunda. Kum havuzu metaforu gerçekten harika oturdu buraya."
+    },
+    {
+      "sn": 1072,
+      "metin": "Bugün sıkıcı olarak etiketlenebilecek teknik bir konunun mizahla, hikaye anlatıcılığıyla ve bolca kedi-köpek metaforuyla nasıl sevimli, eğlenceli ve fazlasıyla öğretici bir deneyime dönüştüğünü özetledik aslında. Çok daha keyifli oldu bence. Zoom toplantılarına katılan o kedi, huysuz sosis köpeği kuzeni, zihnimizde yarattığımız aksolotl kalıpları ve kedinin wuf diye havlaması, zor görünen her şeyin aslında doğru anlatım dilini beklediğini kanıtlıyor bize."
+    },
+    {
+      "sn": 1102,
+      "metin": "Tam da bu yüzden kitapların bize sunduğu en büyük ders sadece bilgi değil, bilgiye yaklaşım biçimimizdir bence. Eğlence ve merak duygusu öğrenmenin önündeki en kalın duvarları bile kağıt gibi yırtıp geçebilir. Evet kesinlikle ve o yüzden bu sohbeti kapatırken sevgili dinleyici sana tamamen farklı bir açıdan kışkırtıcı bir düşünce bırakmak istiyorum."
+    },
+    {
+      "sn": 1126,
+      "metin": "Eğer karmaşık bir bilgisayar programlama dili, miyavlayan bir kedi ve huysuz bir köpek üzerinden bu kadar basit ve eğlenceli hale getirilebiliyorsa, şu an hayatında veya işinde çok zor, çok karmaşık diyerek ertelediğin hangi konuyu kendi eğlenceli metaforlarını yaratarak kolayca öğrenebilirsin?"
+    },
+    {
+      "sn": 1147,
+      "metin": "Harika bir soru bu. Zihnimizi nasıl yönlendirdiğimizle alakalı her şey? Aynen öyle. Bugünkü sohbetimizde bizimle olduğun, merakını bizimle paylaştığın için çok teşekkür ederiz. Kendi öğrenme yolculuğunda, belki de favori evcil hayvanını yanına alarak sana başarılar diliyoruz. Öğrenmeyi kendi kurallarınla ve en eğlenceli haliyle keşfetmeyi unutma, harika kal,"
+    }
+  ]
+}

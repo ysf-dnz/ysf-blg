@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=794" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'" />
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" />
+  <style>html{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{size:A4 portrait;margin:0}</style>
+  
+  <title>Python Illustrated: Görsel Öğrenme Sayfası</title>
+  
+  
+  
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    html, body {
+      background-color: #000000;
+      color: #FFFFFF;
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+    }
+
+    .page {
+      position: relative;
+      width: 210mm;
+      height: 297mm;
+      padding: 12mm;
+      background-color: #000000;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    /* Kapak kartının arkasındaki tek yumuşak dairesel parıltı */
+    .bg-glow {
+      position: absolute;
+      top: -18mm;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 175mm;
+      height: 75mm;
+      background: radial-gradient(circle at 35% 45%, #5A1025 0%, #4B175F 48%, rgba(0, 0, 0, 0) 75%);
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .content {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      height: 100%;
+    }
+
+    /* Bölüm etiketi: beyaz hap rozet içinde mor->macenta gradyan yazı */
+    .pill {
+      display: inline-block;
+      background: #FFFFFF;
+      border-radius: 999px;
+      padding: 3px 10px;
+      margin-bottom: 5px;
+      width: fit-content;
+    }
+
+    .pill span {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 8.5pt;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: #702FF5;
+    }
+
+    /* 1. Kapak Kartı */
+    .cover-card {
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      border-radius: 26px;
+      padding: 14px 18px;
+      transform: rotate(-1.5deg);
+      margin: 2px 4px 4px 4px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .cover-text {
+      flex: 1;
+    }
+
+    .cover-author {
+      font-size: 9.5pt;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 2px;
+    }
+
+    .cover-title {
+      font-size: 19pt;
+      font-weight: 800;
+      line-height: 1.1;
+      color: #FFFFFF;
+      margin-bottom: 6px;
+    }
+
+    .cover-thesis {
+      font-size: 10pt;
+      font-weight: 700;
+      line-height: 1.3;
+      color: #FFFFFF;
+    }
+
+    .cover-mascot {
+      width: 68px;
+      height: 68px;
+      flex-shrink: 0;
+    }
+
+    /* İçerik Kartları */
+    .card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 10px 14px;
+    }
+
+    .body-text {
+      font-size: 9.2pt;
+      line-height: 1.35;
+      color: #FFFFFF;
+    }
+
+    .secondary-text {
+      font-size: 9pt;
+      line-height: 1.32;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .src {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 8pt;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.7);
+      margin-left: 4px;
+    }
+
+    /* 3. Yolculuk */
+    .journey-wrap {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding-left: 2px;
+    }
+
+    .winding-path {
+      position: absolute;
+      top: 16px;
+      left: 17px;
+      width: 24px;
+      height: calc(100% - 32px);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .stop-row {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: stretch;
+      gap: 10px;
+    }
+
+    .stop-left {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 36px;
+      flex-shrink: 0;
+      padding-top: 6px;
+    }
+
+    .stop-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11pt;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+
+    .bridge {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 7.5pt;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.7);
+      margin-top: 3px;
+      text-align: center;
+    }
+
+    .stop-card {
+      flex: 1;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 8px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .stop-text {
+      flex: 1;
+    }
+
+    .stop-idea {
+      font-size: 9.4pt;
+      font-weight: 700;
+      line-height: 1.28;
+      color: #FFFFFF;
+      margin-bottom: 2px;
+    }
+
+    .stop-analogy {
+      font-size: 9pt;
+      line-height: 1.28;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .stop-svg {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+    }
+
+    /* Alt Grid: Yarın Başla & Tuzaklar */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 9px;
+    }
+
+    .start-card {
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      border-radius: 24px;
+      padding: 10px 14px;
+    }
+
+    .start-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .start-list li {
+      font-size: 9.2pt;
+      font-weight: 700;
+      line-height: 1.28;
+      color: #FFFFFF;
+    }
+
+    .start-list .src {
+      color: #FFFFFF;
+      font-weight: 700;
+    }
+
+    .traps-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .traps-list li {
+      font-size: 9pt;
+      line-height: 1.28;
+      color: #FFFFFF;
+    }
+
+    /* 6. Akılda Kalacak Cümle & İmza */
+    .footer-row {
+      margin-top: auto;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 2px;
+    }
+
+    .quote-card {
+      flex: 1;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 8px 14px;
+    }
+
+    .quote-text {
+      font-size: 9.3pt;
+      font-weight: 700;
+      color: #FFFFFF;
+      line-height: 1.3;
+    }
+
+    .signature-pill {
+      background: #FFFFFF;
+      border-radius: 999px;
+      padding: 5px 12px;
+      flex-shrink: 0;
+      margin-bottom: 2px;
+    }
+
+    .signature-pill span {
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      font-size: 9pt;
+      font-weight: 800;
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: #702FF5;
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="bg-glow" aria-hidden="true"></div>
+
+    <div class="content">
+      <!-- 1. KAPAK KARTI -->
+      <section class="cover-card">
+        <div class="cover-text">
+          <div class="cover-author">Maaike van Putten &amp; Imke van Putten</div>
+          <h1 class="cover-title">Python Illustrated</h1>
+          <p class="cover-thesis">Programlamayı yalnızca okuyarak değil, bilgisayar başında kod yazarak, düzenleyerek ve hataları çözerek öğreten uygulamalı Python rehberi.</p>
+        </div>
+        <!-- Özgün Maskot: Yuvarlak hatlı, nokta gözlü, kulaklı/antenli sevimli kod arkadaşı -->
+        <svg class="cover-mascot" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="40" cy="44" r="24" fill="#FFFFFF" />
+          <path d="M22 25 L18 12 L31 21 Z" fill="#FFFFFF" />
+          <path d="M58 25 L62 12 L49 21 Z" fill="#FFFFFF" />
+          <circle cx="32" cy="42" r="3.5" fill="#000000" />
+          <circle cx="48" cy="42" r="3.5" fill="#000000" />
+          <path d="M35 50 Q40 54 45 50" stroke="#000000" stroke-width="3" stroke-linecap="round" />
+          <circle cx="24" cy="48" r="3" fill="#D02CC0" />
+          <circle cx="56" cy="48" r="3" fill="#D02CC0" />
+        </svg>
+      </section>
+
+      <!-- 2. NEDEN ÖNEMLİ -->
+      <section class="card">
+        <div class="pill"><span>NEDEN ÖNEMLİ</span></div>
+        <p class="body-text">
+          Kodlama sadece kitap okuyarak öğrenilmez; asıl öğrenme klavye başında pratik yaparak gerçekleşir.
+          <span class="src">(Önsöz)</span>
+          Kitap, sıkıcı teknik anlatım algısını kırarak hem yeni başlayanlara hem başka dil bilenlere temel sözdizimini öğretir.
+          <span class="src">(Önsöz)</span>
+        </p>
+      </section>
+
+      <!-- 3. YOLCULUK -->
+      <section class="journey-wrap">
+        <div class="pill"><span>YOLCULUK</span></div>
+
+        <!-- Kıvrılan Bağlantı Yolu -->
+        <svg class="winding-path" viewBox="0 0 24 400" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="pathGrad" x1="0" y1="0" x2="0" y2="400" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#702FF5" />
+              <stop offset="50%" stop-color="#9A20DD" />
+              <stop offset="100%" stop-color="#D02CC0" />
+            </linearGradient>
+          </defs>
+          <path d="M12 0 C22 45, 2 90, 12 135 C22 180, 2 225, 12 270 C22 315, 2 360, 12 400" stroke="url(#pathGrad)" stroke-width="3.5" stroke-linecap="round" />
+        </svg>
+
+        <!-- Durak 1 -->
+        <div class="stop-row">
+          <div class="stop-left">
+            <div class="stop-num">1</div>
+            <div class="bridge">çünkü</div>
+          </div>
+          <div class="stop-card">
+            <div class="stop-text">
+              <p class="stop-idea">Python ve VS Code kurup ilk kod satırını hemen çalıştır. <span class="src">(B1)</span></p>
+              <p class="stop-analogy">Şöyle düşün: Yemek pişirmeden önce ocağı yakıp tezgâhı hazırlamak gibi; aletsiz tarif sadece kâğıtta kalır.</p>
+            </div>
+            <!-- Poz 1: Bilgisayar başında çalışan maskot -->
+            <svg class="stop-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="32" cy="24" r="14" fill="#FFFFFF" />
+              <path d="M21 13 L18 5 L27 11 Z" fill="#FFFFFF" />
+              <path d="M43 13 L46 5 L37 11 Z" fill="#FFFFFF" />
+              <circle cx="27" cy="23" r="2.2" fill="#000000" />
+              <circle cx="37" cy="23" r="2.2" fill="#000000" />
+              <rect x="14" y="40" width="36" height="16" rx="5" fill="#702FF5" />
+              <line x1="22" y1="48" x2="42" y2="48" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+            </svg>
+          </div>
+        </div>
+
+        <!-- Durak 2 -->
+        <div class="stop-row">
+          <div class="stop-left">
+            <div class="stop-num">2</div>
+            <div class="bridge">sonra</div>
+          </div>
+          <div class="stop-card">
+            <div class="stop-text">
+              <p class="stop-idea">Değişkenler (variables) ve veri tipleri (data types) programın veriyi hatırlamasını sağlar. <span class="src">(B2)</span></p>
+              <p class="stop-analogy">Değişkenler üzerinde etiketi bulunan küçük saklama kutularıdır; içindeki değere göre ne yapabileceğin değişir. <span class="src">(B2)</span></p>
+            </div>
+            <!-- Poz 2: Etiketli kutu tutan maskot -->
+            <svg class="stop-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="24" cy="28" r="13" fill="#FFFFFF" />
+              <path d="M14 18 L12 10 L20 16 Z" fill="#FFFFFF" />
+              <path d="M34 18 L36 10 L28 16 Z" fill="#FFFFFF" />
+              <circle cx="20" cy="27" r="2" fill="#000000" />
+              <circle cx="28" cy="27" r="2" fill="#000000" />
+              <rect x="34" y="28" width="22" height="22" rx="6" fill="#9A20DD" />
+              <rect x="39" y="35" width="12" height="6" rx="3" fill="#FFFFFF" />
+            </svg>
+          </div>
+        </div>
+
+        <!-- Durak 3 -->
+        <div class="stop-row">
+          <div class="stop-left">
+            <div class="stop-num">3</div>
+            <div class="bridge">bu yüzden</div>
+          </div>
+          <div class="stop-card">
+            <div class="stop-text">
+              <p class="stop-idea">Döngüler (loops) ve fonksiyonlar (functions) kod tekrarını önleyip işleri modüllerde toplar. <span class="src">(B6)</span></p>
+              <p class="stop-analogy">Fonksiyonlar, adını çağırınca çalışan küçük sihirli büyüler gibidir; her seferinde baştan yazman gerekmez. <span class="src">(B6)</span></p>
+            </div>
+            <!-- Poz 3: Sihirli asa/yıldız tutan maskot -->
+            <svg class="stop-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="28" cy="34" r="14" fill="#FFFFFF" />
+              <path d="M18 23 L15 15 L24 21 Z" fill="#FFFFFF" />
+              <path d="M38 23 L41 15 L32 21 Z" fill="#FFFFFF" />
+              <circle cx="23" cy="33" r="2.2" fill="#000000" />
+              <circle cx="33" cy="33" r="2.2" fill="#000000" />
+              <line x1="40" y1="38" x2="52" y2="18" stroke="#D02CC0" stroke-width="3.5" stroke-linecap="round" />
+              <circle cx="53" cy="16" r="5" fill="#FFFFFF" />
+            </svg>
+          </div>
+        </div>
+
+        <!-- Durak 4 -->
+        <div class="stop-row">
+          <div class="stop-left">
+            <div class="stop-num">4</div>
+            <div class="bridge">ama</div>
+          </div>
+          <div class="stop-card">
+            <div class="stop-text">
+              <p class="stop-idea">Sınıflar (classes) veri şablonudur; kalıtım (inheritance) ortak özellikleri devralarak tekrarı önler. <span class="src">(B9)</span></p>
+              <p class="stop-analogy">Sınıf bir kalıptır; kalıtım ise tekerleği yeniden icat etmek yerine var olanı devralmaktır. <span class="src">(B9)</span></p>
+            </div>
+            <!-- Poz 4: Kalıp blokları birleştiren maskot -->
+            <svg class="stop-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="20" y="10" width="24" height="14" rx="5" fill="#702FF5" />
+              <circle cx="32" cy="40" r="14" fill="#FFFFFF" />
+              <path d="M22 29 L19 22 L28 27 Z" fill="#FFFFFF" />
+              <path d="M42 29 L45 22 L36 27 Z" fill="#FFFFFF" />
+              <circle cx="27" cy="39" r="2.2" fill="#000000" />
+              <circle cx="37" cy="39" r="2.2" fill="#000000" />
+              <line x1="32" y1="24" x2="32" y2="29" stroke="#D02CC0" stroke-width="3" stroke-linecap="round" />
+            </svg>
+          </div>
+        </div>
+
+        <!-- Durak 5 -->
+        <div class="stop-row">
+          <div class="stop-left">
+            <div class="stop-num">5</div>
+          </div>
+          <div class="stop-card">
+            <div class="stop-text">
+              <p class="stop-idea">Hata ayıklamada (debugging) yeniden üret, hipotez kur, test et, temizle ve doğrula. <span class="src">(B10)</span></p>
+              <p class="stop-analogy">Şöyle düşün: Dedektif gibi iz sürüp tek bir ipucunu değiştirerek sorunun kaynağını adım adım bulmaktır.</p>
+            </div>
+            <!-- Poz 5: Büyüteçle iz süren maskot -->
+            <svg class="stop-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="26" cy="34" r="14" fill="#FFFFFF" />
+              <path d="M16 23 L13 15 L22 21 Z" fill="#FFFFFF" />
+              <path d="M36 23 L39 15 L30 21 Z" fill="#FFFFFF" />
+              <circle cx="21" cy="33" r="2.2" fill="#000000" />
+              <circle cx="31" cy="33" r="2.2" fill="#000000" />
+              <circle cx="48" cy="24" r="8" stroke="#D02CC0" stroke-width="3.5" fill="#000000" />
+              <line x1="42" y1="30" x2="36" y2="38" stroke="#D02CC0" stroke-width="3.5" stroke-linecap="round" />
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. YARIN BAŞLA & 5. TUZAKLAR -->
+      <section class="bottom-grid">
+        <div class="start-card">
+          <div class="pill"><span>YARIN BAŞLA</span></div>
+          <ul class="start-list">
+            <li>1. Python 3.10+ ve VS Code kurup Python eklentisini yükle. <span class="src">(B1)</span></li>
+            <li>2. GitHub deposundaki örneklerle ilk .py dosyanı çalıştır. <span class="src">(B1)</span></li>
+            <li>3. Takıldığın yerde Discord topluluğuna katılıp soru sor. <span class="src">(B11)</span></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="pill"><span>TUZAKLAR</span></div>
+          <ul class="traps-list">
+            <li>• Kodu çalıştırmadan sadece okuyarak öğrenmeye çalışmak. <span class="src">(Önsöz)</span></li>
+            <li>• Aynı kodu kopyala-yapıştır ile tekrarlamak (DRY ilkesi). <span class="src">(B9)</span></li>
+            <li>• Döngü içinde liste değiştirmek veya sayacı unutmak. <span class="src">(B5)</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 6. AKILDA KALACAK CÜMLE & İMZA -->
+      <footer class="footer-row">
+        <div class="quote-card">
+          <div class="pill"><span>AKILDA KALACAK CÜMLE</span></div>
+          <p class="quote-text">“Remember, it is completely normal to get stuck on a bug.” <span class="src">(B10)</span></p>
+        </div>
+
+        <div class="signature-pill">
+          <span>yusufdeniz.com</span>
+        </div>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
