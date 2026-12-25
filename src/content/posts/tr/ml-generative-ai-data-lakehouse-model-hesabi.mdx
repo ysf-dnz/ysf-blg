@@ -1,0 +1,178 @@
+---
+title: "ML and Generative AI in the Data Lakehouse: Büyük model şart mı?"
+description: "Bennie Haelen'in kitabına göre işi model büyütmek çözmüyor; veriyi, modeli ve ajanları tek mimaride ölçerek kurmak çözüyor. Beş yapı taşı ve yarının adımları."
+pubDate: 2026-12-25
+category: "ai"
+tags: ["kitap", "yapay-zeka", "makine-ogrenmesi", "llm", "rag"]
+lang: "tr"
+liste: false
+kod: "DEMLİK"
+kitap:
+  ad: "ML and Generative AI in the Data Lakehouse"
+  yazar: "Bennie Haelen"
+  yayinevi: "O'Reilly"
+  yil: 2026
+  resmiSayfa: "https://www.oreilly.com/library/view/ml-and-generative/9781098178482/"
+  kapak: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-data-lakehouse-genai-kitap.jpg"
+  sinif: 1
+teslimat:
+  baslik: "ML and Generative AI in the Data Lakehouse Cheatsheet"
+  gorsel: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-data-lakehouse-genai-teslimat.png"
+podcast:
+  url: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-data-lakehouse-genai-podcast.mp3"
+  sureSn: 1784
+  boyut: 14276367
+  gorsel: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-data-lakehouse-genai-bolum.jpg"
+  bolumler:
+    - sn: 0
+      baslik: "Kibar asistanın arkasındaki motor dairesi"
+    - sn: 124
+      baslik: "Tarihe yolculuk: 600 kuraldan makine öğrenimine"
+    - sn: 290
+      baslik: "2012 kırılması: AlexNet, pekiştirmeli öğrenme ve RLHF"
+    - sn: 532
+      baslik: "Veri gölü, veri ambarı ve Data Lakehouse: akıllı garaj"
+    - sn: 778
+      baslik: "Unity Catalog ve yasal kalkan: GDPR ve hesap verebilirlik"
+    - sn: 881
+      baslik: "Sıfırdan model eğitmek: en pahalı hata ve RAG mimarisi"
+    - sn: 1106
+      baslik: "Kayıp cuma sendromu, MLflow ve şampiyon model"
+    - sn: 1376
+      baslik: "Otel iptalleri: veri insan psikolojisini kanıtlıyor"
+sss:
+  - soru: "pandas ve scikit-learn gibi tek düğümlü araçlar ne zaman yetmez?"
+    cevap: "Veri seti tek bir makinenin belleğini aştığında. Kitap, diskteki veri makine belleğinin yüzde 50'sini geçince Apache Spark'a geçmeyi öneriyor. Spark veriyi ve hesaplamayı kümeye dağıtıyor; geçişte Spark üzerindeki pandas arayüzü köprü oluyor."
+  - soru: "Elimde bir dil modeli varken neden her iş için ajan kurmayayım?"
+    cevap: "Adım sırası önceden bilinen ve her seferinde aynı çalışması gereken işte deterministik bir iş akışı ajandan daha güvenilir, daha ucuz ve daha kolay test edilir. Görev yalnız doğru bağlamı bulup yanıtlamaksa RAG yeter. Haelen'in ölçütü, görevi güvenilir biçimde tamamlayan en az karmaşık yürütme modelini seçmek."
+  - soru: "Üretken yapay zekâda neden sıfırdan model eğitilmiyor?"
+    cevap: "Geleneksel makine öğreniminde kurumlar genellikle kendi verisiyle özel model eğitir. Üretken yapay zekâda yaklaşım, önceden eğitilmiş temel modelleri prompt mühendisliği, RAG ve ince ayarla uyarlamaya kayıyor. Ajanlar da ortam değiştikçe modeli yeniden eğitmek yerine araç, bellek ve orkestrasyon ekleyerek sistemi genişletiyor."
+  - soru: "Unity Catalog yalnız veri güvenliği için mi?"
+    cevap: "Hayır. Erişim kontrolünün yanında özellik tablolarını standart Delta tabloları olarak barındırıyor ve eğitim ile çıkarım arasında soy kütüğünü izliyor. MLflow ile birlikte model sürümlerini, temel modellerin denetim günlüklerini ve sistem tablolarından maliyet ile kullanım takibini tek merkezde topluyor."
+  - soru: "MCP yeni bir model mi, yeni bir protokol mü?"
+    cevap: "Yeni bir model, çıkarım motoru ya da tek bir taşıma protokolü değil. Var olan dil modellerini dış araçlara ve kurumsal veri kaynaklarına bağlayan, JSON-RPC kullanan, satıcıdan bağımsız bir arayüz. Kitaba göre aynı MCP sunucusu VS Code Copilot, Claude Desktop ve ChatGPT Enterprise ile değişiklik yapılmadan çalışabiliyor."
+  - soru: "Ajanların lakehouse üzerindeki en kritik riskleri neler?"
+    cevap: "Güvenlikte prompt injection: geri getirilen bir doküman ya da tablo üstverisi sistem talimatlarını geçersiz kılmaya çalışabiliyor ve ajanın sonraki eylemini de etkileyebiliyor. Maliyette gereksiz geniş veri taramaları yapan SQL sorguları ve kontrolsüz döngüler öne çıkıyor. Kitabın önerisi araç katmanında satır ve bayt sınırı, sorgu zaman aşımı ve baştan itibaren gözlemlenebilirlik."
+kaynaklar:
+  - baslik: "ML and Generative AI in the Data Lakehouse: Building and Deploying AI Applications at Scale (O'Reilly Media)"
+    url: "https://www.oreilly.com/library/view/ml-and-generative/9781098178482/"
+    tur: "kitap"
+  - baslik: "ML and Generative AI in the Data Lakehouse, yayıncının düzeltme sayfası (O'Reilly Media)"
+    url: "https://www.oreilly.com/catalog/errata.csp?isbn=0642572075613"
+    tur: "kitap"
+  - baslik: "Training Compute-Optimal Large Language Models: Chinchilla makalesi (Hoffmann ve arkadaşları, 2022)"
+    url: "https://arxiv.org/abs/2203.15556"
+    tur: "makale"
+  - baslik: "Introducing the Model Context Protocol (Anthropic, 25 Kasım 2024)"
+    url: "https://www.anthropic.com/news/model-context-protocol"
+    tur: "makale"
+---
+
+Reel'in altına **DEMLİK** yazıp geldiysen, söz verdiğim ML and Generative AI in the Data Lakehouse Cheatsheet aşağıda. Podcast sayfanın en üstündeki sesli özet kartında; o daha çok işin veri temelini, geri getirmeyle güçlendirilmiş üretimi (RAG) ve MLflow'u anlatıyor. Devamında beş yapı taşı, yarın sabahın adımları ve kitabın zayıf noktası var.
+
+<Callout type="ipucu" baslik="Kısa cevap">
+Bennie Haelen'in kitabına göre yapay zekâda işi model büyütmek çözmüyor; veriyi, makine öğrenimini, üretken yapay zekâyı ve ajanları tek veri mimarisinde, ölçerek üretime taşımak çözüyor. Kitap bunu veri göl evi (Data Lakehouse) üzerinde, Databricks örnekleriyle adım adım kuruyor. Databricks'le çalışan ya da çalışmayı planlayan veri ve yapay zekâ ekipleri için yazılmış.
+</Callout>
+
+<Teslimat {...frontmatter.teslimat} />
+
+Cheatsheet'te olanlar, metin olarak:
+
+- Ana fikir: büyük değil, dengeli. Öneri modeli büyütmek değil, sistemi kurmak.
+- Model hesabı (Chinchilla dersi, 2022): dev modeller eksik eğitilmiş; kitabın hesabında GPT-3 sorgu başına 12 kat maliyetli.
+- Veri temeli (Delta Lake, Unity Catalog): ACID, şema, zaman yolculuğu; merkezi yönetişim, soy kütüğü.
+- MLOps omurgası (Apache Spark, MLflow): dağıtık veri işleme ve eğitim; deney takibi, "Champion" takma adı.
+- GenAI katmanı (RAG, Vector Search): sıfırdan eğitme, hazırı uyarla; yanıtı kendi verine dayandır.
+- Ajan katmanı (MCP, A2A, DSPy): araç ve veri bağlantısı, ajanlar arası iletişim.
+- Yarın sabah: önce iş akışı ya da RAG; sonra ajan, en son çoklu ajan.
+
+## ML and Generative AI in the Data Lakehouse ne anlatıyor?
+
+Kitabın iddiası şu: veri silolarını kaldıran tek bir veri mimarisi üzerinde, geleneksel makine öğreniminden üretken yapay zekâya (GenAI) ve çoklu ajan sistemlerine kadar bütün yapay zekâ uygulamaları ölçekli, yönetilebilir ve üretime hazır biçimde kurulabilir. O mimarinin adı veri göl evi (Data Lakehouse): veri göllerinin ölçeklenebilirliğini veri ambarlarının performansı ve güvenilirliğiyle tek platformda birleştiriyor.
+
+Reel'deki benzetme şuydu: dev bir semavere tek kaşık çay atıp kırk misafire dağıtıyorsun. İlk bardak açık, onuncu bardak boyalı su; üstelik her bardakta koca semaver kaynıyor. Semaver büyük, ama çay azdı. "En büyük model en iyisidir" dediğinde tam o semaverin başındasın.
+
+Çözüm semaveri büyütmek değil, çayı ölçmek: işine yetecek boyda bir demlik, kendi kavanozundan çay, dağıtmadan önce tadım ve gerektiği kadar ateş. Semaver benim benzetmem, kitapta yok. Kitaptaki karşılığı Chinchilla çalışması.
+
+## Bennie Haelen kim, neden dinlemeli?
+
+Haelen kurumsal ölçekte Databricks'le çalışmış biri: Microsoft ve Databricks iş ortağı Insight'ta baş mimar (Principal Architect). Sağlık, enerji ve finans alanlarında çok sayıda veri ve yapay zekâ projesi yönetmiş; ticari ve açık kaynaklı modelleri kullanan üretken yapay zekâ çözümleri tasarlayıp teslim etmiş. Delta Lake: Up and Running kitabının da yazarı.
+
+Kitap da sahadan çıkmış: Haelen Databricks'in tek tek özellikleri için bolca doküman bulmuş, ama parçaları ölçekli bir yapay zekâ pratiğine dönüştüren bütüncül bir kaynak bulamamış.
+
+## Bu kitap neden şimdi önemli?
+
+Çünkü yapay zekâ makalelerden ve demolardan çıkıp ölçekli üretim sistemine dönüşüyor. Kitap; makine öğreniminin, büyük dil modellerinin (LLM), ajanların ve bağlantı protokollerinin aynı anda olgunlaştığı bir anda yazılmış.
+
+Reel'deki kırılma bunun model tarafı. Kitabın aktardığına göre 2020'de OpenAI araştırmacıları ölçekleme yasalarını ortaya koydu ve en büyük modeli üretme yarışı başladı: GPT-3 175 milyar, Gopher 280 milyar, Megatron-Turing NLG 530 milyar parametre. 2022'de DeepMind araştırmacıları 70 milyar parametreli Chinchilla ile bu dev modellerin eksik eğitildiğini ve yalnız parametre büyütmenin yanlış yol olduğunu gösterdi.
+
+Reel'deki "on iki kat" bir ölçüm değil, kitabın 7. bölümündeki bir hesap. Verimli eğitim için parametre başına yaklaşık 20 token gerekiyor; GPT-3 ise parametre başına yaklaşık 1,7 token'la eğitildi. Kitaba göre bu, yaklaşık 15 milyar parametreli iyi eğitilmiş bir modelle ulaşılabilecek bir performans için sorgu başına 12 kat çıkarım maliyeti demek. Yani mesele büyük modelin kötü olması değil, dengesiz büyütülmüş modelin pahalı olması. Rakam kitabın aktarımı; makalenin özetinde geçmiyor.
+
+İkinci kırılma bağlantı tarafında: her model, uygulama ve veri sistemi için ayrı bağdaştırıcı yazmak gerekiyordu. Anthropic'in 25 Kasım 2024'te duyurduğu Model Context Protocol (MCP) bu dağınıklığa açık standart olarak çıktı.
+
+## Kimler okumalı, kimler okumamalı?
+
+Databricks üzerinde yapay zekâ kuran ya da kurmayı planlayan ekipler okumalı; platformdan bağımsız bir rehber arayan için dar kalır.
+
+Kime göre:
+
+- Makine öğrenimi ve üretken yapay zekâ iş yüklerinin lakehouse mimarisine nasıl oturduğunu anlamak isteyen veri mühendisleri ve veri mimarları.
+- Notebook denemelerinden çıkıp tekrarlanabilir, üretime hazır sistem kurmak isteyen veri bilimciler ve makine öğrenimi mühendisleri.
+- Kurumunu üretken yapay zekâya ve ajan mimarilerine taşıyan yazılım mühendisleri, teknik liderler, mimarlar ve teknik karar vericiler.
+
+Kime göre değil:
+
+- Temel Python'a ve tablo, şema, SQL gibi veri kavramlarına aşina olmayanlar. Önceden Databricks deneyimi ise şart değil.
+- Aynı mimariyi Databricks dışında kurmak isteyenler: kitapta bunun karşılaştırmalı bir rehberi yok.
+
+## Lakehouse üzerinde yapay zekâ: beş yapı taşı
+
+Reel'deki dört söz bu yapının kısaltması: demlik işine yetecek boyda model, çay kendi verin, tadım yayına almadan önce ölçüm, ateş de işi görecek en az karmaşık yapı. Kitabın önerdiği yapının beş taşı şöyle:
+
+| Yapı taşı | Ne demek | Kitaptaki örnek | Bugün atılacak adım |
+| --- | --- | --- | --- |
+| **Delta Lake** (Delta tabloları) | Veriye ACID işlemleri (ya hep ya hiç tamamlanan yazma), şema zorunluluğu ve zaman yolculuğu (time travel) kazandıran depolama katmanı. | 6. bölümde NYC Yellow Taxi veri seti Delta Lake'e yazılıyor, optimize ediliyor ve eğitim için oradan okunuyor. | Eğitim verini düz dosya yerine sürümlenebilir bir Delta tablosuna kaydet, `OPTIMIZE` uygula. |
+| **Unity Catalog** (Feature Engineering) | Veri, model ve özellik tabloları için merkezi erişim kontrolü, soy kütüğü (lineage) ve yönetişim. | 5. bölümde LendingClub veri setiyle özellik tablosu kuruluyor; kredi temerrüt tahmini modeli soy kütüğü korunarak eğitiliyor. | `catalog.schema.table` adlandırmasıyla bir şema aç, `FeatureEngineeringClient` ile ilk özellik tablonu tanımla. |
+| **Apache Spark ve MLflow** (MLOps omurgası) | Spark veri işlemeyi ve eğitimi kümeye dağıtıyor; MLflow deney takibini, model kaydını ve sunumunu tek merkezde topluyor. | 4. bölümde otel rezervasyon iptali tahmininde dört sınıflandırma modeli karşılaştırılıyor; 6. bölümde en iyi model "Champion" takma adıyla kaydediliyor. | Defterine `mlflow.set_experiment()` ve autologging ekle; sürümleri "Challenger" ve "Champion" takma adlarıyla yönet. |
+| **RAG ve Vector Search** (GenAI katmanı) | Sıfırdan model eğitmek yerine hazır temel modeli metin parçalama (chunking) ve vektör aramayla kurumsal veriye dayandırmak (Retrieval-Augmented Generation). | 8. bölümde Wikipedia veri seti parçalanıyor; gömme (embedding) vektörleri Delta tablosuna ve Vector Search indeksine yazılıyor. | AI Playground'da modelleri ve prompt'ları dene; küçük bir doküman kümesiyle ilk Vector Search indeksini kur. |
+| **Ajan mimarisi** (MCP, A2A, DSPy) | Modeli yönetilen araçlar, bellek ve gözlemlenebilirlikle birleştiren katman. MCP araç ve veri bağlantısını, A2A (Agent2Agent) ajanlar arası koordinasyonu standartlaştırıyor; DSPy elle prompt yazımının yerine beyanî öz-iyileştirme koyuyor. | 11. bölümdeki Retail Analytics Assistant: bir orkestratör ajan, uzman ajanları A2A üzerinden yönetiyor. | Ajan kurmadan önce problemin sabit bir iş akışıyla mı, RAG'la mı çözüldüğüne bak; ajana yalnız dinamik araç seçimi gerekiyorsa geç. |
+
+RAG'ın neden iyi ya da kötü çalıştığını görmek için [RAG'ı ilk prensiplerden kuran RAG from First Principles yazısına](/yazilar/rag-from-first-principles-dort-adim) bakabilirsin.
+
+## Yarın sabah ne yapmalı?
+
+Küçük başla: bir çalışma alanı, bir Delta tablosu, bir MLflow deneyi. Kitaptan çıkan sıra şöyle:
+
+1. Çalışma alanını kur: bulut hesabında (AWS, Azure ya da GCP) yönetici izinlerini doğrula, verine en yakın bölgede bir Databricks çalışma alanı (workspace) aç.
+2. Doğru kümeyi başlat: Dedicated erişim modunda, ML Runtime (LTS) etkin bir küme oluştur ya da sunucusuz (serverless) hesaplamayı yapılandır.
+3. Veriyi düzenle: Unity Catalog'da bir şema ve ham veriler için bir Volume aç; ilk veri setini Delta tablosu olarak kaydet.
+4. İlk MLflow deneyini çalıştır: autologging ile birkaç temel modeli eğit, metrikleri karşılaştır; kazananı Unity Catalog Model Registry'ye kaydet.
+5. Karmaşıklığı kademeli artır: önce deterministik iş akışı ya da RAG, dinamik araç seçimi gerekince tekli ajan, en son çoklu ajan.
+
+Kopyalayıp kendi projene uyarlayabileceğin demlik testi:
+
+```text
+Proje:
+Demlik testi (model seçmeden ve yayına almadan önce)
+
+1. Demlik (model boyu): En büyük model şart mı?
+   İşi görecek en küçük, iyi eğitilmiş model hangisi?
+2. Çay (kendi verin): Yanıt hangi veriye dayanacak?
+   Veri sürümlü mü, erişimi ve soy kütüğü belli mi?
+3. Tadım (ölçüm): Yayından önce neyi ölçeceksin?
+   Aday model, yayındaki modeli hangi metrikte geçti?
+4. Ateş (karmaşıklık): Sabit bir iş akışı yetiyor mu?
+   Yetmiyorsa RAG, sonra tek ajan, en son çoklu ajan.
+```
+
+## Kitabın zayıf noktası ne?
+
+En zayıf yanı Databricks'e sıkı bağlılığı. Başlık genel bir Data Lakehouse yaklaşımı vaat ediyor; ama mimari kararların, kurulumların ve kod örneklerinin neredeyse tamamı Databricks ekosistemine bağlı: Databricks Runtime ML, Photon, Unity Catalog, Databricks Vector Search. Modelin çevresine veri, akış ve izleme kurma fikrini başka bir araç takımıyla görmek istersen [Learning LangChain yazısına](/yazilar/learning-langchain) bakabilirsin.
+
+İkincisi izleme. Kitap, veri kaymasını (data drift) tespit etmenin ve izlemenin makine öğrenimi yaşam döngüsünü tamamladığını söylüyor; ama 4. bölümdeki uçtan uca uygulamada Lakehouse Monitoring adımını kapsam dışı bırakıyor.
+
+Üçüncüsü son bölümlerin zemini. MCP, A2A ve DSPy henüz gelişen standartlar. Haelen de üretimdeki ajanların token tüketimi, yüksek gecikme, gereksiz geniş veri taramaları ve geri getirilen içerik üzerinden gelen prompt injection saldırıları gibi riskler taşıdığını kabul ediyor.
+
+## Sık sorulan sorular
+
+<SSS sorular={frontmatter.sss} />

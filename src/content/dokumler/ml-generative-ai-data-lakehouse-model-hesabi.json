@@ -1,0 +1,309 @@
+{
+  "surum": 1,
+  "dil": "tr",
+  "sureSn": 1784,
+  "kaynak": "Yerel konuşma tanıma (ggml-large-v3-turbo)",
+  "olusturuldu": "2026-12-25",
+  "paragraflar": [
+    {
+      "sn": 0,
+      "metin": "Yani şu an cebinizdeki telefonda yatan o inanılmaz kibar, sanki her şeyi bilen yapay zeka asistanı var ya. Evet, herkesin şu aralar dilinden düşürmediği o meşhur asistanlar. Aynen öyle. Peki onun asıl zekasının internetten böyle kazınan trilyonlarca metinden değil de ona nasıl davranması gerektiğini öğreten binlerce saatlik insan emeğinden geldiğini söylesem?"
+    },
+    {
+      "sn": 25,
+      "metin": "Şey diyorsun yani aslında arka planda devasa bir insan dokunuşu var. Kesinlikle. Bugün herkes yapay zeka abartısının o rüzgarına kapılmış durumda zaten. Ancak çok az kişi devasa teknoloji şirketlerinin bu sistemleri arka planda hani o devasa motor dairesinde gerçekte nasıl inşa ettiğini biliyor."
+    },
+    {
+      "sn": 46,
+      "metin": "Doğru, doğru. O akıcı sohbetlerin, saniyeler içinde üretilen o kusursuz görsellerin falan arkasında inanılmaz bir altyapı var. Devasa sunucu tarlaları ve aslında titizlikle yönetilen, sınırları çok net çizilmiş bir mühendislik kaosu var diyebiliriz. İşin büyüsü kodun kendisinde değil o zaman."
+    },
+    {
+      "sn": 67,
+      "metin": "Aynen öyle. İşin asıl büyüsü o verinin nasıl organize edildiğinde yatıyor. İşte bugün bu derinlemesine analizimizde tam da o motor dairesine iniyoruz. Bennie Haelen tarafından yazılan ML and Generative AI in the Data Lakehouse adlı kitaptan derlediğimiz notları, makaleleri ve araştırmaları masaya yatıracağız."
+    },
+    {
+      "sn": 88,
+      "metin": "Çok sağlam bir kaynak gerçekten. Öyledir. Amacımız yapay zeka etrafındaki o sisli bulutu tamamen dağıtmak. Yani geleneksel makine öğrenimiyle yepyeni üretken yapay zekanın bir veri göl evinde yani endüstri standartlarındaki adıyla Data Lakehouse'da nasıl bir araya geldiğini konuşacağız. O anlaşılmaz veri yığınlarının nasıl tıkır tıkır çalışan zeki uygulamalara dönüştüğünü de çözeceğiz tabii."
+    },
+    {
+      "sn": 112,
+      "metin": "En mantıklı kısımlarını ayıklayacağız. İster bir toplantıya hazırlanıyor ol, ister sadece bu dijital dünyanın işleyişine meraklı ol, bugün buradan çok net aha anlarıyla ayrılacaksın. Tabii bugün bu sistemleri nasıl inşa ettiğimizi tam olarak anlamak için önce buraya nasıl geldiğimize bir bakmalıyız. Yani tarihe küçük bir yolculuk yapıyoruz."
+    },
+    {
+      "sn": 134,
+      "metin": "Aynen. Çünkü bugün devasa dil modellerinden falan bahsediyoruz ama bu noktaya gelmek 40 yıldan fazla sürdü. Yapay zekanın evrimi aslında giderek karmaşıklaşan devasa bir öğrenme labirenti. Nereden başlıyor peki bu labirent? Şöyle 1970'lere Stanford Üniversitesi'ne dönelim. O dönemde NYC adında bir uzman sistem geliştirdiler."
+    },
+    {
+      "sn": 156,
+      "metin": "Görevi bakteriyel enfeksiyonları teşhis etmek ve antibiyotik önermekti. Vay canına, 70'lerde bile böyle tıbbi teşhis koyan bir sistem mi vardı? Vardı ama bu sistemin kendi kendine öğrenme yeteneği sıfırdı. Tıp uzmanları oturdular ve sisteme tam 600 tane manuel kural yazdılar."
+    },
+    {
+      "sn": 178,
+      "metin": "600 kuralı tek tek elle mi yazdılar? Bildiğin tek tek. İşte eğer hastanın ateşi varsa ve kültür gram pozitif kok gösteriyorsa o zaman stafilokok enfeksiyonunu düşün gibi son derece katı esnemeyen mantık zincirleri kurdular. İnanılmaz. 600 tane kuralı tek tek elle yazmak ve bunu hani her yeni tıbbi keşifte baştan güncellemek."
+    },
+    {
+      "sn": 202,
+      "metin": "Tam bir kabus. Evet, insanın düşünürken bile yorulduğu bir süreç. Biyoloji gibi sürekli değişen, istisnalarla dolu bir alanda bu kadar katı kurallarla bir sistemi ayakta tutmak neredeyse imkansız olmalı. Zaten tam olarak bu noktada o kural tabanlı sistemler duvara tosladı diyebiliriz. Gerçek dünya öyle eğer şöyleyse o zaman böyle kurallarına sığdırılamayacak kadar karmaşık."
+    },
+    {
+      "sn": 227,
+      "metin": "E peki bu duvarı nasıl açtık? 1990'larda ve 2000'lerde makine öğrenimi yani machine learning devreye girdi ve bu duvarı yıktı. İnsanlara kurallar yazdırmak yerine sisteme veriyi verip örüntüleri yani o gizli kalıpları kendisinin bulmasını sağladık. Buna örnek olarak hep spam e-postaları verirler genelde."
+    },
+    {
+      "sn": 248,
+      "metin": "Çok doğru bir örnek çünkü dolandırıcılar sürekli taktik değiştiriyor. Eğer sen sisteme başlıkta bedava para yazıyorsa o e-postayı engelle diye statik bir kural yazarsan... Adamlar ertesi gün kelimeyi ücretsiz kazanç yapar. Aynen öyle ve sistemin anında çöker. Ama makine öğreniminde algoritmaya on binlerce spam ve normal e-posta örneği yüklersin."
+    },
+    {
+      "sn": 272,
+      "metin": "O da kendi kendine öğrenir. Kesinlikle. Algoritma bizim gözle fark edemeyeceğimiz harf dizilimlerini, gönderim saatlerini, ipucu kelime öbeklerini falan inceler ve kendi kurallarını kendisi oluşturur. Yani sisteme balık vermek yerine veriyi verip balık tutmasını öğretiyoruz aslında. Harika bir özet oldu. Sonra 2012 yılına geldik. Tüm dünyayı şoke eden o gerçek kırılma anı yaşandı."
+    },
+    {
+      "sn": 297,
+      "metin": "Ne oldu 2012'de? Derin öğrenme ve AlexNet sahneye çıktı. Bir görsel tanıma yarışmasında AlexNet adlı model bir önceki yıla göre hata oranını tam yüzde kırk oranında düşürdü. Yüzde kırk mı? Bu çok ciddi bir sıçrama. Öyleydi. Bir bilgisayarın bir kedi fotoğrafıyla bir köpek fotoğrafını milyonlarca piksel arasından güvenilir bir şekilde ayırt edebilmesi on yıllardır çözülemeyen devasa bir problemdi."
+    },
+    {
+      "sn": 325,
+      "metin": "Ve bu eşik nihayet aşıldı? Aşıldı. Bu başarı da bugün kullandığımız yeni içerikler üreten üretken yapay zekaya özellikle de kelimeler arasındaki uzun vadeli bağlamı çok iyi anlayan o çığır açıcı transformer mimarilerine giden yolu açtı. Şimdi bu pekiştirmeli öğrenmeyi yani reinforcement learning kavramını düşündüğümde aklıma hep köpek eğitimi geliyor."
+    },
+    {
+      "sn": 347,
+      "metin": "Çok klasik ve doğru bir analoji aslında. Değil mi? Hani köpeği bir komut verirsin, otur dersin. Eğer oturursa ona bir ödül, bir mama verirsin. Ama gidip halıya tuvaletini yaparsa onu uyarırsın. Yani bir ceza verirsin. Aynen öyle. Sistemde tıpkı o köpek gibi çalışıyor. Bir labirentin içinde sürekli deneme yanılma yapıyor, çevresini gözlemliyor, bir aksiyon alıyor ve karşılığında aldığı ödül puanını maksimize etmeye çalışıyor."
+    },
+    {
+      "sn": 374,
+      "metin": "İşin ilginç yanı da bu zaten. Modelin amacı sadece matematiksel bir puan olan o ödülü en yüksek seviyeye çıkarmak. Ne yaptığının bilinçli olarak farkında falan değil. Sadece doğru hareketi yaptığında sistemin ona yüksek puan verdiğini biliyor. Kesinlikle öyle. Tamam hadi bunu biraz açalım o zaman. Eğer büyük dil modelleri yani şu LLM'ler temelde devasa bir metin havuzundan beslenip sadece istatistiksel olarak bir sonraki kelimeyi tahmin ediyorsa."
+    },
+    {
+      "sn": 401,
+      "metin": "Ki temel düzeyde tam olarak yaptıkları şey bu. Ve biliyoruz ki bazen çok ikna edici bir şekilde halüsinasyon görüp tamamen kurgusal olayları gerçekmiş gibi anlatabiliyorlar. Evet maalesef böyle bir huyları var. Hal böyleyken onlara gerçekten zeki diyebilir miyiz? Yoksa bizim şu an telefonlarımızda kullandığımız çok gelişmiş trilyonlarca kelime hafızası olan bir otomatik düzeltme klavyesinden mi ibaretler?"
+    },
+    {
+      "sn": 427,
+      "metin": "Burada büyüleyici olan şey ne biliyor musun? O istatistiksel kelime tahmin motorunun bizim algıladığımız o zeki ve kibar asistana nasıl dönüştü? İnsan dokunuşu dediğin kısım mı bu? Tam üstüne bastın. İnsan geri bildirimli pekiştirmeli öğrenme dediğimiz bir kavram var. Literatürde RLHF olarak geçer."
+    },
+    {
+      "sn": 448,
+      "metin": "RLHF evet. Model birinci aşamada sadece sıradaki kelimeyi tahmin eden devasa kontrolsüz bir istatistik makinesi. İnternetteki bütün iyi, kötü, kaba ve yanlış bilgileri yutmuş durumda. Yani tam bir kaos. Kesinlikle. Ancak ikinci aşamada insan puanlayıcılar devreye giriyor. Modelin aynı soruya ürettiği farklı yanıtları alıp kalite, nezaket ve doğruluğa göre sıralıyorlar."
+    },
+    {
+      "sn": 477,
+      "metin": "Bir nevi modeli terbiye ediyorlar yani. Aynen öyle. Model senin o köpek analojindeki gibi, eğer kaba bir cevap verirsem düşük puan alıyorum, eğer insanların hoşuna giden, kibar, zararlı içerik barındırmayan ve bağlama uygun bir yanıt verirsem ödül puanı alıyorum demeyi öğreniyor. Anladım. Yani model aslında doğruyu veya yanlışı içten içe anlamıyor, sadece hangi tür kelime dizilimlerinin insanlardan daha çok alkış aldığını, daha yüksek matematiksel skor getirdiğini öğreniyor."
+    },
+    {
+      "sn": 509,
+      "metin": "Tam isabet. Günlük hayatta deneyimlediğin, o son derece yardımsever, mantıklı görünen yapay zeka asistanları, işte bu binlerce saatlik insan emeği ve RLHF süreci sayesinde o otomatik düzeltme klavyesi hissinden kurtuluyor. Bir nevi bizimle hizalanıyorlar. Kesinlikle. Bizim değerlerimizle hizalanıyorlar."
+    },
+    {
+      "sn": 532,
+      "metin": "İnanılmaz algoritmalarımız ve insan emeğiyle yontulmuş modellerimiz var elimizde. Ancak bu algoritmalar böyle boşlukta yaşayamazlar. Tabii ki. Karar verebilmek, öğrenebilmek için devasa miktarda veriye ihtiyaçları var. Ve bu verinin de bir yerde durması gerekiyor. Veri altyapısı olmadan o algoritmalar sadece teorik birer matematik probleminden ibaret kalır."
+    },
+    {
+      "sn": 555,
+      "metin": "Pratikte hiçbir işe yaramazlar. Aynen. Kitap burada bütün bu kaosu yönetmek için Databricks Data Intelligence Platformu'nun temellerine, yani Veri Göl Evi, orijinal adıyla Data Lakehouse mimarisine giriyor. Data Lakehouse. İlk duyduğumda sanki böyle pazarlama dünyasının iki farklı kelimeyi zorla birleştirmesi gibi gelmişti bana."
+    },
+    {
+      "sn": 576,
+      "metin": "Haklısın. Dışarıdan öyle duyuluyor ama işin aslı öyle değil. Aslında geçmişteki çok büyük bir mühendislik probleminin çözümü bu yapı. Nasıl bir problem? Yıllarca şirketlerin iki farklı veri sistemi vardı ve bu ikisi birbiriyle asla konuşmazdı. Bir yanda veri gölleri, yani Data Lake dediğimiz yapılar vardı."
+    },
+    {
+      "sn": 596,
+      "metin": "Bu göller tam olarak ne işe yarıyordu? Her türlü yapılandırılmamış veriyi, işte müşteri e-postalarını, ses kayıtlarını, resimleri, ucuza depoladığınız devasa çok esnek alanlardı. Sadece depolamak için o zaman. Aynen. Ama bunları yönetmek, içinden o temiz veriyi çekmek tam bir kabustu. Diğer yandaysa veri ambarları, yani Data Warehouse dediğimiz sistemler duruyordu."
+    },
+    {
+      "sn": 622,
+      "metin": "Bunlar daha mı düzenliydi? Hem de nasıl? Son derece düzenli, yönetimi güçlü, saniyeler içinde rapor alabileceğin sistemlerdi ama sadece yapılandırılmış düzenli tablo verilerini kabul ediyorlardı. Üstelik inanılmaz derecede pahalıydılar. Hani burası gerçekten ilginçleşiyor diyebilirim. Kafamda şöyle bir resim canlanıyor. Beni düzelt eğer yanlışsam."
+    },
+    {
+      "sn": 644,
+      "metin": "Dinliyorum. Veri gölünü, evindeki o dağınık, her şeyi fırlatıp attığın, alanı geniş ve ucuz olan garaja benzetebiliriz. Arabanı, eski bilgisayarları, çocukların oyuncaklarını atıyorsun içine. Aynen doldur babam doldur. Ama acil bir durumda aradığın tek bir vidayı o yığının içinde bulman imkansız."
+    },
+    {
+      "sn": 665,
+      "metin": "Veri ambarı ise ofisindeki o çok düzenli, kilitli çelik dosya dolabı. Her şey klasörlü, etiketli. Kesinlikle. Her şey alfabetik sırada, anında buluyorsun. Ama oraya bisikletini veya büyük bir kutuyu koyamazsın, sadece standart kağıtlar girer. O zaman bu Data Lakehouse mimarisi, sen içeri girdiğinde kendi kendini sihirli bir şekilde organize eden, eşyaları etiketleyen ve sana aradığın o vidayı saniyesinde sunan akıllı bir garaj gibi çalışıyor."
+    },
+    {
+      "sn": 694,
+      "metin": "Harika bir benzetme oldu bu. Evet, tam olarak gölün esnekliğini ve ucuzluğunu alıyor, ambarın performansıyla birleştiriyor. Teknik olarak bunu sağlayan en önemli şey de Delta Lake yapısındaki ACID işlemleri. Şu ACID kavramı tam olarak nedir? Veri tabanının bozulmaması ile ilgili bir şeydi sanırım kitapta geçen. Şöyle düşün, bir banka hesabından diğerine para transfer ediyorsun. Senin hesabından para çıkıyor ama tam diğer hesaba yazılacakken elektrik kesiliyor, sunucu çöküyor falan."
+    },
+    {
+      "sn": 724,
+      "metin": "Eyvah, para nereye gitti? İşte ACID standartları tam olarak şunu garanti eder. Bir işlem ya tamamen gerçekleşir ya da hiç gerçekleşmemiş gibi tamamen geri alınır. O para asla havada asılı kalmaz. Bu çok kritik bir güvenlik önlemi. Kesinlikle. Veri göllerinde bu güvenlik yoktu. Sistem çökerse veri bozulurdu."
+    },
+    {
+      "sn": 746,
+      "metin": "Lakehouse bu bütünlük garantisini o devasa dağınık veri havuzuna getiriyor. Anladım. Bir de hız meselesi var sanki. Evet. Bunun üstüne bir de altyapıyı temelden hızlandıran, veriyi çok daha verimli okuyan, C++ tabanlı Photon motoru gibi hızlandırıcılar ekleniyor. Normal bir sisteme göre gerçek dünya iş yüklerinde veriyi okuma ve işleme hızında 2 ila 8 kat hatta bazen spesifik senaryolarda 18 kata kadar hızlanma sağlıyor."
+    },
+    {
+      "sn": 778,
+      "metin": "18 kat inanılmaz bir fark. Tabii bütün bu altyapıyı kurmak elbette sadece sistemi hızlandırmak için değil. İşin bir de yasal boyutu var. Unity Catalog gibi kavramlar sürekli karşımıza çıkıyor kaynaklarda. Doğru. Eğer bu büyük resme bağlarsak yasal mevzuatlar gerçekten devreye giriyor. Eğer garajımı düzenli tutmazsam sadece vidayı bulamamakla kalmıyorum. Galiba yasal olarak da başım belaya giriyor o zaman."
+    },
+    {
+      "sn": 803,
+      "metin": "Kesinlikle öyle. İşin sorumlu yapay zeka kısmı tam da burada başlıyor. Diyelim ki geliştirdiğin yapay zeka modeli bir müşterinin kredi başvurusunu veya sigorta talebini reddetti. Müşteri de doğal olarak neden reddedildiğini bilmek ister. Hakkı zaten. Avrupa'daki GDPR veya sağlık verilerini koruyan HIPA gibi yasalar var. O müşteri sana gelip neden reddedildim, algoritmanız bu kararı verirken benim hangi geçmiş verilerimi kullandı diye sorma hakkına sahip."
+    },
+    {
+      "sn": 833,
+      "metin": "Ben şirket olarak ne cevap vereceğim peki? Eğer altyapın kötüyse hiçbir şey. Şirket olarak biz bilmiyoruz, algoritmamız o veriyi dağınık veri gölünden çekti, kimin ne zaman değiştirdiğini takip edemiyoruz diyemezsin. Mahvederler adamı. Şeffaflık zorunlu yani. Sadece şeffaflık da değil, hesap verebilirlik şart. Unity Catalog gibi merkezi yönetişim araçları o karar anından geriye doğru giderek verinin en ham haline kadar izini sürmeni sağlar."
+    },
+    {
+      "sn": 861,
+      "metin": "Süreci adım adım görebiliyorsun. Aynen. Hangi veri bilimci o veriyi ne zaman filtrelemiş, hangi kuralları uygulamış, bunların hepsinin logları tutulur. Lakehouse mimarisi şirketleri işte bu veri gizliliği davalarından koruyan o yasal kalkanı oluşturur."
+    },
+    {
+      "sn": 881,
+      "metin": "Tamamdır. Garajımızı düzenledik, verilerimizi etiketledik, yasal kalkanlarımızı da kuşandık. O zaman hadi kolları sıvayalım ve dünyayı fethedecek tamamen bize ait yepyeni bir devasa yapay zeka modelini sıfırdan eğitelim. Sen şimdi heyecanlandın ama… Dinleyicimiz şu an eminim kendi şirketi için bizim sektörümüzün dinamikleri çok farklı, gizli belgelerimiz var, kendi verilerimizle sıfırdan sadece bizim şirketimize özel o devasa zekayı inşa etmeliyiz diye düşünüyordur."
+    },
+    {
+      "sn": 913,
+      "metin": "Neden hemen yarın buna başlamasınlar? Çünkü bu bir şirketin yapabileceği en pahalı ve gereksiz hata olurdu. Hadi canım o kadar mı kötü bir fikir? Gerçekten öyle. Geleneksel makine öğreniminde şirketler hep kendi verileriyle sıfırdan modeller eğitirdi. Ancak üretken yapay zekaya yani GenAI dünyasına geçtiğimizde kurallar tamamen değişti."
+    },
+    {
+      "sn": 937,
+      "metin": "Kendi temel modelinizi yani bir foundation model inşa etmeye çalışmak için trilyonlarca token'lık veriye ihtiyacınız var. Token dediğimiz şey kelimelerin parçaları değil mi? Algoritmanın okuduğu hece veya kelime kökleri gibi bir şey. Aynen öyle. Bütün interneti, Wikipedia'yı, milyonlarca kitabı, kapsayan trilyonlarca token bunu işlemek için aylarca aralıksız çalışacak binlerce gelişmiş GPU yani grafik işlemci kartı gerekiyor."
+    },
+    {
+      "sn": 965,
+      "metin": "Yani inanılmaz bir donanım gücü. Dünyada bu donanıma ve bu enerji bütçesine sahip olan şirket sayısı iki elin parmaklarını geçmez zaten. Kurumsal şirketlerin %90'ının sıfırdan model eğitme ihtiyacı yok. Hiç mi yok? Çoğu zaman var olan açık kaynaklı bir modelin içindeki matematiksel ağırlıkları değiştirmek yani literatürdeki adıyla fine tuning yapmak bile gereksiz bir maliyet oluyor."
+    },
+    {
+      "sn": 992,
+      "metin": "Bu önemli bir soruyu gündeme getiriyor o zaman. Eğer sistemi eğitmiyorsak bu model bizim şirketimizin o çok gizli ve değerli verilerini nasıl bilecek? Yani şirketimizin özgül durumunu nasıl anlayacak? Şirketlerin ihtiyaç duyduğu asıl mimarinin adı geri getirmeyle güçlendirilmiş üretim yani sektördeki kısa adıyla RAG mimarisi."
+    },
+    {
+      "sn": 1017,
+      "metin": "RAG tamam. Bunu nasıl basitleştirebiliriz? Şöyle açıklayalım. Sıfırdan bir temel model eğitmek, bir bebeği doğduğu günden itibaren alıp ona 20 yıl boyunca tıp eğitimi verip doktor yapmaya çalışmaktır. Oysa dışarıda milyarlarca dolar harcanarak eğitilmiş, dünyayı ve dili muazzam bir şekilde anlayan, o 20 yıllık eğitimi çoktan tamamlamış dahi beyinler zaten var."
+    },
+    {
+      "sn": 1043,
+      "metin": "RAG mimarisi ise o dahi beyni işe alıp, önüne şirketimizin son 5 yıllık raporlarını, gizli toplantı notlarını koyup, bana bir strateji yazarken sadece masanın üzerinde bu belgelere bakarak cevap ver demek oluyor galiba. Çok yaşa, kusursuz bir tanım oldu bu. Model senin verini ezberlemiyor, kendi o matematiksel hafızasına kazımıyor."
+    },
+    {
+      "sn": 1066,
+      "metin": "Sadece bakıp okuyor. Evet, sen ona bir soru sorduğunda, sistem önce gidip senin Lakehouse'undaki doğru belgeleri buluyor, onları modelin önüne koyuyor ve işte bağlam bu, şimdi yanıtla diyor. Bu inanılmaz derecede pratik. Kesinlikle. Bu yöntem sadece milyonlarca dolar tasarruf sağlamakla kalmıyor, aynı zamanda modelin halüsinasyon görme, yani bilmediği konularda kurgusal yalanlar uydurma ihtimalini neredeyse sıfıra indiriyor."
+    },
+    {
+      "sn": 1094,
+      "metin": "Çünkü modelin sınırlarını masaya koyduğun o belgelerle net bir şekilde çizmiş oluyorsun. Modeli sıfırdan eğitmek yerine, o hazır beyne sadece ihtiyacı olan kitapları veriyoruz. Çok akıllıca. Peki, ister basit bir tahmin modeli olsun, ister RAG mimarisiyle çalışan bir üretken yapay zeka, bu sistemi canlıya alırken veri bilimcilerin korkulu rüyası olan o meşhur kayıp cuma sendromu nedir?"
+    },
+    {
+      "sn": 1120,
+      "metin": "Kitapta bu terim gerçekten özellikle vurgulanmış. Kayıp cuma, yani Lost Friday, veri bilimi dünyasının en sinir bozucu kara deliğidir. Neden kara delik diyoruz buna? Çünkü bir veri bilimcisi, pazartesiden cumaya kadar yeni bir modelin doğruluğunu arttırmak için yüzlerce farklı deneme yapar. Cuma, öğleden sonra saat beşe doğru parametrelerle oynarken inanılmaz bir başarı elde eder. Modelin hata oranı neredeyse sıfıra yaklaşmıştır."
+    },
+    {
+      "sn": 1150,
+      "metin": "Harika bir his olmalı. Hafta sonuna mutlu giriyor. Aynen. Hafta sonu tatiline içi çok rahat bir şekilde çıkar, pazartesi sabahı ofise geldiğinde o harika modeli hemen üretim ortamına almak ister. Ancak hafta sonu bilgisayarı güncellenmiş olabilir veya o telaşla notebook üzerinde yazdığı kodların üstüne yeni bir şeyler eklemiştir."
+    },
+    {
+      "sn": 1170,
+      "metin": "Eyvah, unuttum ona attığını. Maalesef. Modelin başlangıç ayarları dediğimiz o hiper parametreleri tam olarak nasıl ayarladığını, algoritmaya o ilk rastgeleliği veren başlangıç tohumunu yani random seed'i hangi sayı olarak girdiğini tamamen unutmuştur. Yani tüm bunların ne anlama geldiğini düşünürsek bu dünyanın en inanılmaz yemeğini mutfakta tamamen doğaçlama bir şekilde yapmaya benziyor."
+    },
+    {
+      "sn": 1195,
+      "metin": "Tam olarak öyle. Biraz baharat atıyorsun, biraz farklı bir yağ katıyorsun, fırın derecesini biraz açıp kısıyorsun, yemeği yiyorsun harika. Ama tarifi bir kenara yazmadığın için hayatın boyunca o yemeğin aynısını bir daha asla tutturamıyorsun. Çok doğru. O cuma günkü başarılı model artık sonsuza dek o mutfakta kayboldu demektir."
+    },
+    {
+      "sn": 1216,
+      "metin": "Ve pazartesi günü yöneticilerinize cuma günkü o büyük başarıyı kanıtlayamıyorsunuz maalesef. Çok sinir bozucu gerçekten. Kesinlikle. Denemelerinizi, sistemdeki değişkenleri adım adım kaydetmezseniz neyi doğru yaptığınızı asla bilemezsiniz. Databricks ekosistemine entegre edilen açık kaynaklı MLflow platformu tam da bu sorunu yani o mutfaktaki kaosu çözmek için var işte."
+    },
+    {
+      "sn": 1242,
+      "metin": "Yani MLflow o mutfağın tavanına yerleştirilmiş devasa, otomatik bir kamera ve hassas terazi sistemi gibi çalışıyor. Evet. Sen yemeği yaparken tencereye tam olarak kaç gram tuz attığını, fırını yüzde kaç nemde ve kaç derecede çalıştırdığını sen hiç fark etmeden arka planda saniyesi saniyesine not alıyor."
+    },
+    {
+      "sn": 1265,
+      "metin": "Sürekli kayıtta yani. Aynen öyle. MLflow Tracking özelliği aynen bunu yapar. Sen kodunu çalıştırdığında arka planda sessizce devreye girer, kullanılan kütüphane versiyonlarından tutun da hiperparametrelerin her bir ondalık basamağına, elde edilen metriklerden üretilen grafiklere kadar her şeyi loglar."
+    },
+    {
+      "sn": 1285,
+      "metin": "Pazartesi geldiğinde her şey yerli yerinde duruyor o zaman. Cuma günkü o mükemmel denemeyi pazartesi sabahı tek bir tuşla mikroskobik düzeyde aynı şartlarla geri dönebilirsin. Ancak MLflow sadece bir arşiv sistemi de değil. İşin bir de geleceği yönetme kısmı var. Model kayıt defteri yani model registry."
+    },
+    {
+      "sn": 1305,
+      "metin": "Aaa şu şampiyon ve meydan okuyan rekabeti meselesi mi bu? Ta kendisi. Nasıl çalışıyor o sistem? Şöyle, müşterilerinize o an web sitenizde hizmet veren en güvendiğiniz modele sistemde şampiyon etiketini verirsiniz. Ancak arka planda veri bilimcileriniz boş durmaz, sürekli yeni algoritmalar denemeye devam ederler."
+    },
+    {
+      "sn": 1326,
+      "metin": "Yeni adaylar hazırlıyorlar. Evet, ürettikleri bu yeni aday modellere meydan okuyan denir. Sistemi doğrudan değiştirmek çok riskli olduğu için meydan okuyan model arka planda gölge modunda çalıştırılır. Şampiyonun aldığı verileri o da alır ama kararları müşteriye gösterilmez. Sadece sisteme kaydedilir."
+    },
+    {
+      "sn": 1348,
+      "metin": "Bir nevi test sürüşü yapıyorlar. Aynen. Eğer meydan okuyan model belirli bir süre boyunca şampiyondan daha doğru tahminler yaparsa tek bir komutla şampiyon unvanını o devralır. Eski şampiyon ise herhangi bir acil durumda anında geri dönülebilmek üzere arşive çekilir."
+    },
+    {
+      "sn": 1368,
+      "metin": "Böylece sistem kesintiye uğramadan kendini sürekli ve güvenli bir şekilde yenilemiş oluyor. Tam olarak öyle. Buraya kadar teorik kısmı harika oturttuk bence. Lakehouse'un güvenli altyapısını, RAG mimarisinin o muazzam avantajlarını, MLflow ile modelleri nasıl yarıştırdığımızı falan hep gördük."
+    },
+    {
+      "sn": 1388,
+      "metin": "Ama dinleyicilerimizden, şu an aklında bana gerçek dünya ararın, bu teoriler bir iş problemini nasıl çözüyor diyenler kesin vardır. Olmaz mı? Herkes pratik uygulama görmek ister. Otel rezervasyon iptalleri senaryosu bence bütün bu altyapının ne işe yaradığını gösteren inanılmaz bir vitrin. Kesinlikle çok pratik ve anlaşılır bir senaryo o."
+    },
+    {
+      "sn": 1408,
+      "metin": "Kitap, ikili sınıflandırma yani binary classification üzerinden bir otelin müşteri iptallerini nasıl tahmin edebileceğini adım adım gösteriyor. Ortada basit ama milyonlarca dolarlık bir soru var. Neymiş o soru? Bu müşteri yaptığı rezervasyonu iptal edecek mi? Yani evet mi? Yoksa etmeyecek mi? Hayır mı?"
+    },
+    {
+      "sn": 1428,
+      "metin": "Eğer bir otel yöneticisi kimin iptal edeceğini haftalar öncesinden bilebilirse, o odaları tekrar satışa çıkarabilir, personel vardiyalarını düzenleyebilir ve o büyük gelir kaybını durdurabilir. Bu sürecin en başındaki o keşfedici veri analizi yani kısaca EDA adımlarında Databricks notebooklarında ortaya çıkan o kalıplar beni çok şaşırttı mesela."
+    },
+    {
+      "sn": 1452,
+      "metin": "Neler dikkatini çekti orada? Sadece koda bakmıyoruz aslında. Doğrudan insan davranışlarına bakıyoruz. Veriler açıkça gösteriyor ki şehir merkezindeki oteller tatil köylerine kıyasla çok daha yüksek iptal oranlarına sahip. Veya geçmişte rezervasyonunu iptal etmiş bir müşterinin bir sonraki rezervasyonunu da iptal etme ihtimali diğerlerinden kat be kat yüksekmiş."
+    },
+    {
+      "sn": 1474,
+      "metin": "Veri adeta bir kere iptal eden hep iptal eder diyor. Aynen öyle bağırıyor adeta. Ve bazen de yöneticilerin yıllarca inandığı varsayımları acımasızca çürütüyor bu veriler. Çoğu otel yöneticisi müşterinin rezerve ettiği oda tipiyle otele geldiğinde verilen oda tipinin farklı olmasının o müşteriyi öfkelendirip rezervasyonu iptal etmeye iteceğini düşünürdü hep."
+    },
+    {
+      "sn": 1498,
+      "metin": "Çok mantıklı bir varsayım gibi duruyor dışarıdan. Değil mi? Ama veriye baktıklarındaysa bu oda uyuşmazlıklarının iptalleri arttırmadığını gördüler. Neden biliyor musun? Çünkü o uyuşmazlıkların çoğu aslında müşteriye ücretsiz oda yükseltmesi yani upgrade yapıldığı durumlardı. Müşteri neden iptal etsin ki zaten daha iyi bir oda almış?"
+    },
+    {
+      "sn": 1518,
+      "metin": "İşte varsayımlarla hareket ederseniz yanlış sorunları çözmeye çalışırsınız. Veri bilimi size neyin gerçekten önemli olduğunu, neyin sadece gürültü olduğunu söyler. Benim bu analizde en sevdiğim kısım toplam özel istekler yani Total of Special Requests değişkeni oldu. Analiz gösteriyor ki bir müşteri rezervasyon yaparken özel bir istekte bulunmuşsa o rezervasyonu iptal etme olasılığı dibe vuruyor."
+    },
+    {
+      "sn": 1544,
+      "metin": "Psikolojik olarak da çok geçerli bir durum bu. Kesinlikle. Bunu insan psikolojisine vurduğunda o kadar mantıklı ki bir oteli veya restoranı arıyorsun, işte deniz manzarada kaşı oda olsun, bir de evlilik yıl dönümümüz, odaya küçük bir meyve sepeti bırakır mısınız falan diyorsun. Sen o kurumla özel bir iletişim kurmuşsun o kadar zahmete girmişsin. O psikolojik yatırımdan sonra gidip o rezervasyonu kolay kolay iptal etmezsin."
+    },
+    {
+      "sn": 1567,
+      "metin": "Tabii canım uğraşmışsın o kadar. Veri insan psikolojisini matematiksel olarak kanıtlıyor aslında. Peki biz bu psikolojiyi anlayan modeli eğittik, MLflow'la kaydettik falan. Bu modeli resepsiyondaki personelin ekranına nasıl bağlayacağız günün sonunda? İşte bütün o karmaşık altyapının meyvesini verdiği yer burası. Databricks Model Serving aracılığıyla o eğitilmiş şampiyon modeli, dış dünyadan gelen soruları saniyeler içinde yanıtlayacak bir REST API uç noktasına, yani bir internet adresine dönüştürüyorsunuz."
+    },
+    {
+      "sn": 1598,
+      "metin": "Çok hızlı bir entegrasyon yani. Evet, müşteri web sitesinde rezervasyon formunu doldurup onayla tuşuna bastığı o milisaniyede o formdaki veriler arka planda bu uç noktaya gönderiliyor, model anında veriyi işliyor ve resepsiyonun sistemine bu müşterinin iptal etme riski yüzde 85 şeklinde bir uyarı gönderiyor."
+    },
+    {
+      "sn": 1621,
+      "metin": "Ve personel ona göre aksiyon alıyor. Aynen öyle. Siz sadece sonucu görüyorsunuz. Arkadaki o devasa veri gölünü, karmaşık hesaplamalarını veya sonucu ölçeklendirmelerini falan hiç düşünmek zorunda kalmıyorsunuz. Vay be! Gerçekten ne yolculuktu ama. Yani 1970'lerin o katı, 600 kurallı inatçı yapay zekalarından yola çıktık."
+    },
+    {
+      "sn": 1643,
+      "metin": "Verilerin kaybolmadığı, izlenebilir, Data Lakehouse'un o güvenli ve düzenli evrenine girdik bugün. Nereden nereye geldik? Sıfırdan devasa ve kontrolsüz beyinler inşa etmek yerine, RAG mimarisiyle o zeki beyinlere kendi özel kitaplarımızı nasıl okutacağımızı da anladık. MLflow ile veri bilimcilerin o meşhur kayıp cuma kabusunu bitirip, modellerimizi ringe nasıl birer şampiyon olarak çıkaracağımızı gördük."
+    },
+    {
+      "sn": 1669,
+      "metin": "Ve günün sonunda da otel iptallerinin ardında yatan o insan psikolojisinin bir Excel satırında kendini nasıl ele verdiğini keşfettik. Görünen o ki, yapay zeka bir sihir veya anlaşılamaz bir kara kutu değil. Asla değil. Sadece doğru altyapıyla birleştirilmiş, titizlikle yönetilen devasa bir mühendislik ve deney organizasyonu bu. Çok haklısın."
+    },
+    {
+      "sn": 1689,
+      "metin": "O düzen ve o altyapı olmadan en gelişmiş yapay zeka modeli bile karanlıkta yolunu bulmaya çalışan bir sistemden farksızdır. Bütün değer o temelin sağlamlığında gizli. Kesinlikle öyle. Seninle bu motor dairesinden çıkmadan önce dinleyicimize üzerinde düşünmesi için şu kışkırtıcı soruyu bırakmak istiyorum."
+    },
+    {
+      "sn": 1710,
+      "metin": "Tabii merakla bekliyorum. Bugünlerde herkes milyarlarca dolar harcanan, en fazla parametreye sahip, en popüler yapay zeka modelini kendi şirketine entegre etmenin peşinde koşuyor. Ama biraz düşünürseniz, o modellerin hepsi aslında parayı veren herkesin erişebildiği birer pazar ürünü, bildiğin bir meta haline geliyor. Eğer herkes aynı zeki algoritmaya, aynı fiyata erişebiliyorsa, bu seni rakiplerinden nasıl ayıracak?"
+    },
+    {
+      "sn": 1735,
+      "metin": "Çok iyi bir nokta bu. Ya geleceğin asıl rekabet avantajı, herkesin kolayca kiralayabildiği o devasa algoritmalar değilse, ya asıl kral senin şirketinin veri göl evinde yıllarca ilmek ilmek işlediğin, temizlediğin, o kurumsal hafızanı barındıran ve dünyada başka hiçbir rakibinde olmayan o eşsiz verin ise, algoritmalar dışarıdan alınabilir ancak senin verin sadece sana aittir."
+    },
+    {
+      "sn": 1763,
+      "metin": "Güç modeli eğiten matematikte değil, modelin içine ne koyduğundadır. Bunu kesinlikle bir düşün bence. Bugün bizimle bu motor dairesinin derinliklerine daldığın için çok teşekkürler. Çok keyifli bir sohbetti gerçekten. Bir sonraki derinlemesine analizimizde bambaşka bir dünyanın kapılarını aralamak üzere."
+    },
+    {
+      "sn": 1783,
+      "metin": "Şimdilik hoşçakal."
+    }
+  ]
+}
