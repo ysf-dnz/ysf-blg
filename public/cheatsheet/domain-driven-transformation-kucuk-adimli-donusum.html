@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=794" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'" />
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" />
+  <style>html{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{size:A4 portrait;margin:0}</style>
+  
+  <title>Domain-Driven Transformation: Görsel Öğrenme Sayfası</title>
+  
+  
+  
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    html, body {
+      background-color: #000000;
+      color: #FFFFFF;
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .page {
+      position: relative;
+      width: 210mm;
+      height: 297mm;
+      padding: 12mm;
+      background-color: #000000;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    /* Kapak arkası tek seferlik parıltı */
+    .hero-glow {
+      position: absolute;
+      top: -18mm;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 190mm;
+      height: 85mm;
+      background: radial-gradient(circle at 35% 45%, #5A1025 0%, transparent 60%),
+                  radial-gradient(circle at 68% 55%, #4B175F 0%, transparent 62%);
+      filter: blur(26px);
+      opacity: 0.85;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .content-layer {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      height: 100%;
+    }
+
+    /* Bölüm Etiketi (Beyaz Hap Rozet + Gradyan Yazı) */
+    .pill-label {
+      display: inline-block;
+      background-color: #FFFFFF;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 8.5pt;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 5px;
+    }
+
+    .gradient-text {
+      color: #702FF5;
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* 1. Kapak Kartı */
+    .hero-card {
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 52%, #D02CC0 100%);
+      border-radius: 26px;
+      padding: 14px 20px;
+      transform: rotate(-1.5deg);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 2px;
+    }
+
+    .hero-text {
+      flex: 1;
+    }
+
+    .hero-authors {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: #FFFFFF;
+      opacity: 0.9;
+      margin-bottom: 3px;
+    }
+
+    .hero-title {
+      font-size: 19pt;
+      font-weight: 800;
+      line-height: 1.1;
+      color: #FFFFFF;
+      margin-bottom: 6px;
+    }
+
+    .hero-thesis {
+      font-size: 10.5pt;
+      font-weight: 700;
+      line-height: 1.3;
+      color: #FFFFFF;
+    }
+
+    .hero-mascot {
+      width: 68px;
+      height: 68px;
+      flex-shrink: 0;
+    }
+
+    /* İçerik Kartları */
+    .card {
+      background-color: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 10px 15px;
+    }
+
+    .why-text {
+      font-size: 9.2pt;
+      line-height: 1.38;
+      color: #FFFFFF;
+    }
+
+    .source-tag {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 8pt;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.70);
+      margin-left: 3px;
+    }
+
+    /* 3. Yolculuk */
+    .journey-section {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .journey-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .stops-wrapper {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .winding-road-svg {
+      position: absolute;
+      top: 14px;
+      left: 16px;
+      width: 24px;
+      height: calc(100% - 28px);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .stop-row {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background-color: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 7px 13px;
+    }
+
+    .stop-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13pt;
+      font-weight: 800;
+      color: #FFFFFF;
+      flex-shrink: 0;
+    }
+
+    .stop-body {
+      flex: 1;
+    }
+
+    .stop-top {
+      font-size: 9.2pt;
+      font-weight: 700;
+      line-height: 1.3;
+      color: #FFFFFF;
+      margin-bottom: 2px;
+    }
+
+    .bridge-word {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 8pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.70);
+      margin-right: 4px;
+    }
+
+    .stop-analogy {
+      font-size: 9pt;
+      font-weight: 400;
+      line-height: 1.3;
+      color: rgba(255, 255, 255, 0.70);
+    }
+
+    .stop-analogy strong {
+      color: #FFFFFF;
+      font-weight: 700;
+    }
+
+    .stop-svg {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+    }
+
+    /* Alt Grid: Yarın Başla + Tuzaklar */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+    }
+
+    .action-card {
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 52%, #D02CC0 100%);
+      border-radius: 24px;
+      padding: 10px 15px;
+    }
+
+    .action-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .action-list li {
+      font-size: 10pt;
+      font-weight: 800;
+      line-height: 1.25;
+      color: #FFFFFF;
+    }
+
+    .trap-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .trap-list li {
+      font-size: 9pt;
+      line-height: 1.3;
+      color: #FFFFFF;
+    }
+
+    .trap-list li strong {
+      font-weight: 700;
+    }
+
+    /* 6. Akılda Kalacak Cümle + İmza */
+    .footer-row {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .quote-card {
+      flex: 1;
+      background-color: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 9px 15px;
+    }
+
+    .quote-text {
+      font-size: 9.2pt;
+      font-weight: 700;
+      font-style: italic;
+      line-height: 1.32;
+      color: #FFFFFF;
+    }
+
+    .signature-pill {
+      display: inline-block;
+      background-color: #FFFFFF;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 9pt;
+      font-weight: 800;
+      flex-shrink: 0;
+      margin-bottom: 2px;
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="hero-glow"></div>
+
+    <div class="content-layer">
+      <!-- 1. KAPAK KARTI -->
+      <section class="hero-card">
+        <div class="hero-text">
+          <div class="hero-authors">Carola Lilienthal &amp; Henning Schwentner</div>
+          <h1 class="hero-title">Domain-Driven Transformation</h1>
+          <p class="hero-thesis">Eski yazılımları sıfırdan yazmadan, iş alanını yeniden keşfedip küçük adımlarla modüler bağlamlara bölerek modernize et.</p>
+        </div>
+        <!-- Özgün Maskot: Yuvarlak hatlı, nokta gözlü, sade küp-kâşif -->
+        <svg class="hero-mascot" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="14" y="16" width="52" height="50" rx="22" fill="#FFFFFF"/>
+          <circle cx="40" cy="11" r="5" fill="#FFFFFF"/>
+          <line x1="40" y1="16" x2="40" y2="11" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="31" cy="39" r="3.5" fill="#000000"/>
+          <circle cx="49" cy="39" r="3.5" fill="#000000"/>
+          <path d="M33 49 Q40 55 47 49" stroke="#000000" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+        </svg>
+      </section>
+
+      <!-- 2. NEDEN ÖNEMLİ -->
+      <section class="card">
+        <span class="pill-label"><span class="gradient-text">Neden Önemli?</span></span>
+        <p class="why-text">
+          Eski sistemler büyüdükçe her şeyin birbirine bağlandığı büyük çamur yumağına (big ball of mud) döner. Sıfırdan yeniden yazmak (big bang) ise gizli iş süreçleri yüzünden çöker; çözüm, sistemi çalışır tutarak dönüştürmektir. <span class="source-tag">(B1, B6)</span>
+        </p>
+      </section>
+
+      <!-- 3. YOLCULUK -->
+      <section class="journey-section">
+        <div class="journey-header">
+          <span class="pill-label" style="margin-bottom: 0;"><span class="gradient-text">Dönüşüm Yolculuğu</span></span>
+        </div>
+
+        <div class="stops-wrapper">
+          <svg class="winding-road-svg" viewBox="0 0 24 400" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="roadGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#702FF5"/>
+                <stop offset="50%" stop-color="#9A20DD"/>
+                <stop offset="100%" stop-color="#D02CC0"/>
+              </linearGradient>
+            </defs>
+            <path d="M12 0 C22 50, 2 100, 12 150 C22 200, 2 250, 12 300 C22 350, 12 380, 12 400"
+                  stroke="url(#roadGrad)" stroke-width="4" stroke-linecap="round" fill="none" stroke-dasharray="7 6"/>
+          </svg>
+
+          <!-- Durak 1 -->
+          <article class="stop-row">
+            <div class="stop-num">1</div>
+            <div class="stop-body">
+              <p class="stop-top"><span class="bridge-word">Önce</span>Sistemin modülerlik sağlığını MMI ile 0–10 arası ölç; yolunu buna göre seç. <span class="source-tag">(B1, B5)</span></p>
+              <p class="stop-analogy"><strong>Şöyle düşün:</strong> Eski evi boyamadan önce duvarlarda nem ve çatlak var mı diye kontrol edersin.</p>
+            </div>
+            <!-- Poz 1: Elinde büyüteç tutan maskot -->
+            <svg class="stop-svg" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="8" y="14" width="32" height="32" rx="14" fill="#FFFFFF"/>
+              <circle cx="19" cy="28" r="2.3" fill="#000000"/>
+              <circle cx="29" cy="28" r="2.3" fill="#000000"/>
+              <circle cx="44" cy="28" r="9" stroke="#D02CC0" stroke-width="3.5"/>
+              <line x1="50" y1="35" x2="55" y2="42" stroke="#D02CC0" stroke-width="3.5" stroke-linecap="round"/>
+            </svg>
+          </article>
+
+          <!-- Durak 2 -->
+          <article class="stop-row">
+            <div class="stop-num">2</div>
+            <div class="stop-body">
+              <p class="stop-top"><span class="bridge-word">Çünkü</span>Puan düşükse otomasyon ve test kur; yatay takımları bağlam takımlarına dönüştür. <span class="source-tag">(B7, B9)</span></p>
+              <p class="stop-analogy"><strong>Şöyle düşün:</strong> Tesisat akıtırken duvar öremezsin; önce boruları onarır, her odaya ayrı usta atarsın.</p>
+            </div>
+            <!-- Poz 2: Anahtar / onarım yapan maskot -->
+            <svg class="stop-svg" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="10" y="16" width="32" height="32" rx="14" fill="#FFFFFF"/>
+              <circle cx="21" cy="30" r="2.3" fill="#000000"/>
+              <circle cx="31" cy="30" r="2.3" fill="#000000"/>
+              <path d="M44 18 L52 10 M46 16 L40 24" stroke="#9A20DD" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="52" cy="10" r="4" stroke="#9A20DD" stroke-width="3"/>
+            </svg>
+          </article>
+
+          <!-- Durak 3 -->
+          <article class="stop-row">
+            <div class="stop-num">3</div>
+            <div class="stop-body">
+              <p class="stop-top"><span class="bridge-word">Sonra</span>Kodu bırakıp Domain Storytelling ve EventStorming ile gerçek iş süreçlerini keşfet. <span class="source-tag">(B4, B10)</span></p>
+              <p class="stop-analogy"><strong>Şöyle düşün:</strong> Duvarları kırmadan önce evde yaşayanlara günlük hayatlarında hangi odayı nasıl kullandıklarını sorarsın.</p>
+            </div>
+            <!-- Poz 3: Dinleyen / konuşma balonlu maskot -->
+            <svg class="stop-svg" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="8" y="18" width="32" height="30" rx="14" fill="#FFFFFF"/>
+              <circle cx="19" cy="31" r="2.3" fill="#000000"/>
+              <circle cx="29" cy="31" r="2.3" fill="#000000"/>
+              <rect x="36" y="8" width="18" height="14" rx="7" fill="#702FF5"/>
+              <circle cx="42" cy="15" r="1.5" fill="#FFFFFF"/>
+              <circle cx="48" cy="15" r="1.5" fill="#FFFFFF"/>
+            </svg>
+          </article>
+
+          <!-- Durak 4 -->
+          <article class="stop-row">
+            <div class="stop-num">4</div>
+            <div class="stop-body">
+              <p class="stop-top"><span class="bridge-word">Böylece</span>Alt alanlardan hedef bağlam haritası çıkar; mevcut kodla karşılaştırıp farkları listele. <span class="source-tag">(B11, B12)</span></p>
+              <p class="stop-analogy"><strong>Şöyle düşün:</strong> Yeni kat planını eski evin planının üstüne koyup hangi duvarın taşınacağını işaretlersin.</p>
+            </div>
+            <!-- Poz 4: Harita / plan tutan maskot -->
+            <svg class="stop-svg" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="8" y="14" width="30" height="32" rx="13" fill="#FFFFFF"/>
+              <circle cx="18" cy="28" r="2.3" fill="#000000"/>
+              <circle cx="28" cy="28" r="2.3" fill="#000000"/>
+              <rect x="34" y="20" width="20" height="24" rx="5" stroke="#D02CC0" stroke-width="3"/>
+              <line x1="40" y1="27" x2="48" y2="27" stroke="#D02CC0" stroke-width="2.5" stroke-linecap="round"/>
+              <line x1="40" y1="34" x2="48" y2="34" stroke="#D02CC0" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </article>
+
+          <!-- Durak 5 -->
+          <article class="stop-row">
+            <div class="stop-num">5</div>
+            <div class="stop-body">
+              <p class="stop-top"><span class="bridge-word">Sonunda</span>Büyük dönüşümü tek sprint'lik küçük adımlara böl; sistemi hep çalışır halde tut. <span class="source-tag">(B13, B15)</span></p>
+              <p class="stop-analogy"><strong>Şöyle düşün:</strong> Evi yıkmadan, içinde yaşamaya devam ederek odaları tek tek yenilersin.</p>
+            </div>
+            <!-- Poz 5: Küçük blokları yerleştiren maskot -->
+            <svg class="stop-svg" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="8" y="18" width="30" height="30" rx="13" fill="#FFFFFF"/>
+              <circle cx="18" cy="31" r="2.3" fill="#000000"/>
+              <circle cx="28" cy="31" r="2.3" fill="#000000"/>
+              <rect x="40" y="14" width="13" height="13" rx="4" fill="#702FF5"/>
+              <rect x="40" y="31" width="13" height="13" rx="4" fill="#D02CC0"/>
+            </svg>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. YARIN BAŞLA & 5. TUZAKLAR -->
+      <section class="bottom-grid">
+        <div class="action-card">
+          <span class="pill-label"><span class="gradient-text">Yarın Başla</span></span>
+          <ul class="action-list">
+            <li>1. Sisteminin MMI puanını ölç. (B5)</li>
+            <li>2. Kodu bırak, iş uzmanlarıyla süreç atölyesi yap. (B10)</li>
+            <li>3. Tek sprint'lik ilk ayrıştırma adımını seç. (B13)</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <span class="pill-label"><span class="gradient-text">Tuzaklar</span></span>
+          <ul class="trap-list">
+            <li><strong>Sıfırdan yeniden yazmak:</strong> Yıllar sürer, gizli iş süreçleri unutulur. <span class="source-tag">(B6)</span></li>
+            <li><strong>Koddan başlamak:</strong> Eski kod gerçek iş sınırlarını gizler. <span class="source-tag">(B1, B10)</span></li>
+            <li><strong>Çekirdekle başlamak:</strong> İlk ayrıştırmayı destekleyici bir alandan yap. <span class="source-tag">(B13)</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 6. AKILDA KALACAK CÜMLE + İMZA -->
+      <footer class="footer-row">
+        <div class="quote-card">
+          <span class="pill-label"><span class="gradient-text">Akılda Kalacak Cümle</span></span>
+          <p class="quote-text">“Put the existing solution aside and focus on the problem with today’s knowledge.” <span class="source-tag">(B1)</span></p>
+        </div>
+        <div class="signature-pill"><span class="gradient-text">yusufdeniz.com</span></div>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>

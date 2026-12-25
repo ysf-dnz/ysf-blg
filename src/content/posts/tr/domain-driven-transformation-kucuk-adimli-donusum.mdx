@@ -1,0 +1,198 @@
+---
+title: "Domain-Driven Transformation: Eski yazılımı çöpe atmadan yenile"
+description: "Carola Lilienthal ve Henning Schwentner eski yazılımı sıfırdan yazmak yerine çalışırken dönüştürmeyi anlatıyor. Beş durak ve yarın sabahın planı burada."
+pubDate: 2026-12-25
+category: "yazilim"
+tags: ["kitap", "yazilim-muhendisligi", "yazilim-mimarisi", "domain-driven-design", "legacy-kod"]
+lang: "tr"
+liste: false
+kod: "DOLGU"
+kutuphaneNode: "a8499b03-6a04-4d71-b5e5-b47194f2d7df"
+kitap:
+  ad: "Domain-Driven Transformation"
+  yazar: "Carola Lilienthal, Henning Schwentner"
+  yayinevi: "O'Reilly"
+  yil: 2025
+  resmiSayfa: "https://domain-driven-transformation.com/"
+  kapak: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-domain-driven-transformation-kitap.jpg"
+  sinif: 2
+teslimat:
+  baslik: "Domain-Driven Transformation Cheatsheet"
+  gorsel: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-domain-driven-transformation-teslimat.png"
+cheatsheet:
+  sayfa: "/cheatsheet/domain-driven-transformation-kucuk-adimli-donusum.html"
+  gorsel: "/cheatsheet/domain-driven-transformation-kucuk-adimli-donusum.webp"
+podcast:
+  url: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-domain-driven-transformation-podcast.mp3"
+  sureSn: 1395
+  boyut: 11160064
+  gorsel: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-domain-driven-transformation-bolum.jpg"
+  bolumler:
+    - sn: 0
+      baslik: "Cerrah, MR görüntüsü ve büyük çamur topu"
+    - sn: 108
+      baslik: "İşe nereden başlamalı: iş süreçleri mi, kod mu?"
+    - sn: 176
+      baslik: "Liman örneği: tanrı sınıfı ve MMI değeri"
+    - sn: 351
+      baslik: "Semptom mu, kök neden mi: ev ve sunucu odası"
+    - sn: 540
+      baslik: "Paylaşılan veri tabanı ve hedef mimari pusulası"
+    - sn: 701
+      baslik: "Big Bang değil: adım adım yeniden şekillendirme"
+    - sn: 810
+      baslik: "Öncelik: iş değeri mi, teknik fizibilite mi?"
+    - sn: 1193
+      baslik: "Sentez ve Atlas güvesinin başkalaşımı"
+slaytlar:
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-domain-driven-transformation-slayt-01.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-domain-driven-transformation-slayt-02.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-domain-driven-transformation-slayt-04.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-domain-driven-transformation-slayt-05.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-domain-driven-transformation-slayt-06.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-domain-driven-transformation-slayt-07.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-domain-driven-transformation-slayt-08.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-domain-driven-transformation-slayt-09.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-domain-driven-transformation-slayt-11.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-25-domain-driven-transformation-slayt-12.webp"
+sss:
+  - soru: "Eski sistemi tamamen kapatıp sıfırdan yeniden yazmak neden önerilmiyor?"
+    cevap: "Kitaba göre büyük çamur yumağına dönmüş sistemler çoğu zaman batamayacak kadar büyüktür ve sıfırdan yazılmaları yıllar sürer. Bu süre boyunca eski sistem geliştirilmeye devam ettiği için yenisi yetişemez. Kitap bu yüzden sistemi her adımda çalışır tutan küçük adımlı dönüşümü öneriyor."
+  - soru: "Bu yöntem yalnız mikroservislere geçmek için mi kullanılır?"
+    cevap: "Hayır. Yöntem büyük eski sistemleri ister mikroservislere ayırmak ister bakımı kolay modüler monolitlere dönüştürmek için tasarlanmış. Asıl amaç sistemin iş alanına göre, birbiriyle dar arayüzlerden konuşan bağımsız modüllere bölünmesi."
+  - soru: "Dönüşüme neden doğrudan kaynak kodunu inceleyerek başlanmıyor?"
+    cevap: "Çünkü eski sistemlerin mimarisi iş alanlarına göre değil, yıllar içindeki düzensiz büyümeye göre şekillenmiştir. Yalnız koda bakmak kaliteyi biraz artırır, ama gerçek iş sınırlarını göstermez. Kitap önce mevcut çözümü kenara bırakıp işi yapanlarla süreçleri yeniden keşfetmeyi öneriyor."
+  - soru: "Sistemim çok kötü durumda; hemen bağlamlara ayırmaya başlayabilir miyim?"
+    cevap: "Hayır. Modularity Maturity Index puanı 4'ün altındaki sistemlerde her şey birbirine bağlıdır, iş mantığı ile teknik kod iç içedir. Önce derleme ve dağıtım otomasyonu, kütüphane güncelleme ve test kapsamı gibi teknik sağlamlaştırma yapılır, ardından kod iş bilgisiyle güçlendirilir."
+  - soru: "Ayrıştırırken iki bağlam aynı veriye ihtiyaç duyarsa ne yapılır?"
+    cevap: "Kitaba göre veri, getter ve setter metotlarıyla birlikte çoğaltılarak ilgili bağlamlara taşınır. Kopyaların eş kalması için bağlamlar arasında güncellemeleri ileten arayüzler ve etki alanı olayları (domain events) kullanılır."
+  - soru: "Kitabı baştan sona sırayla okumak zorunda mıyım?"
+    cevap: "Hayır. Domain-Driven Design'ı, iş birliğine dayalı modellemeyi ve mimari kavramları zaten biliyorsan 3, 4 ve 5. bölümleri atlayıp dönüşüm yaklaşımının anlatıldığı 6. bölümden devam edebilirsin."
+kaynaklar:
+  - baslik: "Domain-Driven Transformation (kitabın resmî sitesi)"
+    url: "https://domain-driven-transformation.com/"
+    tur: "kitap"
+  - baslik: "Domain-Driven Transformation (O'Reilly)"
+    url: "https://www.oreilly.com/library/view/domain-driven-transformation/9798341640108/"
+    tur: "kitap"
+  - baslik: "Henning Schwentner'in sayfası"
+    url: "https://hschwentner.io/"
+    tur: "makale"
+---
+
+Reel'in altına **DOLGU** yazıp geldiysen, söz verdiğim tek sayfalık Domain-Driven Transformation Cheatsheet hemen aşağıda. Sayfanın üstünde kitabın 23 dakikalık sesli özeti ve NotebookLM'in tek sayfalık özeti de var.
+
+<Callout type="ipucu" baslik="Kısa cevap">
+Carola Lilienthal ve Henning Schwentner'e göre büyük ve karışık bir eski sistemi kapatıp sıfırdan yazmak yıllar sürer; eskisi o sırada geliştirilmeye devam ettiği için yenisi yetişemez. Kitap sistemi çalışır tutarak küçük adımlarla dönüştürmeyi anlatıyor: önce ölç, iş alanını yeniden keşfet, hedef haritayı çiz, parça parça taşı. Eski bir sistemi yaşatan geliştiriciler, mimarlar ve yöneticiler için yazılmış.
+</Callout>
+
+<Teslimat {...frontmatter.teslimat} />
+
+Cheatsheet'te olanlar, metin olarak:
+
+- Ana fikir: hepsini çekme, sırayla onar.
+- Ölç (Modularity Maturity Index): 0 ile 10 arası puan; puan izlenecek yolu belirler.
+- Sağlamlaştır: otomatik derleme, daha çok test; kodu iş bilgisiyle güçlendir.
+- Keşfet: kodu bırak, işi yapanı dinle.
+- Haritala: hedef bağlam haritasını çiz, mevcut kodla üst üste koy.
+- Küçük adımla böl: tek sprint'e sığan alt görevler, her bağlama çapraz işlevli takım.
+- Yarın başla: puanı ölç, uzmanlarla atölye yap, tek bağlam seç.
+
+## Domain-Driven Transformation ne anlatıyor?
+
+Kitabın iddiası şu: büyük ve karmaşık bir eski sistemi çöpe atıp sıfırdan yazma; iş alanını (domain) yeniden keşfet ve mimariyi adım adım, sınırları belli parçalara böl. Yazarlar bu parçalara sınırlandırılmış bağlam (bounded context) diyor: bir iş alt alanına karşılık gelen, öbür modüllerle dar arayüzlerden konuşan bağımsız modül.
+
+Reel'deki benzetme şuydu: tek dişin ağrıyor diye bütün dişlerini çektirdin. Bir hafta çorba içtin, bir ay yine çorba; yeni dişler hâlâ yolda. Ama her gün yemek zorundasın. Eski yazılımı kapatıp sıfırdan yazdırdığında tam o koltuktasın. İyi dişçi hepsini çekmez: röntgen çeker, derdini dinler, sırayı belirler ve her seferinde tek dişi onarır.
+
+Dişçi benim benzetmem. Kitabın kendi benzetmesi kapağındaki Atlas güvesi: küçük bir yumurta olarak başlıyor, hantal bir tırtıla, sonra büyük bir kozaya dönüşüyor ve sonunda kanatlarını açıyor. Yazarlar eski sistemin yolculuğunu buna benzetiyor. Yolculuğun başı da tanıdık: çiçek açan yeşil alan, karmaşıklık arttıkça çamurlu bir kahverengi alana dönüyor ve en küçük değişikliğin canlıya çıkması yarım yıl sürmeye başlıyor.
+
+## Carola Lilienthal ve Henning Schwentner kim, neden dinlemeli?
+
+İkisi de Hamburg merkezli danışmanlık ve yazılım şirketi WPS'te (Workplace Solutions) çalışıyor ve yöntemi sahadan çıkarıyor. Carola Lilienthal şirketin yöneticisi (CEO), mimar ve koç. 2003'ten beri yazılım mimarilerini inceliyor: 30 bin ile 15 milyon satır arasında 300'den fazla sistem. Reel'deki röntgen, yani Modularity Maturity Index (MMI) ölçümü, onun ve ekibinin geliştirdiği yöntem.
+
+Henning Schwentner aynı şirkette yazılımcı, koç ve danışman; iş süreçlerini modellemeye yarayan Domain Storytelling yönteminin kitabını Stefan Hofer'le birlikte yazdı. İki yazar Domain-Driven Design (DDD) ve eski yazılımlar üzerinde yirmi yıldır birlikte deneyim biriktirdiklerini söylüyor. Önsöz, Working Effectively with Legacy Code kitabının yazarı Michael Feathers'tan.
+
+## Bu kitap neden şimdi önemli?
+
+Çünkü eski sistemlerin gündemi değişti ve DDD'yi onlara uygulayan bir yol haritası eksikti. Feathers önsözde hatırlatıyor: yirmi yıl önce mesele kodu ana bilgisayardan (mainframe) başka sistemlere taşımaktı; bugün mesele kodu tek parça sistemden (monolit) mikroservislere taşımak.
+
+Eric Evans'ın Domain-Driven Design kitabı 2004'te çıktı, ama sıfırdan başlayan projelere odaklanıyordu. Kitabı tanıtan isimlere göre bu kitap, DDD'yi yıllardır çalışan sistemlere uygulama boşluğunu adım adım izlenebilir bir rehberle dolduruyor.
+
+Yazarların karşı çıktığı yanılgı Reel'deki cümle: sıfırdan yazmak daha temiz sanılıyor. Kitaba göre büyük çamur yumağına (big ball of mud) dönmüş sistemler çoğu zaman batamayacak kadar büyük; yeniden yazımları yıllar sürüyor ve eski sistem o sırada geliştirilmeye devam ettiği için yenisi yetişemiyor. Kitaptaki bir saha hikâyesi bunu rakamla anlatıyor: bir müşteri, yeni bir sistem geliştirmeye karar verdikten beş yıl sonra işin yaklaşık on yıl süreceğini fark ediyor.
+
+Bir de yapay zekâ var. Kitap yazılırken büyük dil modelleri (LLM) ortaya çıktı; yazarlar bu araçları dönüşümde deneysel ama umut verici bir destek olarak kitaba eklemiş. Yapay zekânın yazdığı kodu okumadan onaylamanın bedeli ayrı bir konu; onu [okumadan onaylanan kodu anlatan Beyond Vibe Coding yazısında](/yazilar/beyond-vibe-coding-yuzde-yetmis-problemi) bulursun.
+
+## Kimler okumalı, kimler okumamalı?
+
+Eski bir sistemi yaşatan herkes okumalı; sıfırdan ürün kuran için doğru kitap değil.
+
+Kime göre:
+
+- Büyük ve karmaşık bir eski sistemi modernleştirmek isteyen geliştiriciler ve yazılım mimarları.
+- Dönüşüm projesi başlatacak ekipler, proje liderleri ve yöneticiler.
+- Java yazmayanlar da: kod örnekleri Java ile, ama yöntem dilden bağımsız.
+
+Kime göre değil:
+
+- Sıfırdan ürün kuranlar: kitap yeni projelere değil, var olan sistemlerin dönüşümüne bakıyor.
+- Performans, güvenlik ya da kullanılabilirlik sorununa çözüm arayanlar: yazarlar bu üç konuyu bilinçli olarak kapsam dışı tutuyor.
+
+İkinci liste benim çıkarımım; kitap hiçbir okuru açıkça dışarıda bırakmıyor.
+
+## Çalışırken dönüşüm: beş durak
+
+Kitabın yolu beş durakta özetlenebilir. Reel'deki dört alet bunların dördü: röntgen ölçüm, soru keşif, plan harita, dolgu küçük adım. Reel'e sığmayan durak sağlamlaştırma.
+
+| Yapı taşı | Ne demek | Kitaptaki örnek | Bugün atılacak adım |
+| --- | --- | --- | --- |
+| **Ölç** (Modularity Maturity Index, MMI) | Modülerlik 0 ile 10 arasında puanlanır: 4'e kadar kırmızı, 8'e kadar sarı, üstü yeşil. | Otuz yıldır çalışan bir liman sisteminde `Container` kavramı tek bir dev sınıfta ve tek bir dev tabloda toplanmış; puan 4,9 (sarı). | 7, 8 ve 9. bölümlerin sonundaki "Where Do You Stand?" ifadelerini 1 ile 5 arasında puanla. |
+| **Sağlamlaştır** (Technical, Tactical) | Kırmızı bölgedeki sistemde önce teknik temel kurulur: otomasyon, güncel kütüphaneler, testler. Sonra kod iş bilgisiyle güçlenir: değer nesneleri (value objects), Design by Contract. | 7. bölümde yapay zekâ kod asistanlarının da yardımıyla eski koda önkoşullar (preconditions) ekleniyor. | Çözdüğün her hataya bir otomatik test yaz. |
+| **Keşfet** (Domain Rediscovery) | Kod bir süre kenara bırakılır; iş uzmanları ve geliştiriciler işin gerçekte nasıl yürüdüğünü Domain Storytelling ya da EventStorming ile ortaya çıkarır. | Liman sisteminde yazarlar terminal çalışanlarını dinliyor; limana giriş, saha operasyonu, istif planı ve gemi yükleme alt alanları buradan çıkıyor. | Farklı iş birimlerinden uzmanları atölyeye çağır, günlük iş akışını birlikte çiz. |
+| **Haritala** (Target Context Map) | Alt alanlardan hedef bağlam haritası çıkar; mevcut kodun üstüne bindirilir, sapmalar listelenir. | Alphorn Auto Leasing vakasında Offering, Object management, Risk assessment, Payment ve Dunning bağlamları haritalanıyor; `Contract` ve `Partner` sınıflarının sınırları aştığı görülüyor. | Hedef haritanı çiz, sapmaları yaz. |
+| **Küçük adımla böl** (Refactoring, Team Topologies) | Büyük refactoring tek sprint'e sığan alt görevlere bölünür; sistem her adımda çalışır kalır. Takımlar bağlamlara göre kurulur. | Aynı vakada `offer()` metodu ve `installment` alanı küçük adımlarla Offering bağlamına taşınıyor. Clintwood Cinemas katman takımlarını dağıtıp dört çapraz işlevli takım kuruyor. | Haritadan tek bir bağlam seç; ayrıştırmayı tek sprint'lik alt görevlere böl. |
+
+Sıra önemli, çünkü kitap dönüşüme koddan başlamayı da yanılgı sayıyor: yıllarca düzensiz büyümüş bir sistemde gerçek iş sınırlarını kod göstermez. Liman vakasında yazarların işe terminal çalışanlarını dinleyerek başlaması, sistemin kendi geliştiricilerini ve mimarlarını şaşırtmış. Sesli özet bu vakayı bir tartışma olarak anlatıyor ve 4,9 puan için "felaket" diyor; kitabın ölçeğinde 4,9 sarı bölgede.
+
+Beş durağı bağlayan fikir, kitabın 15. bölümündeki ifadeyle, dönüşümün "in small steps and thus with less risk" yürümesi: küçük adımlarla, dolayısıyla daha az riskle.
+
+## Yarın sabah ne yapmalı?
+
+İşe sistemin nerede durduğunu puanlayarak başla:
+
+1. Durumu puanla: "Where Do You Stand?" listelerini doldur ya da MMI ölçütlerini uygula.
+2. Kodu değil işi konuşacağın bir atölye planla: iş uzmanlarıyla geliştiricileri Domain Storytelling ya da EventStorming ile aynı masaya oturt.
+3. Hedef bağlam haritasını çıkar; C4 modeli ya da bir mimari analiz aracıyla kodun bugünkü yapısını çıkarıp ikisini üst üste koy.
+4. Puan 0 ile 4 arasındaysa önce temeli sağlamlaştır: derlemeyi ve dağıtımı otomatikleştir, eski kütüphaneleri güncelle, test kapsamını büyüt.
+5. İlk bağlamı tek sprint'lik refactoring adımlarına böl ve onu sahiplenecek, dokuz kişiden küçük, çapraz işlevli bir ekip kur.
+
+Kopyalayıp kendi sistemine uyarlayabileceğin kontrol listesi:
+
+```text
+1. Röntgen (ölçüm): MMI puanı ya da "Where Do You Stand?" sonucu ne?
+   Puan 0-4 arasındaysa önce 2. maddeyi bitir.
+2. Sağlamlaştırma: Derleme ve dağıtım otomatik mi?
+3. Soru (keşif): Atölyeye hangi iş birimlerinden kimi çağırıyorum?
+4. Plan (harita): Atölyeden hangi alt alanlar çıktı?
+   Mevcut kod bu haritadan nerede sapıyor?
+5. Dolgu (küçük adım): İlk ayıracağım bağlam hangisi?
+   Bu iş tek sprint'e sığan hangi alt görevlere bölünüyor?
+6. Takım: Bu bağlamı hangi çapraz işlevli ekip sahiplenecek?
+```
+
+## Kitabın zayıf noktası ne?
+
+En zayıf yanı, kapsamının dışında bıraktıkları. Yazarlar yalnız mimarinin yapısal özelliklerine baktıklarını söylüyor: sürdürülebilirlik, genişletilebilirlik, taşınabilirlik. Kullanılabilirlik, performans ve güvenlik bilinçli olarak dışarıda. Oysa kitabın da değindiği gibi eski kütüphanelerdeki güvenlik açıkları ve parçalanan arayüzde tutarlı görünüm, gerçek bir dönüşümde belirleyici olabiliyor.
+
+İkinci nokta yazarların kendi kabulü. Yöntem kâğıt üzerinde mantıklı ve kolay görünüyor, ama pratikte çok daha karmaşık. Her yeni özelliğin tek bir takıma ve tek bir bağlama düşmesi de onların deyişiyle idealize edilmiş bir durum.
+
+Üçüncüsü yapay zekâ. Kitap, kod asistanlarının eski koda önkoşul önermek gibi işlerde faydasını deneysel olarak aktarıyor. Ama büyük ölçekli dönüşümde bu araçlar için kapsamlı bir yöntem ya da ölçüm, elimdeki notlara göre kitapta yok.
+
+## Slaytlar
+
+NotebookLM ile üretilmiş bir özettir, kitabın yerine geçmez.
+
+<Slaytlar gorseller={frontmatter.slaytlar} />
+
+## Sık sorulan sorular
+
+<SSS sorular={frontmatter.sss} />

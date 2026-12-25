@@ -1,0 +1,237 @@
+{
+  "surum": 1,
+  "dil": "tr",
+  "sureSn": 1395,
+  "kaynak": "Yerel konuşma tanıma (ggml-large-v3-turbo)",
+  "olusturuldu": "2026-12-25",
+  "paragraflar": [
+    {
+      "sn": 0,
+      "metin": "Biyoloji ve anatomi hakkında konuştuğumuzda her şeyin ne kadar kesin bir düzene sahip olduğu varsayımıyla hareket ederiz. Kesinlikle yani bir şablon vardır ortada. Aynen öyle bir cerrah ameliyata gireceği zaman elinde net bir MR görüntüsü vardır. Kalbin, akciğerlerin işte damarların nerede olduğunu tam olarak bilir."
+    },
+    {
+      "sn": 22,
+      "metin": "Neşteri eline aldığında o anatomi kitabındaki teorik model ile masadaki fiziksel gerçeklik neredeyse kusursuz bir şekilde eşleşir. Tabii sürpriz yaşamazsınız masada. Yaşamazsınız evet ancak devasa yıllanmış yazılım sistemlerinin yani o meşhur legacy sistemlerin dünyasına adım attığınızda bu öngörülebilirlik tamamen çöker."
+    },
+    {
+      "sn": 46,
+      "metin": "Bir organizma düşünün ki yıllar içinde organları birbirine kaynamış, sinir sistemi adeta devasa bir kör düğüme dönüşmüş. Teorik olarak kalbin olması gereken yere neşteri vurduğunuzda bambaşka bir yapıyla hani belki de bir ayak parmağıyla karşılaşıyorsunuz. Beklediğiniz o kesinlik yerini yazılım mühendisliğinde big ball of mud yani o büyük çamur topu dediğimiz kaotik bir gerçeğe bırakıyor."
+    },
+    {
+      "sn": 70,
+      "metin": "Doğru. Hatta o çamur topunun içine girdiğinizde sadece organların yerinin değiştiğini değil aynı kan damarının hem kalbi hem de mideyi aynı anda beslemeye çalıştığını görüyorsunuz. Yani en ufak bir müdahale tüm sistemi kanatarak çökertiyor. Tam olarak bu. The Debate'e hoş geldiniz. Bugün yıllar içinde büyüyerek içinden çıkılmaz bir hale gelen o legacy yazılım sistemlerinin Domain-Driven Transformation yani etki alanı odaklı dönüşüm stratejileriyle nasıl modernize edilebileceğini derinlemesine inceliyoruz."
+    },
+    {
+      "sn": 104,
+      "metin": "Evet oldukça acı verici ama bir o kadar da kritik bir konu. Kesinlikle. Temel tartışma noktamız ve masadaki en büyük gerilim şu kontrolden çıkmış devasa bir çamur topuna dönüşmüş bir sistemi çözmeye çalışırken işe tam olarak nereden başlamalıyız? Ben bu karmaşanın asıl sebebinin yazılımın kendisi değil iş kurallarının ve sınırlarının unutulması olduğunu savunuyorum."
+    },
+    {
+      "sn": 126,
+      "metin": "Bu yüzden dönüşüm iş süreçlerini yeniden keşfederek insanları bir araya getirip hedef mimariyi yukarıdan aşağıya tasarlamakla başlamalıdır. Ben ise bu soruna tamamen mühendislik ve kod ekseninden yaklaşıyorum. Yani iş süreçlerini anlamak elbette önemli buna kimse itiraz etmez ancak onlarca yıllık sistemlerde asıl gerçeklik o pırıl pırıl toplantı odalarındaki beyaz tahtalarda değil kodun o karanlık karmaşık dehlizlerinde gizlidir."
+    },
+    {
+      "sn": 155,
+      "metin": "Karanlık dehlizler evet. Aynen öyle. Sistemin mevcut kod tabanındaki teknik gerçekliklere ve gizli bağımlılıklara odaklanmadan sadece teorik etki alanları çizerek atılacak her adım sahada feci şekilde çökmeye mahkumdur. Hani bu ayrım aslında tüm teknoloji dünyasını ikiye bölen o büyük felsefi tartışmanın özü."
+    },
+    {
+      "sn": 176,
+      "metin": "İstersen konteyner terminali işletim sistemi yani TOS örneği üzerinden bu konuyu biraz somutlaştıralım. Tabii çok iyi bir örnek o. Değil mi? Bu sistemin kalbinde konteyner adında devasa bir god class yani tanrı sınıfı oluşmuş durumda. Peki bir sınıf nasıl tanrı sınıfına dönüşür? Bunun nedeni kötü yazılım dilleri veya beceriksiz yazılımcılar değildir."
+    },
+    {
+      "sn": 199,
+      "metin": "Yani bazen beceriksizlik de etkilidir ama asıl neden o değil haklısın. Asıl neden iş etki alanının yazılım üzerindeki sınırlarının zamanla eriyip kaybolmasıdır. Liman girişi sürecinin, saha operasyonlarının ve gemi yükleme süreçlerinin nerede başlayıp nerede bittiği bilinmiyor. Bir konteynerin kapıdan girişi için sadece ağırlığı ve kimliği gerekirken saha operasyonu için fiziksel konumu gerekiyor."
+    },
+    {
+      "sn": 225,
+      "metin": "Gemi yüklemesi için de varış limanı gerekiyor tabii. Liman işçilerini, vinç operatörlerini ve kapı görevlilerini bir araya getirip onların hikayelerini dinleyerek domain storytelling yaparak başlamalıyız. İşin sınırlarını çizmeden koda dokunmak sadece o çamur topunun şeklini değiştirmektir açıkçası. Yani insanlarla konuşup ideal bir dünyada süreçlerin nasıl işlediğini haritalandırmak kulağa çok rasyonel geliyor."
+    },
+    {
+      "sn": 251,
+      "metin": "Buna itiraz edemem ama burada gözden kaçırdığımız çok kritik, çok acımasız bir teknik gerçeklik var. TOS sisteminin modülerlik olgunluk endeksi yani o MMI değeri 4.9. O oldukça düşük bir değer tabii. Düşük kelimesi hafif kalır bu felaket demek. Bunun ne anlama geldiğini biraz açmak isterim."
+    },
+    {
+      "sn": 271,
+      "metin": "Bu sadece soyut bir metrik değil. Bu kod tabanında bir dosyayı örneğin o bahsettiğin tanrı sınıfını değiştirmeye kalktığında ona doğrudan veya dolaylı olarak bağlı 50 farklı modülün aynı anda kırılma riskinin devasa boyutlarda olması demek. Adeta çürümüş bir Jenga kulesi gibi."
+    },
+    {
+      "sn": 292,
+      "metin": "Bir saniye şunu tamamlayayım. Siz kullanıcılarla günlerce toplantı yapıp kusursuz bir context map yani bağlam haritası çizebilirsiniz. Masada her şey harika görünür. Fakat Sonargraph gibi mimari inceleme araçlarıyla kodun mevcut durumunu yani actual architecture dediğimiz o kanlı canlı yapıyı analiz etmezseniz kağıt üzerindeki o etki alanları mevcut kodda uygulanamaz birer fantezi olarak kalır."
+    },
+    {
+      "sn": 322,
+      "metin": "Fantezi demek biraz ağır olmadı mı? Gerçekler acıdır. O tanrı sınıfını parçalamadan önce geliştirme ortamındaki test kapsamını arttırmak, işte o scout kuralını uygulayarak kodu her dokunuşta biraz daha temizlemek gibi teknik stabilizasyon adımlarını atmak zorundasınız."
+    },
+    {
+      "sn": 342,
+      "metin": "Aksi halde o haritayı koda uygulamaya kalktığınız ilk gün derleyici size acımasızca hayır diyecektir. Açıkçası bu noktada teknik analizin her şeyin önünde gelmesi gerektiğine pek ikna olmadım. Çünkü derleyici size sadece sistemin şu anda nasıl yanlış inşa edildiğini söyler."
+    },
+    {
+      "sn": 363,
+      "metin": "Onun aslında nasıl olması gerektiğini değil. Senin yaklaşımını bataklık bir zemine yanlış temelle inşa edilmiş ve çoktan duvarları çatlamaya başlamış bir evi onarmaya benzetiyorum. Nasıl yani? Senin önerdiğin o teknik teşhis, işte test kapsamını arttırmak veya scout kuralıyla kodun etrafını temizlemek, evin içindeki mobilyaların yerini değiştirmekten veya çatlakları sıvayla kapatmaktan farksız."
+    },
+    {
+      "sn": 390,
+      "metin": "Kod üzerinde teknik düzeltmeler yaparak sadece semptomları hafifletiyorsun. Semptom mu? Bu biraz haksızlık ama. Hayır, tamamen öyle. Evi bu şekilde kurtaramayız. Önce o zemin etüdünü yapıp evin orijinal mimari planını yani domain modelini yeniden çizmemiz gerekiyor. Straddle carrier operatörü ile kapı görevlisinin birbirinin süreçlerinden habersiz olması, o siloların varlığı, kodun neden bu kadar karmaşıklaştığını açıklayan asıl kök nedendir?"
+    },
+    {
+      "sn": 417,
+      "metin": "Kökeni anlamadan, MMI değerini 4.9'dan 6'ya çıkarmaya çalışmak, yönünü bilmeden kürek çekmektir. Hani semptomları hafifletmek diyerek o teknik adımları biraz hafife alıyorsun bence. Mobilyaların yerini değiştirmek, analojin felsefi olarak güçlü, kabul ediyorum ama sahada durum daha çok, devasa binlerce kablonun birbirine eriyerek karıştığı bir sunucu odasında çıkan yangına müdahale etmeye benziyor."
+    },
+    {
+      "sn": 444,
+      "metin": "Sadece kabloların uçlarındaki fişlere yani o iş süreçlerine bakarak o devasa düğümü açamazsınız. Ama fişlerin nereye gittiğini bilmeden o odaya girmek de mantıksız. Fişlerin nereye gitmesi gerektiğini bilmek elbette önemli ama o kabloların içeride nasıl dolandığını, o cyclic dependencies yani döngüsel bağımlılıkları adım adım takip etmezseniz, bir kabloyu çektiğinizde tüm sunucuların fişini çekmiş olursunuz."
+    },
+    {
+      "sn": 471,
+      "metin": "Peki ama bu döngüsel bağımlılıklar koda bakmadan gerçekten anlaşılamaz mı? Sonuçta o kitlenmelerin kaynağı yine iş mantığındaki çakışmalar değil mi? Hayır her zaman değil. Sistemin mevcut durumunda planning service gibi sınıflar var örneğin. Bu sınıf hem stowage planning yani istif planlama hem de yard operations, saha operasyonları mantığını birbirine kördüğüm gibi bağlamış durumda."
+    },
+    {
+      "sn": 497,
+      "metin": "Bir beyaz tahta toplantısında bir operatör size kendi taşıma sürecini adım adım tarif eder, istif planlamacısı da kendi sürecini anlatır. Ama yazılımdaki o ortak, devasa veri tabanı tablolarının yarattığı korkunç darboğazları size anlatamazlar. Çünkü bilmiyorlar. Operatör ekrandaki bir butona bastığında arka planda çalışan bir metot çağrısının paylaşılan veri tabanındaki bir satırı kilitlediğini ve aynı anda istif planlamacısının ekranını dondurduğunu göremez."
+    },
+    {
+      "sn": 529,
+      "metin": "Yani o arkadaki veri tabanı karmaşasından haberleri yok. Geminin su aldığı delikleri bulmadan kaptan köşkünde rotayı tartışmanın hiçbir anlamı yoktur. Bakın o paylaşılan veri tabanı örneği aslında benim tezimi daha da güçlendiriyor. Neden o iki farklı birim aynı veri tabanı tablosunu paylaşıyor? Çünkü zamanında birileri çıkıp istif planlamasının etki alanıyla saha operasyonlarının etki alanı birbirinden bağımsızdır, bunların modelleri sınırlandırılmamalıdır dememiş."
+    },
+    {
+      "sn": 559,
+      "metin": "İşte bu yüzden Unbounded Models yani o sınırlandırılmamış modeller ortaya çıkıyor. Tamam ama şu an o modeller var. Var evet. Ve o devasa veri tabanı tablolarıyla o kilitlenmelerle başa çıkmanın tek yolu Container gibi sınıfları Bounded Context'lere yani sınırlandırılmış bağlamlara bölmektir."
+    },
+    {
+      "sn": 579,
+      "metin": "Benim iddiam şu ideal mimarinin yani Target Architecture'ın önceden belirlenmesi bir lüks değil, senin o kabloları çözerken ihtiyaç duyacağın yegane pusuladır. Pusula. Elinde bir hedef haritası yoksa o kabloları nereden keseceğini, Planning Service sınıfını ortadan ikiye bölerken hangi metodun hangi tarafta kalacağını bilemezsin."
+    },
+    {
+      "sn": 602,
+      "metin": "Kestiğin her kablonun neye hizmet ettiğini bilmeden yaptığın teknik refactoring karmaşıklığı sadece A modülünden alıp B modülüne taşımaktır. Ancak o pusulanın gösterdiği yöne gidebilmek için ayağını bastığın zeminin buna izin vermesi gerekir. Siz hedef haritayı çok güzel çizersiniz, işte Bounded Context'leri oluşturur, bu veri burada kalacak, şu veri şuraya gidecek dersiniz."
+    },
+    {
+      "sn": 626,
+      "metin": "Aynen öyle. Modele sıkı sıkıya bağlı. Bunu biraz açmak istiyorum çünkü dönüşümü en çok baltalayan şey budur. Anemic Domain Model demek, sınıflarınızın içinde hiçbir iş mantığı olmaması, sadece veriyi tutan aptal kutucuklar olması demektir. Asıl iş mantığı ise yüzlerce farklı servis sınıfının içine spagetti gibi dağılmıştır."
+    },
+    {
+      "sn": 649,
+      "metin": "Evet, anemic modeller çok ciddi bir sorundur. Sorun ne kelime, kabustur. Siz liman girişi bağlamını ayırmak istersiniz ama o bağlamın iş mantığı sistemdeki diğer 15 farklı servisin içine damar gibi sızmıştır. Veya devasa bir common data model vardır, sistemin tamamı tek bir devasa veri tabanı şemasına bağlıdır."
+    },
+    {
+      "sn": 671,
+      "metin": "Eğer o veri modeli seviyesindeki sızıntıları, o teknik bağımlılıkları Sonargraph veya benzeri araçlarla önceden haritalandırmazsanız yukarıdan aşağıya dayattığınız o kusursuz bounded context vizyonu teknik bir beton duvara çarpar. Hedef haritanız size sadece nereye gitmek istediğinizi söyler."
+    },
+    {
+      "sn": 692,
+      "metin": "Ancak teknik analiz size oraya gidip gidemeyeceğinizi ve oraya ulaşmak için o düğümü hangi sırayla çözmeniz gerektiğini dikte eder. Hani oraya hangi sırayla gideceğimiz ve düğümü nasıl çözeceğimiz konusu aslında bu işin teoriden pratiğe yani planlamadan aksiyona geçtiği o en kritik eşik. Sanırım ikimiz de Big Bang yaklaşımının yani mevcut sistemi tamamen çöpe atalım iki yıl boyunca kapanıp yepyeni bir sistem yazalım fikrinin tam bir felaket olacağı konusunda hemfikiriz değil mi?"
+    },
+    {
+      "sn": 722,
+      "metin": "%100 kesinlikle Big Bang mevcut iş kurallarını yok sayan şirketin nakit akışını durduran ve sektördeki örneklerine baktığımızda genellikle fiyaskoyla sonuçlanan bir mühendislik fantezisidir. Harika. En azından bu konuda aynı taraftayız. Öyleyse sistemi tek seferde değil adım adım yeniden şekillendirme yani reshaping yöntemi zorunlu hale geliyor."
+    },
+    {
+      "sn": 748,
+      "metin": "İşte tam bu noktada o ilk adımı nasıl atacağımız sorusunda yeniden ayrışıyoruz. Orası kesin. Benim perspektifime göre iş süreçleri haritalandırıldıktan sonra atılacak her mikro adım doğrudan o stratejik etki alanı hedeflerine hizmet etmelidir. Örneğin monolitik sistemin içinden send transport order yani taşıma emri gönderme metodunu çıkarıp yeni oluşturduğumuz ve tamamen sınırları belli bir yard planning modülüne taşırız."
+    },
+    {
+      "sn": 775,
+      "metin": "Evet taktiksel bir adım. Bu tür taktiksel refactoring adımları sadece kod daha temiz görünsün diye yapılan rastgele teknik düzeltmeler değildir. Bunlar domain storytelling seanslarında ortaya çıkan o ideal akışın gerçeğe dönüştürülmesi için atılır. Yani vizyon insanlardan ve iş mantığından gelir, kod ise bu vizyona uymaya, o yeni şekli almaya zorlanır."
+    },
+    {
+      "sn": 802,
+      "metin": "İlk hangi parçayı koparacağımızı belirleyen şey, iş birimlerinin neye en çok ihtiyaç duyduğudur. Küçük adımlar ve reshaping konusunda senle aynı fikirdeyim evet. Ancak bu refactoring adımlarının önceliklendirilmesi meselesinde çok tehlikeli bir yola sapıyorsun bence. Atılacak o adımların sırası tamamen teknik fizibiliteye dayanmak zorundadır."
+    },
+    {
+      "sn": 825,
+      "metin": "Şunu netleştirelim, iş birimleri için en değerli olan etki alanını ayırmak isteyebilirsiniz. Diyelim ki işletme yöneticileri bizim için en acil ve en çok para kazandıran konu istif planlama. Hemen bunu ayırın, dediler. Mantıklı bir istek. Ettiğimiz devasa Common Data Model'ın tam merkezinde yer alıyor ve yüzlerce döngüsel bağımlılığa sahip."
+    },
+    {
+      "sn": 848,
+      "metin": "Onu şu an çekip çıkarmaya kalkmak sistemi kelimenin tam anlamıyla parçalayacaktır. Peki bu durumda ne yapmalıyız? İşletmeye sizin en büyük probleminiz beklemek zorunda çünkü kodumuz buna izin vermiyor mu diyeceğiz? Kesinlikle öyle diyeceğiz. Hadi canım. Çünkü aksi takdirde sistem çöker."
+    },
+    {
+      "sn": 869,
+      "metin": "Böyle bir durumda dönüşüm stratejisi iş değerine göre değil, teknik bağımlılıkların izin verdiği sıraya göre şekillenmelidir. Belki de önce hiç kimsenin umurunda olmayan, iş değeri çok düşük ama teknik olarak tamamen izole edilebilecek küçük bir faturalandırma modülünü ayırmamız gerekir."
+    },
+    {
+      "sn": 889,
+      "metin": "Neden? Çünkü o devasa düğümü gevşetmenin tek yolu o kenardaki küçük ipi çekmektir. Eğer sosyo-teknik dönüşümü sadece etki alanı uzmanlarının isteklerine, onların önceliklerine göre yönetirsiniz ve MMI gibi teknik metriklerin o döngüsel bağımlılıkların gösterdiği direnç noktalarını göz ardı ederseniz, aylar süren çabanın sonunda elinizde çalışmayan, parçalanmış bir sistem kalır."
+    },
+    {
+      "sn": 917,
+      "metin": "Kod size neyi ne zaman yapabileceğinizi dikte eder, siz koda değil. Anlıyorum. Teknik kısıtlamaların acı bir gerçekliği var ama bu argümanın çok tehlikeli bir yanı var açıkçası. Eğer dönüşümü sadece teknik kısıtlamalar dikte ederse, biz mühendisler kendi başımıza bir odada yıllarca kod temizleriz. Vizyonu kısıtlamalar belirlememelidir. Kısıtlamalar sadece ulaşmak istediğimiz yoldaki engellerdir."
+    },
+    {
+      "sn": 943,
+      "metin": "Ama aşılamaz engeller de olabilirler. Eğer önceliklendirmeyi sadece teknik olarak en kolay veya en az bağımlı olan parçaya göre yaparsak, işletme için hiçbir değer yaratmayan, kullanıcıların hayatına dokunmayan devasa bir teknik egzersiz yapmış oluruz. Yani gerçek dünya acımasızdır. İşletme yönetimi 6 ay boyunca, 1 yıl boyunca gözle görülür hiçbir iş değeri, hiçbir süreç iyileştirmesi görmezse, o dönüşüm projesinin bütçesi kesilir ve fişi çekilir."
+    },
+    {
+      "sn": 974,
+      "metin": "Bu klasik bir yöneticilik problemi. İşte hedef mimari bize neyin önemli olduğunu gösterir. Biz mühendisler olarak o önemli olanı elde etmek için o teknik engelleri aşmanın bir yolunu bulmak zorundayız. Gerekirse önce o common data modelini parçalayacak çok spesifik ara adımlar tasarlarız ama pusulamız her zaman işin yani domain'in kendisi olmak zorundadır."
+    },
+    {
+      "sn": 999,
+      "metin": "İşin pusula olması gerektiğine itirazım yok zaten. Ancak pusulaya bakarak okyanusu geçerken geminizin altındaki devasa bir yarıktan su alıp almadığını kontrol etmezseniz, o pusulanın gösterdiği yöne asla ulaşamazsınız, batarsınız. Bence asıl ayrıştığımız nokta bu pratik gerçeklik. Sen önce hedefi belirle sonra engelleri bir şekilde aşarsın diyorsun."
+    },
+    {
+      "sn": 1024,
+      "metin": "Evet. Ben ise önce geminin mevcut yapısını, dayanıklılığını ve taşıyabileceği yükü analiz et, rotayı geminin kapasitesine göre çiz diyorum. Bounded context'leri koda zorlarken o container sınıfı gibi tanrı sınıflarının yıllar içinde neden o hale geldiğini anlamak zorundayız. Evet ama o hale gelme sebebi vizyonsuzluk."
+    },
+    {
+      "sn": 1046,
+      "metin": "Hayır, geliştiriciler kötü niyetli veya vizyonsuz oldukları için değil, kodun mevcut yapısal özellikleri. O paylaşılan veri tabanları ve işletmenin bitmek bilmeyen bunu hemen yarına yetiştirin baskısı onları o spagetti kodu yazmaya ittiği için sistem o hale geldi. Yazılımdaki accidental complexity yani o tesadüfi karmaşıklık dediğimiz şey tam olarak budur."
+    },
+    {
+      "sn": 1071,
+      "metin": "Ve bunu çözmek etki alanı hikayelerinden çok daha mühendislik odaklı, çok daha yapısal bir yaklaşım gerektirir. Belki de o tesadüfi karmaşıklığı yenmenin, o aceleci spagetti kodları engellemenin tek yolu geliştiricilere o büyük resmi nihayet gösterebilmektir. Şunu bir düşünelim, yıllarca sadece kod bloklarına bakarak benden istenen veriyi veri tabanına nasıl yazarım diye sorun çözdükleri için o tanrı sınıfları ortaya çıktı."
+    },
+    {
+      "sn": 1102,
+      "metin": "Onlara işin hikayesini anlattığımızda, o domain storytelling seanslarında liman işçisiyle yazılımcıyı yan yana oturttuğumuzda bir aydınlanma yaşanıyor. Nasıl bir aydınlanma? Yazılımcı, ha demek ki liman görevlisiyle vinç operatörü aslında hiç aynı veriye ihtiyaç duymuyormuş, ben boşuna bunları aynı sınıfın içine koymuşum aydınlanmasını yaşadığında."
+    },
+    {
+      "sn": 1123,
+      "metin": "O aşılmaz sandığımız teknik engeller inanamayacağın kadar hızlı aşılıyor. Kök nedeni tedavi ediyorsun çünkü orada. Yani bu bahsettiğin aydınlanma anı gerçekten çok değerli, buna şüphe yok. Yazılımcının domain'i anlaması harika bir şey ama o toplantıdan, o güzel aydınlanmadan sonra masasına, o IDE'nin başına dönen geliştiriciyi ne bekliyor biliyor musun?"
+    },
+    {
+      "sn": 1146,
+      "metin": "Ne bekliyor? Yine o milyon satırlık spagettiye dönmüş, MMI değeri 4.9 olan kod tabanı bekliyor. O aydınlanmayı gerçeğe dönüştürmek, o tanrı sınıfını o gün orada ikiye bölmek anlamına gelmiyor ki. Bu aylar süren kılı kırk yaran, testlerin sürekli yeşilde kalmasını sağlayan çok dikkatli bir taktiksel refactoring süreci gerektirir."
+    },
+    {
+      "sn": 1170,
+      "metin": "Elbette, kolay demiyorum. Ve bu uzun, yorucu süreçte motivasyon veya o aydınlanma anı tek başına yeterli olmaz. Sistemin yapısal sınırlarını gösteren C4 modelleri, taktiksel refactoring şablonları ve mimari metrikler en büyük rehberiniz olmak zorundadır. Yoksa o aydınlanma kırılan binlerce testin arasında kaybolup gider."
+    },
+    {
+      "sn": 1193,
+      "metin": "Söylediklerinde büyük bir doğruluk payı var açıkçası. Aslında tartışmamızın bu noktasında ulaştığımız sentez de yavaş yavaş şekilleniyor. Mevcut problemleri alırken ikimiz de o eski köhnemiş miras sistemlerin tek seferde hani sihirli bir dokunuşla veya baştan yazarak değiştirilemeyeceği konusunda tam bir mutabakat içindeyiz."
+    },
+    {
+      "sn": 1214,
+      "metin": "Kesinlikle o konuda şüphemiz yok. Evet, Big Ball of Mud yapısından kurtulmanın tek yolu sistemin küçük yönetilebilir parçalara ayrılarak dönüştürülmesidir. Aynen öyle. Ve bu evrimsel dönüşüm süreci sırasında sadece iş etki alanı uzmanlığına değil, aynı zamanda MMI gibi son derece net, acımasız teknik metriklere de ölümcül derecede ihtiyaç duyulduğu ortada."
+    },
+    {
+      "sn": 1238,
+      "metin": "Ne sadece derleyicinin içindeki kodla ne de sadece beyaz tahtadaki o idealize edilmiş süreç hikayeleriyle bu devasa düğüm çözülemez. İkisi birbirinin sağlamasını yapmak zorunda. Ancak o kaçınılmaz ayrışma noktamız varlığını sürdürüyor. Dönüşümün ilk kıvılcımı nereden gelmeli? Bir sistemi modernize ederken liderliği kim üstlenmeli?"
+    },
+    {
+      "sn": 1262,
+      "metin": "Dönüşüm domain storytelling aracılığıyla, iş mantığının ve o süreçleri yaşayan insanların yönlendirmesiyle tamamen yukarıdan aşağıya bir vizyonla mı dikte edilmelidir? Yoksa benim savunduğum gibi kodun o inatçı teknik gerçeklikleri, mimari analiz araçlarının soğuk ve nesnel çıktıları doğrultusunda tamamen aşağıdan yukarıya mı şekillenmelidir?"
+    },
+    {
+      "sn": 1287,
+      "metin": "Bu dönüşüm sürecini devasa bir atlas güvesinin başkalaşımına benzetiyorum ben. O hantal, karanlık krizalitin içindeki yapının çevik, modüler ve nefes kesen bir sisteme dönüşmesi. Bu muazzam değişimi başlatan ve sınırlarını çizen şey krizalitin içindeki o biyolojik kodun, o DNA'nın mevcut kapasitesi midir?"
+    },
+    {
+      "sn": 1311,
+      "metin": "Yoksa kelebeğin doğasında olan uçma vizyonunun kaçınılmaz bir sonucu mudur? Kendi projelerinizdeki o devasa krizalitleri çatlatırken pusulanız kodun gerçekliği mi olacak yoksa işin doğası mı? Muazzam bir düşünce deneyi gerçekten. Günün sonunda vardığımız yer, masadaki o temiz MR görüntüsüyle karşımızdaki can çekişen organizma arasında çok hassas bir köprü kurmanın zorunluluğudur."
+    },
+    {
+      "sn": 1337,
+      "metin": "Sistemi kurtarmak için o neşteri vuracağımız yer ve zaman hem anatomi kitabındaki ideal çizgilere hem de dokunun o anki kanayan gerçekliğine aynı anda saygı duymak zorundadır. Kesinlikle katılıyorum. Kodun çürümesi aslında iş birimlerinin kendi süreçlerini unutmasının o business amnesia dediğimiz durumun doğrudan bir yansımasıdır."
+    },
+    {
+      "sn": 1362,
+      "metin": "İşin hafızasını sadece bir derleyiciyle onaramazsınız ama derleyiciye rağmen de iş yapamazsınız. Konteyner terminali işletim sistemi örneğinde gördüğümüz gibi işte C4 mimari modelleri, taktiksel refactoring yöntemleri ve sınırlandırılmış bağlamlar üzerine keşfedilecek o kadar çok derinlik var ki. Bugünkü tartışmamızda sadece bu karmaşık dünyanın yüzeyini çizebildik."
+    },
+    {
+      "sn": 1386,
+      "metin": "Ve çok da keyifli bir tartışmaydı. Evet, harikaydı. Bizi dinlediğiniz için teşekkürler. Bir sonraki derinlemesine tartışmada görüşmek üzere."
+    }
+  ]
+}
