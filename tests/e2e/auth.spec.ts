@@ -145,20 +145,5 @@ test("üye sayfaları 320, 640 ve 768 px'te yatay taşmaz; yüzen çubuk profil 
   }
   await page.setViewportSize({ width: 375, height: 812 });
   await page.goto("/uye/profil", { waitUntil: "domcontentloaded" });
-  await expect(page.locator("#nudge-ogren")).toBeVisible({ timeout: 10_000 }); // 4 sn sonra belirir
-  // Ayırt edici bekçi: main'in alt boşluğu çubuğun örttüğü şeritten az değil (kural sökülünce 32 px < ~60 px).
-  // Aşağıdaki kesişim tek başına yetmiyor: bu sayfada iki satırlık ipucu düğmeyi zaten yukarı itiyor.
-  const { bosluk, serit } = await page.evaluate(() => ({
-    bosluk: parseFloat(getComputedStyle(document.querySelector("main#icerik")!).paddingBottom),
-    serit: innerHeight - Math.min(...["#nudge-uret", "#nudge-ogren"].map((s) => document.querySelector(s)!.getBoundingClientRect().top)),
-  }));
-  expect(bosluk).toBeGreaterThanOrEqual(serit);
-  await page.locator("main#icerik").evaluate((m) => m.scrollIntoView({ block: "end", behavior: "instant" }));
-  const kutu = async (s: string) => (await page.locator(s).boundingBox())!;
-  const dugme = await kutu('button:has-text("Ayarları kaydet")');
-  for (const n of ["#nudge-uret", "#nudge-ogren"]) {
-    const b = await kutu(n);
-    const kesisir = dugme.x < b.x + b.width && b.x < dugme.x + dugme.width && dugme.y < b.y + b.height && b.y < dugme.y + dugme.height;
-    expect(kesisir, n).toBe(false);
-  }
+  await expect(page.locator("[data-nudge]")).toHaveCount(0); // üye sayfalarında yüzen düğme yok: formun üstüne binmez
 });

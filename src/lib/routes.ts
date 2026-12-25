@@ -1,6 +1,7 @@
 /** İç rotalar — tek kaynak. String-literal href dağınıklığını önler. */
 export const R = {
   home: "/",
+  sor: "/sor",
   kutuphane: "/kutuphane",
   kitap: (id: string) => `/kutuphane/kitap/${id}`,
   quiz: (bookId: string) => `/kitap/${bookId}/quiz`,

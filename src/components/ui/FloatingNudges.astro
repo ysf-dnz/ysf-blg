@@ -1,111 +1,67 @@
 ---
 /**
- * Nazik yüzen yardımcılar:
- *  · sağ alt ✍️ "Üret"  — yazma/paylaşma kısayolları
- *  · sol alt 📖 "Öğren" — okuma/araştırma kısayolları
- * Nazik = 4 sn gecikmeli belirir, tek tıkla kapanır, oturum boyunca
- * bir daha rahatsız etmez (sessionStorage). Görünürken main'e alt boşluk
- * verilir (global.css `body:has([data-nudge]…)`) — içeriğin sonu altında kalmaz.
+ * Yüzen tek düğme: "Kütüphaneye sor" (sağ alt). Eski Öğren / Üret çifti telefonda içeriğin üstünü kapatıyordu;
+ * o kısayollar menüde ve sayfa altında (features/site/menuler.ts).
+ * Nazik: ancak okur bir ekran boyu kaydırınca belirir; yazı altı yardımcısı ya da sayfa altı görününce çekilir
+ * (içeriğin sonunu örtmesin); tek dokunuşla kapanır ve oturum boyunca dönmez.
  */
-const uretMenu = [
-  { href: "/uye/yaz", ikon: "✍️", ad: "Yazı yaz", not: "+100 puan" },
-  { href: "/topluluk", ikon: "💬", ad: "Hızlı gönderi", not: "akışa paylaş" },
-  { href: "/uye/quiz-olustur", ikon: "🧠", ad: "Quiz hazırla", not: "kitap ödülü" },
-];
-const ogrenMenu = [
-  { href: "/kutuphane", ikon: "📚", ad: "Kütüphane", not: "884 kitap" },
-  { href: "/kurslar", ikon: "🎓", ad: "Kurslar", not: "video+yazı+quiz" },
-  { href: "/gundem", ikon: "🔥", ad: "Gündem", not: "bu ayın kitabı" },
-];
+import { R } from "@/lib/routes.ts";
 ---
 
-<div id="nudge-uret" data-nudge="uret" hidden class="fixed bottom-4 right-4 z-30">
-  <div id="nudge-uret-menu" hidden style="--pop-origin: bottom right" class="menu-pop mb-2 w-56 rounded-2xl border border-line bg-surface-raised p-2 shadow-xl">
-    {
-      uretMenu.map((m) => (
-        <a href={m.href} class="flex items-center gap-2.5 rounded-xl px-3 py-2.5 text-sm transition-colors hover:bg-accent-soft">
-          <span aria-hidden="true">{m.ikon}</span>
-          <span class="font-medium text-ink">{m.ad}</span>
-          <span class="ml-auto text-xs text-accent">{m.not}</span>
-        </a>
-      ))
-    }
-  </div>
-  <div class="flex items-center justify-end gap-1.5">
-    <button type="button" data-nudge-kapat aria-label="Kapat" class="flex min-h-11 min-w-11 cursor-pointer items-center justify-center rounded-full border border-line bg-surface-raised text-xs text-ink-muted transition-colors hover:text-accent">✕</button>
-    <button
-      type="button"
-      data-nudge-ac="nudge-uret-menu"
-      class="cursor-pointer rounded-full bg-accent px-4 py-2.5 text-sm font-medium text-surface shadow-lg shadow-accent/25 transition-transform hover:scale-105 active:scale-[0.97]"
-    >
-      ✍️ Üret
+<div id="nudge-sor" data-nudge="sor" hidden class="fixed bottom-4 right-4 z-30">
+  <div class="flex items-center rounded-full bg-accent text-surface shadow-lg shadow-accent/25">
+    <a href={R.sor} class="flex min-h-11 items-center gap-2 rounded-l-full pl-4 pr-1 text-sm font-medium">
+      <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 12a8 8 0 0 1-8 8H4l2-3.2A8 8 0 1 1 21 12Z"></path>
+      </svg>
+      Kütüphaneye sor
+    </a>
+    <button type="button" data-nudge-kapat aria-label="Bu düğmeyi kapat" class="flex min-h-11 min-w-11 cursor-pointer items-center justify-center rounded-r-full">
+      <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"></path></svg>
     </button>
-  </div>
-</div>
-
-<div id="nudge-ogren" data-nudge="ogren" hidden class="fixed bottom-4 left-4 z-30">
-  <div id="nudge-ogren-menu" hidden style="--pop-origin: bottom left" class="menu-pop mb-2 w-56 rounded-2xl border border-line bg-surface-raised p-2 shadow-xl">
-    {
-      ogrenMenu.map((m) => (
-        <a href={m.href} class="flex items-center gap-2.5 rounded-xl px-3 py-2.5 text-sm transition-colors hover:bg-accent-soft">
-          <span aria-hidden="true">{m.ikon}</span>
-          <span class="font-medium text-ink">{m.ad}</span>
-          <span class="ml-auto text-xs text-accent">{m.not}</span>
-        </a>
-      ))
-    }
-  </div>
-  <div class="flex items-center gap-1.5">
-    <button
-      type="button"
-      data-nudge-ac="nudge-ogren-menu"
-      class="cursor-pointer rounded-full border border-accent bg-surface-raised px-4 py-2.5 text-sm font-medium text-accent shadow-lg transition-transform hover:scale-105 active:scale-[0.97]"
-    >
-      📖 Öğren
-    </button>
-    <button type="button" data-nudge-kapat aria-label="Kapat" class="flex min-h-11 min-w-11 cursor-pointer items-center justify-center rounded-full border border-line bg-surface-raised text-xs text-ink-muted transition-colors hover:text-accent">✕</button>
   </div>
 </div>
 
 <script>
-  import { safeAnimate, closePop } from "@/features/motion/waapi.ts";
+  import { safeAnimate } from "@/features/motion/waapi.ts";
 
-  document.addEventListener("astro:page-load", () => {
-    for (const kutu of document.querySelectorAll<HTMLElement>("[data-nudge]")) {
-      const ad = kutu.dataset.nudge!;
-      if (sessionStorage.getItem(`ysf:nudge:${ad}`) === "kapali") continue;
-      // Nazik giriş: 4 sn sonra, yumuşak fade-up
-      setTimeout(() => {
-        kutu.hidden = false;
-        safeAnimate(
-          kutu,
-          [
-            { opacity: 0, transform: "translateY(12px)" },
-            { opacity: 1, transform: "translateY(0)" },
-          ],
-          { duration: 500, easing: "cubic-bezier(0.16,1,0.3,1)" },
-        );
-      }, 4000);
-
-      kutu.querySelector("[data-nudge-kapat]")?.addEventListener("click", () => {
-        sessionStorage.setItem(`ysf:nudge:${ad}`, "kapali");
-        kutu.hidden = true;
-      });
-      const acButon = kutu.querySelector<HTMLElement>("[data-nudge-ac]");
-      acButon?.addEventListener("click", () => {
-        const menu = document.getElementById(acButon.dataset.nudgeAc!);
-        if (!menu) return;
-        // Kapanış, girişle simetrik: aynı origin'e doğru küçülerek
-        if (menu.hidden) menu.hidden = false;
-        else closePop(menu, () => (menu.hidden = true));
-      });
+  const ANAHTAR = "ysf:nudge:sor";
+  const kapali = () => {
+    try {
+      return sessionStorage.getItem(ANAHTAR) === "kapali";
+    } catch {
+      return false;
     }
-    // Dışarı tıklayınca menüler kapanır
-    document.addEventListener("click", (e) => {
-      for (const menu of document.querySelectorAll<HTMLElement>("[id$='-menu'][id^='nudge-']")) {
-        if (!menu.hidden && !menu.closest("[data-nudge]")!.contains(e.target as Node))
-          closePop(menu, () => (menu.hidden = true));
-      }
+  };
+  const ortulur = () =>
+    [...document.querySelectorAll("body > footer, [data-yazi-yardimci]")].some((x) => {
+      const k = x.getBoundingClientRect();
+      return k.top < innerHeight && k.bottom > 0;
     });
+  const guncelle = () => {
+    const kutu = document.getElementById("nudge-sor");
+    if (!kutu) return;
+    const gizli = scrollY < innerHeight || kapali() || ortulur();
+    if (kutu.hidden === gizli) return;
+    kutu.hidden = gizli;
+    if (!gizli)
+      safeAnimate(
+        kutu,
+        [
+          { opacity: 0, transform: "translateY(12px)" },
+          { opacity: 1, transform: "translateY(0)" },
+        ],
+        { duration: 400, easing: "cubic-bezier(0.16,1,0.3,1)" },
+      );
+  };
+  addEventListener("scroll", guncelle, { passive: true });
+  document.addEventListener("click", (e) => {
+    if (!(e.target as HTMLElement).closest("[data-nudge-kapat]")) return;
+    document.getElementById("nudge-sor")!.hidden = true;
+    try {
+      sessionStorage.setItem(ANAHTAR, "kapali");
+    } catch {
+      /* depolama kapalı: yalnız bu sayfada kapanır */
+    }
   });
 </script>

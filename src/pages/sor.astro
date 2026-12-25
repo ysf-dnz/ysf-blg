@@ -1,0 +1,110 @@
+---
+/**
+ * Kütüphaneye sor + Bana kitap öner. Sayfa statik; Claude'a yalnız form gönderilince gidilir (/api/ai/*).
+ * `?s=` yalnız kutuyu doldurur: dışarıdan verilen bir bağlantı kendi başına istek başlatmaz (features/ai/ortak.ts NIYET).
+ */
+import "@/features/ai/ai.css";
+import Base from "@/layouts/Base.astro";
+import { icerik } from "@/lib/ai/icerik.ts";
+import { SEVIYELER } from "@/lib/ai/istem.ts";
+import { ORNEK_SORULAR } from "@/lib/ai/ornekler.ts";
+import { KATEGORILER } from "@/lib/kategorize.ts";
+import { getListedPosts } from "@/lib/posts.ts";
+
+const { kitaplar } = await icerik();
+const kayitlar = [...kitaplar.values()];
+const yaziSayisi = (await getListedPosts("tr")).length;
+const notluSayisi = kayitlar.filter((k) => k.notVar).length;
+const alanlar = KATEGORILER.filter((k) => k.key !== "diger" && kayitlar.some((b) => b.alan === k.key));
+const alan = "w-full rounded-xl border border-line bg-surface px-4 text-base text-ink placeholder:text-ink-muted focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/30";
+const dugme = "min-h-11 cursor-pointer rounded-full bg-accent px-6 font-medium text-surface transition-transform active:scale-[0.97] disabled:cursor-wait disabled:opacity-60";
+---
+
+<Base
+  title="Kütüphaneye sor"
+  description="Sorunu yaz, cevabı sitedeki yazılardan ve kitap notlarından kaynağıyla al. İstersen sana bir okuma yolu çıkaralım."
+  sade
+>
+  <div class="mx-auto max-w-3xl">
+    <h1 class="font-display text-3xl font-semibold text-ink sm:text-4xl">Kütüphaneye sor</h1>
+    <p class="mt-3 text-lg text-ink-muted">Sorunu yaz. Cevap sitedeki yazılardan ve kitap notlarından, kaynağıyla gelir.</p>
+
+    <form class="mt-6" data-sor-form>
+      <label for="soru" class="sr-only">Sorun</label>
+      <textarea id="soru" name="s" rows="3" maxlength="300" required enterkeyhint="send" placeholder="Örneğin: Yeni bir alışkanlığı nasıl kalıcı yaparım?" class:list={[alan, "block resize-y py-3"]}></textarea>
+      <div class="mt-3 flex flex-wrap items-center justify-between gap-3">
+        <p class="max-w-md text-xs text-ink-muted">
+          Sorun cevap için Claude'u işleten Anthropic'e gider, sitede saklanmaz. Özel bilgini yazma.
+          <a href="/gizlilik" class="underline hover:text-accent">Gizlilik</a>
+        </p>
+        <button type="submit" class={dugme}>Sor</button>
+      </div>
+    </form>
+
+    <div class="mt-5">
+      <p class="text-sm text-ink-muted" id="ornek-baslik">Bir örnekle başla:</p>
+      <ul class="mt-2 flex flex-wrap gap-2" aria-labelledby="ornek-baslik">
+        {ORNEK_SORULAR.map((s) => (
+          <li>
+            <button type="button" data-sor-ornek class="min-h-11 cursor-pointer rounded-2xl border border-line px-4 py-2 text-left text-sm text-ink transition-colors hover:border-accent hover:text-accent">{s}</button>
+          </li>
+        ))}
+      </ul>
+    </div>
+
+    <p class="sr-only" role="status" data-sor-durum></p>
+    <div class="mt-8 space-y-4 empty:mt-0" data-sor-sonuc></div>
+    <form class="mt-4 flex gap-2" data-sor-devam hidden>
+      <label for="devam" class="sr-only">Devam sorusu</label>
+      <input id="devam" name="s" type="text" maxlength="300" autocomplete="off" enterkeyhint="send" placeholder="Devamını sor" class:list={[alan, "min-h-11 min-w-0 flex-1"]} />
+      <button type="submit" class={dugme}>Sor</button>
+    </form>
+
+    <section id="kitap-oner" class="mt-14 scroll-mt-28 border-t border-line pt-10" aria-labelledby="oner-baslik">
+      <h2 id="oner-baslik" class="font-display text-2xl font-semibold text-ink sm:text-3xl">Bana kitap öner</h2>
+      <p class="mt-2 text-ink-muted">Üç kısa soru, sonra {kayitlar.length} kitaplık raftan sana göre bir okuma yolu.</p>
+      <form class="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2" data-oner-form>
+        <div class="min-w-0">
+          <label for="oner-konu" class="block text-sm font-medium text-ink">Ne öğrenmek istiyorsun?</label>
+          <input id="oner-konu" name="konu" type="text" maxlength="200" autocomplete="off" aria-describedby="oner-uyari" placeholder="Örneğin: Python ile veri analizi" class:list={[alan, "mt-2 min-h-11"]} />
+        </div>
+        <div class="min-w-0">
+          <label for="oner-alan" class="block text-sm font-medium text-ink">Hangi alanda?</label>
+          <select id="oner-alan" name="alan" class:list={[alan, "mt-2 min-h-11"]}>
+            <option value="">Fark etmez</option>
+            {alanlar.map((k) => <option value={k.key}>{k.ad}</option>)}
+          </select>
+        </div>
+        <fieldset class="min-w-0 sm:col-span-2">
+          <legend class="text-sm font-medium text-ink">Bu konuda neredesin?</legend>
+          <div class="mt-2 grid grid-cols-1 gap-2 sm:grid-cols-3">
+            {(Object.keys(SEVIYELER) as (keyof typeof SEVIYELER)[]).map((k, i) => (
+              <label class="flex min-h-11 cursor-pointer items-center gap-3 rounded-xl border border-line px-4 text-ink has-checked:border-accent has-checked:bg-accent-soft has-checked:text-accent-strong has-focus-visible:outline-2 has-focus-visible:outline-accent">
+                <input type="radio" name="seviye" value={k} checked={i === 0} class="size-4 accent-(--accent)" />
+                {{ baslangic: "Yeni başlıyorum", orta: "Temelim var", ileri: "İleri düzey" }[k]}
+              </label>
+            ))}
+          </div>
+        </fieldset>
+        <div class="flex flex-wrap items-center gap-4 sm:col-span-2">
+          <button type="submit" class={dugme}>Kitap öner</button>
+          <p id="oner-uyari" class="text-sm font-medium text-ink" role="alert" data-oner-uyari hidden>Bir konu yaz ya da alan seç.</p>
+        </div>
+      </form>
+      <p class="sr-only" role="status" data-oner-durum></p>
+      <div class="mt-6 space-y-4 empty:mt-0" data-oner-sonuc></div>
+    </section>
+
+    <section class="mt-14 rounded-2xl border border-line p-4 text-sm text-ink-muted sm:p-6" aria-labelledby="neye-bakar">
+      <h2 id="neye-bakar" class="font-semibold text-ink">Neye bakarak cevap veriyor?</h2>
+      <p class="mt-2">
+        Sitedeki {yaziSayisi} yazıya, sesli özetlerin dökümlerine ve kitap notlarına bakar. Raftaki {kayitlar.length} kitabın {notluSayisi} tanesinin
+        içeriği sitede anlatılıyor; ötekilerin yalnız adını, yazarını ve alanını bilir. Bulamadığında bulamadığını söyler.
+      </p>
+    </section>
+  </div>
+</Base>
+
+<script>
+  import "@/features/ai/sor.ts";
+</script>

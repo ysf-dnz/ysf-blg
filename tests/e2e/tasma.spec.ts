@@ -4,7 +4,7 @@ import { expect, test, type Page } from "@playwright/test";
 // "orantısız genişlik" gösterir (/kutuphane 320–375 px'te 577 px'e açılıyordu). Taşan, kırpılmamış öğeler mesajda;
 // düzeltme o öğede (grid-cols-1, min-w-0, flex-wrap, break-words) — body'ye overflow-x: hidden DEĞİL.
 const KITAP = "1E9H87IkhEepEAO0KddTg2NzO_JoUZUJ2"; // pdf: kilit kartında önizleme paneli var
-const SAYFALAR = ["/", "/kutuphane", `/kutuphane/kitap/${KITAP}`, "/topluluk", "/kurslar", "/etkinlikler", "/kulupler", "/harita", "/lider", "/uyeler", "/gundem", "/u/elif-celik",
+const SAYFALAR = ["/", "/sor", "/kutuphane", `/kutuphane/kitap/${KITAP}`, "/topluluk", "/kurslar", "/etkinlikler", "/kulupler", "/harita", "/lider", "/uyeler", "/gundem", "/u/elif-celik",
   // Kitap yazısı (Instagram DM bağlantısından telefonla gelinir): tablo, kopyala bloğu, künye, harita
   "/yazilar/context-engineering"];
 
@@ -54,17 +54,22 @@ for (const width of [390, 420, 640, 768])
       });
   });
 
-// B5: yüzen Öğren/Üret çubuğu (fixed bottom-4) görünürken main'e alt boşluk verilir; kapatılınca kalkar
-test("yüzen çubuk görünürken içeriğin sonunda boşluk var, kapatınca kalkar (375 px)", async ({ page }) => {
+// Yüzen "Kütüphaneye sor" düğmesi bir ekran kaydırınca belirir, sayfa altı görününce çekilir (içeriğin sonunu örtmez)
+test("yüzen düğme ortada görünür, sayfanın başında ve sonunda gizlidir, kapatınca dönmez (375 px)", async ({ page }) => {
   await page.setViewportSize({ width: 375, height: 812 });
-  await page.goto("/", { waitUntil: "domcontentloaded" });
-  const altBosluk = () => page.locator("main#icerik").evaluate((m) => parseFloat(getComputedStyle(m).paddingBottom));
-  await expect(page.locator("#nudge-uret")).toBeVisible({ timeout: 10_000 }); // 4 sn sonra belirir
-  expect(await altBosluk()).toBeGreaterThanOrEqual(80);
+  await page.goto("/", { waitUntil: "load" });
+  const dugme = page.locator("#nudge-sor");
+  const kaydir = (y: number) => page.evaluate((top) => scrollTo({ top, behavior: "instant" }), y);
+  await expect(dugme).toBeHidden();
+  await kaydir(1200);
+  await expect(dugme).toBeVisible();
+  await kaydir(1e6);
+  await expect(dugme).toBeHidden();
+  await kaydir(1200);
   // dispatchEvent: dev araç çubuğu (<astro-dev-toolbar>) 375 px'te kapat düğmesinin tıklamasını yutuyor
-  await page.locator("#nudge-uret [data-nudge-kapat]").dispatchEvent("click");
-  await page.locator("#nudge-ogren [data-nudge-kapat]").dispatchEvent("click");
-  await expect.poll(altBosluk).toBeLessThan(80);
+  await dugme.locator("[data-nudge-kapat]").dispatchEvent("click");
+  await kaydir(1400);
+  await expect(dugme).toBeHidden();
 });
 
 // Kitap yazısı 375 px (Instagram uygulama içi tarayıcısı): tablo kendi kabında kayar, sayfa yana taşmaz

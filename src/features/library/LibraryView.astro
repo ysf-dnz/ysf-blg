@@ -96,6 +96,20 @@ const toplamKaynak = notebooks.reduce((s, n) => s + n.data.sourceCount, 0);
             {t("kutuphane.tumunuAc")}
           </button>
         </div>
+        <div class="mt-4 max-w-md">
+          <label for="raf-suz" class="sr-only">{t("kutuphane.suz")}</label>
+          <input
+            id="raf-suz"
+            type="search"
+            autocomplete="off"
+            enterkeyhint="search"
+            placeholder={t("kutuphane.suz")}
+            data-sonuc={t("kutuphane.suzSonuc")}
+            data-yok={t("kutuphane.suzYok")}
+            class="min-h-11 w-full rounded-xl border border-line bg-surface-raised px-4 text-base text-ink placeholder:text-ink-muted focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/30"
+          />
+          <p id="raf-suz-durum" role="status" class="mt-2 text-sm text-ink-muted empty:hidden"></p>
+        </div>
         {bookCategories.map((cat, i) => {
           const catBooks = books.filter(
             (b) => (b.data.category ?? "diger") === cat.key,
@@ -197,6 +211,8 @@ const toplamKaynak = notebooks.reduce((s, n) => s + n.data.sourceCount, 0);
 </section>
 
 <script>
+  import "./raf-suz.ts";
+
   document.addEventListener("astro:page-load", () => {
   const toggle = document.getElementById("raf-toggle");
   if (toggle) {

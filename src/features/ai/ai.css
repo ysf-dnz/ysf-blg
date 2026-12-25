@@ -1,0 +1,55 @@
+/* Yardımcı ekranlarının betikle çizilen parçaları (sor.ts, yazi.ts). Renkler tema değişkenlerinden. */
+.ai-cevap { color: var(--ink); line-height: 1.7; overflow-wrap: anywhere; }
+
+/* Metin içi kaynak numarası: küçük görünür, dokunma alanı ::after ile büyür */
+.ai-atif {
+  position: relative;
+  display: inline-block;
+  min-width: 1.35em;
+  margin-inline: 0.15em;
+  padding-inline: 0.3em;
+  border-radius: 0.4em;
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  font-size: 0.75em;
+  font-weight: 600;
+  line-height: 1.6;
+  text-align: center;
+  vertical-align: 0.15em;
+}
+.ai-atif::after { content: ""; position: absolute; inset: -0.5rem -0.35rem; }
+a.ai-atif:hover { background: var(--accent); color: var(--surface); }
+
+.ai-no {
+  display: grid;
+  place-items: center;
+  flex: none;
+  min-width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 0.4rem;
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.ai-secenek {
+  min-height: 2.75rem;
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  background: var(--surface);
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+}
+.ai-secenek:enabled:hover { border-color: var(--accent); }
+.ai-secenek:disabled { cursor: default; }
+.ai-secenek[data-durum="dogru"] { border-color: var(--accent); background: var(--accent-soft); color: var(--accent-strong); font-weight: 600; }
+.ai-secenek[data-durum="yanlis"] { border-style: dashed; border-color: var(--ink-muted); text-decoration: line-through; }
+
+.ai-nokta { display: inline-flex; gap: 0.25rem; }
+.ai-nokta i { width: 0.4rem; height: 0.4rem; border-radius: 50%; background: var(--accent); animation: ai-nokta 1.2s ease-in-out infinite; }
+.ai-nokta i:nth-child(2) { animation-delay: 0.15s; }
+.ai-nokta i:nth-child(3) { animation-delay: 0.3s; }
+@keyframes ai-nokta { 0%, 70%, 100% { opacity: 0.25; } 35% { opacity: 1; } }

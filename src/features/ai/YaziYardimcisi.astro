@@ -1,0 +1,58 @@
+---
+/**
+ * Yazı altı yardımcısı (Türkçe yazılar): özet, dört soruluk quiz, kütüphaneye soru ve sıradaki yazı.
+ * Sayfa statik kalır: Claude'a yalnız okur düğmeye basınca gidilir (/api/ai/yazi). Sıradaki yazıyı Claude değil
+ * sitenin kendi kuralı seçer (lib/ilgili.ts).
+ */
+import "./ai.css";
+import type { MarkdownHeading } from "astro";
+import { R } from "@/lib/routes.ts";
+
+interface Props {
+  slug: string;
+  headings: MarkdownHeading[];
+  siradaki?: { baslik: string; url: string };
+}
+const { slug, headings, siradaki } = Astro.props;
+const bolumler = headings.filter((h) => h.depth === 2).slice(0, 10);
+const dugme =
+  "min-h-11 cursor-pointer rounded-full border border-line bg-surface px-4 text-sm font-medium text-ink transition-colors hover:border-accent hover:text-accent aria-pressed:border-accent aria-pressed:bg-accent-soft aria-pressed:text-accent-strong";
+---
+
+<section
+  id="yazi-yardimcisi"
+  class="not-prose mt-10 max-w-[68ch] scroll-mt-28 rounded-2xl border border-line bg-surface-raised p-4 sm:p-6"
+  aria-labelledby="yazi-yardimcisi-baslik"
+  data-yazi-yardimci={slug}
+  data-pagefind-ignore
+>
+  <h2 id="yazi-yardimcisi-baslik" class="font-display text-xl font-semibold text-ink">Okudun, şimdi pekiştir</h2>
+  <div class="mt-4 flex flex-wrap gap-2">
+    <button type="button" class={dugme} data-yazi-is="ozet" aria-pressed="false">Özetini çıkar</button>
+    <button type="button" class={dugme} data-yazi-is="quiz" aria-pressed="false">Kendini dene</button>
+    <a href={R.sor} class:list={[dugme, "inline-flex items-center"]}>Aklına takılanı sor</a>
+  </div>
+  <div class="mt-5 space-y-4" data-yazi-sonuc aria-live="polite" hidden></div>
+  {
+    bolumler.length > 1 && (
+      <ul class="list-disc space-y-1.5 pl-5" data-yazi-basliklar hidden>
+          {bolumler.map((h) => (
+            <li>
+              <a href={`#${h.slug}`} class="text-accent hover:underline">{h.text}</a>
+            </li>
+          ))}
+        </ul>
+    )
+  }
+  {
+    siradaki && (
+      <p class="mt-5 border-t border-line pt-4 text-sm text-ink-muted">
+        Sırada: <a href={siradaki.url} class="font-medium text-accent hover:underline">{siradaki.baslik}</a>
+      </p>
+    )
+  }
+</section>
+
+<script>
+  import "./yazi.ts";
+</script>

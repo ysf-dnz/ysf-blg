@@ -20,6 +20,7 @@ const kalemler = [
   ["Puan defteri", "Kazanılan / harcanan puan, bekleyen puan, seviye, rozet, kurs ilerlemesi", "Topluluk ekonomisi, liderlik ve lig sıralaması", "Sözleşme", UYELIK],
   ["Kayıt imzası", "Kayıt anındaki IP adresinin gizli anahtarla özetlenmiş kısa hash'i (ham IP saklanmaz; ziyaret kayıtlarıyla eşleştirilemez)", "Davet puanı suistimalinin (aynı ağdan açılan çok sayıda hesap) tespiti", "Meşru menfaat", `${SAKLAMA_GUN.kayitImzasi} gün (inceleme süren hesapta karar verilene kadar)`],
   ["Davet ziyareti", "Davet bağlantısına tıklayan cihazın IP ve tarayıcı özetinin hash'i (kimlikle bağlanmaz)", "Hız sınırı, davet istatistiği", "Meşru menfaat", `${SAKLAMA_GUN.davetZiyareti} gün`],
+  ["Yapay zekâ soruları", "Kütüphaneye sorduğunuz soru ya da kitap isteği, cevap için Claude'u işleten Anthropic'e gönderilir; hesap bilginiz ve IP adresiniz gönderilmez. Sitemiz soru metnini saklamaz. Günlük sınır için IP adresinizin o güne özel, gizli anahtarla özetlenmiş kısa hash'i sayılır (ham IP saklanmaz)", "Soruyu cevaplama, kullanım sınırı", "Meşru menfaat", `Sayaç ${SAKLAMA_GUN.aiIstek} gün; soru metni Anthropic'te kural olarak 30 gün`],
   ["Suistimal işareti", "Kayıt imzası taramasının (aynı davet eden + aynı imzayla 24 saatte 5 ve üzeri hesap) sonucu ve yönetici kararı", "Liderlik / lig sıralaması, bekleyen puanın tutulması", "Meşru menfaat", "Yönetici kaldırana kadar"],
   ["Etkinlik", "Kayıt, giriş zamanı ve yöntemi, okutan görevli, davet eden, öncelikli koltuk, değerlendirmeniz", "Etkinlik katılımı ve puan; katılımcı listesi (ad, kullanıcı adı, giriş zamanı) etkinliği düzenleyen üyeye ve yöneticiye CSV olarak verilir", "Sözleşme", UYELIK],
   ["Mesajlar", "Üyeler arası özel mesaj metni ve okunma anı", "Üyeler arası iletişim, şikâyet incelemesi", "Sözleşme", UYELIK],
@@ -39,7 +40,7 @@ const kalemler = [
       </p>
       <p>
         Kişisel verileriniz satılmaz ve reklam amacıyla üçüncü kişilerle paylaşılmaz. Giriş hizmeti Clerk, veri tabanı
-        Neon ve barındırma Vercel yurt dışında sunucu kullanır; aktarım bu hizmetlerin sözleşmeleriyle sınırlıdır.
+        Neon, barındırma Vercel ve yapay zekâ cevapları için Anthropic yurt dışında sunucu kullanır; aktarım bu hizmetlerin sözleşmeleriyle sınırlıdır.
         Harita karoları OpenStreetMap'ten, kurs videoları YouTube'dan (çerezsiz oynatıcı), kitaplar Google Drive ve
         NotebookLM'den doğrudan tarayıcınıza yüklenir; bu servisler isteği yapan IP adresinizi görür.
       </p>
@@ -88,7 +89,7 @@ const kalemler = [
         <a href="/uye/profil">profil ayarlarından</a> değiştirebilirsiniz. Hesabınızın kapatılmasını iletişim
         kanallarından isteyebilirsiniz; talep elle işlenir ve kişisel alanlar anonimleştirilir.
       </p>
-      <p class="text-sm text-ink-muted">Son güncelleme: 2 Aralık 2026.</p>
+      <p class="text-sm text-ink-muted">Son güncelleme: 25 Aralık 2026.</p>
     </div>
   </article>
 </Base>

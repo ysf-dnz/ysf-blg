@@ -4,7 +4,7 @@
  * Her iş cron_runs (job, period_key UNIQUE) ile idempotent: aynı dönem
  * ikinci kez çalışmaz; endpoint elle de güvenle tetiklenebilir.
  * İşler: bayat görev, sezon, ayın kitabı, özel ligler, suistimal taraması, bekleyen puanlar,
- * davet ziyaret temizliği, etkinlik sonrası (düzenleyen payı + iyi değerlendirme), canlılık havuzu.
+ * davet ziyaret temizliği, yapay zekâ sayacı temizliği, etkinlik sonrası (düzenleyen payı + iyi değerlendirme), canlılık havuzu.
  */
 import type { APIRoute } from "astro";
 import { and, desc, eq, lt, sql } from "drizzle-orm";
@@ -17,6 +17,7 @@ import { canlilikHavuzuDagit, imzalariUnut, suistimalTara } from "@/lib/ekonomi.
 import { isoHafta, sonTamamlananHafta } from "@/lib/economy.ts";
 import { CANLILIK_ILK_HAFTA } from "@/lib/points.ts";
 import { SAKLAMA_GUN } from "@/lib/economy.ts";
+import { kotaTemizle } from "@/lib/ai/kota.ts";
 
 export const prerender = false;
 
@@ -189,6 +190,10 @@ export const GET: APIRoute = async ({ request }) => {
   // olan hesaplara bakar; işaretli hesabın imzası karar verilene dek kalır — "Kümeyi temizle" kümeyi görsün)
   const imza = await birKezCalistir("imza-temizlik", bugun, () => imzalariUnut());
   if (imza !== undefined) rapor.imzaTemizlik = imza;
+
+  // 6c) Yapay zekâ sayaç satırları (günlük takma ad; soru metni zaten yazılmaz) SAKLAMA_GUN.aiIstek (2) gün durur
+  const aiIstek = await birKezCalistir("ai-istek-temizlik", bugun, () => kotaTemizle(SAKLAMA_GUN.aiIstek));
+  if (aiIstek !== undefined) rapor.aiIstekTemizlik = aiIstek;
 
   // 7) Etkinlik sonrası (ADR 0001 K2 — bekleyen satır YOK, canlı sayım): bitişten 48 saat sonra
   // düzenleyen payı (min(giriş,100)×5), 7 gün sonra iyi değerlendirme (+50). Etkinlik başına
