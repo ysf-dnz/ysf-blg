@@ -1,0 +1,289 @@
+{
+  "surum": 1,
+  "dil": "tr",
+  "sureSn": 1640,
+  "kaynak": "Yerel konuşma tanıma (ggml-large-v3-turbo)",
+  "olusturuldu": "2027-01-01",
+  "paragraflar": [
+    {
+      "sn": 0,
+      "metin": "Şu an dünyada yaklaşık 700 milyon insan karşısındaki makineyle sanki böyle... Terapistiyle falan dertleşiyor gibi değil mi? Aynen öyle yani terapistiyle ya da hani en yakın arkadaşıyla konuşuyormuş gibi sohbet ediyor. Kesinlikle. Sen de düşün belki geçen hafta yaptın bunu oraya girip şey ediyorsun işte haftada 3 gün asfaltta koşuyorum dizlerimde biraz hassasiyet var."
+    },
+    {
+      "sn": 26,
+      "metin": "Bana çok pahalı olmayan ama böyle yastıklaması iyi bir model önerir misin falan diye uzun uzun anlatıyorsun. Hem de hiç üşenmeden baya detaylı bir şekilde. Evet evet ama hani sadece birkaç yıl önce aynı arama motoruna girip şey yazan bizdik en iyi koşu ayakkabısı 2025 ucuz. Bağlaç falan yok tabii tamamen robotik."
+    },
+    {
+      "sn": 46,
+      "metin": "Aynen robot gibi anahtar kelimeleri diziyorduk. İşte kullanıcı davranışındaki bu devasa sismik kayma yıllardır hani o üzerine titrediğimiz dev bütçeler ayırdığımız geleneksel SEO'yu yani arama motoru optimizasyonu şu an itibariyle devre dışı bırakıyor. Ya da en azından bildiğimiz halini tamamen değiştiriyor diyelim."
+    },
+    {
+      "sn": 68,
+      "metin": "Kesinlikle madem bilgiyi arama şeklimiz değişiyor o bilgiyi bize ulaştırmaya çalışan sistemlerin matematiği de kökünden değişmek zorunda. İşte bugün bu derinlemesine incelemede Rheinwerk Computing tarafından yayınlanan çok kapsamlı bir kaynağı masaya yatırıyoruz. Gerçekten dijital pazarlamanın kurallarını baştan aşağı yeniden yazan bir kitap bu."
+    },
+    {
+      "sn": 91,
+      "metin": "Evet konumuz GEO yani Generative Engine Optimizasyonu. Üretken motor optimizasyonu diyebiliriz herhalde. Görevimiz çok net bu yeni üretken yapay zeka çağında sistemlerin o kendi kendine kurduğu kusursuz cümlelerin içinde görünmez olmamak. Sen de hoş geldin bu arada. Hoş bulduk. Hani dedin ya robotik kelimeler yazıyorduk diye. Karşımızda artık sadece o anahtar kelimeleri eşleştiren, senin sitendeki etiketleri okuyup seni böyle bir fihriste yerleştiren aptal bir kütüphane sistemi yok."
+    },
+    {
+      "sn": 125,
+      "metin": "Çok daha fazlası var artık. Kesinlikle. Bağlama anlayan, okuduğunu sentezleyen ve sıfırdan tamamen benzersiz cümleler kuran üretken sistemler var. Yani işte ChatGPT, Perplexity veya Google'ın o devasa yapay zeka özetleri var ya, AI Overviews. Evet o özetler her aramada karşımıza çıkmaya başladı zaten."
+    },
+    {
+      "sn": 148,
+      "metin": "Aynen öyle. Bu sistemler internetin üzerine böyle yepyeni bir katman olarak yerleşti aslında. Artık mesele bir arama sonucunda sadece mavi bir link olarak listelenmek değil. Yani o ilk sayfada çıkma takıntısı bitiyor mu? Bitiyor. Asıl mesele bu yapay zeka sistemlerinin zihninde güvenilir bir varlık olarak konumlanabilmek."
+    },
+    {
+      "sn": 169,
+      "metin": "Yani eğer içerik üretiyorsan, markanı büyütmeye çalışıyorsan veya hani sadece bilginin peşindeysen bile bu yeni mimarinin dilini çözmek zorundasın. O zaman bu yeni mimarinin temelindeki o kullanıcı devrimine bir bakalım. Hani o devasa sayılara. Kaynaktaki OpenAI verilerini incelediğimde manzara çok daha korkutucu."
+    },
+    {
+      "sn": 192,
+      "metin": "Yani korkutucu derken inanılmaz bir boyuta ulaşıyor. Rakamlar gerçekten sarsıcı. Haftalık aktif 700 milyon kullanıcıdan bahsediyoruz yahu. Yani bu dünya yetişkin nüfusunun yüzde 10'u falan demek. Ve giderek de artıyor. Kesinlikle. Ve hani eğer bu insanların ofislerinde oturup sadece işte Excel formülleri yazdırdığını falan düşünüyorsan çok büyük bir yanılgı içindesin."
+    },
+    {
+      "sn": 217,
+      "metin": "Aynen. Olay sadece iş değil artık. Veriler diyor ki kullanımın yüzde 70'i tamamen işle ilgisiz. Vay be. Yüzde 70. Evet. Bildiğin günlük yaşam soruları. Yani akşam yemeğinde ne pişireceğinden tut çocuğunun uyku problemine kadar her şeyi soruyorlar. Google tarafına baktığımızda da yapay zeka özetleri ayda 2 milyar insan tarafından tüketiliyor."
+    },
+    {
+      "sn": 242,
+      "metin": "Bu arada Claneo'nun yaptığı çok çarpıcı bir araştırma var bu kaynakta. Nedir o? İnsanların yüzde 33'ü arama rutinlerine bu sohbet robotlarını çoktan entegre etmiş durumda. Yani 3 kişiden biri. Çok ciddi bir oran bu. Öyle. Özellikle genç neslin dağlanış modeli geleceğin nasıl şekilleneceğini bağırarak söylüyor bize. Gençler bu araçları böyle bir arama motoru gibi değil de fikir veren o dağınık düşüncelerini toparlayan bir öğrenme partneri olarak görüyor."
+    },
+    {
+      "sn": 268,
+      "metin": "Öğrenme partneri çok doğru bir tabir. Gençlerin bu yaklaşımı aslında bilginin tüketilme formatındaki o yapısal değişikliği gösteriyor bize. Geleneksel arama motoru hani sana sadece kapıları gösterir ya. Evet. Linkleri dizer alt alta. Hangi kapıdan gireceğine sen karar verirsin. İçeri girip o metni sen okursun. Ama üretken yapay zeka o kapılardan senin yerine giriyor, içerideki 10 farklı kitabı okuyor, sentezliyor ve sana hazır bir hap sunuyor."
+    },
+    {
+      "sn": 295,
+      "metin": "Süper bir rahatlık aslında bu. Tabii ki. İnsan zihni bu kadar hızlı sentezlenmiş ve bir de diyalog formatında sunulan o bilgiyi gidip 10 farklı sekmeyi açmaya her zaman tercih edecektir. Bu yüzden bu günlük kullanım rakamları geçici bir heves değil. İnsan beyninin minimum enerjiyle maksimum bilgiye ulaşma eğilimi bu."
+    },
+    {
+      "sn": 316,
+      "metin": "Tamam ama bir dakika. Burada biraz durmamız lazım. İtiraz edeceğim bir nokta var. Tabii dinliyorum. Bu rakamlar çok etkileyici. Eyvallah. İnsan beyninin tembelliğe yatkın olduğu da kesinlikle doğru. Ama aynı raporun ilerleyen sayfalarına baktığımda Google'ın o geleneksel arama motoru olarak hala %77 gibi ezici bir pazar payı var."
+    },
+    {
+      "sn": 337,
+      "metin": "Doğru. E şimdi eğer yapay zeka her şeyi bu kadar mükemmel sentezliyorsa neden hala milyarlarca insan o klasik arama çubuğunu kullanmaya devam ediyor? Yani sadece teknoloji dünyasında yankılanan bir hayalden mi bahsediyoruz yoksa insanlar gerçekten o klasik aramayı bırakmak istemiyor mu?"
+    },
+    {
+      "sn": 358,
+      "metin": "Çok yerinde bir soru. İnsanlar geleneksel aramayı terk etmiyor çünkü yapay zekaya henüz %100 güvenmiyorlar. Hah işte mesele bu. Güven. Aynen. Kaynak metin bu durumu hani hibrit arama kavramıyla açıklıyor. Kullanıcılar yapay zekayı bir süzgeçten geçiriyor aslında. Nasıl yani? Teyit mi ediyorlar? Aynen öyle. Süreç şöyle işliyor bak."
+    },
+    {
+      "sn": 379,
+      "metin": "Kullanıcı kafasındaki o karmaşık sorunu önce yapay zekaya döküyor. İlk kıvılcımı oradan alıyor. Seçenekleri görüyor. Ama iş spesifik bir bilgiyi doğrulamaya gelince mekanizma tamamen değişiyor. Yani detaya inmek istediğinde mi? Evet. Mesela yapay zeka ona diyor ki işte Antalya'daki şu otel çocuklu aileler için çok uygundur."
+    },
+    {
+      "sn": 402,
+      "metin": "Kullanıcı bunu alıyor ama hemen inanmıyor. Gidip o otelin bu yılki fiyatlarına işte gerçek müşteri yorumlarına bakmak için tekrar geleneksel arama motorlarına dönüyor. Anladım. Şikayet var mı diye forumlara giriyor. Haritaları açıp konumuna bakıyor falan. Kesinlikle. Yani yapay zeka keşfin o ilk başlangıç noktası oluyor."
+    },
+    {
+      "sn": 422,
+      "metin": "Geleneksel arama ise doğrulamanın son durağı. Vay canına. Bak eğer kullanıcılar o ilk ilhamı, o geniş keşif aşamasını yapay zekadan alıyorsa, yıllardır ezberlediğimiz o pazarlama hunisi var ya hani. Funnel dediğimiz şey? Evet funnel. O en tepeden kırılmış demektir. Şöyle düşün, markalar yıllarca o meşhur AIDA modeli üzerine strateji kurdu."
+    },
+    {
+      "sn": 445,
+      "metin": "Neydi bu? Farkındalık. İlgi, arzu ve eylem. Pazarlamanın alfabesi yani. Turizm şirketinin blog yazısına tıklardın, markayla ilk kez orada tanışırdın. Yani huninin en üstü farkındalık aşaması sitende gerçekleşiyordu. Tam olarak o. Farkındalık senin web sitende oluyordu. Ama artık bu aramayı yaptığında yapay zeka özeti sana Kanarya Adaları, Kıbrıs, Antalya diye çok güzel detaylı bir liste veriyor."
+    },
+    {
+      "sn": 473,
+      "metin": "Markanın sitesine gitmene falan hiç gerek kalmıyor. Yani yapay zeka o tanışma anını gasp ediyor diyorsun. Tam anlamıyla gasp ediyor, evet. Gasp ediyor çünkü platformların tüm o temel dinamiği değişti. Kaynakta push yani itme ve pull yani çekme platformları üzerinden bir analiz var. Bu durumu harika özetliyor aslında."
+    },
+    {
+      "sn": 493,
+      "metin": "Nedir o itme çekme olayı tam olarak? Şöyle TikTok veya Instagram falan bunlar birer push platformudur. Sen bir şey talep etmezsin. Sadece algoritmanın o anki tahminine göre önüne içerik iterler. Kaydırırken önüne düşer sürekli. Aynen. Bu da pazarlamada hedef kitle israfı dediğimiz duruma yol açar. Reklamı herkese boca edersin, bütçenin yarısı çöpe gider."
+    },
+    {
+      "sn": 516,
+      "metin": "Sen orada sadece komik videoyu izlemek isterken karşına aniden bir koşu bandı reklamı çıkar. Doğru. Hiç alakam olmayan şeyler görüyorum bazen. Ama geleneksel arama ve bu yeni yapay zeka sistemleri pull yani çekme platformları. Kullanıcı oraya doğrudan bir niyetle gelir. Bilgiyi kendisi çeker. Bir amacı var yani."
+    },
+    {
+      "sn": 536,
+      "metin": "Kesinlikle. Ve sen bu çekme eyleminin merkezinde yer almak istiyorsan, o üretilmiş yapay zeka yanıtının içine girmek istiyorsan bunu parayla yapamazsın. Reklam vererek oraya sızamıyoruz yani. Ya bu bana şunu hatırlattı. Hani eskiden bir kütüphaneye gidip fihrist çekmecelerini falan karıştırıyorduk. Hangi kitabın hangi rafta olduğunu bulup kendimiz okuyorduk."
+    },
+    {
+      "sn": 569,
+      "metin": "Evet. O SEO'ydu işte. Aynen. O nasıl yo diyorduk. Şimdi ise kütüphaneye giriyoruz. Dünyanın en zeki içerideki tüm kitapları hatmetmiş olan o müthiş kütüphanecisinin karşısına oturup diyoruz ki bana şu konuyu özetle. Çok güzel bir benzetme. Değil mi? Ve eğer yazar bizsek, o kütüphanecinin bizim kitabımızı o masanın altından çıkarıp tavsiye etmesini istiyorsak, adamın beyninin nasıl çalıştığını anlamak zorundayız."
+    },
+    {
+      "sn": 595,
+      "metin": "Kitapları nasıl tasnif ediyor bunu bilmemiz lazım. Kesinlikle öyle. Ama kaynağa baktığımda bu kütüphanecinin beynini anlamak için karşımıza bir sürü korkutucu teknik terim çıkıyor. Yani halüsinasyon diyor, LLMler diyor, grounding falan diyor. Bu makineyle konuşmanın mekaniği gerçekten nasıl işliyor? Biz ne yapacağız?"
+    },
+    {
+      "sn": 617,
+      "metin": "Bak şimdi. Kütüphanecinin beynini anlamak için önce onun aslında bir bilgi deposu değil, devasa bir matematiksel olasılık motoru olduğunu kabul etmemiz lazım. Olasılık motoru derken? Şöyle düşün. Büyük dil modelleri yani LLMler senin kurduğun cümleden sonra gelebilecek en yüksek olasılıklı kelimeyi tahmin ederek çalışıyor."
+    },
+    {
+      "sn": 637,
+      "metin": "Yani cümleyi tahmin ederek mi tamamlıyor? Aynen. Ancak doğaları gereği her şeyi bilemezler ve çok kritik bir zaafları var. Halüsinasyon görmeye çok yatkındırlar. Yapay zekanın yalan söylemesi dediğimiz şey bu mu? Evet, tam olarak o. Çok ikna edici bir tonla, harika akıcı bir dille sana tamamen uydurma bir bilgi verebilirler."
+    },
+    {
+      "sn": 658,
+      "metin": "Çünkü motorun tek amacı istatistiksel olarak mantıklı bir cümle kurmaktır, gerçeği söylemek değil. İnanılmaz. Tam bu noktada sanırım grounding yani temellendirmek kavramı devreye giriyor anladığım kadarıyla. Hani makinenin sadece kendi hayal gücüyle uydurmaması için. Evet, onu dış dünyaya yani gerçek verilere zincirlemeniz gerekiyor."
+    },
+    {
+      "sn": 680,
+      "metin": "Grounding, sistemin dış dünyadan teyit edilmiş verileri çekip kendi yanıtını o veriler üzerine inşa etmesidir. Referans alıyor yani. Aynen öyle. Bunu yapmak için de RAC yani Retrieval Augmented Generation dediğimiz bir teknoloji kullanıyorlar. Kütüphaneci sadece kendi o ezberdeki eski bilgilere güvenmek yerine o an internete çıkıyor, güvenilir kaynakları tarıyor ve o anki gerçek belgelere dayanarak sana yanıt üretiyor."
+    },
+    {
+      "sn": 704,
+      "metin": "O zaman GSO'nun temel amacı da o kütüphaneci dış dünyaya baktığında göreceği en sağlam kaynak olmak diyebilir miyiz? Kesinlikle öyle. Gözüne ilk çarpacak en güvenilir temellendirme kaynağı sen olmalısın. Peki ya kütüphaneci bizim kaynağımıza baktığında onu nasıl okuyor?"
+    },
+    {
+      "sn": 724,
+      "metin": "Yani kelime kelime okumadığını artık biliyoruz kaynakta hani şu token ve chunk kavramlarından bahsedilmiş. Geleneksel SEO'da bir kelimenin sayfada kaç kez geçtiğine falan bakardık. Evet kelime sayardık. Şimdi yapay zeka metinleri token dediğimiz hece veya kelime parçacıklarına bölüyor."
+    },
+    {
+      "sn": 745,
+      "metin": "Tokenları birer lego parçası gibi düşünelim. Hani tek başlarına sadece küçük plastik bloklar ama chunk dediğimiz kavram bu lego parçalarının bir araya gelerek oluşturduğu bilgi lokmaları diyelim. Anlamlı bütünler yani. Evet yani yapay zekaya böyle fırlattığımız dağınık legolar değil de önceden düzgünce monte edilmiş pencereler, kapılar sunuyoruz."
+    },
+    {
+      "sn": 769,
+      "metin": "Peki biz içeriğimizi düzgün chunklara ayırmazsak makinenin kafası nasıl karışıyor? Eğer içeriğini böyle bilgi yoğunluğu yüksek, bağımsız modüller yani chunklar halinde kurgulamazsan yapay zeka senin metninin bağlamını tamamen kaybeder. Nasıl yani bağlam nasıl kayboluyor? Şöyle somutlaştıralım."
+    },
+    {
+      "sn": 790,
+      "metin": "Diyelim ki birinci paragrafta yeni çıkan bir elektrikli arabadan bahsediyorsun. İkinci paragrafta da işte onun bataryası çok uzun süre dayanıyor diye bir cümleye başlıyorsun. Tamam gayet normal bir yazı. İnsan okuduğunda o onun kelimesinin arabayı işaret ettiğini hemen anlar değil mi? Tabii ki anlar. Ancak yapay zeka senin metnini işlerken sadece o ikinci paragrafı bir chunk olarak çekip alırsa o onun kelimesi havada kalır."
+    },
+    {
+      "sn": 818,
+      "metin": "Makine o bataryanın bir telefona mı ait, arabaya mı ait olduğunu bilemez. Aaa işte o zaman halüsinasyon başlıyor. Aynen öyle. Riski doğurmuş oluyorsun. Bu yüzden iyi bir geo stratejisinde senin yazdığın her paragraf, her alt başlık kendi içinde bütünleşik olmak zorunda. Bağlamı koparmayacağız yani."
+    },
+    {
+      "sn": 838,
+      "metin": "Kesinlikle. Zamirler yerine sürekli o ana nesneyi belirtmelisin ki kütüphaneci metninin sadece bir kısmını cımbızladığında anlam bozulmasın. Ya bu arada kaynakta tokenizasyon hatalarıyla iliği inanılmaz çarpıcı bir detay daha var. Bu URL uydurma meselesi. O çok ilginç bir konu evet. Yapay zeka senin web adreslerini de bu lego parçalarına yani tokenlara bölüyor."
+    },
+    {
+      "sn": 863,
+      "metin": "Eğer sitendeki link yapısı karmaşıksa hani chunkları doğru kurgulayamamışsan sistem senin ana domain adresini doğru hatırlıyor. Mesela derim ki senin markan.com'u biliyor. Ana sayfayı biliyor. Ama o adresin sonundaki uzantıları var ya sırf o bahsettiğin olasılık motoru mantığıyla oraları tamamen baştan uydurabiliyor."
+    },
+    {
+      "sn": 884,
+      "metin": "Kafasına göre link üretiyor yani. Evet kullanıcı da o özet ekranında senin markanın tıklanabilir linkini görüyor. Sen de şey diyorsun harika bana referans verdi ama adam bir tıklıyor sitede aslında hiç var olmayan tamamen hayal ürünü bir 404 sayfasına düşüyor. Sayfa bulunamadı hatası. İşte o URL halüsinasyonları senin teknik altyapının ne kadar hayati olduğunu çok iyi kanıtlıyor aslında."
+    },
+    {
+      "sn": 911,
+      "metin": "Senin içerik hiyerarşin, o site haritan, link yapıların falan yapay zekayı doğru önlendirecek kadar net olmalı. Yoksa seni bulamıyor makine. Bulsa bile yanlış yere gönderiyor. Ama iş sadece teknik yapıyla da bitmiyor. Asıl büyük devrim kelimelerin anlamlandırılma şeklinde yaşanıyor. Kaynaktaki o vector embeddings yani vektör yerleştirmeleri kavramı var ya."
+    },
+    {
+      "sn": 934,
+      "metin": "Evet o çok kritik. O kavram geleneksel anahtar kelime optimizasyonunun tabutuna çakılan son çivi gerçekten. Yani kelime salatası devri kesin olarak bitti diyebilir miyiz? Hani eskiden sayfanın görünmez bir yerine arka planla aynı renkte beyaz yazıyla en iyi araba ucuz araba yazıp algoritmaları falan kandırırdık."
+    },
+    {
+      "sn": 956,
+      "metin": "O ilkel dönemler çok geride kaldı artık. Vektör yerleştirmeleri diyor ki kelimeler artık kelime olmaktan çıkıyor. Çok boyutlu matematiksel bir uzayda koordinatlara sayılara dönüşüyor. Ya bu koordinat sistemi tam olarak nasıl çalışıyor Allah aşkına? Şöyle anlatayım. Hani birisi sıfırdan yüze hızlanma diye bir arama yaptığında eski arama motoru senin sayfanın içinde sadece o hızlanma kelimesini veya yüz rakamını arardı."
+    },
+    {
+      "sn": 986,
+      "metin": "Metin eşleştirme yapardı. Evet ama vektör veritabanı kelimeleri değil o kavramların birbiriyle olan anlamsal ilişkisini bir haritaya döküyor. Mesela jaguar kelimesini düşünelim. Eski sistem bunun ormandaki vahşi bir hayvan mı yoksa lüks bir otomobil markası mı olduğunu kolayca ayırt edemezdi. İkisi de jaguar sonuçta."
+    },
+    {
+      "sn": 1007,
+      "metin": "Ancak vektör uzayında kelimeler binlerce boyutta sayılara dönüştürülüyor. Eğer senin metnin bir araba incelemesi ise o yazının içindeki jaguar, işte beygir gücü, motor hacmi ve sıfırdan yüze gibi kavramların vektör koordinatları birbirine çok yakındır. Orada devasa bir anlam kümesi oluşur. Anladım orman veya kedi ailesi kelimeleri o zaman çok uzaklarda kalıyor."
+    },
+    {
+      "sn": 1031,
+      "metin": "Aynen öyle. Milyonlarca ışık yılı uzakta kalıyor o mahalleden. Yani yapay zeka benim sayfama baktığında aslında kelimeleri falan saymıyor. Benim içeriğimin o çok boyutlu matematiksel uzayda hangi anlamsal mahalleye düştüğüne bakıyor. Çok doğru. Tam olarak o mahalleye bakıyor. Sen içeriğini üretirken bir kelimeyi kaç kez geçirdiğini değil, o konunun anlamsal derinliğini ne kadar iyi yansıttığını düşünmelisin artık."
+    },
+    {
+      "sn": 1057,
+      "metin": "Kaliteye bakıyor resmen. Kesinlikle. Semantik veritabanı konuyu böyle yüzeysel geçen bir metin ile, alt başlıklarıyla, teknik detaylarıyla işleyen bir metni saniyeler içinde ayırt ediyor. O kütüphaneci her zaman en zengin mahalleye yani bağlamı en güçlü kuran metne gider. Tamam, o zaman işin mekaniğini çözdük diyelim, pencerelerimizi doğru monte ettik, kütüphanecinin matematiksel uzayında da harika bir mahalleye yerleştik."
+    },
+    {
+      "sn": 1085,
+      "metin": "Güzel. Peki ama tüm bu çabanın sonunda sahnede nasıl görüneceğiz? Yani başarı dediğimiz şey o üretken sistemin ekranında nasıl somutlaşıyor? Kitap bu hedeflere Mansions ve Stations diye ikiye ayırmış. Yani bahsedilme ve atıf diyoruz bunlara. Evet, benim anladığım kadarıyla Mansions hani marka adımızın o üretilen metin içinde son derece doğal bir şekilde sanki tarafsız bir tavsiye gibi geçmesiz."
+    },
+    {
+      "sn": 1111,
+      "metin": "Tam olarak öyle. Mesela kullanıcı diyor ki tablet alacağım önerim var mı? Sistemin cevabı şu. Eğer bütçen kısıtlıysa Amazon Fire alabilirsin ama profesyonel çizim falan yapacaksan iPad tercih etmelisin. Ortada tıklanacak bir link falan yok ama marka doğrudan kullanıcının zihnine kazanıyor. Mansions gerçekten paha biçilemez bir marka konumlandırması."
+    },
+    {
+      "sn": 1134,
+      "metin": "Çünkü bu doğrudan o tarafsız kütüphanecinin sana kişisel tavsiyesi gibi algılanıyor kullanıcı tarafında. Ya reklam olmadığı için çok daha güvenilir geliyor tabii. Tüketici için bunun güvenilirlik kat sayısı herhangi bir paralı reklamdan 100 kat falan daha fazla. Diğer yandan citations yani atıflarsa işin doğrudan web trafiğine dönüştüğü yer oluyor."
+    },
+    {
+      "sn": 1156,
+      "metin": "Linklerin olduğu yer mi? Evet. Yapay zeka sana cümleyi kuruyor. Sonuna küçük tıklanabilir bir referans numarası veya ekranın köşesine bir atıf kutusu hani o citation box dedikleri şeye ekliyor. Kullanıcı detayı merak edince o linke tıklayıp seni sitene geliyor. İşte tam bu noktada Rheinwerk'in kitabı Gio'yu bence çok ilginç bir ekonomik bir kavramla tanımlıyor."
+    },
+    {
+      "sn": 1181,
+      "metin": "Güven malı diyor. Almanca tabiriyle Vertrauensgut. Çok kritik bir kavram o. Evet. Güven malı meselesini biraz açalım. Çünkü şirketlerin bütçeleri falan söz konusu olduğunda bu çok hayati bir ayrım. Pazarda malları üçe ayırıyor kitap. Birincisi bilgi malı. Mağazaya girersin bir tişörtü eline alırsın."
+    },
+    {
+      "sn": 1201,
+      "metin": "Kumaşına dokunur. Kalitesini o an anlarsın. Dokunarak anlarsın. İkincisi deneyim malı. Bir restorana gidersin, yemeği yersin ve o an o mekanın iyi mi kötü mü olduğunu deneyimlersin. Üçüncüsü ise işte bu güven malı. Yani arabanı tamirciye bırakmak veya bir cerraha ameliyat olmak gibi. Uzmanı olmadığın için sonucu hemen bilemezsin."
+    },
+    {
+      "sn": 1223,
+      "metin": "O an bilemezsin ki sonuçları ancak uzun vadede yaşayarak görürsün. Güvenmek zorundasındır. Kitap diyor ki, geo da bir güven malıdır. Evet, bugünden yarına sonuç veren bir şey değil. Yani geleneksel SEO'daki gibi, bugün backlink alayım, basayım parayı, yarın birinci sıraya çıkayım olayı yok."
+    },
+    {
+      "sn": 1244,
+      "metin": "Yapay zekanın senin otoriteni kabul etmesi uzun vadeli bir kalite inşası gerektiriyor. Çok doğru bir özet oldu. Ama tam bu noktada benim sahadan gerçek dünyaya dair bir itirazım var. Nedir o? Diyelim ki ben bir pazarlama müdürüyüm. Ekibimden geo için böyle devasa bir bütçe istedim. Ama bu bir güven malıysa ve karşımızdaki yapay zeka sistemleri, o Google'ın veya OpenAI'ın kapalı kutu algoritmalarıyla çalışıyorsa..."
+    },
+    {
+      "sn": 1274,
+      "metin": "Black box diyoruz onlara. Evet, o black boxlar. Ben patronuma veya müşterime yatırdıkları o milyonların işe yaradığını nasıl kanıtlayacağım abi? Geleneksel SEO'daki gibi anlık sıra takiplerimiz, net tıklama oranlarımız da yok. Karanlıkta el yordamıyla sadece ya bize güvenin, çok kaliteli içerik yapıyoruz diyerek mi ilerleyeceğiz?"
+    },
+    {
+      "sn": 1297,
+      "metin": "Bu şirketlerin şu an inanılmaz zorlandığı bir nokta gerçekten. Evet, o algoritmaların içi kapalı bir kutu. Ancak tamamen kör uçuşu yapmıyoruz. Elimizde ölçülebilir metrikler yalaş yalaş oluşuyor. Mesela ne ölçebiliyoruz? Birincisi referral trafik, yani yönlendirme trafiği. Bu sistemlerden sitene doğrudan tıklanarak gelen trafiği artık ayrıştırabiliyoruz."
+    },
+    {
+      "sn": 1321,
+      "metin": "Hangi atıfların gerçekten insana dönüşüp sitene indiğini gelişmiş analitik araçlarıyla görebilirsin? ChatGPT'den geldi falan diye görebiliyoruz yani. Aynen öyle. İkincisi de yeni nesil marka takip araçları çıktı. Mesela PKI veya Rank Scale gibi sistemler var. Bunlar senin markanın bu üretken modellerde ne sıklıkla menşin edildiğini ölçüyor."
+    },
+    {
+      "sn": 1344,
+      "metin": "Vay ne kadar önerildiğimi görüyorum yani. Evet, hangi rakiplerinle yan yana anıldığını ve en önemlisi hangi duygu tonuyla bahsedildiğini ölçümlüyor. Yani yapay zeka senin ürününden bir çözüm olarak mı bahsediyor yoksa işte bir problem örneği olarak mı? Bunu raporlayabiliyoruz artık."
+    },
+    {
+      "sn": 1364,
+      "metin": "Süpermiş bu. Tabii yönetim kurullarına anlatılması gereken bir başka stratejik gerçek daha var. O da şu, bu kapalı kutularda eskisi gibi kafalarına göre takılamıyorlar. Ne açıdan? Telif hakkı davaları, işte yalan bilgi yayma suçlamaları, halüsinasyon falan derken bu sistemler her geçen gün şeffaflaşmaya, referans göstermeye mecbur kalıyor hukuken."
+    },
+    {
+      "sn": 1389,
+      "metin": "O baskıdan bahsediyorsun. Kesinlikle çok haklısın. Yani o grounding mimarisi geliştikçe makine uydurmayı bırakıp senin kaliteli verine muhtaç hale geliyor. Sen eğer o niş alandaki en derin, en kaliteli bilgiyi hani az önce anlattığımız o çanklar halinde düzgünce kurgularsan, o makine eninde sonunda seni bulup referans göstermek zorundadır."
+    },
+    {
+      "sn": 1414,
+      "metin": "Makine artık kaliteyi okumayı öğreniyor, evet. Aynen öyle. Tüm bu anlattıklarımızı böyle stratejik bir temele oturtursak artık internette var olmanın kuralı arama motoru botunu kandırmak için kelime oyunu yapmak falan değil. Hedefin içeriğini bir yapay zekanın o semantik derinliğine uygun modüller halinde inşa etmek olmalı."
+    },
+    {
+      "sn": 1434,
+      "metin": "Eski dünyanın o ucuz tıklama hileleri öldü diyorsun. Öldü. Bağlamı inşa edemeyen, konuyu çok boyutlu vektör uzayında ele alamayan her marka o devasa kütüphanenin tozlu raflarında unutulmaya mahkum artık. O zaman bugünkü derinlemesini incelememizin ana hatlarını toparlayalım yavaş yavaş. Hani sen de dinlerken fark etmişsindir, arama motorlarının o robotik kelime eşleştirme çağından tamamen diyalog ve üretkenlik temelli yepyeni bir çağa geçiş yapıyoruz."
+    },
+    {
+      "sn": 1465,
+      "metin": "Devrim niteliğinde bir geçiş bu. İnsanlar artık internette arama yapmıyor, makinelere danışıyor. Bu eğrinin gerisinde kalmamak için içeriğinizin sadece bilgi verici olması yetmiyor. O bilginin makine tarafından kolayca sindirilebilir, böyle bağlamı kopmayan bilgi lokmaları halinde tasarlanmış olması artık bir zorunluluk. Aksi takdirde dünyanın o en zeki kütüphanecisi senin kitabının kapağını bile açmayacak."
+    },
+    {
+      "sn": 1490,
+      "metin": "Ya tam bu kütüphaneci analojisi üzerinden, bu kaynak metninde biraz ötesine geçerek tüm bu sistemin temelinde yatan devasa bir paradoksa değinmek istiyorum. Ooo, paradokseverisi nedir o? Diyelim ki teknik detayları kusursuz uyguladık, her marka GEO'yu falan mükemmel yapıyor. Karşımızda sıfır tıklama, yani zero click dediğimiz çok ciddi bir tehdit var."
+    },
+    {
+      "sn": 1514,
+      "metin": "Sıfır tıklama paradoksu nedir ya? Biraz açar mısın? Şöyle düşün, eğer yapay zeka bu kadar mükemmel çalışıyorsa, insanları aradıkları her şeyi en ince detayına kadar böyle kendi sohbet ekranında, saniyeler içinde sunuyorsa, kullanıcı neden o bilginin orijinal kaynağına, yani senin benim web siteme tıklasın ki? Tıklamaz, ben de tıklamıyorum bazen cevabı alınca."
+    },
+    {
+      "sn": 1536,
+      "metin": "Değil mi? Eğer insanlar tıklamayı tamamen bırakırsa, o sitelerin trafiği sıfıra iner. E trafik biterse, o siteleri ayakta tutan reklam gelirleri, abonelikler veya e-ticaret satışları va biter. Vay canına, zincirleme bir çöküş resmen bu. Aynen öyle. Peki o derinlikli makaleleri yazan araştırmacıların, o orijinal veriyi üreten insanların hiçbir ekonomik motivasyonu gelir kapısı kalmazsa ne olacak?"
+    },
+    {
+      "sn": 1561,
+      "metin": "Bir gün insanlık olarak üretmeyi, yeni siteler açmayı derinlemesine yazılar kaleme almayı ekonomik nedenlerle bırakırsak, o dünyanın en zeki kütüphanecisi okuyacak yeni bir kitap bulamadığında ne yapacak? Tüylerim diken diken oldu şu an. Makine sadece kendi ürettiği eski özetleri tekrar tekrar sentezleyen, kendi yankı odasında devasa bir halüsinasyon gören aptal bir sisteme mi dönüşecek?"
+    },
+    {
+      "sn": 1585,
+      "metin": "İnanılmaz bir çelişki gerçekten bu. Bilgiye erişim kusursuzlaşıyor diyoruz ama o bilgiyi üreten ekosistemin şah damarı kesiliyor bir yandan da. Herkes kütüphaneden en iyi özeti alıp çıkarsa, o kütüphaneye yeni kitap yazacak kimse kalmayacak ortada. Kesinlikle. Sektörün en büyük kabusu bu şu an. İşte bu. Hepimizin kendi iş modellerini kurarken üzerinde böyle uzun uzun düşünmesi gereken, internetin geleceğini belirleyecek o asıl büyük soru sanırım."
+    },
+    {
+      "sn": 1615,
+      "metin": "Bizimle bu derin sulara daldığın, bu yeni üretken çağın şifrelerini çözdüğümüz yayına katıldığın için sana çok teşekkür ediyorum. Rica ederim benim için de çok keyifli bir sohbetti. Kütüphaneciye doğru soruları sormaya devam et. Çünkü alacağın cevaplar artık sadece bugünü değil, yarınki tüm stratejini de belirleyecek."
+    },
+    {
+      "sn": 1635,
+      "metin": "Bir sonraki derinlemesini incelememizde görüşmek üzere."
+    }
+  ]
+}
