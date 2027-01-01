@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=794" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'" />
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" />
+  <style>html{-webkit-print-color-adjust:exact;print-color-adjust:exact}@page{size:A4 portrait;margin:0}</style>
+  
+  <title>Creating Web Animations: Görsel Öğrenme Sayfası</title>
+  
+  
+  
+  <style>
+    @page {
+      size: A4 portrait;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+
+    html, body {
+      background-color: #000000;
+      color: #FFFFFF;
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+    }
+
+    .page {
+      position: relative;
+      width: 210mm;
+      height: 297mm;
+      background-color: #000000;
+      padding: 12mm;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 9px;
+    }
+
+    /* Tek dairesel parıltı: yalnızca kapak kartının arkasında, zeminde */
+    .hero-glow {
+      position: absolute;
+      top: -18mm;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 170mm;
+      height: 92mm;
+      border-radius: 50%;
+      background: radial-gradient(circle, #5A1025 0%, #4B175F 48%, rgba(0, 0, 0, 0) 75%);
+      filter: blur(22px);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .section-wrap {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* 1. Kapak Kartı (gradyanlı ve hafif eğik) */
+    .cover-card {
+      position: relative;
+      z-index: 1;
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 52%, #D02CC0 100%);
+      border-radius: 26px;
+      padding: 14px 20px;
+      transform: rotate(-1.6deg);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-top: 2px;
+      margin-bottom: 4px;
+    }
+
+    .cover-text {
+      flex: 1;
+    }
+
+    .cover-author {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 9pt;
+      font-weight: 700;
+      color: #FFFFFF;
+      letter-spacing: 0.3px;
+      margin-bottom: 4px;
+    }
+
+    .cover-title {
+      font-size: 18pt;
+      font-weight: 800;
+      line-height: 1.12;
+      color: #FFFFFF;
+      margin-bottom: 6px;
+    }
+
+    .cover-thesis {
+      font-size: 10.2pt;
+      font-weight: 700;
+      line-height: 1.32;
+      color: #FFFFFF;
+    }
+
+    .cover-mascot {
+      width: 68px;
+      height: 68px;
+      flex-shrink: 0;
+    }
+
+    /* Beyaz hap (pill) rozet + mor-macenta gradyan yazı */
+    .pill-badge {
+      display: inline-block;
+      background-color: #FFFFFF;
+      border-radius: 999px;
+      padding: 3px 11px;
+      margin-bottom: 5px;
+    }
+
+    .pill-text {
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      font-size: 8.5pt;
+      font-weight: 800;
+      color: #702FF5;
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: 0.2px;
+    }
+
+    /* 2. Neden Önemli */
+    .why-card {
+      background-color: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 10px 16px;
+    }
+
+    .body-text {
+      font-size: 9.2pt;
+      font-weight: 500;
+      line-height: 1.38;
+      color: #FFFFFF;
+    }
+
+    .secondary-text {
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .src-tag {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 8pt;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.7);
+      margin-left: 4px;
+      white-space: nowrap;
+    }
+
+    /* 3. Yolculuk (Kıvrılan yol + 5 durak) */
+    .journey-wrap {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .journey-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .journey-track {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .winding-path-svg {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      width: 26px;
+      height: calc(100% - 32px);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .stop-row {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: stretch;
+      gap: 10px;
+    }
+
+    .stop-num-col {
+      width: 58px;
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+    }
+
+    .stop-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11.5pt;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+
+    .bridge-word {
+      font-family: 'JetBrains Mono', 'Courier New', monospace;
+      font-size: 7.5pt;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.7);
+      background-color: #000000;
+      padding: 1px 5px;
+      border-radius: 8px;
+    }
+
+    .stop-card {
+      flex: 1;
+      background-color: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 8px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .stop-content {
+      flex: 1;
+    }
+
+    .stop-idea {
+      font-size: 9.6pt;
+      font-weight: 700;
+      line-height: 1.28;
+      color: #FFFFFF;
+      margin-bottom: 3px;
+    }
+
+    .stop-analogy {
+      font-size: 9pt;
+      font-weight: 500;
+      line-height: 1.3;
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .stop-analogy strong {
+      color: #FFFFFF;
+      font-weight: 700;
+    }
+
+    .stop-svg {
+      width: 54px;
+      height: 54px;
+      flex-shrink: 0;
+    }
+
+    /* Alt Kısım: Yarın Başla + Tuzaklar */
+    .bottom-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 10px;
+    }
+
+    .action-card {
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 52%, #D02CC0 100%);
+      border-radius: 24px;
+      padding: 11px 15px;
+    }
+
+    .action-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .action-list li {
+      font-size: 9.2pt;
+      font-weight: 700;
+      line-height: 1.28;
+      color: #FFFFFF;
+    }
+
+    .traps-card {
+      background-color: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 11px 15px;
+    }
+
+    .traps-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .traps-list li {
+      font-size: 9pt;
+      font-weight: 500;
+      line-height: 1.28;
+      color: #FFFFFF;
+    }
+
+    /* 6. Akılda Kalacak Cümle + İmza */
+    .footer-row {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 2px;
+    }
+
+    .quote-card {
+      flex: 1;
+      background-color: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 24px;
+      padding: 8px 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .quote-text {
+      font-size: 9.2pt;
+      font-weight: 700;
+      font-style: italic;
+      color: #FFFFFF;
+      line-height: 1.25;
+    }
+
+    .signature-pill {
+      background-color: #FFFFFF;
+      border-radius: 999px;
+      padding: 5px 13px;
+      flex-shrink: 0;
+      margin-left: 6px;
+    }
+
+    .signature-text {
+      font-family: 'Plus Jakarta Sans', Arial, sans-serif;
+      font-size: 9pt;
+      font-weight: 800;
+      color: #702FF5;
+      background: linear-gradient(180deg, #702FF5 0%, #9A20DD 50%, #D02CC0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: 0.1px;
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="hero-glow" aria-hidden="true"></div>
+
+    <!-- 1. KAPAK KARTI -->
+    <header class="cover-card">
+      <div class="cover-text">
+        <div class="cover-author">Kirupa Chinnathambi</div>
+        <h1 class="cover-title">Creating Web Animations</h1>
+        <p class="cover-thesis">Arayüzlere hayat veren akıcı web animasyonları, araçlara yaslanmadan temel durumları, zamanlamayı ve performansı manuel kodlayarak kurulur.</p>
+      </div>
+      <!-- Maskot: Gülen yuvarlak animasyon yolcusu -->
+      <svg class="cover-mascot" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="40" cy="40" r="30" fill="#000000" stroke="#FFFFFF" stroke-width="4.5"/>
+        <circle cx="31" cy="35" r="3.5" fill="#FFFFFF"/>
+        <circle cx="49" cy="35" r="3.5" fill="#FFFFFF"/>
+        <path d="M30 46C33 52 47 52 50 46" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+        <path d="M12 22C15 16 20 13 24 11" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M68 22C65 16 60 13 56 11" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+      </svg>
+    </header>
+
+    <!-- 2. NEDEN ÖNEMLİ -->
+    <section class="section-wrap why-card">
+      <div class="pill-badge"><span class="pill-text">Neden Önemli</span></div>
+      <p class="body-text">
+        Görsel animasyon araçları önemli ayrıntıları gizler ve geliştirici adına karar verir; bu yüzden temel mantık eksik kalır. Oysa animasyon yalnızca zaman içindeki değişimi görselleştirir; her adımı elle kodladığınızda akıcı arayüzler kurarsınız.<span class="src-tag">(B1)</span>
+      </p>
+    </section>
+
+    <!-- 3. YOLCULUK -->
+    <section class="journey-wrap">
+      <div class="journey-header">
+        <div class="pill-badge"><span class="pill-text">Yolculuk</span></div>
+      </div>
+
+      <div class="journey-track">
+        <!-- Kıvrılan gradyan yol çizgisi -->
+        <svg class="winding-path-svg" viewBox="0 0 26 400" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="pathGrad" x1="13" y1="0" x2="13" y2="400" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#702FF5"/>
+              <stop offset="50%" stop-color="#9A20DD"/>
+              <stop offset="100%" stop-color="#D02CC0"/>
+            </linearGradient>
+          </defs>
+          <path d="M13 0 C 24 45, 2 85, 13 130 C 24 175, 2 220, 13 265 C 24 310, 2 355, 13 400" stroke="url(#pathGrad)" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+
+        <!-- Durak 1 -->
+        <div class="stop-row">
+          <div class="stop-num-col">
+            <div class="stop-num">1</div>
+            <span class="bridge-word">İlk adım</span>
+          </div>
+          <div class="stop-card">
+            <div class="stop-content">
+              <div class="stop-idea">Animasyon, başlangıç ve bitiş arasındaki ara kareleri (interpolation) tarayıcının doldurmasıdır.<span class="src-tag">(B1)</span></div>
+              <div class="stop-analogy"><strong>Şöyle düşün:</strong> Haritada kalkış ve varışı işaretlersin; aradaki yolu aracın kendisi çizer.</div>
+            </div>
+            <svg class="stop-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M12 46 Q32 22 52 46" stroke="#9A20DD" stroke-width="3.5" stroke-dasharray="4 4" stroke-linecap="round"/>
+              <circle cx="12" cy="46" r="5" fill="#702FF5"/>
+              <circle cx="52" cy="46" r="5" fill="#D02CC0"/>
+              <circle cx="32" cy="24" r="11" fill="#000000" stroke="#FFFFFF" stroke-width="3"/>
+              <circle cx="29" cy="23" r="1.8" fill="#FFFFFF"/>
+              <circle cx="35" cy="23" r="1.8" fill="#FFFFFF"/>
+              <path d="M29 27C30.5 29 33.5 29 35 27" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Durak 2 -->
+        <div class="stop-row">
+          <div class="stop-num-col">
+            <div class="stop-num">2</div>
+            <span class="bridge-word">Bu yüzden</span>
+          </div>
+          <div class="stop-card">
+            <div class="stop-content">
+              <div class="stop-idea">CSS geçişi (CSS transition), kullanıcı etkileşiminde iki durum arasını otomatik yumuşatır.<span class="src-tag">(B3)</span></div>
+              <div class="stop-analogy"><strong>Şöyle düşün:</strong> İki durak arasına ray döşersin; düğmeye basınca tren süzülerek geçer.</div>
+            </div>
+            <svg class="stop-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <line x1="10" y1="48" x2="54" y2="48" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="16" cy="36" r="9" stroke="#702FF5" stroke-width="2.5" stroke-dasharray="3 3"/>
+              <circle cx="44" cy="34" r="12" fill="#000000" stroke="#FFFFFF" stroke-width="3"/>
+              <circle cx="41" cy="32" r="1.8" fill="#FFFFFF"/>
+              <circle cx="47" cy="32" r="1.8" fill="#FFFFFF"/>
+              <path d="M41 37C42.5 39 45.5 39 47 37" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Durak 3 -->
+        <div class="stop-row">
+          <div class="stop-num-col">
+            <div class="stop-num">3</div>
+            <span class="bridge-word">Ama</span>
+          </div>
+          <div class="stop-card">
+            <div class="stop-content">
+              <div class="stop-idea">Çok duraklı ve döngülü hareketler için anahtar karelerle (@keyframes) ara duraklar eklenir.<span class="src-tag">(B2)</span></div>
+              <div class="stop-analogy"><strong>Şöyle düşün:</strong> Trenin ara istasyonlarına ve kaç tur atacağına da karar verirsin.</div>
+            </div>
+            <svg class="stop-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M12 44 L26 24 L40 42 L52 24" stroke="#9A20DD" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="12" cy="44" r="4.5" fill="#702FF5"/>
+              <circle cx="40" cy="42" r="4.5" fill="#9A20DD"/>
+              <circle cx="52" cy="24" r="4.5" fill="#D02CC0"/>
+              <circle cx="26" cy="22" r="10" fill="#000000" stroke="#FFFFFF" stroke-width="3"/>
+              <circle cx="23.5" cy="21" r="1.6" fill="#FFFFFF"/>
+              <circle cx="28.5" cy="21" r="1.6" fill="#FFFFFF"/>
+              <path d="M23.5 25C25 26.5 27 26.5 28.5 25" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Durak 4 -->
+        <div class="stop-row">
+          <div class="stop-num-col">
+            <div class="stop-num">4</div>
+            <span class="bridge-word">Sonra</span>
+          </div>
+          <div class="stop-card">
+            <div class="stop-content">
+              <div class="stop-idea">Zamanlama fonksiyonu (timing function), süreyi değiştirmeden hareketin hız eğrisini ayarlar.<span class="src-tag">(B4)</span></div>
+              <div class="stop-analogy"><strong>Şöyle düşün:</strong> Aynı yolu aynı sürede giden trenlerden biri sabit, biri yavaşlayarak durur.</div>
+            </div>
+            <svg class="stop-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M10 50 C 26 50, 26 16, 54 16" stroke="#D02CC0" stroke-width="3.5" stroke-linecap="round"/>
+              <circle cx="34" cy="30" r="11" fill="#000000" stroke="#FFFFFF" stroke-width="3"/>
+              <circle cx="31" cy="29" r="1.7" fill="#FFFFFF"/>
+              <circle cx="37" cy="29" r="1.7" fill="#FFFFFF"/>
+              <path d="M31 33C32.5 34.5 35.5 34.5 37 33" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Durak 5 -->
+        <div class="stop-row">
+          <div class="stop-num-col">
+            <div class="stop-num">5</div>
+            <span class="bridge-word">Böylece</span>
+          </div>
+          <div class="stop-card">
+            <div class="stop-content">
+              <div class="stop-idea">60 fps akıcılık için transform, opacity, filter kullanıp işi GPU’ya verin.<span class="src-tag">(B5)</span></div>
+              <div class="stop-analogy"><strong>Şöyle düşün:</strong> Ağır yükü dar sokak yerine geniş otoyola çıkarırsın; trafik takılmaz.</div>
+            </div>
+            <svg class="stop-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M10 38 H22 M8 45 H20" stroke="#702FF5" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="40" cy="34" r="13" fill="#000000" stroke="#FFFFFF" stroke-width="3.2"/>
+              <circle cx="37" cy="32" r="1.9" fill="#FFFFFF"/>
+              <circle cx="43" cy="32" r="1.9" fill="#FFFFFF"/>
+              <path d="M36 37C38 39.5 42 39.5 44 37" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+              <path d="M52 22 L56 18 M54 28 L59 27" stroke="#D02CC0" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. YARIN BAŞLA & 5. TUZAKLAR -->
+    <section class="bottom-grid">
+      <div class="action-card">
+        <div class="pill-badge"><span class="pill-text">Yarın Başla</span></div>
+        <ul class="action-list">
+          <li>1. Basit bir metin editörü açıp bir öğeye transition: transform .1s; ve :hover kuralı ekle. (B3)</li>
+          <li>2. Çok adımlı bir hareketi @keyframes yüzdeleriyle kurup animation ile bağla. (B2)</li>
+          <li>3. Konum değişimlerinde left yerine transform: translate(...) ve opacity kullan. (B5)</li>
+        </ul>
+      </div>
+
+      <div class="traps-card">
+        <div class="pill-badge"><span class="pill-text">Tuzaklar</span></div>
+        <ul class="traps-list">
+          <li>• Araçların ayrıntıları gizlemesine izin verip temel mantığı atlamak.<span class="src-tag">(B1)</span></li>
+          <li>• Ağır left veya margin özelliklerini canlandırıp 60 fps akıcılığı bozmak.<span class="src-tag">(B5)</span></li>
+          <li>• Tarayıcı desteği düzensiz olan will-change özelliğine temkinsizce yaslanmak.<span class="src-tag">(B5)</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 6. AKILDA KALACAK CÜMLE + İMZA -->
+    <footer class="footer-row">
+      <div class="quote-card">
+        <div class="pill-badge" style="margin-bottom:0; flex-shrink:0;"><span class="pill-text">Alıntı</span></div>
+        <p class="quote-text">“An animation is nothing more than a visualization of change.”<span class="src-tag">(B1)</span></p>
+      </div>
+
+      <div class="signature-pill">
+        <span class="signature-text">yusufdeniz.com</span>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>

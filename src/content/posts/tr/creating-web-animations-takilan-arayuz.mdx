@@ -1,0 +1,162 @@
+---
+title: "Creating Web Animations: Takılan arayüzü akıcı yap"
+description: "Arayüzün kasıyorsa sorun çoğu zaman telefonda değil, hareketin taşındığı yolda. Kirupa Chinnathambi'nin kitabından dört araç ve yarın atılacak adımlar."
+pubDate: 2027-01-01
+category: "yazilim"
+tags: ["kitap", "css", "web-animasyonu", "arayuz"]
+lang: "tr"
+liste: false
+kod: "TEPSİ"
+kitap:
+  ad: "Creating Web Animations"
+  yazar: "Kirupa Chinnathambi"
+  yayinevi: "O'Reilly"
+  yil: 2017
+  resmiSayfa: "https://learning.oreilly.com/library/view/-/9781491957509/"
+  kapak: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-26-creating-web-animations-kitap.jpg"
+  sinif: 2
+teslimat:
+  baslik: "Creating Web Animations Cheatsheet"
+  gorsel: "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-26-creating-web-animations-teslimat.png"
+cheatsheet:
+  sayfa: "/cheatsheet/creating-web-animations-takilan-arayuz.html"
+  gorsel: "/cheatsheet/creating-web-animations-takilan-arayuz.webp"
+slaytlar:
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-26-creating-web-animations-slayt-01.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-26-creating-web-animations-slayt-02.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-26-creating-web-animations-slayt-03.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-26-creating-web-animations-slayt-04.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-26-creating-web-animations-slayt-05.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-26-creating-web-animations-slayt-06.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-26-creating-web-animations-slayt-07.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-26-creating-web-animations-slayt-08.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-26-creating-web-animations-slayt-09.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-26-creating-web-animations-slayt-10.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-26-creating-web-animations-slayt-11.webp"
+  - "https://u7umd7sl8yfuylnk.public.blob.vercel-storage.com/medya/yusufdeniz/yd-2026-12-26-creating-web-animations-slayt-12.webp"
+sss:
+  - soru: "Bu kitap için gelişmiş bir animasyon aracı gerekir mi?"
+    cevap: "Hayır. Kitap temel bir metin editörüyle takip edilecek biçimde yazılmış. Yazar, araçların önemli ayrıntıları gizlediğini ve öğrenirken her şeyin ayrıntısını bilmen gerektiğini savunuyor."
+  - soru: "CSS animasyonu ile CSS geçişi arasındaki fark ne?"
+    cevap: "Geçişte yalnız başlangıç, bitiş ve süreyi yazarsın; aradaki değerleri tarayıcı doldurur ve genelde bir etkileşime tepki verir. Animasyonda @keyframes ile ara durakları da yazar, tekrar sayısını belirlersin."
+  - soru: "Akıcı animasyon ne demek?"
+    cevap: "Kitaba göre tetiklendiğinde yaklaşık 100 milisaniyede tepki veren, saniyede 60 kare çalışan ve mobilde de bu hızı koruyan animasyon. Bunun için transform, opacity ve filter gibi özellikler kullanılır."
+  - soru: "Önek (-webkit-, -moz-) yazmam gerekir mi?"
+    cevap: "Çoğu tarayıcıda gerekmez; animation özelliği iyi destekleniyor. Az sayıdaki eski tarayıcı için kitap bu işi otomatikleştiren bir kütüphane öneriyor."
+  - soru: "JavaScript döngüsünde neden requestAnimationFrame?"
+    cevap: "setInterval ve setTimeout tarayıcının ekranı ne zaman çizeceğini bilmez, kare atlatır. requestAnimationFrame döngüyü tarayıcı çizmeye hazır olduğunda çağırır."
+kaynaklar:
+  - baslik: "Creating Web Animations (O'Reilly)"
+    url: "https://learning.oreilly.com/library/view/-/9781491957509/"
+    tur: "kitap"
+  - baslik: "kirupa.com"
+    url: "https://www.kirupa.com/"
+    tur: "makale"
+---
+
+Reel'in altına **TEPSİ** yazıp geldiysen, söz verdiğim Creating Web Animations Cheatsheet aşağıda. Altında kitabın dört aracını, yarın sabah deneyeceğin kodu ve kitabın zayıf yanını bulacaksın.
+
+<Callout type="ipucu" baslik="Kısa cevap">
+Takılan bir arayüzde sorun çoğu zaman telefonda değil, hareketin hangi yoldan taşındığında. Kirupa Chinnathambi akıcılığın ölçüsünü veriyor (dokunuşa yaklaşık 100 milisaniyede tepki, saniyede 60 kare) ve bunu CSS'in kendi araçlarıyla kurmayı anlatıyor. Biraz HTML ve CSS bilen herkes için.
+</Callout>
+
+<Teslimat {...frontmatter.teslimat} />
+
+Haritadaki altı blok, metin olarak:
+
+- CSS animasyonu: anahtar karelerle hareket; yüzde zamanı değil ilerlemeyi söyler.
+- CSS geçişi: iki durum arasında yumuşak geçiş; etkileşime anında tepki.
+- Zamanlama: yavaş kalk, yavaş dur; ease-out ve cubic-bezier.
+- Hafif özellikler: transform ve opacity; left ve margin yerine.
+- Ölçü: dokunuşa yaklaşık 100 ms, saniyede 60 kare.
+- Yarın başla: bir geçişe ease-out ver; kayan menüyü transform ile taşı.
+
+## Creating Web Animations ne anlatıyor?
+
+Kitabın iddiası şu: arayüzü akıcı yapan şey pahalı bir araç değil, tarayıcının zaten bildiği birkaç kural. Reel'deki garson benzetmesi bunu anlatıyor. Sipariş verdin, tepsi yola çıktı, ama garson her adımda sarsılıyor; çünkü yükü yanlış yoldan taşıyor. Menüye dokunduğunda panelin kayacağı yerde sarsılarak gelmesi tam bu.
+
+İyi garson tepsiyi süzdürür: dokunuşa hemen döner, adımı kesintisiz, yükü hafif yoldan taşır, yavaş kalkar ve yavaş durur. Kitabın dört aracı bu dört hareketin CSS karşılığı.
+
+## Kirupa Chinnathambi kim, neden dinlemeli?
+
+Chinnathambi, kitaba göre Microsoft'ta program yöneticisi. 1999'da, blog kavramı bile yokken kirupa.com üzerinden eğitim yayınlamaya başlamış; o zamandan beri yüzlerce makale, birkaç kitap ve YouTube videosu üretmiş, geliştiricilerin soru sorduğu bir forum kurmuş.
+
+1990'ların başından beri ekranda bir şeyleri hareket ettirmeye çalıştığını söylüyor. Flash'tan bugünkü web standartlarına geçişin animasyon sıkıntılarını bizzat yaşamış bir uygulayıcı olarak konuşuyor.
+
+## Bu kitap neden şimdi önemli?
+
+Çünkü çoğumuz takılan bir arayüzü gördüğünde telefonu suçluyor. Kitap 2017'de yayımlandı ve eski tarayıcıların titreme, gecikme ve yırtılma sorunlarının modern tarayıcılarda büyük ölçüde ortadan kalktığını söylüyor. Yani bugün takılma çoğu zaman donanımdan değil, hareketi yazma biçimimizden geliyor.
+
+Kitabın ölçüsü net: akıcı bir animasyon tetiklendiğinde yaklaşık 100 milisaniyede tepki verir, saniyede 60 kare çalışır ve mobilde de aynı hızı korur. Yazar bunu "tereyağı gibi" diye anlatıyor.
+
+## Kimler okumalı, kimler okumamalı?
+
+Okumalı:
+
+- Biraz HTML ve CSS bilen, arayüzüne hareket katmak isteyen herkes.
+- Menüsü, paneli ya da düğmesi takılan bir ürün üzerinde çalışan ön yüz geliştiricileri.
+- Animasyonun neden kastığını anlamak isteyen tasarımcılar.
+
+Okumamalı:
+
+- Oyun ya da veri görselleştirmesi için JavaScript animasyonu arayan: kitap bu alanı bilerek dışarıda bırakıyor.
+- CSS'e hiç dokunmamış biri: temel bilgi varsayılıyor.
+
+## Dört araç: animasyon, geçiş, zamanlama, hafif yol
+
+| Yapı taşı | Ne demek | Kitaptaki örnek | Bugün atılacak adım |
+| --- | --- | --- | --- |
+| **CSS animasyonu** (Keyframe Animations) | @keyframes ile başlangıç ve bitişin yanında ara durakları da yazmak | 2 saniyede yukarı aşağı zıplayan gülen altıgen | Bir öğeye `animation: bobble 2s infinite;` ekle, üç durak yaz |
+| **CSS geçişi** (Transitions) | Başlangıç, bitiş ve süreyi yaz; aradaki değerleri tarayıcı doldursun | Üzerine gelince 0,1 saniyede büyüyüp dönen altıgen | Bir bağlantıya `transition: transform .1s;` ekle |
+| **Zamanlama** (Easing Functions) | Süreyi değiştirmeden hızın zaman içinde nasıl değiştiğini ayarlayan eğri | Aynı sürede aynı yolu giden üç dairenin üç ayrı hissi | Varsayılan `ease` yerine `ease-out` dene |
+| **Hafif özellikler** (Animation-Friendly Properties) | Ekranı en az işle güncelleyen transform, opacity, filter | will-change ile tarayıcıya önceden haber vermek | left ve margin yerine `transform: translate(...)` kullan |
+
+Tablonun arkasında üç ayrıntı var. Birincisi, anahtar kareler zamanı değil ilerlemeyi bilir. Kitaptaki örnekte 2,275 saniye süren bir animasyonda yüzde 25 durağı 0,56875. saniyede, yüzde 90 durağı 2,0475. saniyede devreye girer. Süreyi değiştirdiğinde duraklar kendiliğinden kayar; hareketi yüzdelerle düşünmek bu yüzden işe yarar.
+
+İkincisi, her özellik canlandırılamaz. Kitap, örneğin alt çizgiyi (text-decoration) yumuşakça getirmeye çalışmak yerine canlandırılabilen bir karşılık seçmeyi öneriyor: alt kenarlık ya da saydamlık geçişi gibi. Geçiş yazdığın hâlde hareket sıçrıyorsa ilk bakacağın yer burası.
+
+Üçüncüsü, hafif yolun nedeni tarayıcının iş yükü. Konumu left ya da margin ile değiştirdiğinde tarayıcı sayfanın düzenini baştan hesaplar; transform ve opacity ise ekranı en az işle günceller ve gerektiğinde çizimi grafik işlemcisine bırakır. Düzen hesabı kareleri geciktirir ve garson sarsılır.
+
+Tarayıcı desteği için de rahatlatıcı bir not var. Kitaba göre öğretilen her şey Chrome, Edge, Firefox, Safari ve Internet Explorer 11 gibi görece güncel tarayıcılarda, iPhone, iPad ve Android cihazlarda da çalışıyor. animation özelliği iyi desteklendiği için çoğu durumda -webkit- gibi önekler yazmana gerek yok.
+
+JavaScript ile döngü yazıyorsan kitap aynı mantığı oraya da taşıyor: setInterval ve setTimeout ekranın ne zaman çizileceğini bilmez, requestAnimationFrame bilir.
+
+## Yarın sabah ne yapmalı?
+
+Beş adım, kitabın önerdiği sırayla:
+
+1. Temel bir metin editörü aç; canlandıracağın öğenin başlangıç durumunu, bitiş durumunu ve süresini yaz.
+2. Dokunuşa ya da üzerine gelmeye tepki veren öğelere geçiş ekle; canlandırılamayan özellikler yerine canlandırılabilen karşılıklarını seç.
+3. Ara durak gerekiyorsa @keyframes ile yüzdelik noktalar yaz ve animation özelliğiyle öğeye bağla.
+4. Hareketin karakterine göre zamanlama eğrisini seç: ease-out, linear ya da cubic-bezier.
+5. Yalnız transform, opacity ve filter kullandığını denetle; JavaScript döngüsünde requestAnimationFrame kullan ve mobilde dene.
+
+Kayan bir menüyü hafif yoldan taşımak için başlangıç:
+
+```text
+.menu {
+  transform: translateX(-100%);
+  transition: transform .3s ease-out;
+}
+.menu.acik {
+  transform: translateX(0);
+}
+/* Kontrol: left, top, margin ile taşıma yok.
+   Tepki 100 ms içinde başlıyor mu? Mobilde dene. */
+```
+
+## Kitabın zayıf noktası ne?
+
+En belirgin eksik JavaScript animasyonları. Kitap onları üç ana türden biri olarak tanıtıyor ama fazla yer vermeyeceğini baştan söylüyor; gerekçe, oyun ve veri görselleştirmesi gibi konuların arayüz odağının dışına çıkması. Sonuçta kitap ağırlıklı olarak CSS dünyasında kalıyor.
+
+İkinci zayıflık zamanla ilgili. Performans bölümündeki will-change özelliğinin tarayıcı desteğinin düzensiz olduğunu ve tarayıcının arka planda ne zaman hangi iyileştirmeyi yaptığının tam anlaşılmadığını yazar kendisi söylüyor. 2017'de yazılmış bir kitabın bu bölümü bugün denenerek okunmalı.
+
+## Slaytlar
+
+NotebookLM ile üretilmiş bir özettir, kitabın yerine geçmez.
+
+<Slaytlar gorseller={frontmatter.slaytlar} />
+
+## Sık sorulan sorular
+
+<SSS sorular={frontmatter.sss} />
